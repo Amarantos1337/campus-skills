@@ -1,0 +1,9 @@
+name: skill-0755
+version: 1.0.0
+display_name: 会间译员耳机监听排障记录
+description: 用用户提供的听感、通道设置和设备交接记录，列出复现工位和更换了哪些组件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

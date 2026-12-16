@@ -1,0 +1,9 @@
+name: skill-0597
+version: 1.0.0
+display_name: 跨时代人物造像互证卡
+description: 把同一历史人物的公开图像按制作年代、用途和原创来源归类，提示能否作为同期形象。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

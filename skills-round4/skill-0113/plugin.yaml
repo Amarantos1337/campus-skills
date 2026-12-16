@@ -1,0 +1,9 @@
+name: skill-0113
+version: 1.0.0
+display_name: 藏书票重复压印中心
+description: 根据两次试印痕的轮廓坐标确定错印偏移，预览下一张定位框。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

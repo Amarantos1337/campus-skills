@@ -1,0 +1,9 @@
+name: skill-0043
+version: 1.0.0
+display_name: 装饰透明件重影判位
+description: 比对样件旋转时标记点和第二重影的移动，按观察方向区分折射影和真实双印。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

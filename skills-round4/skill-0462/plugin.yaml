@@ -1,0 +1,9 @@
+name: skill-0462
+version: 1.0.0
+display_name: 食谱改良替代料分支图
+description: 逐版标注特定时期贵料、紧缺原料与所列替代项，注明实际采用不明。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

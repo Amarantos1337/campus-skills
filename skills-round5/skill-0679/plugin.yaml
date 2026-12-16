@@ -1,0 +1,9 @@
+name: skill-0679
+version: 1.0.0
+display_name: 图像授权二次裁切许可比对
+description: 用许可原文和拟用衍生样稿分类标注纯裁边、再配色和重绘，输出需人工确认项。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

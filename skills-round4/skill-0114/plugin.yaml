@@ -1,0 +1,9 @@
+name: skill-0114
+version: 1.0.0
+display_name: 版画套色定位影边
+description: 比对纸板上三色拍照记录，输出每色偏移矢量和试纸基准线。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

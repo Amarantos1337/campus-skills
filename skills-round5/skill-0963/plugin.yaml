@@ -1,0 +1,9 @@
+name: skill-0963
+version: 1.0.0
+display_name: Voronoi 加权单元消失记
+description: 以虚构服务点的距离权值画出消失单元和因权值切换而新增的边。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0617
+version: 1.0.0
+display_name: 供应商异地分厂互认检查
+description: 将资格批准的生产地址和实发地声明逐条匹配，列出只核过总部却从其他地发出的件号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

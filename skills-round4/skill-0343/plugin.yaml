@@ -1,0 +1,9 @@
+name: skill-0343
+version: 1.0.0
+display_name: 圭表采样条件标注
+description: 依据已有影长尺读数和校园场地照片记下影端可辨区间，不把重影误算为第二太阳。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0147
+version: 1.0.0
+display_name: 回形纸插卡备用槽索引
+description: 以纸层插卡方位为输入，列出桌面展示活动中临时替换卡能插的备用开口。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

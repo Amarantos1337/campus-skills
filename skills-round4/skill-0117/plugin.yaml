@@ -1,0 +1,9 @@
+name: skill-0117
+version: 1.0.0
+display_name: 浮墨拓印边界比较
+description: 从展台两次安全拓印的黑边分布区分垫片过大和纸框偏位，输出对照图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

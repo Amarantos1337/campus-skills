@@ -1,0 +1,9 @@
+name: skill-0584
+version: 1.0.0
+display_name: 跨国巡展图例习惯误读预演
+description: 按照受众所在地区的地图符号惯例对样稿做阅读测试，记录实际错误解释。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

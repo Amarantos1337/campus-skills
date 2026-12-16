@@ -1,0 +1,9 @@
+name: skill-0561
+version: 1.0.0
+display_name: 城乡方言同词义域圈
+description: 比较许用语料中同一动词的搭配对象，指出城乡差异是语义领域迁移还是词频。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

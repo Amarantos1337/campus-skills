@@ -1,0 +1,9 @@
+name: skill-0384
+version: 1.0.0
+display_name: 潮池生境照片镜面倒影区分
+description: 根据同步角度复拍将真实水下覆盖与倒影分开，只统计可判定的面积。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0181
+version: 1.0.0
+display_name: 现成模型零件左右辨认
+description: 比较编号贴纸与零件可见凹角，把左右对应关系制成不依赖色的速查卡。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

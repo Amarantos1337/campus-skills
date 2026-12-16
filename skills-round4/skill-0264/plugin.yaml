@@ -1,0 +1,9 @@
+name: skill-0264
+version: 1.0.0
+display_name: 壳体碾压变形指示图
+description: 根据轮廓、对称轴和旧断裂记号可视化可能的压扁方向，不擅自复原实际原形。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

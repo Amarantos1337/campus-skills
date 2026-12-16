@@ -1,0 +1,9 @@
+name: skill-0007
+version: 1.0.0
+display_name: 泥板转角拼缝样本库
+description: 按实物剖面照片记录直角搭接的痕迹、外圆角和内侧凹陷。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

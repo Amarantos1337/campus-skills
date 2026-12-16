@@ -1,0 +1,9 @@
+name: skill-0721
+version: 1.0.0
+display_name: 保修承诺附件页缺口
+description: 从购买时保存的文字、承诺截图和后续服务版本提取同条承诺出现和缺失的位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

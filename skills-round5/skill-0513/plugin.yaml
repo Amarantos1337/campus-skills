@@ -1,0 +1,9 @@
+name: skill-0513
+version: 1.0.0
+display_name: 巡演方言临场改词位置图
+description: 从逐字场次文本中区分稳定唱词与当地临时替换的地名或口语。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

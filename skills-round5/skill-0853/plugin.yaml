@@ -1,0 +1,9 @@
+name: skill-0853
+version: 1.0.0
+display_name: HDF5 外部链接自包含盘查
+description: 只解析用户指定目录的文件链接声明，列出离线归档缺失的相对目标。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

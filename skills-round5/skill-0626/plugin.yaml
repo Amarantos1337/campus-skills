@@ -1,0 +1,9 @@
+name: skill-0626
+version: 1.0.0
+display_name: 分单总单包件勾稽
+description: 根据主单与分单的件数、分票批号和合并声明，找出少算或被双重纳入的包件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

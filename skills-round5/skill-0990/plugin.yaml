@@ -1,0 +1,9 @@
+name: skill-0990
+version: 1.0.0
+display_name: 日期区间日历口径对照
+description: 按用户填的工作周和节假日规则，提供同一段日期的自然日、值班日和工作日。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

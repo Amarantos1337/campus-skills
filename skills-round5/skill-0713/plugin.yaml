@@ -1,0 +1,9 @@
+name: skill-0713
+version: 1.0.0
+display_name: 自提与邮寄选择影响图
+description: 从可用签收方式、封装耗时和站点收件时间生成交还区间，不创建运单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

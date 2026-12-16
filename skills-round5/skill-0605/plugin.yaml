@@ -1,0 +1,9 @@
+name: skill-0605
+version: 1.0.0
+display_name: 材料证书炉批链核对
+description: 把原料炉号、分切批号和下游生产批次串起来，列出不能回到源证书的材料批。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

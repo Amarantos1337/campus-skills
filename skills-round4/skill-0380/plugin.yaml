@@ -1,0 +1,9 @@
+name: skill-0380
+version: 1.0.0
+display_name: 海洋浮标压力深度折算核验
+description: 根据公开压力、水温、盐度和地理参数复算深度，并记录近似假设。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

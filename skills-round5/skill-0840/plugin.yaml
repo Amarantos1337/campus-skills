@@ -1,0 +1,9 @@
+name: skill-0840
+version: 1.0.0
+display_name: 数值积分节点富余评估
+description: 用一组有窄峰的波形样本比较均匀增点与局部加密，输出达到同精度所需采样差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

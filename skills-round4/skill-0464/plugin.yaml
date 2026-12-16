@@ -1,0 +1,9 @@
+name: skill-0464
+version: 1.0.0
+display_name: 旧式饮品铺客群宣传比较
+description: 将同期广告按渠道及区域分组，统计宣传暗示的受众，而非推断真实顾客结构。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

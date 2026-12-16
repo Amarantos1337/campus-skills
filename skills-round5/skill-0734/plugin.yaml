@@ -1,0 +1,9 @@
+name: skill-0734
+version: 1.0.0
+display_name: 志愿服务时长证明重叠拆分
+description: 对照同一匿名志愿者的多站点记录，发现双报时段并输出不重叠的实算时间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

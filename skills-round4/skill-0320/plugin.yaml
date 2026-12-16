@@ -1,0 +1,9 @@
+name: skill-0320
+version: 1.0.0
+display_name: 园艺品种混栽空间邻近影响
+description: 按地块图与相邻株信息做分层比较，给出边邻群和中心群的观察差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

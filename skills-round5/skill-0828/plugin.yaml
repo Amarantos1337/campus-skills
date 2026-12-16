@@ -1,0 +1,9 @@
+name: skill-0828
+version: 1.0.0
+display_name: 非均匀网格插值节点诊断
+description: 从采样坐标和局部导数估计插值条件数热图，指出过密或过稀位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

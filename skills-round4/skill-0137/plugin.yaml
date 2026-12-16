@@ -1,0 +1,9 @@
+name: skill-0137
+version: 1.0.0
+display_name: 叠纸层边框露白率
+description: 从多层卡纸成品正视图量度露出的各圈边宽，输出边缘是否需要补贴区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

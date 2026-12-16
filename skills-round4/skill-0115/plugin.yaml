@@ -1,0 +1,9 @@
+name: skill-0115
+version: 1.0.0
+display_name: 橡皮图章阴文留白描图
+description: 将计划刻的文字与空白在数字样稿上对照，显示细笔之间可能粘连的位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

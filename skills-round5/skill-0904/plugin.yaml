@@ -1,0 +1,9 @@
+name: skill-0904
+version: 1.0.0
+display_name: 缅文双编码样本对比
+description: 在明确来源的公开小样中并排呈现两种编码释读，标记无法可靠转换处。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

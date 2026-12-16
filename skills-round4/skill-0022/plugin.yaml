@@ -1,0 +1,9 @@
+name: skill-0022
+version: 1.0.0
+display_name: 陶盒铰扣试合图
+description: 输入盒口和预留扣眼尺寸，绘制泥样开启时配饰可能刮到的位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

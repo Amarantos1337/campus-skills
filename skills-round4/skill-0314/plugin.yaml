@@ -1,0 +1,9 @@
+name: skill-0314
+version: 1.0.0
+display_name: 田间整枝处理的操作忠实度
+description: 用试验设计说明、照片与已登记操作次数复核是否按组执行，产出偏差清单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

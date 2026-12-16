@@ -1,0 +1,9 @@
+name: skill-0812
+version: 1.0.0
+display_name: 值类别移动复制对照
+description: 输入无副作用的对象构造表达式和规则版本，输出示例中的拷贝、移动或省略位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

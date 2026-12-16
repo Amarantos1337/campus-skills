@@ -1,0 +1,9 @@
+name: skill-0574
+version: 1.0.0
+display_name: 历史韵书条目反切链对读
+description: 从影印韵书提取上字、下字和被切字，标记相互解释的循环与异本分歧。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

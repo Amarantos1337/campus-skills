@@ -1,0 +1,9 @@
+name: skill-0241
+version: 1.0.0
+display_name: 展陈出处争议时间梳理
+description: 按资料年代和引用来源制作出处陈述时间线，保留冲突记录，不给出未经证实的归属。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

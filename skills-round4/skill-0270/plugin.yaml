@@ -1,0 +1,9 @@
+name: skill-0270
+version: 1.0.0
+display_name: 图版比例线排印位移复核
+description: 对比带尺原版照片与书稿打印图，定位哪些图版的比例线被局部移错。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

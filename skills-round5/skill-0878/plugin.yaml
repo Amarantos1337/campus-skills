@@ -1,0 +1,9 @@
+name: skill-0878
+version: 1.0.0
+display_name: 博物馆导览机时间逻辑翻译
+description: 将播放完成后须回主页等白话约束转换成带边界的时序断言与例子。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

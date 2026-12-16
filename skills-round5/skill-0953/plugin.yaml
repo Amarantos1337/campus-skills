@@ -1,0 +1,9 @@
+name: skill-0953
+version: 1.0.0
+display_name: 点云法线方向传递课堂
+description: 用小样本网格及传递路径展示邻面法线何时被翻转。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

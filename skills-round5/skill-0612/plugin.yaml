@@ -1,0 +1,9 @@
+name: skill-0612
+version: 1.0.0
+display_name: 采购费用分摊尾差台账
+description: 给定运费、折让和物料权重，按指定舍入规则拆给订单行，标明最后分配尾差的项目。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

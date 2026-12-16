@@ -1,0 +1,9 @@
+name: skill-0329
+version: 1.0.0
+display_name: 雾云分类边界争议复核
+description: 用公开气象产品和台站见证时序将运算分类与地面观察相互比对。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

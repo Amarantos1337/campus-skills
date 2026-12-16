@@ -1,0 +1,9 @@
+name: skill-0526
+version: 1.0.0
+display_name: 历史家书寄收地址逆索引
+description: 从公开信封和书信落款分别取寄出地、寄达地及邮戳，画实际书信往来轨迹。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

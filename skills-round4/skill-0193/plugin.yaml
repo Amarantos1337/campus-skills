@@ -1,0 +1,9 @@
+name: skill-0193
+version: 1.0.0
+display_name: 软质模型线槽回收长度
+description: 从拆下的可重复用细线量记录回收段，给下一轮同尺寸桌面模型分配线材。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

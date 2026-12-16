@@ -1,0 +1,9 @@
+name: skill-0810
+version: 1.0.0
+display_name: 可空类型窄化证明
+description: 给定判空分支与变量更新语句，逐行标出类型何时从可空变成非空又失效。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

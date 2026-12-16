@@ -1,0 +1,9 @@
+name: skill-0326
+version: 1.0.0
+display_name: 可见光云顶与红外冷点偏移
+description: 将公共同轨两波段云图配准，输出云团边界和温度最低处的平面偏移。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

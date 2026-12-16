@@ -1,0 +1,9 @@
+name: skill-0552
+version: 1.0.0
+display_name: 儿化后缀语法功能图谱
+description: 以同一方言段落的例词和上下文标注儿化是习惯发音、名词化还是辨义作用。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

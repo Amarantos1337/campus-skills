@@ -1,0 +1,9 @@
+name: skill-0110
+version: 1.0.0
+display_name: 活页孔裂纹绕行标记
+description: 根据照片中破孔和新孔可能位置画替代线路，排除接近正文的孔位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

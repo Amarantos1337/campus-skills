@@ -1,0 +1,9 @@
+name: skill-0208
+version: 1.0.0
+display_name: 针晶取向直方图折叠
+description: 将显微图上的方向轴按无首尾角度归并，输出取向玫瑰图及主方向置信区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

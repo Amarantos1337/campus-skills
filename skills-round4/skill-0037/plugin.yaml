@@ -1,0 +1,9 @@
+name: skill-0037
+version: 1.0.0
+display_name: 珍珠釉彩显色观察单
+description: 将不同光源的同角度照片放一起，记录偏色持续在哪些灯光组合。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

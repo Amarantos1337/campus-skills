@@ -1,0 +1,9 @@
+name: skill-0837
+version: 1.0.0
+display_name: 线性方程预条件收益
+description: 用用户给的玩具稀疏矩阵比较预条件前后的迭代残差和每轮计算量。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

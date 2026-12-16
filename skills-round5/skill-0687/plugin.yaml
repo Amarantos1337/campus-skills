@@ -1,0 +1,9 @@
+name: skill-0687
+version: 1.0.0
+display_name: 字体嵌入模式许可分栏
+description: 把许可原文里的印刷、可编辑嵌入和网页托管条款映射到拟发布文件类型。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

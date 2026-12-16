@@ -1,0 +1,9 @@
+name: skill-0519
+version: 1.0.0
+display_name: 不同剧种角色称号对照
+description: 用地方剧团说明对比相似角色名称在嗓音、剧情任务与程式上的差别。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

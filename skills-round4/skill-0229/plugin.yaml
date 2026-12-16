@@ -1,0 +1,9 @@
+name: skill-0229
+version: 1.0.0
+display_name: 标本原袋分装溯源账
+description: 从旧容器号、新袋号与装箱照片生成分装映射，标记数量不守恒的转移。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

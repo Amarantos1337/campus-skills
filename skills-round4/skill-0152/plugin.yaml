@@ -1,0 +1,9 @@
+name: skill-0152
+version: 1.0.0
+display_name: 植鞣样片弯折泛白册
+description: 比对多半径手弯试片的表层照片，定位折痕开始显白的角度。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

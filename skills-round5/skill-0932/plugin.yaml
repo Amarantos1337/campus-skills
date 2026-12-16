@@ -1,0 +1,9 @@
+name: skill-0932
+version: 1.0.0
+display_name: 多语屏读数学词典样例
+description: 为用户给出的公式编排数理口读样句及变量读音，区分函数读法和字母简称。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

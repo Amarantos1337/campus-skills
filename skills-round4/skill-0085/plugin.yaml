@@ -1,0 +1,9 @@
+name: skill-0085
+version: 1.0.0
+display_name: 两面靠垫拼图换角
+description: 根据靠垫前后图案的朝向和缝合点标记，预览翻面后图案会不会头顶朝下。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

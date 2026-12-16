@@ -1,0 +1,9 @@
+name: skill-0803
+version: 1.0.0
+display_name: 可变默认实参寿命演示
+description: 用多次调用的对象标识与内容，解释默认容器的创建次数和跨调用共享。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

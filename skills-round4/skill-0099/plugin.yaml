@@ -1,0 +1,9 @@
+name: skill-0099
+version: 1.0.0
+display_name: 布偶可换衣试套档案
+description: 把各件样衣的实际穿脱顺序制成卡，记录夹在扣子或袖口的不可达配件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

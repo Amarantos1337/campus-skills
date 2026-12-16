@@ -1,0 +1,9 @@
+name: skill-0441
+version: 1.0.0
+display_name: 历史集体照片人物自认对照
+description: 用已授权的照片编号和参与者自主识别记录，输出一致认领和争议位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

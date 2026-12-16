@@ -1,0 +1,9 @@
+name: skill-0374
+version: 1.0.0
+display_name: 光谱吸收线等效宽度复核
+description: 对公开线谱在不同连续谱取样方式下计算等效宽度，报告定义造成的差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

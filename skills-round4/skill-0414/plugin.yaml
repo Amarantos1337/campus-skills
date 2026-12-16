@@ -1,0 +1,9 @@
+name: skill-0414
+version: 1.0.0
+display_name: 影院座区称谓历史对照
+description: 读历年座位图和广告，将楼座、雅座等术语映射到当时位置，区分后期改建。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

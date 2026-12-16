@@ -1,0 +1,9 @@
+name: skill-0817
+version: 1.0.0
+display_name: 十进制字面量类型选择
+description: 按给定语言版本比较后缀、默认类型和指数写法，输出可移植显式标注。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

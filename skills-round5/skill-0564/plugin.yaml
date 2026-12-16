@@ -1,0 +1,9 @@
+name: skill-0564
+version: 1.0.0
+display_name: 方言书写借字还原卡
+description: 用流传文本与同地录音区分表音借字和语义表记，允许多个读法并列。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

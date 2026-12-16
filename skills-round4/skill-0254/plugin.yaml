@@ -1,0 +1,9 @@
+name: skill-0254
+version: 1.0.0
+display_name: 化石标签坐标变动沿革
+description: 对比复查与初录坐标并追溯采用的坐标系统，指出仅是坐标表示变化的记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

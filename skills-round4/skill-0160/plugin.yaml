@@ -1,0 +1,9 @@
+name: skill-0160
+version: 1.0.0
+display_name: 软木拼板凹环边线
+description: 按同一小托盘不规则凹环裁形，标注拼接时软木片会缺位的转角。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

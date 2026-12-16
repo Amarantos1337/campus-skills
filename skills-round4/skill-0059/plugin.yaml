@@ -1,0 +1,9 @@
+name: skill-0059
+version: 1.0.0
+display_name: 双面提花浮线跨度画谱
+description: 读取色图划出背面跨过的格数，标注需要先在试织条上确认的长跨度。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

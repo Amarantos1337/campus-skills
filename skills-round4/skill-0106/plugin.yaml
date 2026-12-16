@@ -1,0 +1,9 @@
+name: skill-0106
+version: 1.0.0
+display_name: 书衣悬垂翻片长度
+description: 测不同硬度套纸在同一书上的悬垂量，出翻片检验表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

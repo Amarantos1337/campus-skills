@@ -1,0 +1,9 @@
+name: skill-0318
+version: 1.0.0
+display_name: 鲜重转干重的单果配对
+description: 按照片编号和称样单追踪同一果实，输出配对残缺原因和干物质比例区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

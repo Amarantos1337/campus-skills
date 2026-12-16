@@ -1,0 +1,9 @@
+name: skill-0340
+version: 1.0.0
+display_name: 大气廓线层顶算法对照
+description: 用公开温度剖面比较相邻梯度门槛和曲率定义，输出高度结论的算法差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

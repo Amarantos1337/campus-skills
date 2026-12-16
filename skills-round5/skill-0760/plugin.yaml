@@ -1,0 +1,9 @@
+name: skill-0760
+version: 1.0.0
+display_name: 跨年度论坛专名沿用检查
+description: 匹配同一组织的历年名称及正式自称，把沿用旧称的段落列给内容审核。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

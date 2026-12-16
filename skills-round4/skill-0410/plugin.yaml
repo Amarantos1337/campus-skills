@@ -1,0 +1,9 @@
+name: skill-0410
+version: 1.0.0
+display_name: 无声片字幕卡版本旁证
+description: 对照字幕卡照片、旧剧本和审查文本，标注哪些异文可能属于不同放映版。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

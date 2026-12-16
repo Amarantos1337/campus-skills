@@ -1,0 +1,9 @@
+name: skill-0173
+version: 1.0.0
+display_name: 果核雕拓印轮廓索引
+description: 按用户拍摄的饰件各侧外形和纹样印记，保留每面真正连成一体的划痕。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

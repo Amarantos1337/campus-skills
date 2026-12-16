@@ -1,0 +1,9 @@
+name: skill-0785
+version: 1.0.0
+display_name: 公共投诉统计字典变动影响
+description: 以公开更名映射重算投诉大类前后两年频数，标出改类本身造成的变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

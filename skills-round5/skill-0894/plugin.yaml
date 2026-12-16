@@ -1,0 +1,9 @@
+name: skill-0894
+version: 1.0.0
+display_name: 分店盖章计次收敛模型
+description: 对离线合并不同门店的模拟会员印章验证更新交换顺序是否影响总数。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

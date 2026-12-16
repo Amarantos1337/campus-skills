@@ -1,0 +1,9 @@
+name: skill-0751
+version: 1.0.0
+display_name: 术语先译权委托与冲突登记
+description: 记录会前术语表各团队的已批准译名及决定人角色，输出谁可定稿、哪些在等确认。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

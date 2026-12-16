@@ -1,0 +1,9 @@
+name: skill-0976
+version: 1.0.0
+display_name: 动态数组溢出占格预览
+description: 依据样例的过滤公式与周边现有单元格，输出预计溢出边界和首个障碍格。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

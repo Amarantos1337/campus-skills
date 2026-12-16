@@ -1,0 +1,9 @@
+name: skill-0778
+version: 1.0.0
+display_name: 开放数据时间粒度失配检测
+description: 看到按月和按季度分别发布的同指标时，按明确合并规则重算并标记不能直接比的年份。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

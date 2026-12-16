@@ -1,0 +1,9 @@
+name: skill-0765
+version: 1.0.0
+display_name: 传译讲稿密文替代包页码定位
+description: 按用户提供的内容等级和公开版索引，列出解释现场删节时仍能引用的页码。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

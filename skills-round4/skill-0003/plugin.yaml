@@ -1,0 +1,9 @@
+name: skill-0003
+version: 1.0.0
+display_name: 杯柄握距手型册
+description: 按握持照片上标注的指节位置，绘制三个握持动作各自需要的柄内净空。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0620
+version: 1.0.0
+display_name: 提前到货堆存成本模拟
+description: 从提前天数、可用货位与逐日计费规则估算费用，比较提前到仓和维持原日两种场景。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

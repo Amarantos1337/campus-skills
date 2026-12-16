@@ -1,0 +1,9 @@
+name: skill-0946
+version: 1.0.0
+display_name: 辅助机械键反馈试纸
+description: 从给定按键力曲线区分触发瞬间与触底位置，生成简单双标尺。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

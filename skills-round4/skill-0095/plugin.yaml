@@ -1,0 +1,9 @@
+name: skill-0095
+version: 1.0.0
+display_name: 毛絮面布料倒向索引
+description: 根据手扫后与逆毛时的样照片，给拼缝前每片标统一绒毛朝向。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

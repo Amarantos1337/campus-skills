@@ -1,0 +1,9 @@
+name: skill-0638
+version: 1.0.0
+display_name: 运输费用附加项触发图
+description: 根据已提供计费代码、温控或特殊搬运服务记录，列出哪些附加项缺少对应触发事件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

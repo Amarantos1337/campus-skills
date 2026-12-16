@@ -1,0 +1,9 @@
+name: skill-0655
+version: 1.0.0
+display_name: 理赔补件往返凭据目录
+description: 把补件通知中要求的页与已提供材料成对定位，标明已传一次但仍被请求的文件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

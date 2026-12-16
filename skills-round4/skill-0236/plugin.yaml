@@ -1,0 +1,9 @@
+name: skill-0236
+version: 1.0.0
+display_name: 骨片部位置信等级复核
+description: 按公开教学图和既有人工标注整理形态依据，不足以定位时保留多个部位候选。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

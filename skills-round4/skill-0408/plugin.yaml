@@ -1,0 +1,9 @@
+name: skill-0408
+version: 1.0.0
+display_name: 新闻短片贴片考证
+description: 把正片节目单和同日简报的新闻事件日期对上，列出各地实际播放的短片顺序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

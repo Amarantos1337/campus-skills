@@ -1,0 +1,9 @@
+name: skill-0995
+version: 1.0.0
+display_name: 多选条件下筛选并集拆解
+description: 把小表的嵌套或与条件展开，解释哪条命中及哪些行被两个条件重复计数。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

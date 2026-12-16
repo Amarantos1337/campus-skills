@@ -1,0 +1,9 @@
+name: skill-0955
+version: 1.0.0
+display_name: 解析圆弧偏移自交标注
+description: 把用户给的一串圆弧做等距偏移，标出反向半径和产生自交的接头。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

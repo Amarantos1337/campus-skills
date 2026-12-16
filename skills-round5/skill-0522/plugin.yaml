@@ -1,0 +1,9 @@
+name: skill-0522
+version: 1.0.0
+display_name: 剪报义演募捐目标档案化
+description: 对读义演公告和事后公开账目，区分筹备目的、实际入账与转交结果。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

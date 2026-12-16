@@ -1,0 +1,9 @@
+name: skill-0436
+version: 1.0.0
+display_name: 口述未知者匿名一致表
+description: 对同一匿名受访者的多卷转录分配稳定代号，区分真实同人和简称碰撞。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

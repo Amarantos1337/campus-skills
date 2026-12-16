@@ -1,0 +1,9 @@
+name: skill-0943
+version: 1.0.0
+display_name: 协作课堂听写延迟说明器
+description: 用手工对齐的发言和文字事件估计实时转写滞后，提供标注含义而不自动补台词。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

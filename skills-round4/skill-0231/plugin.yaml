@@ -1,0 +1,9 @@
+name: skill-0231
+version: 1.0.0
+display_name: 考古碳测年代重叠比较
+description: 读取公开校正年代的概率区间，量化相邻事件的重叠，避免把区间中点当作先后结论。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

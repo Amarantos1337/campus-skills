@@ -1,0 +1,9 @@
+name: skill-0758
+version: 1.0.0
+display_name: 即席问答应答字幕归并
+description: 用问答编号与授权录音的转写把重复翻译合并，不把译员话语错当讲者新回答。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

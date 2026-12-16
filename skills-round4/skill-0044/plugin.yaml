@@ -1,0 +1,9 @@
+name: skill-0044
+version: 1.0.0
+display_name: 彩片背板露底地图
+description: 输入已铺区与未铺区的俯拍标注，生成剩余碎片优先覆盖区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

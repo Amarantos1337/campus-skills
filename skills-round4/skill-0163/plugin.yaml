@@ -1,0 +1,9 @@
+name: skill-0163
+version: 1.0.0
+display_name: 软木贴面孔洞对位图
+description: 用面料透光照片和饰片轮廓，排除会让孔洞落在文字细线上的摆放角度，输出裁片模板。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

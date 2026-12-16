@@ -1,0 +1,9 @@
+name: skill-0637
+version: 1.0.0
+display_name: 预约到仓车窗迟到归因表
+description: 将预约时间、首次到门、安检和卸货时间分开，避免把场内排队误记为车队迟到。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

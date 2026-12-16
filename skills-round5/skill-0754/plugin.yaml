@@ -1,0 +1,9 @@
+name: skill-0754
+version: 1.0.0
+display_name: 传译速记数字反证清单
+description: 从经授权的讲稿和译员匿名复盘表摘出易混比例、日期、量级，生成需复听的时间清单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0888
+version: 1.0.0
+display_name: 室内灯光情景状态合并
+description: 利用仅开关场景的事件规格识别在任何后续操作下都等价的状态对。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

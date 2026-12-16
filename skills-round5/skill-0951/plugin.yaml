@@ -1,0 +1,9 @@
+name: skill-0951
+version: 1.0.0
+display_name: 平面齐次缩放误差检查
+description: 给定配准点和投影矩阵，把齐次除法前后的误差投到每个像素位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

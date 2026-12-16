@@ -1,0 +1,9 @@
+name: skill-0622
+version: 1.0.0
+display_name: 返利跨采购类别归并核对
+description: 核对合同中能累计的品类与发票分类，把可计入、不可计入及边界争议订单分栏。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

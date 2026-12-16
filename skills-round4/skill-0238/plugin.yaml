@@ -1,0 +1,9 @@
+name: skill-0238
+version: 1.0.0
+display_name: 旧藏出土位置粒度分级
+description: 区分只知遗址、探方与层位的馆藏记录，生成坐标定位精度的分级清单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

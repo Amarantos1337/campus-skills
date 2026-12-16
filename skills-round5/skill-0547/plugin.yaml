@@ -1,0 +1,9 @@
+name: skill-0547
+version: 1.0.0
+display_name: 老旅行册推荐路线核证
+description: 用同期价目、时刻表与旅店广告核对游记中的建议，区分经验记录与读者指南。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

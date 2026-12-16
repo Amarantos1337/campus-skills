@@ -1,0 +1,9 @@
+name: skill-0498
+version: 1.0.0
+display_name: 旧校舍冠名更动与用途表
+description: 读题匾、开办公告和校志，分别登记建筑命名与校园机构实际使用年代。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

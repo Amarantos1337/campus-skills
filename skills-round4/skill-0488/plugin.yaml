@@ -1,0 +1,9 @@
+name: skill-0488
+version: 1.0.0
+display_name: 历史建筑民间俗称存续图
+description: 将不同年代的地方报纸标题与官方名录对读，统计俗称在日常语境中的延续。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

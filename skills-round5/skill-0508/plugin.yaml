@@ -1,0 +1,9 @@
+name: skill-0508
+version: 1.0.0
+display_name: 经典场面调度版本对照
+description: 用正式演出记录和舞台图对比同一段出入场表，注明复排和原演的不同。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

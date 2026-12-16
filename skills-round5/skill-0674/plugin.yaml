@@ -1,0 +1,9 @@
+name: skill-0674
+version: 1.0.0
+display_name: 赔款拒付说明事实索引
+description: 读已提供的拒付通知与合同原文，从逐句指出一般陈述、理由援引和必须补齐的来源。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0118
+version: 1.0.0
+display_name: 装订样册页边绕孔线
+description: 依据线装试册的实物孔距及页内图形位置，标注纸边或插图可能被线压到的位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

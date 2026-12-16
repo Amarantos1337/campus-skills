@@ -1,0 +1,9 @@
+name: skill-0246
+version: 1.0.0
+display_name: 遗迹平面未连线空间复核
+description: 读取坐标与绘测点类型，标出跨遮挡连线和需要现场注释的断段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

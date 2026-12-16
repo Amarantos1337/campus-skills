@@ -1,0 +1,9 @@
+name: skill-0402
+version: 1.0.0
+display_name: 报刊片名误植互证
+description: 用同日报纸的剧情广告、演员名单和影院栏比对相近片名，分列排字错误与另片。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

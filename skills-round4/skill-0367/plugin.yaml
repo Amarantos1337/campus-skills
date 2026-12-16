@@ -1,0 +1,9 @@
+name: skill-0367
+version: 1.0.0
+display_name: 重力透镜光弧候选资料夹
+description: 对公共天文样例的人工弧线位置、红移标签与已发布证据建立可筛选记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

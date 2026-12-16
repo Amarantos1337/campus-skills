@@ -1,0 +1,9 @@
+name: skill-0960
+version: 1.0.0
+display_name: 双线性纹理坐标接边说明
+description: 用两张教学贴图展示像素邻近取值权重，找出从另一子图采到颜色的边线。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

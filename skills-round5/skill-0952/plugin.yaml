@@ -1,0 +1,9 @@
+name: skill-0952
+version: 1.0.0
+display_name: 增量 Delaunay 三角翻边图
+description: 以人造平面点逐个插入，输出每次局部翻边及共圆退化提醒。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

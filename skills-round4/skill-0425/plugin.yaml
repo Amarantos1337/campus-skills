@@ -1,0 +1,9 @@
+name: skill-0425
+version: 1.0.0
+display_name: 重映票房原始报道口径核对
+description: 分开累计人次、票款和单影院数字，输出可以比较的重映表现。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

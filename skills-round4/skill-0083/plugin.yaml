@@ -1,0 +1,9 @@
+name: skill-0083
+version: 1.0.0
+display_name: 缝制布偶填实点位册
+description: 把同款试偶软硬测试的量感反馈标到截面草图，留给制作者调整填料分布。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

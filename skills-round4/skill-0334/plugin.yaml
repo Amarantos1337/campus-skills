@@ -1,0 +1,9 @@
+name: skill-0334
+version: 1.0.0
+display_name: 公开激光雷达盲区层高区间
+description: 从剖面信噪比和仪器盲区条件标出不宜用于解释的低层高度。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

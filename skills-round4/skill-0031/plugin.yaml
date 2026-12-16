@@ -1,0 +1,9 @@
+name: skill-0031
+version: 1.0.0
+display_name: 素色玻璃纹向排布
+description: 按用户标注的流纹轴线排列预裁片，输出接续或刻意旋转两种草图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

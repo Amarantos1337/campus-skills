@@ -1,0 +1,9 @@
+name: skill-0150
+version: 1.0.0
+display_name: 异形纸牌印纹压缩预警
+description: 在已画好的几何形牌面中排孔标和图示，标出缩小后剩余可手切的边距。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

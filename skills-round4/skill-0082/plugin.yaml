@@ -1,0 +1,9 @@
+name: skill-0082
+version: 1.0.0
+display_name: 旧布拼被色点散布
+description: 按手工剪下的小布片色调和被面布局约束，安排避免同色团成块的排片。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

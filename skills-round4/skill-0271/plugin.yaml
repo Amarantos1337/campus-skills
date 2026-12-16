@@ -1,0 +1,9 @@
+name: skill-0271
+version: 1.0.0
+display_name: 骨骼褶皱断面组织区别
+description: 把化石教学样本的标注断面分为实体、合缝与填充区，保留形态依据而不做外推。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

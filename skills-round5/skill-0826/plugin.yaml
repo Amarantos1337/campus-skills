@@ -1,0 +1,9 @@
+name: skill-0826
+version: 1.0.0
+display_name: 复步微分适用性筛查
+description: 给定实函数运算清单，指出绝对值等不支持复步的节点并报告替代差分的误差对照。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

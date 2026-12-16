@@ -1,0 +1,9 @@
+name: skill-0370
+version: 1.0.0
+display_name: 星座历史边界交叉引用
+description: 比较不同公开年代图册的星名和边界标准，输出旧标名映射到当前区域的依据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

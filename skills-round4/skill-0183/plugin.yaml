@@ -1,0 +1,9 @@
+name: skill-0183
+version: 1.0.0
+display_name: 场景盒顶口取物手距
+description: 在手部不能穿过陈列板的位置草图上，检查取回后排人物时是否会碰到前排。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

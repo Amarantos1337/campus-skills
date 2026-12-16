@@ -1,0 +1,9 @@
+name: skill-0058
+version: 1.0.0
+display_name: 无缝圆肩加针分散表
+description: 输入装饰段位置和总加针数，给出不把加针点集中在同一条纹上的排布。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

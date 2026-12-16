@@ -1,0 +1,9 @@
+name: skill-0851
+version: 1.0.0
+display_name: OME-TIFF 轴声明复核
+description: 输入脱敏显微样图与轴元数据，列出页面顺序及通道和时间映射差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

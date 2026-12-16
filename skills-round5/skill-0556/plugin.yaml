@@ -1,0 +1,9 @@
+name: skill-0556
+version: 1.0.0
+display_name: 方言拟声词对象反查
+description: 读已标注拟声词和使用场合，建立从声源检索到拟声词例句的索引。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

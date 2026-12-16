@@ -1,0 +1,9 @@
+name: skill-0762
+version: 1.0.0
+display_name: 秘鲁式与墨西哥式地区词差异表
+description: 比较已提供的两份西语会务用词，记录场景差异和需要本地人员确认的称谓。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

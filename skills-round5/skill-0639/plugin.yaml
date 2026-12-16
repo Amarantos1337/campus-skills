@@ -1,0 +1,9 @@
+name: skill-0639
+version: 1.0.0
+display_name: 整托拆零随行条码映射
+description: 输入父托码、拆下箱码和再次组托日志，保留箱码最终归属并追出悬空条码。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

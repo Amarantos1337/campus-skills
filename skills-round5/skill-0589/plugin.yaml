@@ -1,0 +1,9 @@
+name: skill-0589
+version: 1.0.0
+display_name: 证物不在场展示缺口说明
+description: 依据有记录但暂不展示的理由，制作缺席展件解释卡并区分借离、休展与未入藏。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

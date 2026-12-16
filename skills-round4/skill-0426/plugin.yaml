@@ -1,0 +1,9 @@
+name: skill-0426
+version: 1.0.0
+display_name: 口述访谈时间锚互证
+description: 用访谈中可核的节庆、迁校和灾害日期限定回忆区间，不把估计当准确年月。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

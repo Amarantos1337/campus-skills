@@ -1,0 +1,9 @@
+name: skill-0219
+version: 1.0.0
+display_name: 一图双图层透明度重现
+description: 按原始显微层、混合模式和导出配方复算叠图，输出不能从成图逆推的信息。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

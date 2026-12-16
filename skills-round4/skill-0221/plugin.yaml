@@ -1,0 +1,9 @@
+name: skill-0221
+version: 1.0.0
+display_name: 偏光亮度周期异常排除
+description: 从转台图序识别正常四周期和照明漂移，输出角度亮度表与异常帧。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

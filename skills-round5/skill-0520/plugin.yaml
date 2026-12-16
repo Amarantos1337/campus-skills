@@ -1,0 +1,9 @@
+name: skill-0520
+version: 1.0.0
+display_name: 舞蹈步型拍数核算
+description: 按公开视频已标小节和动作符号计算每种步型占拍，注明附点和拖拍边界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

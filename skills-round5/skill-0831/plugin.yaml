@@ -1,0 +1,9 @@
+name: skill-0831
+version: 1.0.0
+display_name: 卷积离散化端点补齐
+description: 输入短信号与已知核，对比补零、镜像和循环延拓怎样改变边沿点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

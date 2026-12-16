@@ -1,0 +1,9 @@
+name: skill-0154
+version: 1.0.0
+display_name: 皮手环活面纹样避扣位
+description: 把装饰线与活动扣转动范围叠在同一图上，消除扣下藏字。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

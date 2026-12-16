@@ -1,0 +1,9 @@
+name: skill-0578
+version: 1.0.0
+display_name: 专题展路线论点接力图
+description: 沿实际看展顺序登记每柜论证作用，找出需要前文证据却被排到前面的主张。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

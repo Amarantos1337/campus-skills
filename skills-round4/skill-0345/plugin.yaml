@@ -1,0 +1,9 @@
+name: skill-0345
+version: 1.0.0
+display_name: 公开逐时降水的微量档归并
+description: 按仪器公开说明区分微量、零与空值，输出转换前后对总量及雨时计数的影响。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

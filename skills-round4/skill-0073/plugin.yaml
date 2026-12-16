@@ -1,0 +1,9 @@
+name: skill-0073
+version: 1.0.0
+display_name: 多色段染成圈落位
+description: 用纱线颜色段长和用户试钩的圈周耗线，估算下一圈的撞色点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

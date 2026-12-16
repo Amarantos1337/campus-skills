@@ -1,0 +1,9 @@
+name: skill-0504
+version: 1.0.0
+display_name: 舞蹈记谱方向约定转换
+description: 给定书写视角和符号表，将舞谱的左、右和正向统一，保留无法转换的符号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

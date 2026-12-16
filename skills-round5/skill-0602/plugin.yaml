@@ -1,0 +1,9 @@
+name: skill-0602
+version: 1.0.0
+display_name: 最小采购倍数并单测算
+description: 用零件需求日、供应商箱规和保管期限，给出能共用同一箱规的订单组合及多买余量。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

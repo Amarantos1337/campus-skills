@@ -1,0 +1,9 @@
+name: skill-0705
+version: 1.0.0
+display_name: 用户自备件保修告知溯源
+description: 按沟通记录和审批说明追查具体自备零件的告知版本与确认日期。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

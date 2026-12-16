@@ -1,0 +1,9 @@
+name: skill-0358
+version: 1.0.0
+display_name: 望远镜探测器二倍合并尺度核查
+description: 从公开仪器参数与两种采样元数据复核像素尺度，标记混用导致的偏差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

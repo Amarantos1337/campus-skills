@@ -1,0 +1,9 @@
+name: skill-0196
+version: 1.0.0
+display_name: 小型泡沫地台压痕旗标
+description: 用可移除记号定位模型脚底痕，核对拿走配件后仍需要覆盖的表面印痕。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

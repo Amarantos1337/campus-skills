@@ -1,0 +1,9 @@
+name: skill-0616
+version: 1.0.0
+display_name: 批量采购价格有效期复核
+description: 依据报价起止日期、订单确认时间和价格币种，列出按错报价周期的订单行。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

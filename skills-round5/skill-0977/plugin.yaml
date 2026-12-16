@@ -1,0 +1,9 @@
+name: skill-0977
+version: 1.0.0
+display_name: 两日期基准混排修正卡
+description: 读取测试表的纪年系统与原数值，定位两种纪年起点混用造成的日期偏移。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

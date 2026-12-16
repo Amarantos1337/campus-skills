@@ -1,0 +1,9 @@
+name: skill-0913
+version: 1.0.0
+display_name: 僧伽罗文合字回退试样
+description: 输入合法授权的组合序列和字体列表，定位必要合字未形成时的回退片段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

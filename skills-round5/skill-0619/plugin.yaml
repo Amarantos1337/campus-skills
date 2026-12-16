@@ -1,0 +1,9 @@
+name: skill-0619
+version: 1.0.0
+display_name: 合同分阶段数量释放台账
+description: 根据主合同上限和各追单数量，显示已释放未交付、尚可释放和超额承诺的数量。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

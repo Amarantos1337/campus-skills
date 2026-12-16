@@ -1,0 +1,9 @@
+name: skill-0169
+version: 1.0.0
+display_name: 木托嵌饰手感落差记录
+description: 把试作托盘饰片周边测值和用户触感标记合成凸凹等级图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0591
+version: 1.0.0
+display_name: 展厅问题分段回访设计
+description: 使用实测观展停留热区和志愿者回访题，把概念误解和动线迷路分开记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

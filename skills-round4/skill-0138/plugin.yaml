@@ -1,0 +1,9 @@
+name: skill-0138
+version: 1.0.0
+display_name: 纸花瓣皱褶停留曲线
+description: 从同一花瓣轻卷后连续照片量宽度变化，比较不同厚度卡纸保持卷曲的时间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0354
+version: 1.0.0
+display_name: 空间站掩星候选复核
+description: 用公开过境记录和已录视频帧核查候选微弱遮挡，生成时间及位置容差清单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

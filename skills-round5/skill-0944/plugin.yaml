@@ -1,0 +1,9 @@
+name: skill-0944
+version: 1.0.0
+display_name: 低带宽远程手语画面检验
+description: 对公开视频标出双手、脸部区域落出画幅或过度压缩的时间点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

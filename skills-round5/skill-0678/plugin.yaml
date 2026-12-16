@@ -1,0 +1,9 @@
+name: skill-0678
+version: 1.0.0
+display_name: 现成素材署名位置核对
+description: 将许可要求的署名文字和应出现的位置匹配导出预览，给出具体漏页和缺词。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

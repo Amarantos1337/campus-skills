@@ -1,0 +1,9 @@
+name: skill-0159
+version: 1.0.0
+display_name: 软木塞片颗粒掉落地图
+description: 将擦拭前后的试材照片对齐，数出有显著掉屑的区域并制样片标签。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

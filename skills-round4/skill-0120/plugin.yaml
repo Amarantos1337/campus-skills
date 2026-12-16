@@ -1,0 +1,9 @@
+name: skill-0120
+version: 1.0.0
+display_name: 反书口凹槽厚度账
+description: 收集现有小册折边、护封和闭合皮扣厚度，对三处局部凸起给出互不干涉检查。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

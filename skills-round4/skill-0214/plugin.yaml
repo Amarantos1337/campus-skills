@@ -1,0 +1,9 @@
+name: skill-0214
+version: 1.0.0
+display_name: 明场分割阈值稳定性测绘
+description: 让同组图像走过不同阈值，输出计数和面积何时开始对阈值敏感的图表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0399
+version: 1.0.0
+display_name: 测深线交叉误差平差草图
+description: 用公开浅水测深线的交叉点作差，输出按行次的误差簇和数据薄弱区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

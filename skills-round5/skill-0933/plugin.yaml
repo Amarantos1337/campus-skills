@@ -1,0 +1,9 @@
+name: skill-0933
+version: 1.0.0
+display_name: 语音输入断句可恢复性测试
+description: 输入脱敏口述片段和理想句界，点出何时能在同一命令中补救断句。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0543
+version: 1.0.0
+display_name: 日记中旧国界地名展示
+description: 以当时地图为主要底图，并排读者今日熟悉的国界与旧区域标签。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

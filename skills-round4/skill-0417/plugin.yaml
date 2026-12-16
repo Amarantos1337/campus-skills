@@ -1,0 +1,9 @@
+name: skill-0417
+version: 1.0.0
+display_name: 奖项历史提名口径校正
+description: 用各届章程还原提名公布范围，避免把只公布获奖者的旧届误记为无提名。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

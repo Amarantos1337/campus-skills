@@ -1,0 +1,9 @@
+name: skill-0286
+version: 1.0.0
+display_name: 蒸散箱补水误计隔离
+description: 用称重序列和补水事件切开质量跳跃，给出无补水时段的蒸散区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0178
+version: 1.0.0
+display_name: 微缩墙砖颜色互换图
+description: 在指定纹样和零件箱色卡下生成不移动基础构件的配色变体，保留易混号色砖。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

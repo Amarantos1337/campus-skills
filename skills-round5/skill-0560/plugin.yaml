@@ -1,0 +1,9 @@
+name: skill-0560
+version: 1.0.0
+display_name: 婴幼儿称物方言年龄窗
+description: 在匿名且获授权的语料标注首见年龄段，区分模仿与儿童自主稳定使用。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

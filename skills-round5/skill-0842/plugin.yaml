@@ -1,0 +1,9 @@
+name: skill-0842
+version: 1.0.0
+display_name: 傅里叶旁瓣权衡卡
+description: 对同一模拟窄带信号更换窗函数，展示偏频、主瓣宽度和近旁漏出差别。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

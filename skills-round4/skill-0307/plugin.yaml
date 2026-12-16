@@ -1,0 +1,9 @@
+name: skill-0307
+version: 1.0.0
+display_name: 冠层叶面积的重叠修订
+description: 对小型园艺样本多角照片进行遮挡区标注，研究叶片相互遮挡造成的面积下估。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0769
+version: 1.0.0
+display_name: 口译临时席位听障协作卡
+description: 从会场已提供的听障支持参数生成可使用座位和辅助设备组合索引。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

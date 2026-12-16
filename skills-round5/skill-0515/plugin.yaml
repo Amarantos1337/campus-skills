@@ -1,0 +1,9 @@
+name: skill-0515
+version: 1.0.0
+display_name: 剧场节目停演理由分类
+description: 把旧策演日历和公告按天气、审批、人员、设施等归类，单列没有公布原因的停演。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

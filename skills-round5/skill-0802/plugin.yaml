@@ -1,0 +1,9 @@
+name: skill-0802
+version: 1.0.0
+display_name: 闭包捕获时刻板
+description: 输入循环中的匿名函数和调用序列，逐次列出创建时与执行时能看到的值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

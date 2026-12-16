@@ -1,0 +1,9 @@
+name: skill-0347
+version: 1.0.0
+display_name: 热红外过境时间地表温差修正
+description: 使用公开昼夜定点基准对比不同过境时刻的产品值，避免把日变化记作多年趋势。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

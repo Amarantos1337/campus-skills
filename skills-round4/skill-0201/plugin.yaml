@@ -1,0 +1,9 @@
+name: skill-0201
+version: 1.0.0
+display_name: 显微镜换镜后尺度传递
+description: 读取各物镜的标尺照片与像素距离，拟合倍率换算并输出每个物镜的尺度条和不确定度。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

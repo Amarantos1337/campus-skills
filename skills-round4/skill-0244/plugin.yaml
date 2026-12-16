@@ -1,0 +1,9 @@
+name: skill-0244
+version: 1.0.0
+display_name: 人工绘制地层颜面重合核验
+description: 把遗迹照片中的已标点与线描轮廓配准，指出绘制边缘和可见边界差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

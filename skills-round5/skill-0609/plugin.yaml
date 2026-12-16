@@ -1,0 +1,9 @@
+name: skill-0609
+version: 1.0.0
+display_name: 寄售库存结算起算点核对
+description: 对照寄售合同和扫码出库事件，核算已入库未领用与已领用未结算两类货值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0355
+version: 1.0.0
+display_name: 无脉冲段光变窗函数图
+description: 将公开光变数据的采样时刻变成窗函数谱，标注被观测间隔产生的候选假周期。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

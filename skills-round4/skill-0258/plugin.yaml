@@ -1,0 +1,9 @@
+name: skill-0258
+version: 1.0.0
+display_name: 贝壳扭转角估计
+description: 沿定标照片的外唇与壳尖刻度计算参考坐标相对角，列出透视超差图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

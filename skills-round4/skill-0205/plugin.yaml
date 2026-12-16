@@ -1,0 +1,9 @@
+name: skill-0205
+version: 1.0.0
+display_name: 切片翘边有效面积划分
+description: 依据焦点深度图圈出翘起和破损区域，输出仅采信平整区域的面积比例。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0248
+version: 1.0.0
+display_name: 墓志异体字置信别名索引
+description: 对公开释文里的异体、缺字和暧昧释读建别名索引，不把推测混入原文。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

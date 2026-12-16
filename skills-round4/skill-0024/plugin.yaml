@@ -1,0 +1,9 @@
+name: skill-0024
+version: 1.0.0
+display_name: 小陶配重吊挂朝向
+description: 用挂环与重心实测值预测小装饰悬挂偏转角，与样件实拍对照。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

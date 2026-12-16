@@ -1,0 +1,9 @@
+name: skill-0368
+version: 1.0.0
+display_name: 巡天重叠曝光重复源归并
+description: 根据公开源表和视场边界按坐标不确定度匹配重叠区，输出重复与独立候选。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

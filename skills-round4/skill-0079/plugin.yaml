@@ -1,0 +1,9 @@
+name: skill-0079
+version: 1.0.0
+display_name: 平针拼布缝隙传播图
+description: 用几个实际拼块容差画向外累积的错位，标记最后一排最易不能闭合的点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

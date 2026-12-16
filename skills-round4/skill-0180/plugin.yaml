@@ -1,0 +1,9 @@
+name: skill-0180
+version: 1.0.0
+display_name: 布景片竖起铰轴错位图
+description: 用小场景纸铰轴定位线画出升起后会碰边框的面，提示该改轴还是该改面。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0063
+version: 1.0.0
+display_name: 手编流苏齐长样卡
+description: 用悬挂照片中的各束自由端长度，标记需要重分束而非一刀齐切的位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

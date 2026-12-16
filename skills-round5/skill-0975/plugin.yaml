@@ -1,0 +1,9 @@
+name: skill-0975
+version: 1.0.0
+display_name: 合成点云凸壳内部切分
+description: 用小型点集画出内点落入哪些四面体，明确退化共面数据产生的空容积。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

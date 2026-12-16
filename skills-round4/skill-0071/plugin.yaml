@@ -1,0 +1,9 @@
+name: skill-0071
+version: 1.0.0
+display_name: 编帽帽沿张力标格
+description: 跟踪相邻针圈在平铺和轻拉状态下的间距，指定需要弹性试织样块的站点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

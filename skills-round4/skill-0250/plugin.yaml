@@ -1,0 +1,9 @@
+name: skill-0250
+version: 1.0.0
+display_name: 文化层样品重量归一复算
+description: 根据筛分前总质量和有效采样量重新比较出土物数量，区分小样波动与密度差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

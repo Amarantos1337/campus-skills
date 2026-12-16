@@ -1,0 +1,9 @@
+name: skill-0151
+version: 1.0.0
+display_name: 皮扣穿环尾量剩余表
+description: 用试穿路径、环宽和尾端形式估算会从环外突出的尾长并做纸样标记。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

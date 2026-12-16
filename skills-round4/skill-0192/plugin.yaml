@@ -1,0 +1,9 @@
+name: skill-0192
+version: 1.0.0
+display_name: 微缩雕像标牌视差重影
+description: 以两种站点看成品姿势是否遮读标牌，给标牌左右微移位置候选。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

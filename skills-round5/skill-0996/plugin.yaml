@@ -1,0 +1,9 @@
+name: skill-0996
+version: 1.0.0
+display_name: 模拟报价表条件格式竞合
+description: 给定优先级、停止条件和样例数字，逐格解释最终应用了哪条显示规则。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

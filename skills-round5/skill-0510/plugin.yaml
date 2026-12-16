@@ -1,0 +1,9 @@
+name: skill-0510
+version: 1.0.0
+display_name: 节庆戏台赞助题名释读
+description: 用台前题匾和地方档辨别赞助人名、职业组织及年份，输出存疑字位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

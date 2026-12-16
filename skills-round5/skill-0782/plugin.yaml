@@ -1,0 +1,9 @@
+name: skill-0782
+version: 1.0.0
+display_name: 办事材料旧链接重定向核验
+description: 只核对办事指南和政府已公开更替公告，输出新版与已失效路径，不抓取个人办事数据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

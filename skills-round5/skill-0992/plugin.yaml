@@ -1,0 +1,9 @@
+name: skill-0992
+version: 1.0.0
+display_name: 共享公式拆块清单
+description: 用合法自有表格的公式和坐标解释共享单元格拆开后哪些引用使用不同偏移。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

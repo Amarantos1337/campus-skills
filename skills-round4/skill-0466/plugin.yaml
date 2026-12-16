@@ -1,0 +1,9 @@
+name: skill-0466
+version: 1.0.0
+display_name: 食品运输旧路线季节断点
+description: 从船期、关账和行情表整理主要供销线路，显示淡季停运与稀缺月份。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

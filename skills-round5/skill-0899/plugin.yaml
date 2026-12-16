@@ -1,0 +1,9 @@
+name: skill-0899
+version: 1.0.0
+display_name: 拼车玩具匹配公平性模型
+description: 输入匿名模拟车位与等候例子，检测最久等候规则在取消情况下是否保持。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0262
+version: 1.0.0
+display_name: 取样石板组合编号传递
+description: 按同一岩板的照片、位置网格和子样标签生成层级映射，找出重复或丢失标签。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

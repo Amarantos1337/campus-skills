@@ -1,0 +1,9 @@
+name: skill-0807
+version: 1.0.0
+display_name: 协程挂起点说明器
+description: 读取教学协程和虚拟事件输入，绘出挂起、恢复与返回交还顺序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

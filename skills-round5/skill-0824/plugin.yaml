@@ -1,0 +1,9 @@
+name: skill-0824
+version: 1.0.0
+display_name: 包装拆箱事件归因
+description: 在教学类型转换表中分离隐式装箱、数值提升和空值报错来源。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

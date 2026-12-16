@@ -1,0 +1,9 @@
+name: skill-0697
+version: 1.0.0
+display_name: 剧照宣传版清晰度许可核算
+description: 据授权标注的用途和分辨率上限核验拟发布预览的可用尺寸。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

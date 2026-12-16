@@ -1,0 +1,9 @@
+name: skill-0111
+version: 1.0.0
+display_name: 手账分页签抓取间隔
+description: 输入指尖宽度、标签长短和需要频繁找的部门，布局不挡住临近签的突起。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

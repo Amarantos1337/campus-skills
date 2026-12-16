@@ -1,0 +1,9 @@
+name: skill-0711
+version: 1.0.0
+display_name: 维修工位防遗落暂存盘
+description: 根据拆机盘分区、紧固件计数和复装检查，标出可能因配件多算而被误记归位的工位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

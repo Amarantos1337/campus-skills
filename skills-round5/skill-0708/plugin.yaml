@@ -1,0 +1,9 @@
+name: skill-0708
+version: 1.0.0
+display_name: 维修等待缺料与待回复拆钟
+description: 按工单状态历史把总时长拆分成主动维修、缺料和待客户确认，不把所有时间记为工程操作。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

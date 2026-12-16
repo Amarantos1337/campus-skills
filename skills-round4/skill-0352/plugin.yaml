@@ -1,0 +1,9 @@
+name: skill-0352
+version: 1.0.0
+display_name: 天文档案滤镜代号对照
+description: 按照仪器元数据和透过曲线把旧档案中的滤镜缩写规范化，保留不能唯一映射的项。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

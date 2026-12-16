@@ -1,0 +1,9 @@
+name: skill-0921
+version: 1.0.0
+display_name: 日文片假名音长横竖变体
+description: 按横排、竖排两种样式逐字比对音长符方向，导出需要人工校样的格。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

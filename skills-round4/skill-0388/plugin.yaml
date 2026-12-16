@@ -1,0 +1,9 @@
+name: skill-0388
+version: 1.0.0
+display_name: 海浪谱多峰能量分账
+description: 对公开波谱采用给定峰界分配能量，输出对分界选择的敏感程度。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

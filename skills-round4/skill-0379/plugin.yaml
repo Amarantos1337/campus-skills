@@ -1,0 +1,9 @@
+name: skill-0379
+version: 1.0.0
+display_name: 声学潮流剖面的空白格解释
+description: 读取公开质量位和换能器姿态，区分波束缺失、靠底盲区和低信噪比。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

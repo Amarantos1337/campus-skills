@@ -1,0 +1,9 @@
+name: skill-0015
+version: 1.0.0
+display_name: 泥坯盖身配号牌
+description: 按盖身实际可配情况输出成对的耐用编号卡，并单列只和某一件能配的特殊盖。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0529
+version: 1.0.0
+display_name: 跨洋书信时差修正轴
+description: 将寄信日期、海运邮戳和收信日期还原为当地时区及行程区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

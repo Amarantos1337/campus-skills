@@ -1,0 +1,9 @@
+name: skill-0289
+version: 1.0.0
+display_name: 示踪峰形双峰来源拆分
+description: 将入口脉冲、设备空白和出口结果对齐，比对双峰是否在空白中已存在。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

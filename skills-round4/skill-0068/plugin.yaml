@@ -1,0 +1,9 @@
+name: skill-0068
+version: 1.0.0
+display_name: 织带穿扣折返净长
+description: 计算试扣时厚度、折返消耗和图案居中量，列出不同扣型的剩余可见段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

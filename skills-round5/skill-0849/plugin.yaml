@@ -1,0 +1,9 @@
+name: skill-0849
+version: 1.0.0
+display_name: 随机微分示例离散偏差
+description: 比较同一玩具随机过程的不同时间步和共同随机输入，汇总末值均方差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

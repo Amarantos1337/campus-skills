@@ -1,0 +1,9 @@
+name: skill-0596
+version: 1.0.0
+display_name: 同场展览免费资讯分流检测
+description: 以展览导引实物及播报记录为输入，查免费开放的史料获取渠道是否在各语言一致清楚。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

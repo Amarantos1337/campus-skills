@@ -1,0 +1,9 @@
+name: skill-0671
+version: 1.0.0
+display_name: 保费优惠失效影响表
+description: 用公开或用户提供的条件和价格作为输入，列出某优惠项不再符合时的账面变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

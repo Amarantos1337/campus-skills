@@ -1,0 +1,9 @@
+name: skill-0094
+version: 1.0.0
+display_name: 布偶眼鼻前后配距
+description: 从纸样特征点换算立体填充后的左右间距，给打样者设置临时可撤卸的定位点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

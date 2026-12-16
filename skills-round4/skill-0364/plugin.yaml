@@ -1,0 +1,9 @@
+name: skill-0364
+version: 1.0.0
+display_name: 脉冲星发射周期的整数模糊区间
+description: 使用公开到达时刻与给定周期列出多个可能脉冲编号，不猜缺失周期。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

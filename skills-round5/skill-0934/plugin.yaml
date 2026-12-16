@@ -1,0 +1,9 @@
+name: skill-0934
+version: 1.0.0
+display_name: 小键盘单手数字录入热区
+description: 使用经用户同意的按键试验数据，输出误按频次与常用数字组合对照。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

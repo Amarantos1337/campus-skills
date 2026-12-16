@@ -1,0 +1,9 @@
+name: skill-0935
+version: 1.0.0
+display_name: 触觉提示模式相似度尺
+description: 基于用户提供的振动时值与辨识练习记录，标记容易互认的几种提醒。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

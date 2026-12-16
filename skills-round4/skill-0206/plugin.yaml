@@ -1,0 +1,9 @@
+name: skill-0206
+version: 1.0.0
+display_name: 显微拼接的重叠计数守恒
+description: 读取带坐标的相邻视野对象表，按形状和位置消除拼缝重复计数，保留匹配证据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

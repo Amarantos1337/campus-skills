@@ -1,0 +1,9 @@
+name: skill-0162
+version: 1.0.0
+display_name: 皮饰刻痕方向纹样组合
+description: 根据试片上已有纹理的轴线挑选可互补拼排的方向方案。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

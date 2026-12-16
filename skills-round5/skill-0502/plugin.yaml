@@ -1,0 +1,9 @@
+name: skill-0502
+version: 1.0.0
+display_name: 演出换角前后节目单版本树
+description: 按印刷日期和改贴位置区分原拟演员、临场替换及媒体误记。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

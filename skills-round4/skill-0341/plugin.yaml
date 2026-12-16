@@ -1,0 +1,9 @@
+name: skill-0341
+version: 1.0.0
+display_name: 气温极端事件最短间隔分组
+description: 按公开逐时温度把连续事件和间隔事件分开，输出对阈值敏感的次数差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

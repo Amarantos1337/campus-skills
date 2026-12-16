@@ -1,0 +1,9 @@
+name: skill-0723
+version: 1.0.0
+display_name: 维修照明条件拍照盲区
+description: 用工位拍摄说明和前后照片测出看不清的污渍区域，为人工验收列出补拍位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

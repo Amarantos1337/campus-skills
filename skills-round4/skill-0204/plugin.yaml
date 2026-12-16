@@ -1,0 +1,9 @@
+name: skill-0204
+version: 1.0.0
+display_name: 柱状颗粒截面倾斜校正
+description: 用切片方向、椭圆轴长和方向误差估计柱体真实直径，输出直径分布与不可校正项。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

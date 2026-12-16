@@ -1,0 +1,9 @@
+name: skill-0174
+version: 1.0.0
+display_name: 挂坠跳环交接排位
+description: 将课堂串挂样件的相邻扣位画成连接图，找翻面后会露背面的坠件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

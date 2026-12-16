@@ -1,0 +1,9 @@
+name: skill-0727
+version: 1.0.0
+display_name: 受限捐款用途透视
+description: 以匿名捐赠指定用途和实际付款用途标签为输入，输出能对应、未明和待复核的用途配对。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

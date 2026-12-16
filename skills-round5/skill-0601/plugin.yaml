@@ -1,0 +1,9 @@
+name: skill-0601
+version: 1.0.0
+display_name: 阶梯报价跨月回补核算
+description: 以月度采购订单和返差条款为输入，区分仅超额部分与全量追溯两种算法，输出各月补差与凭据编号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

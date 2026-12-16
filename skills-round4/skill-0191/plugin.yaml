@@ -1,0 +1,9 @@
+name: skill-0191
+version: 1.0.0
+display_name: 迷你饰盘表面手工配比卡
+description: 按样品统计装饰片遮住盘面比例，生成从疏到密的试摆方案和对照片。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

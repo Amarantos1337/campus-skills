@@ -1,0 +1,9 @@
+name: skill-0012
+version: 1.0.0
+display_name: 未施釉边缘裸露图
+description: 输入刷釉分区与实拍标注，导出展面上可见的裸泥边和遮盖死角。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

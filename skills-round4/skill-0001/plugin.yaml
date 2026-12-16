@@ -1,0 +1,9 @@
+name: skill-0001
+version: 1.0.0
+display_name: 拉坯壁厚剖片
+description: 对照带尺的试坯剖面和设计线，画出各高度的壁厚偏差条带。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0830
+version: 1.0.0
+display_name: 不等式约束活动集追踪
+description: 在二维玩具优化问题中按每一步解标亮贴边的约束，区分可行边与触边误差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

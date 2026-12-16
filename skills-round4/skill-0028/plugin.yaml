@@ -1,0 +1,9 @@
+name: skill-0028
+version: 1.0.0
+display_name: 拼镶底板切换点索引
+description: 将不同底板间图案的延续边缘配对，生成各块互相对应的边标。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0833
+version: 1.0.0
+display_name: 运算图条件数标注
+description: 对小型计算图逐节点标注输入微扰增益，展示误差最大的中间表达式。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

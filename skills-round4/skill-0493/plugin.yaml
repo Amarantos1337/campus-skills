@@ -1,0 +1,9 @@
+name: skill-0493
+version: 1.0.0
+display_name: 老市场摊位统筹制度图
+description: 对照历史摊区牌、市场章程与租档，区分品类分区、流动摊和固定铺。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

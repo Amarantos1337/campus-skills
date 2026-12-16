@@ -1,0 +1,9 @@
+name: skill-0565
+version: 1.0.0
+display_name: 会话转换语言时点标注
+description: 将合法语料以话轮为单位标出从地方话转普通话的边界，归纳明确触发场合。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

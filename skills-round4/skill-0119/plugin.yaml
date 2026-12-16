@@ -1,0 +1,9 @@
+name: skill-0119
+version: 1.0.0
+display_name: 压凸写字板错层重影
+description: 用两次无油墨压凸的轮廓描图，计算边框和符号错开了多少。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

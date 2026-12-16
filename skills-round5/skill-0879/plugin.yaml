@@ -1,0 +1,9 @@
+name: skill-0879
+version: 1.0.0
+display_name: 家族树关系规则不动点
+description: 在虚构亲属表上逐轮展示规则能推出的关系，指出循环定义不会凭空产生的新边。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0640
+version: 1.0.0
+display_name: 箱门封志改签证据链
+description: 合并签封、验封和经授权换封的三段记录，输出换封理由、相邻凭据及断点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

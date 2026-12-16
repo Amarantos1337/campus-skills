@@ -1,0 +1,9 @@
+name: skill-0097
+version: 1.0.0
+display_name: 刺绣背面浮线相交密度
+description: 对照背布照片和线序图，找突出于叠针区的长浮线并区分留线需要。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

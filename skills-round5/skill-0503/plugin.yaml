@@ -1,0 +1,9 @@
+name: skill-0503
+version: 1.0.0
+display_name: 地方戏曲曲牌异名匹配
+description: 用唱词板眼和带出处的曲谱对照同名异调，输出可核曲牌别名。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

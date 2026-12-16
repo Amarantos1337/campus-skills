@@ -1,0 +1,9 @@
+name: skill-0472
+version: 1.0.0
+display_name: 老字号连锁开设年份核对
+description: 结合分号印章、公开票据和招聘广告，分别推定营业、筹备与搬迁时间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

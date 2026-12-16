@@ -1,0 +1,9 @@
+name: skill-0998
+version: 1.0.0
+display_name: Excel 坐标跨视图定位标尺
+description: 用行列隐藏与冻结窗格设置，从规范地址反推滚动后可见区域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

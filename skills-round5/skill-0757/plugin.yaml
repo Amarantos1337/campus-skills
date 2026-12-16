@@ -1,0 +1,9 @@
+name: skill-0757
+version: 1.0.0
+display_name: 节目录像多语音轨并轨质检
+description: 对照节目单和分离音轨的时间码标出错配、过长空白与标记不明段落。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

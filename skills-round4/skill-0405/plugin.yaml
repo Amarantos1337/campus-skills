@@ -1,0 +1,9 @@
+name: skill-0405
+version: 1.0.0
+display_name: 流动电影放映单位变迁
+description: 将历年露天放映队报表按更名、并队和服务地迁换整理成机构谱系。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0039
+version: 1.0.0
+display_name: 冰裂纹装饰片中心选择
+description: 根据样片的原始纹心和成品裁框，排列更容易突出主体的布局，不生产玻璃。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

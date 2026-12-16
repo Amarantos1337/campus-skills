@@ -1,0 +1,9 @@
+name: skill-0700
+version: 1.0.0
+display_name: 可转授权层级示意
+description: 按多版已签协议绘出每层可转授权对象和原件指针，标出最后一层比上游更多的权限。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

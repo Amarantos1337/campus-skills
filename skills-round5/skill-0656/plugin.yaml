@@ -1,0 +1,9 @@
+name: skill-0656
+version: 1.0.0
+display_name: 保单自动续期前置条件整理
+description: 标示自动扣费与实际续保各自的条文条件，输出独立核对清单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

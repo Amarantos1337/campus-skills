@@ -1,0 +1,9 @@
+name: skill-0042
+version: 1.0.0
+display_name: 小马赛克边框孤岛块
+description: 对网格拼贴设计找只有角接触的同色孤立片，提示哪些需要明确边界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

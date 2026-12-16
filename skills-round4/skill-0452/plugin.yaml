@@ -1,0 +1,9 @@
+name: skill-0452
+version: 1.0.0
+display_name: 历史宴席菜序规则比较
+description: 读宴席手册和带时间的菜单，区分礼制预设与具体席面的实际顺序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

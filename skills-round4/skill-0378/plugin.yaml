@@ -1,0 +1,9 @@
+name: skill-0378
+version: 1.0.0
+display_name: 科考海水剖面下放回收对照
+description: 按传感器时间、下放速度和配对深度比对上下行曲线，输出迟滞大小。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

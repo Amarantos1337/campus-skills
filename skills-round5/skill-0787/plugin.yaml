@@ -1,0 +1,9 @@
+name: skill-0787
+version: 1.0.0
+display_name: 物业服务公示区域表核对
+description: 用公开楼栋管理边界和服务公示画出共同管理区，标记无来源的片区归属。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

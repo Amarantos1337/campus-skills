@@ -1,0 +1,9 @@
+name: skill-0852
+version: 1.0.0
+display_name: FITS 数据缩放说明
+description: 读取非敏感 FITS 样本的 BZERO 和 BSCALE，给出存储值与物理值的逐点对照。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

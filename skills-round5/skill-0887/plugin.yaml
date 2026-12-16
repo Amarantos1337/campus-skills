@@ -1,0 +1,9 @@
+name: skill-0887
+version: 1.0.0
+display_name: 纸箱分拣优先级反证
+description: 以无实际设备控制的队列模型说明某类货物是否会被无限推后。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

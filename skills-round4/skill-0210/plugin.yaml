@@ -1,0 +1,9 @@
+name: skill-0210
+version: 1.0.0
+display_name: 薄片双折射阶次识读
+description: 将转台角度与用户提供的干涉色参照配对，生成各观察点的候选阶次卡。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

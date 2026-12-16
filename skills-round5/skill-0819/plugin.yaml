@@ -1,0 +1,9 @@
+name: skill-0819
+version: 1.0.0
+display_name: 接口方法分发说明
+description: 把接口、两个实现和调用对象实际类型整理成静态签名与动态目标对照图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

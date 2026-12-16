@@ -1,0 +1,9 @@
+name: skill-0533
+version: 1.0.0
+display_name: 史料人物别讳互证图
+description: 从署名、诗文和题签对齐本名、字、号的使用，分开后人假托和不确定归属。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0316
+version: 1.0.0
+display_name: 积水后样方读数可比性
+description: 根据降雨、积水持续标签和采样记录分开对照，识别需要排除的非同步观测。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

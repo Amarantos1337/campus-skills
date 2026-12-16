@@ -1,0 +1,9 @@
+name: skill-0463
+version: 1.0.0
+display_name: 副食票证适用范围复原
+description: 读已公开的票样和地方供应办法，分别记录地域、月份、品类与例外。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

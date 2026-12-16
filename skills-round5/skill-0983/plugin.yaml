@@ -1,0 +1,9 @@
+name: skill-0983
+version: 1.0.0
+display_name: Excel 类型提升规则教例
+description: 展示测试公式中的布尔、数字文本与错误标记如何在特定运算下变值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

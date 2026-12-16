@@ -1,0 +1,9 @@
+name: skill-0667
+version: 1.0.0
+display_name: 保险事故材料用途标记
+description: 根据用户已提供的材料目录标记证明时间、金额、过程或权属的材料，保留重复用途标签。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

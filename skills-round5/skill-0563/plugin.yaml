@@ -1,0 +1,9 @@
+name: skill-0563
+version: 1.0.0
+display_name: 方言旧录音抢话与重叠索引
+description: 将许可录音和逐句转录合并成轮次记录，标注交叠处哪些句子不能精准归属。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

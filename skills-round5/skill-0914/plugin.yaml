@@ -1,0 +1,9 @@
+name: skill-0914
+version: 1.0.0
+display_name: 泰米尔元音符跨字白边
+description: 以代表性词串比较字体的字框和笔画间距，生成相邻字侵入图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

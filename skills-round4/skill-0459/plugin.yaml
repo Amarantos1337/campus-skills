@@ -1,0 +1,9 @@
+name: skill-0459
+version: 1.0.0
+display_name: 百货茶叶等级称谓复原
+description: 比较年份明确的行会价目、包装和贸易目录，划分来源、规格及营销等不同等级。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

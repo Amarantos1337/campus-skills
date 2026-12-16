@@ -1,0 +1,9 @@
+name: skill-0829
+version: 1.0.0
+display_name: 样条边界条件响应
+description: 比较自然、夹持和周期边界的端点斜率与曲率差异，导出局部曲线。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

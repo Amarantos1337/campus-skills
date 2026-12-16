@@ -1,0 +1,9 @@
+name: skill-0908
+version: 1.0.0
+display_name: 格鲁吉亚大写字形核验
+description: 用用户提供的标题和字体比较排印大写与一般字形，列出未匹配字符。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

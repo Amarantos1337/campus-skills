@@ -1,0 +1,9 @@
+name: skill-0611
+version: 1.0.0
+display_name: 包装规格切换残余库存账
+description: 输入成品库存、现有制品包材和新箱装数，列出旧包材消化组合，标记必须双规格共存期。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0333
+version: 1.0.0
+display_name: 无人机热像标靶焓漂移复查
+description: 用已采集热像、标靶表面温度表与拍摄时刻识别仪器偏移，生成校正边界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

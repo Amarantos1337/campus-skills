@@ -1,0 +1,9 @@
+name: skill-0860
+version: 1.0.0
+display_name: VOTable 坐标语义映射
+description: 从公开天文表示例提取 UCD 字段和单位，输出可用于离线读表的列词典。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

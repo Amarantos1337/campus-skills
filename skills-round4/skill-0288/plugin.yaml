@@ -1,0 +1,9 @@
+name: skill-0288
+version: 1.0.0
+display_name: 径流过程的缺段水量边界
+description: 用雨量、总出量及相邻时序给断线区间计算保守上下界，不把补值当原始数据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

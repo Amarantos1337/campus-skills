@@ -1,0 +1,9 @@
+name: skill-0631
+version: 1.0.0
+display_name: 分港卸货标识错挂扫描
+description: 把舱单卸载港与托盘外签的目的港关联，列出可能随上一站下货的托盘码。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

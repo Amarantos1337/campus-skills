@@ -1,0 +1,9 @@
+name: skill-0514
+version: 1.0.0
+display_name: 历史戏曲节目领票资格表
+description: 整理票券背面规定及报章广告，归纳普通售票、团体分配及对特定人群的门槛。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

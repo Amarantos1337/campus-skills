@@ -1,0 +1,9 @@
+name: skill-0485
+version: 1.0.0
+display_name: 室内历史配色证据冲突图
+description: 比对公开修缮报告的色层与历代照片，为可支持色系注明年代而非选单一颜色。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0610
+version: 1.0.0
+display_name: 报价交付范围差异拆项
+description: 把三份设备报价拆成安装、培训、备件和调试，输出同口径比较区及无法折算项。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

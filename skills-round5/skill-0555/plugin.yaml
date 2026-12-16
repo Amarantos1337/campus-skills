@@ -1,0 +1,9 @@
+name: skill-0555
+version: 1.0.0
+display_name: 地方姓名读音变调说明
+description: 基于志愿者自主提供的人名用音和规则，在资源受限时给出可复核的音系现象，不保存身份。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

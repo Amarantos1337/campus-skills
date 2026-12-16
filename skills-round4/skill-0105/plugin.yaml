@@ -1,0 +1,9 @@
+name: skill-0105
+version: 1.0.0
+display_name: 信插盒拿取标签顺位
+description: 根据实际取出照片记录插页和分隔卡相互压住的位置，建议换分类顺序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0627
+version: 1.0.0
+display_name: 集装箱免用期与免堆期分账
+description: 输入起止事件和合同免费天数，分别计数承运人箱体占用和码头堆场占用，不混用起算日。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

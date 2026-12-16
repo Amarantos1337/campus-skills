@@ -1,0 +1,9 @@
+name: skill-0479
+version: 1.0.0
+display_name: 百年店铺街号重排对照
+description: 按改号公告和连续门牌记录链接各期街号，专列街道并段造成的一对多映射。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

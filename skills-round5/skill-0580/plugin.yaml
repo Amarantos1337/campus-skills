@@ -1,0 +1,9 @@
+name: skill-0580
+version: 1.0.0
+display_name: 接力展借件来源措辞比较
+description: 将借展协议已获准公开的署名与展厅用语对读，区分长期收藏、来源和当期借出方。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

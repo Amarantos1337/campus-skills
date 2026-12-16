@@ -1,0 +1,9 @@
+name: skill-0649
+version: 1.0.0
+display_name: 样品无商业售价声明一致性
+description: 核对样品订单与运输声明的用途、样品数量和申报文件引用，不替用户填写对外申报数值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

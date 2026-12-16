@@ -1,0 +1,9 @@
+name: skill-0478
+version: 1.0.0
+display_name: 历史规划图未实现项目识别
+description: 将公布规划、同期施工档和竣工图叠合，分列设想、启动与已建内容。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

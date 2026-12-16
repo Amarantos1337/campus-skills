@@ -1,0 +1,9 @@
+name: skill-0857
+version: 1.0.0
+display_name: PNG 伽马声明展示
+description: 输入两张像素相同但 gAMA 不同的样图，报告显示变亮变暗是否来自元数据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

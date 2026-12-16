@@ -1,0 +1,9 @@
+name: skill-0122
+version: 1.0.0
+display_name: 纸质档夹封扣变形追记
+description: 以封扣张开合拢照片记录折痕是否蔓延到背脊，输出后续复检标尺点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

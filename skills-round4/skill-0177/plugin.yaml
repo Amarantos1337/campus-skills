@@ -1,0 +1,9 @@
+name: skill-0177
+version: 1.0.0
+display_name: 纸板桥栏杆跨度拼图
+description: 核对教具纸桥栏杆各段的样件长度，输出端头重叠或漏了一格的分段地图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

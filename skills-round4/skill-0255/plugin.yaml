@@ -1,0 +1,9 @@
+name: skill-0255
+version: 1.0.0
+display_name: 骨骼异速拟合转折检验
+description: 从公开骨骼尺寸表拟合分段对数模型，对比转折点是否由少数样本驱动。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0004
+version: 1.0.0
+display_name: 盆形叠放接触圈
+description: 用两件同型样盆截面曲线标出可能卡死的位置和首先接触的环带。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0328
+version: 1.0.0
+display_name: 气溶胶光学厚度有效像元账
+description: 依据公开质量位和云边掩码计算有效采样面积，列出缺测主因。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

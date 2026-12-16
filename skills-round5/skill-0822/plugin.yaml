@@ -1,0 +1,9 @@
+name: skill-0822
+version: 1.0.0
+display_name: 捕获组作用域练习
+description: 输入本地正则教例与示例文本，解释量词重复后捕获组保留哪一轮的结果。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

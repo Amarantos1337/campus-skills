@@ -1,0 +1,9 @@
+name: skill-0242
+version: 1.0.0
+display_name: 底片测绘比例失配定位
+description: 从同场景有标尺的不同拍摄角对照旧图底片，定位整图缩放与局部投影差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0506
+version: 1.0.0
+display_name: 地方戏班跨县巡演年表
+description: 用票帖和旧报串起连台日期，拆开预计行程和实际抵达的档案证据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0053
+version: 1.0.0
+display_name: 棒针花样重复端点表
+description: 输入边针和主体的重复单元，列出不同起针数下靠边残余的半花样。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

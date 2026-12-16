@@ -1,0 +1,9 @@
+name: skill-0184
+version: 1.0.0
+display_name: 泥塑小摆件底座留白
+description: 比较摆件和小型底牌的占地边界，输出文字版位不被主体压住的候选图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

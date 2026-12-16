@@ -1,0 +1,9 @@
+name: skill-0669
+version: 1.0.0
+display_name: 条款分项上限竞合试算
+description: 为同一匿名虚构损失套入用户给出的分项上限，分别画出各规则优先级下的示意结果。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

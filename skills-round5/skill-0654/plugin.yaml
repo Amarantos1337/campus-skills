@@ -1,0 +1,9 @@
+name: skill-0654
+version: 1.0.0
+display_name: 险种保额共享识别
+description: 从同一份保险条款提取有共用上限或单列上限的责任项，绘出共享关系及原文页码。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

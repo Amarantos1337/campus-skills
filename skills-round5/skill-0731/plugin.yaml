@@ -1,0 +1,9 @@
+name: skill-0731
+version: 1.0.0
+display_name: 报名报名后未服务原因漏斗
+description: 从公益项目状态与退出理由识别候补、变更意愿和资格条件未完成，向负责人员输出原因排序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

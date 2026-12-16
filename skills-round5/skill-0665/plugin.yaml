@@ -1,0 +1,9 @@
+name: skill-0665
+version: 1.0.0
+display_name: 理赔费用单据税额分列
+description: 按单据原文拆出含税、未税与无法判定的金额，不自行选择补偿口径。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

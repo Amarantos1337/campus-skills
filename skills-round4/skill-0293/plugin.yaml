@@ -1,0 +1,9 @@
+name: skill-0293
+version: 1.0.0
+display_name: 水循环台账闭合误差定位
+description: 将进水、出水、储量变化和称重记录换到统一时间段，逐段列出无法解释的水量。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

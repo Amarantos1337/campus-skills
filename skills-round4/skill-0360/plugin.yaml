@@ -1,0 +1,9 @@
+name: skill-0360
+version: 1.0.0
+display_name: 平场光源渐变与探测器响应拆分
+description: 用不同时刻的平场序列与同一光源位置对照，分开稳定像元差和位置相关光照。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

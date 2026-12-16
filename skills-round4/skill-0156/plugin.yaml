@@ -1,0 +1,9 @@
+name: skill-0156
+version: 1.0.0
+display_name: 皮套圆头插入留挡尺
+description: 用圆头模型画插入投影，标出皮套当圆头偏斜时会刮住的边口。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

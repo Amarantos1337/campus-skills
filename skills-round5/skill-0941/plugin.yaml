@@ -1,0 +1,9 @@
+name: skill-0941
+version: 1.0.0
+display_name: 异常色域下图层识别实验
+description: 给定样本材质图与视图滤镜记录，比较边框纹理在指定视觉模拟下的区别度。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

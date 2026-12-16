@@ -1,0 +1,9 @@
+name: skill-0893
+version: 1.0.0
+display_name: 双人拼图协作模型
+description: 根据两种同时交换拼块的规则枚举合法合并结果并标出无法恢复的摆法。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

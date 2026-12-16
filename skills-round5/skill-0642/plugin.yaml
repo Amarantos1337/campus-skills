@@ -1,0 +1,9 @@
+name: skill-0642
+version: 1.0.0
+display_name: 提货凭证授权时间窗
+description: 由预先提供的提领授权、证件核验时间和提货日输出授权已过期或尚未开始的批件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

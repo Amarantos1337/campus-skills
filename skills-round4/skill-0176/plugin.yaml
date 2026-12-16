@@ -1,0 +1,9 @@
+name: skill-0176
+version: 1.0.0
+display_name: 模型路面街景比例参照
+description: 以拍摄站点、视野和微缩街道草图生成高度参考尺，定位会显突兀过大的路旁物件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

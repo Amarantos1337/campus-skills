@@ -1,0 +1,9 @@
+name: skill-0571
+version: 1.0.0
+display_name: 旧歌谣变韵读法条件表
+description: 把录音韵尾和公开刊本押韵位置并列，找出需考虑变音或宽韵的字位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0438
+version: 1.0.0
+display_name: 物件纪念来历树
+description: 从捐赠人口述和照片日期梳理物件制作、取得和转赠，保留缺证的关系边。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

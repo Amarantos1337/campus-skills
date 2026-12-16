@@ -1,0 +1,9 @@
+name: skill-0692
+version: 1.0.0
+display_name: 视频角色原声可替换范围表
+description: 从授权条款区分改配音、剪字幕与海报台词引用，逐项标注原文出处。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0179
+version: 1.0.0
+display_name: 卡牌展台边框碰牌核查
+description: 按白卡碰触记录和模型展台尺寸标出抽取时哪一角容易被挡住。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

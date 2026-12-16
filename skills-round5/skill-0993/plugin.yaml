@@ -1,0 +1,9 @@
+name: skill-0993
+version: 1.0.0
+display_name: 按列复算顺序的浮误演示
+description: 用模拟收支数说明大正负值与小额交错时，求和顺序怎样影响最后几位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

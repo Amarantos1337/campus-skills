@@ -1,0 +1,9 @@
+name: skill-0872
+version: 1.0.0
+display_name: UTF-16 代理对切分示例
+description: 对用户文本区分码元、码点与显示字符，列出在各边界截取的结果差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

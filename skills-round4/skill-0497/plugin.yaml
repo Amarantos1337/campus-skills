@@ -1,0 +1,9 @@
+name: skill-0497
+version: 1.0.0
+display_name: 港城岸线填筑工程期序表
+description: 结合分期海图、竣工记载和街图确定新地块出现时间上下界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

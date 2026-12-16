@@ -1,0 +1,9 @@
+name: skill-0317
+version: 1.0.0
+display_name: 苗床首次展开叶判读核验
+description: 对有时间戳的连拍和规则卡做盲评，分离真叶伸展、遮挡与子叶张开。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0107
+version: 1.0.0
+display_name: 风琴卡回折遮字表
+description: 逐个模拟折板露出区，标出卡片处于半打开状态时被隐藏的信息。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

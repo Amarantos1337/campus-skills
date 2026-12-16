@@ -1,0 +1,9 @@
+name: skill-0706
+version: 1.0.0
+display_name: 故障偶发行走路径采样
+description: 对照设备搬动时段与用户描述，输出只在某路段出现的问题观察图，不给出伪确定原因。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

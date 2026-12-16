@@ -1,0 +1,9 @@
+name: skill-0704
+version: 1.0.0
+display_name: 保修覆盖多组件交叉周期
+description: 输入整机、电池和选装件的起止与替换历史，逐件列出存在保修解读差异的区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

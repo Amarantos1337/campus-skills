@@ -1,0 +1,9 @@
+name: skill-0312
+version: 1.0.0
+display_name: 滴灌接杯测量的首尾差
+description: 读取低压园艺滴灌的各测点固定时长接杯量，输出均匀度和误差分布。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

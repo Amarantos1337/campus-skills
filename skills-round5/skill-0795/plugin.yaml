@@ -1,0 +1,9 @@
+name: skill-0795
+version: 1.0.0
+display_name: 公共厕所分时开放口径比较
+description: 将公开清单中的全天、分时、临时停用拆成同列表头，减少误读为全天开放。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0086
+version: 1.0.0
+display_name: 布艺夹层借边拉伸图
+description: 用三层试缝片的接缝前后间距，记录哪一层比另两层滑移更明显。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

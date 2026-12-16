@@ -1,0 +1,9 @@
+name: skill-0764
+version: 1.0.0
+display_name: 线下同传引导语音覆盖核对
+description: 结合已完成听测表和场地标记，找出进入会场后没人说明频道用法的接待路径。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

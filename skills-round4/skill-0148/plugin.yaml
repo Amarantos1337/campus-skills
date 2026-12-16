@@ -1,0 +1,9 @@
+name: skill-0148
+version: 1.0.0
+display_name: 纸伞模型彩边折格表
+description: 根据扇形薄纸模型的分瓣照片排出一圈后是否存在逆向又叠边的色段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

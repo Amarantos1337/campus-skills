@@ -1,0 +1,9 @@
+name: skill-0016
+version: 1.0.0
+display_name: 筒器规整度转台计
+description: 读同一试件转一圈时的侧距记录，提示椭圆、孤立凸点或测量支架移位的线索。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

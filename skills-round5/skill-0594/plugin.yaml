@@ -1,0 +1,9 @@
+name: skill-0594
+version: 1.0.0
+display_name: 史展对象移交择录链校验
+description: 让展览说明引用的每个史料页按目录标识反查到出处，并暴露跨库编目重号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

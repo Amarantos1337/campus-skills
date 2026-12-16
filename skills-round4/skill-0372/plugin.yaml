@@ -1,0 +1,9 @@
+name: skill-0372
+version: 1.0.0
+display_name: 长期彗尾朝向的参考系拆分
+description: 用已有角度标注和天球坐标分开照片屏幕方向与天球方位，并输出误差表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

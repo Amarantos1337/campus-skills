@@ -1,0 +1,9 @@
+name: skill-0745
+version: 1.0.0
+display_name: 资助公示数字反向复算
+description: 从已授权发布的公示草稿把累计与周期数据拆开，与月度台账对齐，输出算术不合处。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

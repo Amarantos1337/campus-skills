@@ -1,0 +1,9 @@
+name: skill-0109
+version: 1.0.0
+display_name: 三角护角摆位卡
+description: 用书封和护角样件的间距记录，标注可取可放的四角装配位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

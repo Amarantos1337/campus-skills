@@ -1,0 +1,9 @@
+name: skill-0413
+version: 1.0.0
+display_name: 旧式电影票面价格口径换算
+description: 用分区票价、团体折扣和同时期当地币制，分开名义票价与实际应付额。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

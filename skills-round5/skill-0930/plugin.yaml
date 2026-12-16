@@ -1,0 +1,9 @@
+name: skill-0930
+version: 1.0.0
+display_name: 指针平滑抖动延迟权衡
+description: 在模拟有手抖的轨迹中比较平滑滤波器的滞后和过界次数。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

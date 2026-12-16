@@ -1,0 +1,9 @@
+name: skill-0557
+version: 1.0.0
+display_name: 公共广播地方音变比较
+description: 对公开录音中同一类格式语句比较音节时长和声调差异，呈现正式播音与日常话语边界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

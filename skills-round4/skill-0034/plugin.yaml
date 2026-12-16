@@ -1,0 +1,9 @@
+name: skill-0034
+version: 1.0.0
+display_name: 三棱透明块标贴朝向
+description: 按每个透明模型面上的位置草图，挑选使识别文字在多侧都不会倒置的面。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

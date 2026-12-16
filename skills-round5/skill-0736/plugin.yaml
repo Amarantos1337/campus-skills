@@ -1,0 +1,9 @@
+name: skill-0736
+version: 1.0.0
+display_name: 代理采购垫付抵销凭据归并
+description: 以公开可用的付款凭证和匿名对账编码配对垫支与报销，输出未平项目。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

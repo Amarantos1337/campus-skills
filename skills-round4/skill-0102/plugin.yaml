@@ -1,0 +1,9 @@
+name: skill-0102
+version: 1.0.0
+display_name: 锁线书帖防相邻错针
+description: 按每帖现成针孔标记生成邻贴线迹对照图，纠正误把角针当作中针。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

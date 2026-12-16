@@ -1,0 +1,9 @@
+name: skill-0056
+version: 1.0.0
+display_name: 镂空针织开孔面积尺
+description: 同一网格背景下记录定型前后孔位面积变化，列出最欠均匀的花孔。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

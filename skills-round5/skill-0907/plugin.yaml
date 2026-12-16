@@ -1,0 +1,9 @@
+name: skill-0907
+version: 1.0.0
+display_name: 希伯来语经文附点占高检查
+description: 根据公开短句的附点位置计算上下行安全间距，输出试排预览。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

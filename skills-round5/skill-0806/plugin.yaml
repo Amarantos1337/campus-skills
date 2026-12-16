@@ -1,0 +1,9 @@
+name: skill-0806
+version: 1.0.0
+display_name: 构造器模式覆盖补全
+description: 给定有限的类型构造器与匹配臂，返回缺失模式和可放入单元测试的值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0741
+version: 1.0.0
+display_name: 服务承包方里程碑验收分歧台账
+description: 把双方验收记录按活动编号对齐，标出只一方盖收或指标单位不一致的项。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

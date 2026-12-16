@@ -1,0 +1,9 @@
+name: skill-0958
+version: 1.0.0
+display_name: 轮廓相似性旋转基准
+description: 输入两组手工描边，使用明确旋转基准给出形状差异和不可比较的折点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

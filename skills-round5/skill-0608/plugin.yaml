@@ -1,0 +1,9 @@
+name: skill-0608
+version: 1.0.0
+display_name: 不同工序外协回执拼链
+description: 用工序流转单和外协发回记录还原同批物料的加工顺序，标出重返同工序和缺签收批件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

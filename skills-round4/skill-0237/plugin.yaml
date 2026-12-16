@@ -1,0 +1,9 @@
+name: skill-0237
+version: 1.0.0
+display_name: 陶器纹带展开登记
+description: 用环绕照片和标尺把纹带对应到周向角度，输出连续展开示意及未拍区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0939
+version: 1.0.0
+display_name: 屏幕边缘扩大指向评估
+description: 以模拟界面与误点轨迹比较按屏幕边缘扩大热区的得失。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

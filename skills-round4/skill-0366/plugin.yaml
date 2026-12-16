@@ -1,0 +1,9 @@
+name: skill-0366
+version: 1.0.0
+display_name: 日晷盘读时的不等时折算
+description: 利用已保存盘面矢量图和日期数据，对照地理经度修补读时偏移。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

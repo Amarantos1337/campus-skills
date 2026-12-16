@@ -1,0 +1,9 @@
+name: skill-0142
+version: 1.0.0
+display_name: 印花连环剪纸方向样
+description: 按手工纸链展开后每个小人方向验证哪些人物已翻了面。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

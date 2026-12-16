@@ -1,0 +1,9 @@
+name: skill-0357
+version: 1.0.0
+display_name: 星系读图包含前景星统计
+description: 从公开星图、测光孔径和污染星标记估算前景混入程度，产出需修正的测光清单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

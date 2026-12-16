@@ -1,0 +1,9 @@
+name: skill-0848
+version: 1.0.0
+display_name: 分段多项式连续阶检验
+description: 给定每段系数和拼接点，输出函数值及各阶导数的左右跳变量。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

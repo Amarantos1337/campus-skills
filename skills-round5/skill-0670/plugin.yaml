@@ -1,0 +1,9 @@
+name: skill-0670
+version: 1.0.0
+display_name: 第三方责任材料源页表
+description: 把脱敏说明中的每一条归属事实链接回对应合同或签收原页，未有证据的单列。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

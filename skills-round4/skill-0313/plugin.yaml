@@ -1,0 +1,9 @@
+name: skill-0313
+version: 1.0.0
+display_name: 温度积算与萌发记录校对
+description: 依据提供的日温表与公开阈值计算温度积算，定位迟发组及缺测日。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

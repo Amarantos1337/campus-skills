@@ -1,0 +1,9 @@
+name: skill-0448
+version: 1.0.0
+display_name: 历史物价口述回忆误差对照
+description: 用回忆中的单价、规格和同年凭据换算单位数量，输出不可比较的原因。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

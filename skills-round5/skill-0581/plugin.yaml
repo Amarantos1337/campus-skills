@@ -1,0 +1,9 @@
+name: skill-0581
+version: 1.0.0
+display_name: 旧案残件展示证据靶心标注
+description: 从开放史料中把完整论点缩到残件能说明的部分，输出标签断句和未知点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

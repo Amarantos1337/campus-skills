@@ -1,0 +1,9 @@
+name: skill-0403
+version: 1.0.0
+display_name: 旧片发行区域权链
+description: 用发行合约摘录和接片单标明每段地域权的起讫与交接，悬空地段标待考。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

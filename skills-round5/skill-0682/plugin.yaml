@@ -1,0 +1,9 @@
+name: skill-0682
+version: 1.0.0
+display_name: 音频素材清单空床版核对
+description: 用有配乐版本和去配乐版本的音轨标记追查残留许可音乐，不把同类环境音误标成配乐。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0018
+version: 1.0.0
+display_name: 泥浆注件排气痕位
+description: 以空心石膏模教学模型和试件照片标记顶部欠充和分型缝区域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

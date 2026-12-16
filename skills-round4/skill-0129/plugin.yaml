@@ -1,0 +1,9 @@
+name: skill-0129
+version: 1.0.0
+display_name: 旋转纸卡轮盘读窗
+description: 按轮盘分区和窗口弧长排版，使转到每个档位只露出一格字。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

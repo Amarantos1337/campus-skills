@@ -1,0 +1,9 @@
+name: skill-0931
+version: 1.0.0
+display_name: 点显器缩写模式切换卡
+description: 记录盲文阅读器的合成操作事件，输出需要反复切换缩写模式的位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

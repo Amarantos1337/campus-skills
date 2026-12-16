@@ -1,0 +1,9 @@
+name: skill-0213
+version: 1.0.0
+display_name: 共聚焦轴向步距重建
+description: 从焦扫记录读取实际 z 位置，为不等间隔切面重新标注深度并报告插值盲区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

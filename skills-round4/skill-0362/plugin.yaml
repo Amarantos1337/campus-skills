@@ -1,0 +1,9 @@
+name: skill-0362
+version: 1.0.0
+display_name: 曝光头尾时间基准转换
+description: 把同一批次 FITS 表头的起始、中心和结束时刻统一到一列，并记录UTC与本地钟差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

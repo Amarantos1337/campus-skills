@@ -1,0 +1,9 @@
+name: skill-0897
+version: 1.0.0
+display_name: 离线电子白板操作交换图
+description: 输入两人的虚构批注操作，指出哪些可以安全交换顺序而不改变视觉输出。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0972
+version: 1.0.0
+display_name: 掩模相接处 Alpha 缝实验
+description: 输入透明图层与遮罩，对照预乘和非预乘如何改变薄边颜色。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

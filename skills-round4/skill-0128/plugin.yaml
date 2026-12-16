@@ -1,0 +1,9 @@
+name: skill-0128
+version: 1.0.0
+display_name: 立体纸卡开合碰线
+description: 输入纸铰链位置和弹出面范围，画卡片半开时两个面相撞的区域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

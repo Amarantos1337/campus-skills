@@ -1,0 +1,9 @@
+name: skill-0006
+version: 1.0.0
+display_name: 白坯分段削足余量
+description: 以底高实测和纹饰最低线生成各段可削高度卡，提醒不得碰到署款。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0460
+version: 1.0.0
+display_name: 市集开闭季制度考证
+description: 对读市集章程及地方纪事，细分例行休市、灾间停市与季末闭市。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

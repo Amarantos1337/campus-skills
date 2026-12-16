@@ -1,0 +1,9 @@
+name: skill-0185
+version: 1.0.0
+display_name: 白模转台背景极角
+description: 按白模轮廓、摄像影棚纸宽和拟拍角度选择不会拍出背景侧缘的摆轴位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

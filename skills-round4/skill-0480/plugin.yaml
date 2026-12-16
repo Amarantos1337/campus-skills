@@ -1,0 +1,9 @@
+name: skill-0480
+version: 1.0.0
+display_name: 旧铁路站房候车流线考证
+description: 从分年代平面图、旧票和站场照片还原进站至候车的历史路径。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

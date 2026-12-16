@@ -1,0 +1,9 @@
+name: skill-0158
+version: 1.0.0
+display_name: 皮包缝线反端对照
+description: 对两端针目编号显示双线在转角后的重叠点，用作课堂示意图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

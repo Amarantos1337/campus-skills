@@ -1,0 +1,9 @@
+name: skill-0294
+version: 1.0.0
+display_name: 岸边波高照片基准线恢复
+description: 从已授权测波录像与固定尺恢复相对水位序列，报告镜头晃动导致的不确定度。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

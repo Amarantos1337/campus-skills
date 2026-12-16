@@ -1,0 +1,9 @@
+name: skill-0337
+version: 1.0.0
+display_name: 城市屋顶观测辐射遮挡标注
+description: 把已授权屋顶地平线轮廓与太阳方位结合，输出非自由天空时段的标志。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

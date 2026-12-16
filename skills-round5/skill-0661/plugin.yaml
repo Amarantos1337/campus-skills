@@ -1,0 +1,9 @@
+name: skill-0661
+version: 1.0.0
+display_name: 保险合同通知送达渠道对照
+description: 从合同指定渠道与自有发送凭据提取接收轨迹，缺少收件确认的仅标待核。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

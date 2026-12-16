@@ -1,0 +1,9 @@
+name: skill-0486
+version: 1.0.0
+display_name: 街角退界历史契约索引
+description: 把历史产权图、捐让协议和测绘轮廓挂钩，区分永久道路让地与临时通行。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

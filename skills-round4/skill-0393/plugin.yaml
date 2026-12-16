@@ -1,0 +1,9 @@
+name: skill-0393
+version: 1.0.0
+display_name: 延迟传输造成的浮标序号倒序
+description: 检查公开报文各自的采集、传输和接收时间，重建以采集顺序为准的时间线。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

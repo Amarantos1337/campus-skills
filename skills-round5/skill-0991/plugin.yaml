@@ -1,0 +1,9 @@
+name: skill-0991
+version: 1.0.0
+display_name: 独立序列里的空格缺值识别
+description: 为表格图表记录区分看似留空、真正缺测与图表按零处理三种情形。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

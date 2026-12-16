@@ -1,0 +1,9 @@
+name: skill-0964
+version: 1.0.0
+display_name: 矢量交点相切退化表
+description: 对小型直线与圆弧例子区分穿越、相切和重合，逐类设计可复验的极限输入。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

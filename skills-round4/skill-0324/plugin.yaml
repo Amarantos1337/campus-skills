@@ -1,0 +1,9 @@
+name: skill-0324
+version: 1.0.0
+display_name: 园艺试验批前声明核查
+description: 对比已保存的试验方案、实际指标与分析报告，突出事后新增指标，不计算伪显著性。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0075
+version: 1.0.0
+display_name: 棋格织面防误接记号
+description: 依据棋格织片的开头颜色与翻面方向制作临时扣针的位置表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0409
+version: 1.0.0
+display_name: 电影审查记录与胶片存状对读
+description: 用审查清单和片段目录区分被删镜头、馆藏缺失与无法证实的传言。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

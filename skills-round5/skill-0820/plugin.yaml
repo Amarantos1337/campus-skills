@@ -1,0 +1,9 @@
+name: skill-0820
+version: 1.0.0
+display_name: 多重继承方法解析顺序题
+description: 输入不含第三方代码的类层级，计算语言规定的查找序列并解释不一致层级。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

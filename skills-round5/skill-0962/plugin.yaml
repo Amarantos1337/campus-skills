@@ -1,0 +1,9 @@
+name: skill-0962
+version: 1.0.0
+display_name: 等距变换局部不变性
+description: 给定线段集合和旋转反射结果，比较长度、角度、绕向哪几项保持不变。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

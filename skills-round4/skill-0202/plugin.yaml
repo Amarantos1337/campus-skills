@@ -1,0 +1,9 @@
+name: skill-0202
+version: 1.0.0
+display_name: 透明微粒的环纹误计核查
+description: 将同一视野的正焦与离焦图配对，区分边缘光环和实际颗粒，输出计数修订表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

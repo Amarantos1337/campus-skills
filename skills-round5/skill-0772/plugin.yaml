@@ -1,0 +1,9 @@
+name: skill-0772
+version: 1.0.0
+display_name: 冷门语方向中继术语失真追踪
+description: 把人工标好的源文、中继和最终译文配对，找出意义首次发生偏离的一段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

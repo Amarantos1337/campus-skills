@@ -1,0 +1,9 @@
+name: skill-0186
+version: 1.0.0
+display_name: 景观砂砾压痕辨识
+description: 从两次微缩地被试片照片量化颗粒留下的坑密度，区分不同模型地貌呈现。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

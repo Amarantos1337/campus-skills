@@ -1,0 +1,9 @@
+name: skill-0938
+version: 1.0.0
+display_name: 放大镜窗口锚点比较
+description: 用指定屏幕坐标演示固定与跟随锚点如何遮挡正在读的上下文。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

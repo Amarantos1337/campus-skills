@@ -1,0 +1,9 @@
+name: skill-0267
+version: 1.0.0
+display_name: 岩芯记录与化石列表时间对齐
+description: 使用照片的深度牌与采样深度区间，给孤立化石记录匹配可能的上下层范围。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

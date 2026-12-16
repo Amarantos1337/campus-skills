@@ -1,0 +1,9 @@
+name: skill-0607
+version: 1.0.0
+display_name: 样件批准量产边界追踪
+description: 读样件放行单、量产批标签和批准适用范围，点出把仅限试制的批准用于量产的数量。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

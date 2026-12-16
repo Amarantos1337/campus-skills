@@ -1,0 +1,9 @@
+name: skill-0412
+version: 1.0.0
+display_name: 失传影片画格出处索引
+description: 将海报、影刊和收藏目录中的画格按边框和署名去重，给出最早可见印刷出处。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

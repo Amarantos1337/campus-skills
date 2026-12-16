@@ -1,0 +1,9 @@
+name: skill-0136
+version: 1.0.0
+display_name: 可翻面剪纸挂卡镜像位
+description: 在孩子制作的安全纸样上确定哪段文字需做不同前后版本，而不是简单镜像。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0487
+version: 1.0.0
+display_name: 迁建构件旧位置重建表
+description: 按旧照片上的构件特征和移装档记录原位置、现位置及仅能猜测的关系。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

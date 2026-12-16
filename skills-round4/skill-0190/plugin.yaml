@@ -1,0 +1,9 @@
+name: skill-0190
+version: 1.0.0
+display_name: 中空陈列模型边缘遮幕
+description: 依据展示视点标出会看见侧边采空的方向，画出加装遮幕的外轮廓。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

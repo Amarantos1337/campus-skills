@@ -1,0 +1,9 @@
+name: skill-0277
+version: 1.0.0
+display_name: 染色示踪到达时间分布
+description: 输入独立水槽的染色帧和传感读数，输出首次、峰值和尾波到达时间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

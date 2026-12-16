@@ -1,0 +1,9 @@
+name: skill-0098
+version: 1.0.0
+display_name: 网眼织物可缝点标注
+description: 把纸样大针距位置映射到网孔交点，给手缝先做几段固定的标记。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

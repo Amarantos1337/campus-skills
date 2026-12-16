@@ -1,0 +1,9 @@
+name: skill-0223
+version: 1.0.0
+display_name: 黑场散斑持续性复判
+description: 对固定视野连续帧作点迹寿命统计，将短暂噪点与持续颗粒信号分开。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

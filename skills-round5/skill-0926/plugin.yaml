@@ -1,0 +1,9 @@
+name: skill-0926
+version: 1.0.0
+display_name: 单开关扫描层级试用
+description: 输入虚构操作路径和可配置循环谱，比较单层与分组扫描的平均点击等待。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

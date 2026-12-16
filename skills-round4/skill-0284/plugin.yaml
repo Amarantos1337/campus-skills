@@ -1,0 +1,9 @@
+name: skill-0284
+version: 1.0.0
+display_name: 人工降雨边沿散失测算
+description: 对比台面收集杯位置和接水量，输出足迹范围及稳定覆盖区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

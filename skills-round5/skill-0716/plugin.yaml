@@ -1,0 +1,9 @@
+name: skill-0716
+version: 1.0.0
+display_name: 备件旧件返厂期限核对
+description: 依据厂家收件规则、旧件包号和邮寄交接日标出临近期限未寄件，不代为寄出。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0261
+version: 1.0.0
+display_name: 化石分类名的同物异名歧义
+description: 用权威分类对照和样本历史，生成一对多命名映射并保留存疑条目。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

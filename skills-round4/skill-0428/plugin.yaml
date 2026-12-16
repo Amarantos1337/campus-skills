@@ -1,0 +1,9 @@
+name: skill-0428
+version: 1.0.0
+display_name: 口述转述链标注
+description: 在转录中标出我见到、听长辈说及后来读到，汇成信息传递层级和出处表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

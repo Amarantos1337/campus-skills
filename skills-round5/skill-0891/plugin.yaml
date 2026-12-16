@@ -1,0 +1,9 @@
+name: skill-0891
+version: 1.0.0
+display_name: 烘焙课计时牌时序合并
+description: 由两个独立计时输入与虚拟按钮规则枚举同一终点可由多少显示路径到达。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

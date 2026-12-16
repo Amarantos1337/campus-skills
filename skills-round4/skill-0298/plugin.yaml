@@ -1,0 +1,9 @@
+name: skill-0298
+version: 1.0.0
+display_name: 水样化学测量的空白上扣核查
+description: 利用现有空白、平行样与定量限记录复算分析表，标注不能验证的项目。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

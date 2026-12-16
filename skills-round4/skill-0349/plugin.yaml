@@ -1,0 +1,9 @@
+name: skill-0349
+version: 1.0.0
+display_name: 机场公开历史气象报文更正追踪
+description: 读取同站原发与订正版公开报文，列出延迟、可见度和风项的实际修订位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

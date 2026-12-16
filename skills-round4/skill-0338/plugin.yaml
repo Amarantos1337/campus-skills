@@ -1,0 +1,9 @@
+name: skill-0338
+version: 1.0.0
+display_name: 自动站气象值舍入位数辨认
+description: 由原始文件和发布文件两组数值的步长分布区分原生精度和格式化噪声。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

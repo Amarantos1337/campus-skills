@@ -1,0 +1,9 @@
+name: skill-0987
+version: 1.0.0
+display_name: 数据验证跨表引用图
+description: 输入用户自有的无隐私表格，连接下拉选项和来源区，定位断开的标签区域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

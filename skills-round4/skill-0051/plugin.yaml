@@ -1,0 +1,9 @@
+name: skill-0051
+version: 1.0.0
+display_name: 钩针图针目越界核算
+description: 按行读图上加针、减针和跳针符号，算出每行闭合前应剩的针目数。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

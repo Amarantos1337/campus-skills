@@ -1,0 +1,9 @@
+name: skill-0583
+version: 1.0.0
+display_name: 历史事件展墙并列叙事冲突册
+description: 提取主展墙及配套展册对同一节点的表述，给策展人并排原句及出处。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

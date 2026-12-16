@@ -1,0 +1,9 @@
+name: skill-0416
+version: 1.0.0
+display_name: 电影栏目匿名笔名辨析
+description: 从版面署名惯例和编辑说明建立笔名候选，列出支持、反证和未决证据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

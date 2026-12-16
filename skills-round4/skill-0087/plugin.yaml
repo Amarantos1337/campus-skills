@@ -1,0 +1,9 @@
+name: skill-0087
+version: 1.0.0
+display_name: 斜裁布片垂坠检票
+description: 对比同材质斜裁与直裁悬挂照片，输出适合摆脱硬折线的裁片候选。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

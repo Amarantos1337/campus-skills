@@ -1,0 +1,9 @@
+name: skill-0240
+version: 1.0.0
+display_name: 陶片边缘磨损影响判断
+description: 利用高分辨图上的裂口、磨圆度和缺损方向，区分可拼接边与二次磨耗边候选。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

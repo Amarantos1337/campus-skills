@@ -1,0 +1,9 @@
+name: skill-0825
+version: 1.0.0
+display_name: 可重入迭代器断点图
+description: 输入一个内层循环复用外层迭代器的玩具例子，画出指针被推进的每一步。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

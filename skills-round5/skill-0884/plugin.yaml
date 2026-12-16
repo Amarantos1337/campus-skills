@@ -1,0 +1,9 @@
+name: skill-0884
+version: 1.0.0
+display_name: 家庭照片筛选性质书写
+description: 以日期、设备和相册筛选规则为例，生成交换滤镜次序应不应同结果的案例。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

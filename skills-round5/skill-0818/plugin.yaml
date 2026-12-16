@@ -1,0 +1,9 @@
+name: skill-0818
+version: 1.0.0
+display_name: Unicode 标识符等价例题
+description: 对用户提供的玩具标识符列出规范化形式与编译规则判定，不替换代码。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

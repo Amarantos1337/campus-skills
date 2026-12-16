@@ -1,0 +1,9 @@
+name: skill-0677
+version: 1.0.0
+display_name: 宣传物地域授权交集
+description: 对照图片、录音和字体的许可地域集合与发布清单，给出所有组件同时覆盖的地域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

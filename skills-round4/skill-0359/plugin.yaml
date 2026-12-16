@@ -1,0 +1,9 @@
+name: skill-0359
+version: 1.0.0
+display_name: 天文图暗电流温度分组
+description: 以旧暗场帧和温度日志分析传感器随温差的偏移，标记应分开的平场处理批次。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

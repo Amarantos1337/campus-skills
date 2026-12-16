@@ -1,0 +1,9 @@
+name: skill-0026
+version: 1.0.0
+display_name: 彩窗投影叠色样页
+description: 读背光下两片彩样重叠区的实测色值，帮选展盒中前后放置的位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0291
+version: 1.0.0
+display_name: 泥沙袋净样重量重算
+description: 根据加袋称量、皮重和干燥批次核对浊沙质量，标注疑似未除皮项。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

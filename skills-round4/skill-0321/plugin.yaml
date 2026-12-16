@@ -1,0 +1,9 @@
+name: skill-0321
+version: 1.0.0
+display_name: 盆土批次效应拆分
+description: 依据已做试验的盆土来源、盆号与生长测量，估计品种和土批不可分的组合。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0947
+version: 1.0.0
+display_name: 可擦写作业表格触摸格线
+description: 用测试纸面的网格和用户指定触摸参照符，生成不改变内容的格线模板。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

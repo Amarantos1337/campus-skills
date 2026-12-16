@@ -1,0 +1,9 @@
+name: skill-0961
+version: 1.0.0
+display_name: 中轴线分支噪声筛查
+description: 将输入轮廓的细微毛刺与骨架伪分支配对，输出修剪阈值的预览。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

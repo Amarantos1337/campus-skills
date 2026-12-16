@@ -1,0 +1,9 @@
+name: skill-0624
+version: 1.0.0
+display_name: 采购订单报价单位差错检查
+description: 通过每百件、每卷等报价单位和物料用量换算，输出单价差错点与正确换算式。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

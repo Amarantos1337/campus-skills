@@ -1,0 +1,9 @@
+name: skill-0866
+version: 1.0.0
+display_name: APNG 帧处置对照
+description: 用用户给的帧局部矩形和合成规则，按时间画出“保留”和“还原”的差别。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

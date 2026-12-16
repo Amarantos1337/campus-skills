@@ -1,0 +1,9 @@
+name: skill-0981
+version: 1.0.0
+display_name: 合并单元格筛选归属演示
+description: 将视觉上跨多行的合成标题与每行实际归属字段对照，输出规整表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

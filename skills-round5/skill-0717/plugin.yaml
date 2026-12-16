@@ -1,0 +1,9 @@
+name: skill-0717
+version: 1.0.0
+display_name: 清洁处置与零件更换账分列
+description: 用维修用料账与工单收费分类区分清洁耗材和实际替换配件，输出无换件却记件价的行。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0959
+version: 1.0.0
+display_name: 纸面透视矫正网格
+description: 给定已知尺寸方格上的四点标注，输出人工可验的投影变换和边缘拉伸图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0090
+version: 1.0.0
+display_name: 旗帜装饰贴花目视距离
+description: 用多张不同拍摄距离的成品样图记录贴花依然能辨识的最远实测点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

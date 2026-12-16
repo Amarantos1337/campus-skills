@@ -1,0 +1,9 @@
+name: skill-0475
+version: 1.0.0
+display_name: 历史外卖服务承诺表
+description: 从旧广告和投诉栏分辨配送范围、时段与保障条款，比较店家宣传和当时实际记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

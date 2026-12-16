@@ -1,0 +1,9 @@
+name: skill-0509
+version: 1.0.0
+display_name: 舞谱单人动作与队形转换对读
+description: 把公开人物舞谱和队形图按小节并列，标出单人动作无法解释的集体变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

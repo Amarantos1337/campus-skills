@@ -1,0 +1,9 @@
+name: skill-0265
+version: 1.0.0
+display_name: 显露条件导致的化石缺席分析
+description: 用露出面积、覆盖率和实际镜检工作量，评价样本之间的空白是否可直接比较。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

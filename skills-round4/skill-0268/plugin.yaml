@@ -1,0 +1,9 @@
+name: skill-0268
+version: 1.0.0
+display_name: 化石边界分层描图者一致性
+description: 对同一化石图像的两份人工边界叠合，输出需要共同复核的轮廓点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

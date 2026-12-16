@@ -1,0 +1,9 @@
+name: skill-0304
+version: 1.0.0
+display_name: 花期授粉观察的天气混杂
+description: 把人工观察记录与时段、天气对齐，输出在天气可比分层下的花访客差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0216
+version: 1.0.0
+display_name: 标样中心与边缘分辨比较
+description: 读取同张刻线标样多个位置的线对照片，输出能分辨的最细间距及视场分布。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

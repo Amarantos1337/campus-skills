@@ -1,0 +1,9 @@
+name: skill-0790
+version: 1.0.0
+display_name: 街区设施共享管理节点
+description: 从已公开项目说明列出卫生设施各时间段的管理主体角色，不包含值守人员姓名。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0170
+version: 1.0.0
+display_name: 木皮斜纹花心搜位
+description: 将纹路从不同裁片拼到中心的交点位置模拟成图，找离花心偏移最小的布局。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

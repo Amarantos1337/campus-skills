@@ -1,0 +1,9 @@
+name: skill-0234
+version: 1.0.0
+display_name: 木质遗物年轮缺段标识
+description: 从已扫描截面梳理连续段、疑似缺失与压缩段，输出带置信等级的计数线。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

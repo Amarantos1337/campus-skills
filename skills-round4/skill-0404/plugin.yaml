@@ -1,0 +1,9 @@
+name: skill-0404
+version: 1.0.0
+display_name: 双片联映节目关系图
+description: 从套票和节目单抽出影片搭配及放映顺序，输出高频搭配与其出现影院。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

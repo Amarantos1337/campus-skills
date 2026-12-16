@@ -1,0 +1,9 @@
+name: skill-0767
+version: 1.0.0
+display_name: 定稿后新增引文翻译定位
+description: 比较两版讲稿，找出后增但未译的完整引文，保留作者标记和上下文段号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

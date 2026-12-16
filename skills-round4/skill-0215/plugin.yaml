@@ -1,0 +1,9 @@
+name: skill-0215
+version: 1.0.0
+display_name: 相衬暗晕范围审计
+description: 以手工标注边界和背景剖面区分样品与暗晕，给出面积是否明显偏大的批次。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

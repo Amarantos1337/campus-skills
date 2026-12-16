@@ -1,0 +1,9 @@
+name: skill-0698
+version: 1.0.0
+display_name: 样式参考与直接引用标记
+description: 从设计过程稿区分仅参考布局与粘入实际素材，建立逐层来源待核表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0446
+version: 1.0.0
+display_name: 邻里传说文本递进证据表
+description: 按可核最早出现时间展示口碑、刊物和转录变体，区分传播早晚与历史真实性。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

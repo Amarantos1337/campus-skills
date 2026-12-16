@@ -1,0 +1,9 @@
+name: skill-0984
+version: 1.0.0
+display_name: 报表跨页重复表头实测
+description: 用测试表的打印区和每页切点生成纸面页序，标出孤立的续表页。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

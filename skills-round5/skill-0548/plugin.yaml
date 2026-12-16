@@ -1,0 +1,9 @@
+name: skill-0548
+version: 1.0.0
+display_name: 历史船票乘客舱级术语表
+description: 以票根、航运公司手册和乘客描述分列舱位硬件与服务，不用现代等级硬套。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

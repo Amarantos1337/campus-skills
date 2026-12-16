@@ -1,0 +1,9 @@
+name: skill-0524
+version: 1.0.0
+display_name: 历史剧场儿童入场规则比较
+description: 比较公开票面条款在不同城市和时期的年龄门槛、陪同和时段限制。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

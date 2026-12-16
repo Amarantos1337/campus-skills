@@ -1,0 +1,9 @@
+name: skill-0273
+version: 1.0.0
+display_name: 展柜化石受光前后对照
+description: 配准已有展柜与暗存照片的参考灰卡，区分光线差异和可重复的色差变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

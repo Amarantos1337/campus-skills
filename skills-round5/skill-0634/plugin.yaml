@@ -1,0 +1,9 @@
+name: skill-0634
+version: 1.0.0
+display_name: 海运提单更正传播表
+description: 输入提单变更历史和下游文件版本，找出仍引用失效航次或日期的已编制文件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

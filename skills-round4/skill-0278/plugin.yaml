@@ -1,0 +1,9 @@
+name: skill-0278
+version: 1.0.0
+display_name: 微型水槽突破曲线体积分数
+description: 从入口剂量和出口浓度曲线积分，列出被检测与未被回收的体积分数。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

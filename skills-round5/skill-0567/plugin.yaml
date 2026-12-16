@@ -1,0 +1,9 @@
+name: skill-0567
+version: 1.0.0
+display_name: 历史籍贯填法与语料归属
+description: 将回忆录自报籍贯和实际长期生活地分开登记，不拿籍贯代替发音居住史。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

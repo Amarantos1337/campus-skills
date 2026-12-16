@@ -1,0 +1,9 @@
+name: skill-0545
+version: 1.0.0
+display_name: 传记引文中的节译辨认
+description: 对照原公开书信和传记引用的句段，记下节译、改用间接引文和顺序拼接。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

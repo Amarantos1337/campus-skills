@@ -1,0 +1,9 @@
+name: skill-0752
+version: 1.0.0
+display_name: 远程双会场串音来源标点
+description: 依据监听人记录和通道测试卡归纳串音发生时的会场与源频道，给出复测顺序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

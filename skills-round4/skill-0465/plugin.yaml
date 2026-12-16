@@ -1,0 +1,9 @@
+name: skill-0465
+version: 1.0.0
+display_name: 传统行业原产称号早期证据
+description: 对照最早包装、商会目录及报刊，分开广告首用、制度认定与后来的俗称。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0832
+version: 1.0.0
+display_name: 成比例误差置信带
+description: 根据重复测量估计误差随量级变化的关系，给合成测量绘出非等宽区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

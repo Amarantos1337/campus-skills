@@ -1,0 +1,9 @@
+name: skill-0633
+version: 1.0.0
+display_name: 空托盘跨网点余数盘账
+description: 按托盘池周转单和调拨计划统计各点净留存，发现可用托盘数被未卸货托盘虚增的问题。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0373
+version: 1.0.0
+display_name: 环形星表近极赤经缝处理
+description: 对用户提供的课程星表处理 0° 两侧相邻点，输出不会被投影缝拆成两组的邻域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

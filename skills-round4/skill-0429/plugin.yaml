@@ -1,0 +1,9 @@
+name: skill-0429
+version: 1.0.0
+display_name: 同一家庭多人记忆分歧册
+description: 按同一生活事件对齐自愿提供的访谈，保持并列说法而不强行裁定。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

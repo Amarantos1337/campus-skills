@@ -1,0 +1,9 @@
+name: skill-0453
+version: 1.0.0
+display_name: 餐馆旧招牌更名谱
+description: 连接报刊广告、公开牌照档和店面照片，分开同地址换店与同店换牌。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

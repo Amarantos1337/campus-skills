@@ -1,0 +1,9 @@
+name: skill-0541
+version: 1.0.0
+display_name: 家书季节性路线拥堵记录
+description: 用邮船公告、公开信封与路线归类投递延迟，附样本稀疏月份而非声称普遍。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

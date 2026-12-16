@@ -1,0 +1,9 @@
+name: skill-0021
+version: 1.0.0
+display_name: 软坯印章离模角
+description: 按不同揭离方向下的字边毛刺描图，推荐后续要比较的揭模动作。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

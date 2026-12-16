@@ -1,0 +1,9 @@
+name: skill-0568
+version: 1.0.0
+display_name: 儿童感叹词叙事位置索引
+description: 从匿名朗读和自然对话样本区分感叹词是转折、注意吸引或情绪附加。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0089
+version: 1.0.0
+display_name: 布艺包按扣闭合偏量
+description: 对画出的扣眼和试扣后压痕，标记边缘不正是孔位偏了还是上下片拉斜。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

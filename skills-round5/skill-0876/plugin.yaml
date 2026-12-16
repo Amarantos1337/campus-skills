@@ -1,0 +1,9 @@
+name: skill-0876
+version: 1.0.0
+display_name: 手作工位互斥协议图
+description: 给定两名工人借同一台工作台的无风险课堂模型，列出能打破独占的并行事件排列。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

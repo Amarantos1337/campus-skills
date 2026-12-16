@@ -1,0 +1,9 @@
+name: skill-0707
+version: 1.0.0
+display_name: 服务报价批准上限核算
+description: 按每次用户明确批准金额与最后维修清单，标出哪些新增项跨越最近一次批准金额。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

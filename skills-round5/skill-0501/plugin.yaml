@@ -1,0 +1,9 @@
+name: skill-0501
+version: 1.0.0
+display_name: 戏曲折子戏场序跨本比较
+description: 从各版剧本与节目单拆分折次，生成同名折子的前后场差异表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

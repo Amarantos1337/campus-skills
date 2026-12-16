@@ -1,0 +1,9 @@
+name: skill-0376
+version: 1.0.0
+display_name: 潮位计参考零面记录断点
+description: 把公开潮位站的仪器更换月报和水尺校准对齐，从长期序列中标注参考面改变的时期。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

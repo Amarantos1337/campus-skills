@@ -1,0 +1,9 @@
+name: skill-0797
+version: 1.0.0
+display_name: 无障碍设施改造历史前后差分
+description: 匹配相同点位公开设施清单的年份版本，列出改造后真正新增、缺载和改名三类。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

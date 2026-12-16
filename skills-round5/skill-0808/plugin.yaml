@@ -1,0 +1,9 @@
+name: skill-0808
+version: 1.0.0
+display_name: 运算符结合性拆歧
+description: 对同一串符号使用两套结合性规则，输出括号展开和不同的抽象语法树。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

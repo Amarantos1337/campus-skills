@@ -1,0 +1,9 @@
+name: skill-0027
+version: 1.0.0
+display_name: 玻璃拼花极细角筛查
+description: 用线稿找极细拼块和难以对齐的内凹连接，在纸模上标注替代分界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

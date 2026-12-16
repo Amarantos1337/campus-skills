@@ -1,0 +1,9 @@
+name: skill-0864
+version: 1.0.0
+display_name: PLY 属性兼容卡
+description: 把两份合成点云头部属性的元素类型与顺序并排，给出可无损交接的字段映射。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

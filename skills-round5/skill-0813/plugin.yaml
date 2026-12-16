@@ -1,0 +1,9 @@
+name: skill-0813
+version: 1.0.0
+display_name: 宏卫生观测器
+description: 在教学宏展开前后分别标出变量绑定来源，比较同名标识符是否被错误捕获。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

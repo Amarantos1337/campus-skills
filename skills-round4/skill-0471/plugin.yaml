@@ -1,0 +1,9 @@
+name: skill-0471
+version: 1.0.0
+display_name: 饮食图像器物用途旁证
+description: 将老菜单插图的罐、盏和壶与同时期商品图录比对，输出可能用途及反例。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

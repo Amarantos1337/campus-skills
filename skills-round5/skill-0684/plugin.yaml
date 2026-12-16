@@ -1,0 +1,9 @@
+name: skill-0684
+version: 1.0.0
+display_name: 展映场次次数上限盘点
+description: 用合同次数、取消重开规则及历史放映日志，标注每种统计口径下的剩余场次。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

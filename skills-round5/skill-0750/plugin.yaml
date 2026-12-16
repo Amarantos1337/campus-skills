@@ -1,0 +1,9 @@
+name: skill-0750
+version: 1.0.0
+display_name: 公益公告图表匿名阈值巡检
+description: 对比公开图表和用户指定的最小样本阈值，标出细分到人数过小的单元格。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

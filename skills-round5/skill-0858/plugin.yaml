@@ -1,0 +1,9 @@
+name: skill-0858
+version: 1.0.0
+display_name: 数据 GIF 时间精度试算
+description: 给定科学动画的目标帧时长，将容器时间单位造成的累积漂移逐段列出。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

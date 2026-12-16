@@ -1,0 +1,9 @@
+name: skill-0798
+version: 1.0.0
+display_name: 城市公开热线行业归类冲突
+description: 对照公开业务范围和人工模拟问答，整理可能被两个热线同时转派的主题。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

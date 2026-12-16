@@ -1,0 +1,9 @@
+name: skill-0101
+version: 1.0.0
+display_name: 软封手账开合吃口
+description: 用合拢和摊开时的封面尺寸记录书芯偏出，标出封素是否足够罩住书芯。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

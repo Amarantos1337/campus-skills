@@ -1,0 +1,9 @@
+name: skill-0434
+version: 1.0.0
+display_name: 地方俗名层级转换
+description: 把录音里的老地名与公开地图和地方志勘合，区分片区、街段与单个设施。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

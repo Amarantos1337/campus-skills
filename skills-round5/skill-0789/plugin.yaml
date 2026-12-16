@@ -1,0 +1,9 @@
+name: skill-0789
+version: 1.0.0
+display_name: 市政问卷重复选项口径对照
+description: 对同一问题的不同问卷版本检查选项是否部分包含，列出能跨年比较的选项。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

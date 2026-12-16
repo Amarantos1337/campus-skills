@@ -1,0 +1,9 @@
+name: skill-0239
+version: 1.0.0
+display_name: 考古材料打包混袋预警
+description: 基于出土编号、材质与旧袋标签比对装箱影片，列出可能被混放的袋号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0660
+version: 1.0.0
+display_name: 理赔证明日期矛盾定位
+description: 对照同一匿名案件中各资料列出的事件日期，找出需去源文件确认的冲突。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

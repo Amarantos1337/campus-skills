@@ -1,0 +1,9 @@
+name: skill-0078
+version: 1.0.0
+display_name: 缎面绣针脚变长分区
+description: 按手绘叶脉方向和轮廓指定变长点，使叶尖和中段针路过渡容易核对。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

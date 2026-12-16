@@ -1,0 +1,9 @@
+name: skill-0536
+version: 1.0.0
+display_name: 旅人礼物转交链复原
+description: 从公开行记、寄递清册与收据匹配礼物去向，注明哪些只是拟赠。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

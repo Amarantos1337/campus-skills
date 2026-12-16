@@ -1,0 +1,9 @@
+name: skill-0424
+version: 1.0.0
+display_name: 银幕形象展映接受史
+description: 配对同一部片在不同主题展映的手册说明和评论，比较策展解读的变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

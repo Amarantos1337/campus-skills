@@ -1,0 +1,9 @@
+name: skill-0729
+version: 1.0.0
+display_name: 实物捐赠计量口径分册
+description: 根据箱、套、重量等收货原单位生成并行统计，不用随意换算合并到总数。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

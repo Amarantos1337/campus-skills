@@ -1,0 +1,9 @@
+name: skill-0924
+version: 1.0.0
+display_name: 越南语声调叠置撞线审查
+description: 给定拼写样本和字体比较复合附标及相邻行的净空，不自行订正发音。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

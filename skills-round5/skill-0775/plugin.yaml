@@ -1,0 +1,9 @@
+name: skill-0775
+version: 1.0.0
+display_name: 资料切换通知先后纠错
+description: 依据不同语种的会务通知发送时序与现场工作记录，追查何时旧译本仍被公开使用。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

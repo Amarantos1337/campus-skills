@@ -1,0 +1,9 @@
+name: skill-0046
+version: 1.0.0
+display_name: 仿铅条纹样锐角试读
+description: 在软材试样或数字照片上标出接缝发粗的锐角，输出纹样线宽调整建议。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

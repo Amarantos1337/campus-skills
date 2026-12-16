@@ -1,0 +1,9 @@
+name: skill-0900
+version: 1.0.0
+display_name: 讲义分叉版本合流证明
+description: 用虚构讲义修订规则枚举冲突组合，找出能否靠固定规则汇合为同一版本。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0149
+version: 1.0.0
+display_name: 翻盖邮简胶舌遮挡预演
+description: 采用纸模胶点印迹和印刷稿检查胶舌折进去后遮到哪些插画细节。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0531
+version: 1.0.0
+display_name: 口岸旅馆账单收费构成
+description: 用公开历史账单区分住宿、寄存、服务费和代收款，输出按同口径换算的住宿记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0401
+version: 1.0.0
+display_name: 影院排片首轮窗口重算
+description: 从有日期的报纸排片页区分首映、预映和首轮连映，画出各地首映窗口。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0573
+version: 1.0.0
+display_name: 招牌地方辞令用字语用谱
+description: 从公开老招牌及地域报纸提取本地委婉语，输出词义层级和实际出处。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

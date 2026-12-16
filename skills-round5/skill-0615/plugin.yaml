@@ -1,0 +1,9 @@
+name: skill-0615
+version: 1.0.0
+display_name: 交期波动影响分层
+description: 由承诺交期、实际交期和缺料时间，分出可被库存吸收与切实导致断料的迟交明细。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

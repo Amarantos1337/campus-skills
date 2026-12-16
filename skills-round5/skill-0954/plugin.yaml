@@ -1,0 +1,9 @@
+name: skill-0954
+version: 1.0.0
+display_name: 三角面重心插值校核
+description: 输入顶点属性与插值点坐标，输出各顶点贡献和退化三角面提示。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

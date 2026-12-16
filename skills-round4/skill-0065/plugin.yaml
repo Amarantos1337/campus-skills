@@ -1,0 +1,9 @@
+name: skill-0065
+version: 1.0.0
+display_name: 同轴盘编花纹周期表
+description: 将盘面方向和挪线步序映射成中心线照片，找花纹第一次重复的位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

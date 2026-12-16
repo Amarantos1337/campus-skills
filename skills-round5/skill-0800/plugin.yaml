@@ -1,0 +1,9 @@
+name: skill-0800
+version: 1.0.0
+display_name: 地区办事信息多语缺口索引
+description: 逐项匹配服务名称的官方各语言页面和最新更新时间，列出中文版已更新而译版未同步的事项。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0625
+version: 1.0.0
+display_name: 随货校准证书使用范围核对
+description: 用设备序列号、证书量程和采购规格，列出有证书但量程范围不支持采购指标的设备。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

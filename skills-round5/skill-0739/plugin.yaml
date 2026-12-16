@@ -1,0 +1,9 @@
+name: skill-0739
+version: 1.0.0
+display_name: 自筹配套金额现金实物分账
+description: 用各笔配套承诺与实收证明区分货币到账、估值受限及不计入的劳动时段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

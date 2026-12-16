@@ -1,0 +1,9 @@
+name: skill-0517
+version: 1.0.0
+display_name: 戏曲手抄演出本流传痕迹
+description: 比较开放演出本中的涂改圈点、场口标识和抄手时间，避免混成作者原稿。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

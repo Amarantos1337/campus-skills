@@ -1,0 +1,9 @@
+name: skill-0925
+version: 1.0.0
+display_name: 国际音标窄栏渲染验收
+description: 用用户选取的音标组合及实际浏览器预览测量附标漂移和换行断位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

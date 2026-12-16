@@ -1,0 +1,9 @@
+name: skill-0969
+version: 1.0.0
+display_name: 纹理重复的相位相关检验
+description: 用测试图的规则花纹与平移标注，列出多个候选峰而不硬选一个位移。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

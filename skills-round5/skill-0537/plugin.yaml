@@ -1,0 +1,9 @@
+name: skill-0537
+version: 1.0.0
+display_name: 私人收藏再著录历史
+description: 从已刊题记、藏印和售书目录串联物品历次著录，不判断价值和真伪。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

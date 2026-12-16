@@ -1,0 +1,9 @@
+name: skill-0484
+version: 1.0.0
+display_name: 装饰母题在地改样谱
+description: 将公开立面细部和构件图录对比，注明沿用、变形与地区惯例的已知证据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

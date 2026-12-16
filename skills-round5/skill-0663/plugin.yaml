@@ -1,0 +1,9 @@
+name: skill-0663
+version: 1.0.0
+display_name: 保额币种换算锚点整理
+description: 从条款中找出适用的币种、汇率来源和日期选择规则，仅对给定汇率做示例。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

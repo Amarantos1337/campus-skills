@@ -1,0 +1,9 @@
+name: skill-0335
+version: 1.0.0
+display_name: 两站低温日计量时界统一
+description: 依据日统计定义与逐时记录换算本地日，输出因跨午夜而改变归属的极值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

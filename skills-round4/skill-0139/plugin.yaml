@@ -1,0 +1,9 @@
+name: skill-0139
+version: 1.0.0
+display_name: 拼图纸艺试插顺序
+description: 把可逆试插的连接条件绘成路线图，减少层层装完才发现中部缺片。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

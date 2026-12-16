@@ -1,0 +1,9 @@
+name: skill-0652
+version: 1.0.0
+display_name: 累计与逐次免赔对照片
+description: 给定脱敏费用明细及明确规则，分别跑两种免赔口径，输出计算例和假设。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

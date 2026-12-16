@@ -1,0 +1,9 @@
+name: skill-0427
+version: 1.0.0
+display_name: 多人叙述观察位置复原
+description: 对照访谈者讲述的所在楼层及街段，区分能亲见的部分和听来的部分。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

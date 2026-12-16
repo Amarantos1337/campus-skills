@@ -1,0 +1,9 @@
+name: skill-0232
+version: 1.0.0
+display_name: 抄录刻痕方向协调
+description: 对比已授权拓图照片和笔画转录，标注镜像、翻转和方向有争议的字段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

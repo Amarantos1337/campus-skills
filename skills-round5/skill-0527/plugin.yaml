@@ -1,0 +1,9 @@
+name: skill-0527
+version: 1.0.0
+display_name: 旅行日记行程重合窗口
+description: 联合船车班次、住店记载和日记时间词排序，输出多个可能的换乘窗口。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

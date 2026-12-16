@@ -1,0 +1,9 @@
+name: skill-0880
+version: 1.0.0
+display_name: 公交计次票规则合取模型
+description: 把虚构票规的时段和免费换乘并入决策约束，列出有歧义的触发组合。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

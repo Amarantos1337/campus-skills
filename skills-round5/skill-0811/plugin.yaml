@@ -1,0 +1,9 @@
+name: skill-0811
+version: 1.0.0
+display_name: 生成器委托值传递
+description: 用主生成器和子生成器示例，将产出值、发入值与子生成器返回值区别展示。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

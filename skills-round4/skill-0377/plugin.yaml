@@ -1,0 +1,9 @@
+name: skill-0377
+version: 1.0.0
+display_name: 漂流浮标拖曳器失效迹象
+description: 依据公开位置、偏流模型及维护标志分段，将读数风致偏移考虑纳入解释。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

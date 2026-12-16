@@ -1,0 +1,9 @@
+name: skill-0309
+version: 1.0.0
+display_name: 园艺插签重号追踪
+description: 将花盆编号、照片场景与台账对照，找出盆签翻转与同号盆分布。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

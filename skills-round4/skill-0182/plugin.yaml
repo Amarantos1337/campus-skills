@@ -1,0 +1,9 @@
+name: skill-0182
+version: 1.0.0
+display_name: 模型浅浮雕重笔范围
+description: 面对同底色的试作，量阴影与刻沟重叠的范围，标图例哪几处细槽被淹没。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

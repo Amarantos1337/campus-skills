@@ -1,0 +1,9 @@
+name: skill-0124
+version: 1.0.0
+display_name: 翻页式手绘连环册定位
+description: 从连续线稿跟踪翻页卡梢露出的区域，指出手捏时被拇指盖住的关键帧。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

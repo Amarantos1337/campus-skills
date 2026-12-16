@@ -1,0 +1,9 @@
+name: skill-0143
+version: 1.0.0
+display_name: 镂空小纸盒盖洞重合
+description: 调整纸盒试作的盖上透视图，辨别盖洞能否对齐盒内插画的主眼。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

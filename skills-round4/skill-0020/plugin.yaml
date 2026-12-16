@@ -1,0 +1,9 @@
+name: skill-0020
+version: 1.0.0
+display_name: 茶壶注水挂滴观察页
+description: 从纯水试倒的前后帧记录挂滴位置和收尾动作，生成对照短图册。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

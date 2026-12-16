@@ -1,0 +1,9 @@
+name: skill-0657
+version: 1.0.0
+display_name: 保费分期对账计划
+description: 依据缴费表和实缴凭据，区分首次首期、补缴及应付未付三类记录，列出每期匹配依据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

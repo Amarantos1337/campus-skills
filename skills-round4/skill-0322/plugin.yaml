@@ -1,0 +1,9 @@
+name: skill-0322
+version: 1.0.0
+display_name: 植物表型照片中的尺规倾斜
+description: 借用已知平面标记还原拍摄透视，输出仅限同平面的可靠尺寸。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

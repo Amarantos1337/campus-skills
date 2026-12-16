@@ -1,0 +1,9 @@
+name: skill-0735
+version: 1.0.0
+display_name: 海报报名承诺兑现差异单
+description: 从公开海报提取名额、次数和受益项目，将执行数据分别核实，不推测未统计人群。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

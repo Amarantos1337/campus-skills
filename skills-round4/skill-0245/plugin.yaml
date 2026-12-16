@@ -1,0 +1,9 @@
+name: skill-0245
+version: 1.0.0
+display_name: 石片方向标记可靠性
+description: 对比打制教学样本的底面粗略标向与照片证据，标记无法判定的标注。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

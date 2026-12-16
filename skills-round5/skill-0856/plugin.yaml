@@ -1,0 +1,9 @@
+name: skill-0856
+version: 1.0.0
+display_name: WAV 扩展块保留检查
+description: 列出两份测试音频的 RIFF 块和原字段摘要，指出转存时丢掉的标记块。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

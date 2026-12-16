@@ -1,0 +1,9 @@
+name: skill-0445
+version: 1.0.0
+display_name: 口述无应答语义留白标注
+description: 用访谈停顿与明确说不记得区分删节、无应答和不愿回答，原文留空不补写。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

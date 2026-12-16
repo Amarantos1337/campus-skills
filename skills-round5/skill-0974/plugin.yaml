@@ -1,0 +1,9 @@
+name: skill-0974
+version: 1.0.0
+display_name: 时间序列深度图孔洞来源
+description: 输入匿名合成深度帧和移动掩模，按遮挡和无法匹配区分孔洞成因。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

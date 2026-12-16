@@ -1,0 +1,9 @@
+name: skill-0257
+version: 1.0.0
+display_name: 珊瑚横断条带的缺年下界
+description: 根据连续环带扫图识别断裂与无法分辨处，仅报告可确证的年数下界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

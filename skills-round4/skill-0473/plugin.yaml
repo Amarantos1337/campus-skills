@@ -1,0 +1,9 @@
+name: skill-0473
+version: 1.0.0
+display_name: 粮食衡器地方口径并列册
+description: 把方志的容积、质量与成色规定分别记录，避免不同年份同名量器直接换算。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

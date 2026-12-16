@@ -1,0 +1,9 @@
+name: skill-0538
+version: 1.0.0
+display_name: 游记地理错误传播对照
+description: 按出版时序排列地图、游记和重版订正，指出可能转抄的错误及独立核实的改写。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

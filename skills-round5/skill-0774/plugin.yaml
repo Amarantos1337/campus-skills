@@ -1,0 +1,9 @@
+name: skill-0774
+version: 1.0.0
+display_name: 保密会务图板编号对读
+description: 把会务人员收到的编号表和显示器编号拍摄记录核对，查出开放区错误切到内部图板的记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

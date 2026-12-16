@@ -1,0 +1,9 @@
+name: skill-0167
+version: 1.0.0
+display_name: 木片端角砂磨对称标尺
+description: 以砂磨前后图和轮廓对称轴比较两端圆角偏差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

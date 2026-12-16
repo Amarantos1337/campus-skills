@@ -1,0 +1,9 @@
+name: skill-0534
+version: 1.0.0
+display_name: 古旅行口语地理单位注疏
+description: 用沿途日记的里数以及历史交通地形估算距离表达，不把行旅感受当实测值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

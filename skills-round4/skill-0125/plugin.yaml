@@ -1,0 +1,9 @@
+name: skill-0125
+version: 1.0.0
+display_name: 粘贴式页眉标识回掀风险
+description: 根据翻动夹持点和页眉贴纸朝向，列出边缘易被摩擦掀起的样张。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

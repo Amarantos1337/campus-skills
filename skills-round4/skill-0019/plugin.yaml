@@ -1,0 +1,9 @@
+name: skill-0019
+version: 1.0.0
+display_name: 空心雕塑检视镜路线
+description: 在手作模型平面图上规划从开口查看内部支撑痕迹的角度，列出看不到的区域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

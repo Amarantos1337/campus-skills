@@ -1,0 +1,9 @@
+name: skill-0863
+version: 1.0.0
+display_name: STL 坐标单位恢复提示
+description: 比较网格包围盒与用户给的标准件尺度，列出合理单位候选和不可消歧处。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

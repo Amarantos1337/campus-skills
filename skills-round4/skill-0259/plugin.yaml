@@ -1,0 +1,9 @@
+name: skill-0259
+version: 1.0.0
+display_name: 微化石丰度中的无样本区别
+description: 把采样体积、镜检结果和缺失记录合并，区分没有计数、未发现与无法保存。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

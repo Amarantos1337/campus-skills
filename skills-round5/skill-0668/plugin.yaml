@@ -1,0 +1,9 @@
+name: skill-0668
+version: 1.0.0
+display_name: 报案时间与送件时间双轨
+description: 从通知、快递回执和事件记录提取时间轴，不混淆首次报案与提交完整资料。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

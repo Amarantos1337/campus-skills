@@ -1,0 +1,9 @@
+name: skill-0390
+version: 1.0.0
+display_name: 海岸台阶干湿界短时错位
+description: 将已拍固定位置的干湿边与公开潮时对齐，标记浪涌导致的临时越界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

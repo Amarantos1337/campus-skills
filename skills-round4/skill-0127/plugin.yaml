@@ -1,0 +1,9 @@
+name: skill-0127
+version: 1.0.0
+display_name: 蜂巢纸球接点色谱
+description: 把分层粘接图转换成展开展台的颜色序列，标出相邻两列接点对不齐的层。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

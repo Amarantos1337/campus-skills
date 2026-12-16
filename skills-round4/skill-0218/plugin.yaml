@@ -1,0 +1,9 @@
+name: skill-0218
+version: 1.0.0
+display_name: 颗粒粘连的计数上下界
+description: 利用形状标注和局部颈部宽度区分可拆、不可拆团块，为数量估计给出上下界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

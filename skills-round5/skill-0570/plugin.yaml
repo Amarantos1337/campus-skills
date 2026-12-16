@@ -1,0 +1,9 @@
+name: skill-0570
+version: 1.0.0
+display_name: 成套方言密度与语类对照
+description: 从故事、闲谈、问路统一采样规则后比较方言成分，不让某单一长篇决定整体。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

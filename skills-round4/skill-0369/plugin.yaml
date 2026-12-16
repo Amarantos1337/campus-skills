@@ -1,0 +1,9 @@
+name: skill-0369
+version: 1.0.0
+display_name: 卫星通信信标时序标记重校
+description: 对公开已存接收日志和设备时间差定标，输出仅供档案的时间误差条。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

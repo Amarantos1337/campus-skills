@@ -1,0 +1,9 @@
+name: skill-0306
+version: 1.0.0
+display_name: 温室放风窗附近测点偏置
+description: 根据温室图和布点记录估计邻近窗口的系统差，输出需独立分层的区域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

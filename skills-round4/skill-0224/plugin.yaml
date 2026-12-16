@@ -1,0 +1,9 @@
+name: skill-0224
+version: 1.0.0
+display_name: 玻璃微珠圆心重复标注盲评
+description: 比较同一批微珠由多位操作者给出的圆心，输出人工差异和需要复标的点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

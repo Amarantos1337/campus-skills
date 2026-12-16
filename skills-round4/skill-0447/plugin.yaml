@@ -1,0 +1,9 @@
+name: skill-0447
+version: 1.0.0
+display_name: 职业入行路径代际剖面
+description: 按匿名经历卡区分学徒、正规培训和内部转岗，从年代比较路径比例。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

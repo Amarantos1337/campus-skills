@@ -1,0 +1,9 @@
+name: skill-0140
+version: 1.0.0
+display_name: 折纸连片收拢包络
+description: 依据纸片小模型的折合图画出闭合后的最大轮廓，避免容器盒口尺寸误估。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

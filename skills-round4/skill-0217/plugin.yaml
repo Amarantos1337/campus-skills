@@ -1,0 +1,9 @@
+name: skill-0217
+version: 1.0.0
+display_name: 纹理周期随采样率偏移
+description: 对比同一材料的多倍率图，定位混叠造成的伪周期并输出可信尺度范围。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

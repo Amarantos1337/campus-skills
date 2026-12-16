@@ -1,0 +1,9 @@
+name: skill-0956
+version: 1.0.0
+display_name: 像素中心配准的半格问题
+description: 比较同一合成图像按整数与半整数采样时标尺线的位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0351
+version: 1.0.0
+display_name: 天文图像世界坐标轴核验
+description: 凭校准星点与标准坐标测试图像翻转和轴序，输出导航标定误差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

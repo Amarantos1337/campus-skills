@@ -1,0 +1,9 @@
+name: skill-0843
+version: 1.0.0
+display_name: QR 分解正交性报告
+description: 以小矩阵和指定精度比较两种正交化方法，输出基向量内积误差矩阵。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

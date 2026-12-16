@@ -1,0 +1,9 @@
+name: skill-0970
+version: 1.0.0
+display_name: 光栅行列超采样对照
+description: 依据指定亚像素采样点计算不同线段覆盖率，解释锯齿的周期位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

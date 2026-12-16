@@ -1,0 +1,9 @@
+name: skill-0440
+version: 1.0.0
+display_name: 口述历史反复叙述删增图
+description: 比较同一受访者公开的两次叙述，标注新增、移序、细化而不猜动机。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

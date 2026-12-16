@@ -1,0 +1,9 @@
+name: skill-0575
+version: 1.0.0
+display_name: 地方说唱词口语词义逃逸检查
+description: 用近代唱本与同期语例辨识因情节语体造成的特殊词义，不把它当今日日常词义。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

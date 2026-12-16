@@ -1,0 +1,9 @@
+name: skill-0606
+version: 1.0.0
+display_name: 双供份额偏差拆解
+description: 依据采购需求、两家供应商交期和目标份额，分开缺货造成的偏差与主动改单造成的偏差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0763
+version: 1.0.0
+display_name: 手语互动屏画中画可用区核对
+description: 输入手语画面框与屏幕叠层的尺寸和位置，核验字幕不会盖住手和面部表达区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

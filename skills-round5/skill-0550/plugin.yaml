@@ -1,0 +1,9 @@
+name: skill-0550
+version: 1.0.0
+display_name: 书信往来节奏缺口表
+description: 按收件时间画累积曲线，区别信件中确有提及的遗失和可能尚未找到的空期。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

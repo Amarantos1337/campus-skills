@@ -1,0 +1,9 @@
+name: skill-0658
+version: 1.0.0
+display_name: 自留额与限额层级打桩
+description: 输入虚构损失和给定层级参数，输出每层示意柱图，不据此推荐投保。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0712
+version: 1.0.0
+display_name: 返还设备状态可见信息清单
+description: 逐项核对专门用于交付的状态照片是否留有非本次工单的信息，给出待审查标记。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

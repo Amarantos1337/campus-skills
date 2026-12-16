@@ -1,0 +1,9 @@
+name: skill-0672
+version: 1.0.0
+display_name: 重签电子保单副本辨认
+description: 依据签署时间、批次码和正文差异，区分换签副本与再次生效的新保单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

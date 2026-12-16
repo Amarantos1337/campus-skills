@@ -1,0 +1,9 @@
+name: skill-0582
+version: 1.0.0
+display_name: 档案图中拉尺比例误读纠正
+description: 用页边标尺和复印变形资料校正图面比例，输出原尺寸、放大率和误差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

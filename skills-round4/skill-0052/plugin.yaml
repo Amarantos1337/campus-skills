@@ -1,0 +1,9 @@
+name: skill-0052
+version: 1.0.0
+display_name: 环钩起始线漂移图
+description: 从试钩照片标记每圈接起点，画出接缝在外轮廓上的转移曲线。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

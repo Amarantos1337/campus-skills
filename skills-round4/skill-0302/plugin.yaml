@@ -1,0 +1,9 @@
+name: skill-0302
+version: 1.0.0
+display_name: 品种缺区下的区组重估
+description: 用现有随机区组表和缺区记录重算品种效应，报告不平衡导致的比较空洞。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0002
+version: 1.0.0
+display_name: 壶盖止口留量表
+description: 用盖钮下缘和壶口实测尺寸分别列出湿坯、干坯和烧后配合间隙。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

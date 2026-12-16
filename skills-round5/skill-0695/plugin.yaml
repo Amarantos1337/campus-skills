@@ -1,0 +1,9 @@
+name: skill-0695
+version: 1.0.0
+display_name: 跨字幕版本署名平行清单
+description: 对照字幕各语种版本里的版权尾卡，查找译名不统一、未保留指定字串的轨。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0249
+version: 1.0.0
+display_name: 破片反光与釉色重复曝光辨析
+description: 用陶片多角度、不同偏振照片判断亮斑是否随视角移动，输出釉色证据片区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

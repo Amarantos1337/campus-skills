@@ -1,0 +1,9 @@
+name: skill-0883
+version: 1.0.0
+display_name: 相同印章交换无影响证明
+description: 对课堂收集系统把同类标记的位置置换，检查输出是否仍保持不变。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

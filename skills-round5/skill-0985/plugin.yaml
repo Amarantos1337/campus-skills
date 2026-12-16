@@ -1,0 +1,9 @@
+name: skill-0985
+version: 1.0.0
+display_name: 同表命名范围作用域说明
+description: 在同名局部与全工作簿范围的教学样例中追踪每次引用的解析目标。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

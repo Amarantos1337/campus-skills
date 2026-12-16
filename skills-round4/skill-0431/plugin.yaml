@@ -1,0 +1,9 @@
+name: skill-0431
+version: 1.0.0
+display_name: 迁居路线空档识别
+description: 结合脱敏的访谈与时间地点卡追踪迁居次序，输出不能定位的段落。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0295
+version: 1.0.0
+display_name: 容器蒸发的水面面积调节
+description: 利用各时刻液深和容器内径规格，折算日均蒸发量，区分面积变小造成的影响。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

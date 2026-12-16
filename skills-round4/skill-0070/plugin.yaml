@@ -1,0 +1,9 @@
+name: skill-0070
+version: 1.0.0
+display_name: 花编成品正反配图
+description: 根据实物特征配对正反面照片，输出适合后续写针谱的细节索引。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

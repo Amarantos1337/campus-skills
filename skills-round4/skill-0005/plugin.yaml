@@ -1,0 +1,9 @@
+name: skill-0005
+version: 1.0.0
+display_name: 浅盘支足转印图
+description: 按平面转印留下的着色点绘出足圈实际落地点，区分局部缺口和整体跷脚。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

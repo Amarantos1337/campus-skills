@@ -1,0 +1,9 @@
+name: skill-0710
+version: 1.0.0
+display_name: 工单关闭时抄送覆盖核实
+description: 按已确定的沟通角色汇总完工通知，列出维修成功但未通知交接方的工单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

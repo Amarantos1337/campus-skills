@@ -1,0 +1,9 @@
+name: skill-0544
+version: 1.0.0
+display_name: 书信结尾嘱托结果追踪
+description: 用后续回信给每项委托标明办成、延期、明确取消或无判断证据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

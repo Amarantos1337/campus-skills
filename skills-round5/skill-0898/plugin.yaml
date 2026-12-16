@@ -1,0 +1,9 @@
+name: skill-0898
+version: 1.0.0
+display_name: 儿童拼图操作安全边界规格
+description: 只检查玩具应用交互中不应跳过的确认步骤，生成不接触真实设备的序列测试。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

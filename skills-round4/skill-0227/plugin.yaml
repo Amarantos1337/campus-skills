@@ -1,0 +1,9 @@
+name: skill-0227
+version: 1.0.0
+display_name: 层位单据循环依赖核验
+description: 读取开挖记录里的早晚关系，绘制层位有向图并标记关系闭环及冲突原句。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0592
+version: 1.0.0
+display_name: 历史事件展览隐含尺度说明
+description: 从模型、原件目录和图例计算展场比例，说明多件并列时空间、人口等量级不能直比。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

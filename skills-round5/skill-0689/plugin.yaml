@@ -1,0 +1,9 @@
+name: skill-0689
+version: 1.0.0
+display_name: 活动主办方素材转用路径表
+description: 根据供稿、主办、赞助各方的权限字段绘出二次使用是否需要书面确认的路径。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

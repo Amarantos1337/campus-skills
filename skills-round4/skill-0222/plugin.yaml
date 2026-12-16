@@ -1,0 +1,9 @@
+name: skill-0222
+version: 1.0.0
+display_name: 电镜颗粒轮廓缩边误差
+description: 利用不同工作距离下同一标样的轮廓对比，报告边缘偏移对面积估计的影响。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

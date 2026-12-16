@@ -1,0 +1,9 @@
+name: skill-0511
+version: 1.0.0
+display_name: 旧演出照与剧目角色互证
+description: 对照已标注舞台照片、戏服和节目单锁定场次及角色，保留兼角可能。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

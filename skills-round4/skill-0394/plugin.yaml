@@ -1,0 +1,9 @@
+name: skill-0394
+version: 1.0.0
+display_name: 海洋站同址异名沿革索引
+description: 依据公开站名、坐标允许误差及启停年对照不同档案，区分改名与换址。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0912
+version: 1.0.0
+display_name: 柬埔寨语下标堆叠密度表
+description: 基于文字样句统计不同堆叠深度，给出字号点位和行间净空图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

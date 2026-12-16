@@ -1,0 +1,9 @@
+name: skill-0490
+version: 1.0.0
+display_name: 老城区雨棚界面开放证据
+description: 从分期照片、商户章程和公共通道图确定雨棚的历史公众可达区域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0454
+version: 1.0.0
+display_name: 季节食俗月份往返换算
+description: 把地方志中的旧历节日同历表对应，输出跨年公历窗口及闰月影响。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

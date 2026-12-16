@@ -1,0 +1,9 @@
+name: skill-0327
+version: 1.0.0
+display_name: 卫星扫描条纹统计隔离
+description: 按扫描行拟合空旷背景中的条纹偏移，并检验校正前后的真实纹理损失。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

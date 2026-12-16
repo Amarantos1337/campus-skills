@@ -1,0 +1,9 @@
+name: skill-0862
+version: 1.0.0
+display_name: Crystallographic CIF 多重位点图
+description: 用公开教学 CIF 展开等价点并标注部分占位，不生成实验方案。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

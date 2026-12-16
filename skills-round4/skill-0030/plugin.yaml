@@ -1,0 +1,9 @@
+name: skill-0030
+version: 1.0.0
+display_name: 玻璃珠透明孔口画位
+description: 对珠孔方向和串作线稿画出可见丝线段，提示珠孔朝观众的组合。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

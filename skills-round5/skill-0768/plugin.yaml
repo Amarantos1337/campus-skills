@@ -1,0 +1,9 @@
+name: skill-0768
+version: 1.0.0
+display_name: 多语演讲字幕全角空格误读
+description: 按用户提供的字幕规范定位因全角空格导致量价、代码或专名断开的行。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

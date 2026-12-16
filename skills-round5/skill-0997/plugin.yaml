@@ -1,0 +1,9 @@
+name: skill-0997
+version: 1.0.0
+display_name: 合成表格柱宽影响比例演示
+description: 从幅度、间距和画框规格预测柱图在不同印刷尺寸下的可读差值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

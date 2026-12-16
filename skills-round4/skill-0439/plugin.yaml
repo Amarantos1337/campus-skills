@@ -1,0 +1,9 @@
+name: skill-0439
+version: 1.0.0
+display_name: 地方歌谣传播站点比较
+description: 以匿名采集点和逐词文本呈现版本分岔，区分录音年代和回忆的流传年代。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

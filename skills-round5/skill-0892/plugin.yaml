@@ -1,0 +1,9 @@
+name: skill-0892
+version: 1.0.0
+display_name: 礼堂预约承诺细化反例
+description: 用抽象的可预约状态与含候补的细化模型比较冲突提示是否保持原语义。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

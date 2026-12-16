@@ -1,0 +1,9 @@
+name: skill-0659
+version: 1.0.0
+display_name: 保单标的增删时间轴
+description: 根据变更申请和保险公司确认日期整理标的加入与退出时间，不把申请当天当作生效。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

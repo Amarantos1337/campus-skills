@@ -1,0 +1,9 @@
+name: skill-0315
+version: 1.0.0
+display_name: 夏季棚布遮影移动地图
+description: 用球状阴影探针和棚布透光参考图还原时段遮光，输出测点所在光照区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

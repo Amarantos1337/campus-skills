@@ -1,0 +1,9 @@
+name: skill-0389
+version: 1.0.0
+display_name: 连续录像水下浑浊区的遮挡标记
+description: 用已有水下图像的可见尺度物与亮度曲线分离全画面变暗和颗粒遮挡区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

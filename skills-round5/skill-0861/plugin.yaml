@@ -1,0 +1,9 @@
+name: skill-0861
+version: 1.0.0
+display_name: DICOM 方向矩阵教学对照
+description: 只用非临床合成片和方向余弦计算切片定位，画出旋转和翻转的区别。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0874
+version: 1.0.0
+display_name: 书目 MARC 指示符说明
+description: 解析公开馆藏示例的非排序字符数，输出字面题名与检索题名并列视图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0279
+version: 1.0.0
+display_name: 悬浮颗粒沉降拟合异方差
+description: 按静置柱多深度浊度记录估计沉降段，报告随深度变化的拟合残差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0168
+version: 1.0.0
+display_name: 木梳齿列齿尖飞边索引
+description: 用完工实照和实体安全梳模板，标出需人工确认的尖端飞边与误判阴影。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

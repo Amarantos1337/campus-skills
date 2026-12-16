@@ -1,0 +1,9 @@
+name: skill-0719
+version: 1.0.0
+display_name: 商品升级固件后售后批次定位
+description: 用官方版本表和匿名返修序列找出新问题开始集中的固件批，不自动降级。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

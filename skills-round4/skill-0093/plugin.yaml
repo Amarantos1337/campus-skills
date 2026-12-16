@@ -1,0 +1,9 @@
+name: skill-0093
+version: 1.0.0
+display_name: 拼布正缝暗线辨认
+description: 在课堂试样正反面图上标出可拆标记色与真正承载缝线的区别。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

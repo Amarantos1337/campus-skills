@@ -1,0 +1,9 @@
+name: skill-0104
+version: 1.0.0
+display_name: 手工书布脊双向纹位
+description: 把封壳布的纹理记录映射到平摊布局，预览关书后一眼可见的横向变形。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

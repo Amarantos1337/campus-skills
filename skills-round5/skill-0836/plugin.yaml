@@ -1,0 +1,9 @@
+name: skill-0836
+version: 1.0.0
+display_name: 浮点次正规数可视化
+description: 根据位宽画出零附近可表示数的刻度，区分渐进下溢区和正规间距。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

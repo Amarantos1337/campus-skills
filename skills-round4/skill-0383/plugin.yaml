@@ -1,0 +1,9 @@
+name: skill-0383
+version: 1.0.0
+display_name: 温跃层上下水团采样判定
+description: 通过公开剖面温度梯度及定深取水标签把水样定位到不同温度区段，标注层界不确定性。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

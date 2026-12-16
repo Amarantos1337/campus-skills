@@ -1,0 +1,9 @@
+name: skill-0903
+version: 1.0.0
+display_name: 天城文重排顺序课件
+description: 逐步画出底层输入字符、合字和前置元音的视觉放置次序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

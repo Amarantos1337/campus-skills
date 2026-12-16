@@ -1,0 +1,9 @@
+name: skill-0783
+version: 1.0.0
+display_name: 突发停水公告地名重叠区提取
+description: 从公开公告所列社区和道路绘出确定覆盖区及同名含混点，不代替官方范围。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

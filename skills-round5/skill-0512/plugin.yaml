@@ -1,0 +1,9 @@
+name: skill-0512
+version: 1.0.0
+display_name: 演职员资历履历旁证树
+description: 将戏班团册、演出名单和公开访谈按时间拼接，不以年表空档否认短期从业。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

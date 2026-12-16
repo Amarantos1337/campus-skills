@@ -1,0 +1,9 @@
+name: skill-0391
+version: 1.0.0
+display_name: 浮式温度计日晒偏暖识别
+description: 比较公开浮标表层、较深层与太阳高度，整理独立日晒疑点，不指认故障。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

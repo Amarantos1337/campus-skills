@@ -1,0 +1,9 @@
+name: skill-0855
+version: 1.0.0
+display_name: GeoTIFF 像元锚点对照
+description: 用样例栅格与坐标标签比较像元中心和角点模式，展示半格偏移。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

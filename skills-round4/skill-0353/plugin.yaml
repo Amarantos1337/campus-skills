@@ -1,0 +1,9 @@
+name: skill-0353
+version: 1.0.0
+display_name: 小行星同夜轨迹残差分栏
+description: 用公开多帧测得的坐标与给定星历对照，区分观测噪声、时间偏移和轨道不匹配。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0722
+version: 1.0.0
+display_name: 返修包装原附件签收补丁
+description: 按各阶段拆箱记录查出附属线缆、支架与适配头分别在哪个袋中接收，不猜是否遗失。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

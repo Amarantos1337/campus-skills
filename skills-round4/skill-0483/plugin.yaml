@@ -1,0 +1,9 @@
+name: skill-0483
+version: 1.0.0
+display_name: 城市夜景历史灯种识别
+description: 结合灯柱特写、设施采购记录和覆盖地图比较煤气灯与电灯并存区段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

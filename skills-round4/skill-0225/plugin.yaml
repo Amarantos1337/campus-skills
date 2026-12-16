@@ -1,0 +1,9 @@
+name: skill-0225
+version: 1.0.0
+display_name: 补偿滤光片图像偏色证据卡
+description: 根据空白视野与对照材料的色值比，归纳批次偏色来源并保留原图定位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

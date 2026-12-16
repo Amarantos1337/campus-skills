@@ -1,0 +1,9 @@
+name: skill-0057
+version: 1.0.0
+display_name: 袜跟短行折返计数
+description: 从逐行记录标出折返点、未消化的绕线及最后一行接回的针目。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

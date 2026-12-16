@@ -1,0 +1,9 @@
+name: skill-0553
+version: 1.0.0
+display_name: 方言趋向词语法定位
+description: 汇集口语标注样本，统计趋向词位于动词前后以及与否定词共现的方法。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

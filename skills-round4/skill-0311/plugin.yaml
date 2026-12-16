@@ -1,0 +1,9 @@
+name: skill-0311
+version: 1.0.0
+display_name: 采收筐分级迁移账
+description: 对齐装筐前后照片和称重，生成等级间转移矩阵和未能对应的散果。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0805
+version: 1.0.0
+display_name: 模式匹配不可达分支
+description: 读取代数数据类型和分支顺序，列出被更宽模式完全遮住的分支。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

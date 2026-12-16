@@ -1,0 +1,9 @@
+name: skill-0474
+version: 1.0.0
+display_name: 节庆食品商品化广告节点
+description: 同类节物的家用记载和商业广告按时代对比，划出有证据的转折区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

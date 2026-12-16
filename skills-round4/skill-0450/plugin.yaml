@@ -1,0 +1,9 @@
+name: skill-0450
+version: 1.0.0
+display_name: 口述录制即席补记定位
+description: 将访谈员场记的补述位置锚定到时间码，区别本人补充与采集者旁注。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

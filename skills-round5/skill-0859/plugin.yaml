@@ -1,0 +1,9 @@
+name: skill-0859
+version: 1.0.0
+display_name: NetCDF 打包缺测值小测
+description: 用样例字段和 scale_factor 及缺测常量，标出按错误顺序解包时出现的假观测。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0579
+version: 1.0.0
+display_name: 陪展复刻品证物界限卡
+description: 依据展方注明的复制来源与制作年代解释复刻辅助说明的范围，避免观众误当原件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

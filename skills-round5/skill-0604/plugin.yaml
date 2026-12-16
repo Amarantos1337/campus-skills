@@ -1,0 +1,9 @@
+name: skill-0604
+version: 1.0.0
+display_name: 备件停供最后采购窗口
+description: 根据停供函、已确认在途仓量和替换件验证周期，绘制风险窗口并列出无原厂替换的件号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

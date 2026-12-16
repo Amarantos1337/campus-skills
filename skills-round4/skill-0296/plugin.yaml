@@ -1,0 +1,9 @@
+name: skill-0296
+version: 1.0.0
+display_name: 水力梯度阶梯响应分区
+description: 给低压实验台的水头和流量时序分相，标出阶跃后的稳态响应与短暂滞后。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

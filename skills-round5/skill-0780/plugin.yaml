@@ -1,0 +1,9 @@
+name: skill-0780
+version: 1.0.0
+display_name: 公共停车位公示与现场计量分列
+description: 对照公示总数与人工观察照片计数，分别呈现道路、地下、预留和不可用车位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

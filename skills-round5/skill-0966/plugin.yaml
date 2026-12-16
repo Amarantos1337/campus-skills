@@ -1,0 +1,9 @@
+name: skill-0966
+version: 1.0.0
+display_name: 四元数插值长短弧展示
+description: 用给定两个方向及符号选择绘出插值转向，区别四元数号变与真实旋转。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

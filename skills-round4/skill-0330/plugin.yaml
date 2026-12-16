@@ -1,0 +1,9 @@
+name: skill-0330
+version: 1.0.0
+display_name: 雨滴落速谱的边界样本区分
+description: 将公开仪器给出的速度粒径联合表按说明书可信域分组，输出可用概率格。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

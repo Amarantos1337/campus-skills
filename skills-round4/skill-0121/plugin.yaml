@@ -1,0 +1,9 @@
+name: skill-0121
+version: 1.0.0
+display_name: 信封半开可见区推算
+description: 按邀卡上元素位置模拟抽出一半时能看到的版面，标出称呼是否先露出。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

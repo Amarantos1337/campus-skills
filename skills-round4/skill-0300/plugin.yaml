@@ -1,0 +1,9 @@
+name: skill-0300
+version: 1.0.0
+display_name: 地下排水样本的首冲变化
+description: 用场内雨量及非危险示踪记录比较首段与稳态段体积分数，输出可复核对照。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

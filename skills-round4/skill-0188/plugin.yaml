@@ -1,0 +1,9 @@
+name: skill-0188
+version: 1.0.0
+display_name: 活动模型关节挡钉试位
+description: 比较可手动小模型在不同固定角下的转动范围，只做轻小样件的撞点标记。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

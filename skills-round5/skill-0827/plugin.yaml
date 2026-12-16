@@ -1,0 +1,9 @@
+name: skill-0827
+version: 1.0.0
+display_name: 梯度有限差分步长挑选
+description: 用用户函数在多档步长下的差分结果估计截断与消去区间，给出可见稳定平台。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

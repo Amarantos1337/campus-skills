@@ -1,0 +1,9 @@
+name: skill-0346
+version: 1.0.0
+display_name: 层云破口阴影移动关联
+description: 利用已拍亮度格图和同步风记录评价地面影区边缘与云底走向是否一致。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

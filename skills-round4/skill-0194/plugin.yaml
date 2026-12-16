@@ -1,0 +1,9 @@
+name: skill-0194
+version: 1.0.0
+display_name: 白模拼接凸点目录
+description: 将修边前的试拼照片分批对齐，注明哪些凸点属于定位榫不是待磨缺陷。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

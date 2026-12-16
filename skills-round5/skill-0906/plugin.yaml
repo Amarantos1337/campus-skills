@@ -1,0 +1,9 @@
+name: skill-0906
+version: 1.0.0
+display_name: 维吾尔语日期方向隔离
+description: 对双向句中的年月日、人名和拉丁缩写画出逻辑与视觉次序对照。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

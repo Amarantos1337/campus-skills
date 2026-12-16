@@ -1,0 +1,9 @@
+name: skill-0495
+version: 1.0.0
+display_name: 历史地图出版投影内误差表
+description: 以旧地图比例标和稳定地标计算局部偏差，输出能否可靠用来指认街段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

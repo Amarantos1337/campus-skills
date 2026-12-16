@@ -1,0 +1,9 @@
+name: skill-0940
+version: 1.0.0
+display_name: 可调阅读标尺同步图
+description: 用现有段落行数据生成标尺滚动锚点，指出多栏文章切换时跳过的行。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

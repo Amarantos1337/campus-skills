@@ -1,0 +1,9 @@
+name: skill-0233
+version: 1.0.0
+display_name: 泥印尺寸印前印后换算
+description: 依据实验泥印成型、干燥尺寸，输出可逆尺度估计和不能比较的形变量。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

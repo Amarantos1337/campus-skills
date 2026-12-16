@@ -1,0 +1,9 @@
+name: skill-0770
+version: 1.0.0
+display_name: 同传成绩注释来源隔离
+description: 针对培训中匿名评分把对错判据绑定到原文，分开术语失误与设备听不清两类。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

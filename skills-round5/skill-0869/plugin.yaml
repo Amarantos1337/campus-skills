@@ -1,0 +1,9 @@
+name: skill-0869
+version: 1.0.0
+display_name: CSV 空字符串无损约定
+description: 输入三条含空值、空字符串和零长字段的表，输出两套明确的往返约定。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

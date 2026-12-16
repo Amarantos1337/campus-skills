@@ -1,0 +1,9 @@
+name: skill-0023
+version: 1.0.0
+display_name: 浮雕底色避线卡
+description: 根据成品预览的刻字、凸花和计划色块，画出需要留白的狭窄沟槽。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

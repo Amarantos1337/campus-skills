@@ -1,0 +1,9 @@
+name: skill-0165
+version: 1.0.0
+display_name: 皮夹自立角度样表
+description: 按展开角和空夹站立照片整理表，用于选择展示角而不是耐用性认定。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

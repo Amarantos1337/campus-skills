@@ -1,0 +1,9 @@
+name: skill-0724
+version: 1.0.0
+display_name: 外包维修工时凭单核对
+description: 按供方报告、进厂、出厂和转工序事件找出一些工时被重复记给两工位的问题。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

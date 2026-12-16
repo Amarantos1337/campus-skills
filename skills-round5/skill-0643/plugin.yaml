@@ -1,0 +1,9 @@
+name: skill-0643
+version: 1.0.0
+display_name: 多订单尾板卸货成本拆单
+description: 根据同车订单的卸货站和各站尾板服务单，区分逐站收取和逐订单误计的费用。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

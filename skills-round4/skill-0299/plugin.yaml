@@ -1,0 +1,9 @@
+name: skill-0299
+version: 1.0.0
+display_name: 冠层截留容器倾斜修正
+description: 根据场地采集瓶的水平定位照片和量杯值指出不可比的收集记录，给出剔除敏感性。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

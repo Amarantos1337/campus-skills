@@ -1,0 +1,9 @@
+name: skill-0886
+version: 1.0.0
+display_name: 课堂棋盘着法不变量
+description: 给定自编纸棋的合法移动规格，找出每步必须维持的子数或颜色约束。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

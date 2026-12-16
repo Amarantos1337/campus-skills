@@ -1,0 +1,9 @@
+name: skill-0971
+version: 1.0.0
+display_name: 多视图极线标注教程
+description: 在合成双视图标志点上画出极线与残差，忽略不可核证的场景尺度。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

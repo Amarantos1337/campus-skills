@@ -1,0 +1,9 @@
+name: skill-0069
+version: 1.0.0
+display_name: 双针段落边缘拉扯图
+description: 根据试织片边缘与中腹宽度数据，画出边针过紧会集中的段落。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

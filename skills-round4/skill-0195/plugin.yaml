@@ -1,0 +1,9 @@
+name: skill-0195
+version: 1.0.0
+display_name: 透明展舱双层板间隙
+description: 输入模拟展舱前后板间距和纸样厚度，计算可叠进且能移出的说明卡数量。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

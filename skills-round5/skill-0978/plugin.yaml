@@ -1,0 +1,9 @@
+name: skill-0978
+version: 1.0.0
+display_name: 隐式交集公式迁移课堂
+description: 把旧表只取单一值的公式与数组版对照，给出不同访问单元格下的结果。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

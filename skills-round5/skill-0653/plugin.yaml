@@ -1,0 +1,9 @@
+name: skill-0653
+version: 1.0.0
+display_name: 保险保单附加批单顺序表
+description: 按保单和批单的签发、生效日期标明哪一条变更影响哪一段保障，不代为解释争议。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

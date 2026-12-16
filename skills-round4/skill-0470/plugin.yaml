@@ -1,0 +1,9 @@
+name: skill-0470
+version: 1.0.0
+display_name: 古今农产分类落差清单
+description: 以农书、贸易账册和现代分类表为据，标出无法直接对接的农产品大类。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0505
+version: 1.0.0
+display_name: 戏台后台门位术语勘合
+description: 从当地戏班笔记和戏台平面校对同称后台门在不同台型的位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0132
+version: 1.0.0
+display_name: 纸扇褶叠文字露点
+description: 跟踪连续扇面在开合程度不同的位置，输出字句分段放哪道褶可连读。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

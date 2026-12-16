@@ -1,0 +1,9 @@
+name: skill-0235
+version: 1.0.0
+display_name: 易碎标本重复称重可比性
+description: 核对称量单、容器皮重和打包状态，输出仅用净重可比较的时间线。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

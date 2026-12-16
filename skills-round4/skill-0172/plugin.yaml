@@ -1,0 +1,9 @@
+name: skill-0172
+version: 1.0.0
+display_name: 软质刺绣胸针离身角
+description: 用小布样背扣布置和不同厚度试衣照片估算胸针倾斜，列出需再试的针脚位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

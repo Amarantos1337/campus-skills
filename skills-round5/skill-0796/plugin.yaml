@@ -1,0 +1,9 @@
+name: skill-0796
+version: 1.0.0
+display_name: 雨天到场交通临时调整核查
+description: 依据主办方公开交通调整稿对比公交和停车场的通行窗口，不生成路况实时承诺。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

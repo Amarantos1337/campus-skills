@@ -1,0 +1,9 @@
+name: skill-0292
+version: 1.0.0
+display_name: 水面电导分层显示
+description: 把给定剖面的深度与电导样本画成分层色带，单独标注插值跨度过大的区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

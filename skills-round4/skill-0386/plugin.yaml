@@ -1,0 +1,9 @@
+name: skill-0386
+version: 1.0.0
+display_name: 单次剖面中的传感器时钟偏离
+description: 从公开多通道同变事件的时间差估计漂移，保留未对齐的通道记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0614
+version: 1.0.0
+display_name: 待检不得混批库位核对
+description: 将供应商批号、质检状态和库位移库记录汇合，标出被并进合格库位的待检批。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

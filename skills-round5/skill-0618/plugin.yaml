@@ -1,0 +1,9 @@
+name: skill-0618
+version: 1.0.0
+display_name: 供应商分层分包披露图
+description: 按正式提供的分包与再分包名单画清工序关系，标出发票主体与实际加工方不能对应的节点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

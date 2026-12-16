@@ -1,0 +1,9 @@
+name: skill-0929
+version: 1.0.0
+display_name: 手写笔低压力阈值账
+description: 对用户记录的接触压力与起笔漏记，绘制阈值变化时的缺笔与误点对照。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

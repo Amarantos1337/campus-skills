@@ -1,0 +1,9 @@
+name: skill-0397
+version: 1.0.0
+display_name: 潮滩横断样本的陆侧零点对齐
+description: 统一历史采样单与后测距离的起点，根据现场图例标注不可比的变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

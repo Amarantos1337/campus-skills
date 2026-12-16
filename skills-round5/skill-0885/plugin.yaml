@@ -1,0 +1,9 @@
+name: skill-0885
+version: 1.0.0
+display_name: 巡展路线时钟重置追踪
+description: 用带等待时钟的路线模型解释为什么中途暂停不会自动恢复全部剩余时长。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

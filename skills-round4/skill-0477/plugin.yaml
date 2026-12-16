@@ -1,0 +1,9 @@
+name: skill-0477
+version: 1.0.0
+display_name: 分期城市航拍视角复原
+description: 用地标位置和航拍方位找出旧照片对应的视线区间，产出方向及误差范围。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

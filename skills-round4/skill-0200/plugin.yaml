@@ -1,0 +1,9 @@
+name: skill-0200
+version: 1.0.0
+display_name: 桌面模型小物件失位账
+description: 将两次撤场摆位图按零件号比对，区分放丢、换格和方向倒置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

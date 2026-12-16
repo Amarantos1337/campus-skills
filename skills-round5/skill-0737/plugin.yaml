@@ -1,0 +1,9 @@
+name: skill-0737
+version: 1.0.0
+display_name: 项目结项物资归属追踪
+description: 读资助约定和资产归属确认单，把结项后的保管与可转赠资产分类列明。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

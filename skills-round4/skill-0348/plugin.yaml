@@ -1,0 +1,9 @@
+name: skill-0348
+version: 1.0.0
+display_name: 晴空短波辐射包络对照
+description: 从公开实测短波和太阳高度序列拟合晴空参照，并输出被云遮挡的低辐照区段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

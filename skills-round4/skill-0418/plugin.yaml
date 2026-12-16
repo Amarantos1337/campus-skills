@@ -1,0 +1,9 @@
+name: skill-0418
+version: 1.0.0
+display_name: 电影院禁烟转折史料图
+description: 用影院公告和现场照片区分宣传、正式实施与执行争议的时间点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

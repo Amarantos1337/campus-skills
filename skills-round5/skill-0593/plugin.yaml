@@ -1,0 +1,9 @@
+name: skill-0593
+version: 1.0.0
+display_name: 展物历史修补与损伤记录阅读表
+description: 根据开放状态报告解释同一处是原使用痕迹、后期补缀还是未认定破损。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

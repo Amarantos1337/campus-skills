@@ -1,0 +1,9 @@
+name: skill-0693
+version: 1.0.0
+display_name: 库存授权后尾货口径试算
+description: 依据合同给出的清货窗口及库存出入库事件，列出窗口外仍在流转的成品码。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

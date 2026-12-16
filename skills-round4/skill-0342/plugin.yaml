@@ -1,0 +1,9 @@
+name: skill-0342
+version: 1.0.0
+display_name: 天空气辉长曝光帧梯度复查
+description: 利用定标图和邻帧背景区分可见长周期梯度与单帧暗角，输出候选带。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

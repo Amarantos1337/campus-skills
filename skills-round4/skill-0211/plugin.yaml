@@ -1,0 +1,9 @@
+name: skill-0211
+version: 1.0.0
+display_name: 荧光矿物串色区分
+description: 利用空白和单通道对照图拟合通道串扰，输出矿物荧光修正图与残差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

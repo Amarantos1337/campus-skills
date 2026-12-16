@@ -1,0 +1,9 @@
+name: skill-0013
+version: 1.0.0
+display_name: 泥胎刻槽崩角簿
+description: 将无釉试片的挑出方向和刻槽形状归档，按崩角出现在槽头或槽尾分组。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

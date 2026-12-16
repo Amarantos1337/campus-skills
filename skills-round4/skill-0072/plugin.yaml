@@ -1,0 +1,9 @@
+name: skill-0072
+version: 1.0.0
+display_name: 花样藏线回退路线
+description: 根据样件正反图上的透线点，输出线尾重新绕入能隐藏的缝列示意。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

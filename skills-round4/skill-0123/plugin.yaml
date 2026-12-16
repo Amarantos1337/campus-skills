@@ -1,0 +1,9 @@
+name: skill-0123
+version: 1.0.0
+display_name: 日志夹分页色带可见性
+description: 比较闭合试样中各色标实际露出比例，设计优先露出的高频分区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

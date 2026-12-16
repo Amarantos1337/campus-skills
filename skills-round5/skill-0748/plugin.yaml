@@ -1,0 +1,9 @@
+name: skill-0748
+version: 1.0.0
+display_name: 退款回流原有限制追踪
+description: 对照已受限捐赠项目、退款来源和资格类别，追出退回资金是否留在原用途台账。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0577
+version: 1.0.0
+display_name: 展览旧图册与网上说明年代对照
+description: 逐版比对同一展件说明的定年范围，标出馆方更新和未注明传承的图册旧说。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

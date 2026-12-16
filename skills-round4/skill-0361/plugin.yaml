@@ -1,0 +1,9 @@
+name: skill-0361
+version: 1.0.0
+display_name: 反射望远镜星点非圆方向记录
+description: 在公开焦点扫描图中量化椭圆方向变化，生成不含维修建议的观测证据簿。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

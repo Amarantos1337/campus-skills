@@ -1,0 +1,9 @@
+name: skill-0838
+version: 1.0.0
+display_name: 最小二乘秩阈值敏感性
+description: 提供奇异值谱和候选阈值，输出保留秩变化及拟合系数跳变区段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

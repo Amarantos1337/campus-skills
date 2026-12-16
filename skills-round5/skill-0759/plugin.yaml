@@ -1,0 +1,9 @@
+name: skill-0759
+version: 1.0.0
+display_name: 译员轮班负荷双轨复盘
+description: 用发言速度区间和每人预计值班区间，以匿名标记输出实际高密度翻译时长。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

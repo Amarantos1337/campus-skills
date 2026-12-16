@@ -1,0 +1,9 @@
+name: skill-0902
+version: 1.0.0
+display_name: 阿拉伯字母连接断位说明
+description: 用用户给的词和插入字符标出连接形变化，不把正常断连当成缺字。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

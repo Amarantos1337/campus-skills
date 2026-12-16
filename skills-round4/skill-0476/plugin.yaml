@@ -1,0 +1,9 @@
+name: skill-0476
+version: 1.0.0
+display_name: 历史街景立面层累图
+description: 把有年月的街景对齐建筑开间，逐层标出早期立面、后加店招和无法确证的部位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

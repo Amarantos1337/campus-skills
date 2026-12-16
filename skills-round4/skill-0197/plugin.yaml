@@ -1,0 +1,9 @@
+name: skill-0197
+version: 1.0.0
+display_name: 迷你树枝剪影繁密版
+description: 从枝条模型不同角度的黑白草图算空白比，比较哪一侧做背景不抢主体。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

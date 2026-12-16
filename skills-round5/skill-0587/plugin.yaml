@@ -1,0 +1,9 @@
+name: skill-0587
+version: 1.0.0
+display_name: 全景复原插图可信度涂层
+description: 按每块复原区域独立记证据类型和置信度，生成观众能开关查看的证据图例。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0305
+version: 1.0.0
+display_name: 植株倒伏后株高记录改口径
+description: 用倒伏角与测量点标记核对“株长”和“垂直高度”，重建可比较字段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

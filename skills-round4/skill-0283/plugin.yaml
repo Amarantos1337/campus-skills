@@ -1,0 +1,9 @@
+name: skill-0283
+version: 1.0.0
+display_name: 雨滴谱的高频缺测诊断
+description: 读取公开滴谱的粒径桶、有效采集时间和设备标志，标记采样盲点与真实的降雨间隙。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

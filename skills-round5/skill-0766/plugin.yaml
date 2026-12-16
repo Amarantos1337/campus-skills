@@ -1,0 +1,9 @@
+name: skill-0766
+version: 1.0.0
+display_name: 分会场翻译词条返工率拆分
+description: 用不同版本的词表条目与变更原因，将讲者更新、译法纠错与排版错误分别计数。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0456
+version: 1.0.0
+display_name: 老菜单菜价与工资时长比值
+description: 用可比份量的菜单和同地区工种日薪样本，给出折合工时并标生活成本局限。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

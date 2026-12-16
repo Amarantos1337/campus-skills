@@ -1,0 +1,9 @@
+name: skill-0467
+version: 1.0.0
+display_name: 历史节令礼篮品目对照
+description: 对读礼单和商场手册，区分实际往来礼品和商家建议品类。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

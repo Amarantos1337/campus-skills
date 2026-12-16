@@ -1,0 +1,9 @@
+name: skill-0443
+version: 1.0.0
+display_name: 搬迁前街坊交往场景表
+description: 从脱敏自愿访谈提取共享场所、活动与时段，不输出个人社交关系网络。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

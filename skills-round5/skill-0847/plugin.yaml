@@ -1,0 +1,9 @@
+name: skill-0847
+version: 1.0.0
+display_name: 特征向量子空间比较
+description: 用两个近重根矩阵的结果比较子空间夹角，避免把基底任意旋转当不稳定。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

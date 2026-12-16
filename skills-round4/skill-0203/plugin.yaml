@@ -1,0 +1,9 @@
+name: skill-0203
+version: 1.0.0
+display_name: 载物台往返位移滞后图
+description: 将微尺的前进、回退读数对齐，分别估计两个轴的空程，并标注重复定位区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

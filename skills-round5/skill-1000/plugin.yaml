@@ -1,0 +1,9 @@
+name: skill-1000
+version: 1.0.0
+display_name: 虚构账本尾差分配试算
+description: 用虚构分摊账本比较先算后展示与逐项舍入，给出分项汇总差额来源。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

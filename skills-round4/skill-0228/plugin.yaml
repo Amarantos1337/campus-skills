@@ -1,0 +1,9 @@
+name: skill-0228
+version: 1.0.0
+display_name: 陶片口沿直径区间估算
+description: 用比例尺、弧长和弓高估算原器口径，为弧段过短样本标注宽置信区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

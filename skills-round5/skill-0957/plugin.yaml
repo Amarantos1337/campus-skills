@@ -1,0 +1,9 @@
+name: skill-0957
+version: 1.0.0
+display_name: 矢量轮廓方向与孔洞演练
+description: 按两种填充规则比较不同绕向的节点链，显示哪一块被填满。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0821
+version: 1.0.0
+display_name: 必经返回语句教学器
+description: 给定教学函数的控制流，标出从入口到结束却没有返回值的路径。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

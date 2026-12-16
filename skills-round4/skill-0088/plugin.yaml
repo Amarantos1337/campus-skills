@@ -1,0 +1,9 @@
+name: skill-0088
+version: 1.0.0
+display_name: 衣物刺绣手洗色移记录
+description: 用测试布的浅色背景比对洗前洗后渗色范围，只记录观察不外推衣物护理。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0988
+version: 1.0.0
+display_name: 顺序排名的同分后空位演示
+description: 用匿名虚构比赛成绩比较密集排名与竞争排名的序号变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0064
+version: 1.0.0
+display_name: 四股绳换位地图
+description: 把逐步移动的股线颜色制成股位变化表，核对指定位置是否回到初始排布。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

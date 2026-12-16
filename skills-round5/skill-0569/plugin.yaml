@@ -1,0 +1,9 @@
+name: skill-0569
+version: 1.0.0
+display_name: 口头招呼句省略机制映射
+description: 以句法标注说明哪些问候省主语、哪些省动词，并找出可能误解的异地听辨点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0989
+version: 1.0.0
+display_name: 转置引用绝对地址教学
+description: 根据复制范围和混合引用符号，逐格解释为什么向右拖填引用仍向下走。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

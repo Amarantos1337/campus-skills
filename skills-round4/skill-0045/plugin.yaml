@@ -1,0 +1,9 @@
+name: skill-0045
+version: 1.0.0
+display_name: 手绘玻璃窗负形保存
+description: 对着绘图掩模拆出连通透明区，标记作品上的“透光孔”是否已被合并闭合。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

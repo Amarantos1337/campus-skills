@@ -1,0 +1,9 @@
+name: skill-0714
+version: 1.0.0
+display_name: 售后调查实验服务分层
+description: 用匿名调查得分和故障层级比较同等级维修的反馈，避免复杂工单比例偏斜影响排名。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

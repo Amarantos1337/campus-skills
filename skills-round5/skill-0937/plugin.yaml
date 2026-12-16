@@ -1,0 +1,9 @@
+name: skill-0937
+version: 1.0.0
+display_name: 室内导航方向词可辨性
+description: 用试用记录和匿名房间路线检验左前、正前等语音提示在岔路是否混淆。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

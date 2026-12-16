@@ -1,0 +1,9 @@
+name: skill-0375
+version: 1.0.0
+display_name: 双台观星跨夜时标结算
+description: 对照两站公开观测日志的本地夜标与 UTC 头信息，还原跨午夜的同夜记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

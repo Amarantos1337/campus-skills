@@ -1,0 +1,9 @@
+name: skill-0715
+version: 1.0.0
+display_name: 维修预检交接温度条件卡
+description: 读取设备环境要求和用户记录，标记从冷环境进入工位但未记录静置的检查项。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

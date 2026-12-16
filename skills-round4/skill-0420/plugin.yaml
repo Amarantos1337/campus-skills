@@ -1,0 +1,9 @@
+name: skill-0420
+version: 1.0.0
+display_name: 剧院改作影厅产权证据表
+description: 从租约、报刊开业消息和平面图拆开经营者变更、改造与用途转移。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

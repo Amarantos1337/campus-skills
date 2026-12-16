@@ -1,0 +1,9 @@
+name: skill-0435
+version: 1.0.0
+display_name: 工种改称前后差异档
+description: 对照受访者描述的工作任务与各时期岗位表，把换名与实际职责变化拆开。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0915
+version: 1.0.0
+display_name: 马拉雅拉姆新旧字形对照页
+description: 为指定公共文本并列展示两种字形风格，明确不等于拼写订正。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

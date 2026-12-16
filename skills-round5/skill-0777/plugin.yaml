@@ -1,0 +1,9 @@
+name: skill-0777
+version: 1.0.0
+display_name: 无网点时段服务覆盖核对
+description: 对照不同网点的营业时刻表和人工提供的服务需求窗，列出全部网点同时关门的时段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

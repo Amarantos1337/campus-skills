@@ -1,0 +1,9 @@
+name: skill-0308
+version: 1.0.0
+display_name: 露地播种间隔的缺苗区分
+description: 读取种子定点图和出苗照片，区分播位缺失、出苗间隔不匀和拍摄漏区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

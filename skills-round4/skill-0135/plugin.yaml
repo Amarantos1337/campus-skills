@@ -1,0 +1,9 @@
+name: skill-0135
+version: 1.0.0
+display_name: 造纸浆压花偏印地图
+description: 把花叶模板与湿压后纸面的印痕位置匹配，标出按压时向哪一侧失准。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

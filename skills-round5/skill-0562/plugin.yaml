@@ -1,0 +1,9 @@
+name: skill-0562
+version: 1.0.0
+display_name: 地理采样方言偏科警示
+description: 根据公开站点粗粒度区划、说话风格和题材，输出采样不足区域及非随机来源限制。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

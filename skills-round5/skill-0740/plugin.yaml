@@ -1,0 +1,9 @@
+name: skill-0740
+version: 1.0.0
+display_name: 年度公益重复案例检验
+description: 用脱敏故事编号和活动元数据确认不同报告里哪些案例源于同一服务，避免重复当成新增。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

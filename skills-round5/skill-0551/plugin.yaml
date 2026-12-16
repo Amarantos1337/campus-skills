@@ -1,0 +1,9 @@
+name: skill-0551
+version: 1.0.0
+display_name: 同一句方言分地听辨卡
+description: 用受许可的同句录音和本地发音标注制作对照卡，提示录音质量差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

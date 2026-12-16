@@ -1,0 +1,9 @@
+name: skill-0091
+version: 1.0.0
+display_name: 边条包角压折余量
+description: 以软布样的折角厚度和接缝位置，列出返里后需要更换折边长度的角。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

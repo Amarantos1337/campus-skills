@@ -1,0 +1,9 @@
+name: skill-0489
+version: 1.0.0
+display_name: 近代桥梁铭牌版本考
+description: 对比铭牌拓片、工程竣工档和再建报道，区分改铸牌、原牌迁移和复制件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

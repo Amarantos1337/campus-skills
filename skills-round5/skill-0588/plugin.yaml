@@ -1,0 +1,9 @@
+name: skill-0588
+version: 1.0.0
+display_name: 展签自我表述与他称比对
+description: 比较人物群体的公开自称和历史档案的他称，注明引语语境而非在展签混用。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

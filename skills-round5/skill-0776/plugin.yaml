@@ -1,0 +1,9 @@
+name: skill-0776
+version: 1.0.0
+display_name: 政务因换区产生地址断档定位
+description: 以历史区划代码与服务地址公开数据为输入，追出新旧区合并导致同一地址落出报表的记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

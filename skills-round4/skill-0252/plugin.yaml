@@ -1,0 +1,9 @@
+name: skill-0252
+version: 1.0.0
+display_name: 展品复原模与原件身份对照
+description: 比较标签版本、购置记录与照片中的模具接缝，输出原件和复制件的证据表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

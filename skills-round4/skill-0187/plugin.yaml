@@ -1,0 +1,9 @@
+name: skill-0187
+version: 1.0.0
+display_name: 微缩柜层板插片顺序
+description: 输入零件编号及插口装配图，找装完后再无法从前面伸手对齐的步骤。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

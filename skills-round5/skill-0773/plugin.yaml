@@ -1,0 +1,9 @@
+name: skill-0773
+version: 1.0.0
+display_name: 多语字幕图例颜色含义校对
+description: 以主办方图例规则核验各语种只是换了文字、没有把颜色类别翻转。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

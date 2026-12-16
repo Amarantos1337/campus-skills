@@ -1,0 +1,9 @@
+name: skill-0650
+version: 1.0.0
+display_name: 退运源出库单追链
+description: 用原运单、退运关联号和回仓签收单区分客户拒收退回与主动召回批次。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

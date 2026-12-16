@@ -1,0 +1,9 @@
+name: skill-0910
+version: 1.0.0
+display_name: 泰文词边界断行审阅
+description: 把词典和人工标注结合生成多种分行，对歧义词前后的停顿逐条亮显。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

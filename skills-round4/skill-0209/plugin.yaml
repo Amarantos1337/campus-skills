@@ -1,0 +1,9 @@
+name: skill-0209
+version: 1.0.0
+display_name: SEM 标尺裁失追溯
+description: 用同批原始照片、导出裁剪尺寸和已知尺度条还原可靠的标尺，列出不能复原的文件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0350
+version: 1.0.0
+display_name: 模拟降尘板的面积暴露不足核查
+description: 依据地面实验板照片与采集时长剔除被盖住的区域，输出归一化沉积量。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

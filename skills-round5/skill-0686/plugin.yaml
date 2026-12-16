@@ -1,0 +1,9 @@
+name: skill-0686
+version: 1.0.0
+display_name: 教育素材授权学员类型映射
+description: 按许可范围和课程名单的匿名类别标记适用的课堂、培训班或访客使用，不采集真实身份。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

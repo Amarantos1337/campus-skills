@@ -1,0 +1,9 @@
+name: skill-0067
+version: 1.0.0
+display_name: 旧针织拆线转折索引
+description: 在用户拍的拆解编号照片上，标记可识别的原接头和绕结，生成逆向记录单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

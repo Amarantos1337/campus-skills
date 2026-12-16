@@ -1,0 +1,9 @@
+name: skill-0871
+version: 1.0.0
+display_name: CBOR 二进制到可读树
+description: 读取离线合成数据并标注标签、定长与不定长容器，输出逐字节边界图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

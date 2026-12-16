@@ -1,0 +1,9 @@
+name: skill-0644
+version: 1.0.0
+display_name: 拆分送达签收差额归并
+description: 把子票签收包数归并到母订单，同时区分未抵达、部分拒收与到达待验的件数。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

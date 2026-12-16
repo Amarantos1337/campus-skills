@@ -1,0 +1,9 @@
+name: skill-0728
+version: 1.0.0
+display_name: 社区项目覆盖叠算排查
+description: 用各场活动匿名代号识别重复参与人次，分别给出独立覆盖人数与服务接触总次数。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

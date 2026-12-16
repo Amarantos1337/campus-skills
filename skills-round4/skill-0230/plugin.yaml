@@ -1,0 +1,9 @@
+name: skill-0230
+version: 1.0.0
+display_name: 旧野外草图空白区释义
+description: 结合图例与记录区分未开挖、未观察和未发现，输出三类空白的分层地图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

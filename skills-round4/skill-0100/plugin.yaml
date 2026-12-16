@@ -1,0 +1,9 @@
+name: skill-0100
+version: 1.0.0
+display_name: 拼布同色舍入标签
+description: 依据实拍中的色温变化，区分真正重复布样和照片看起来相同的错认。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

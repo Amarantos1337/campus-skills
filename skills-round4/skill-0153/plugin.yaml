@@ -1,0 +1,9 @@
+name: skill-0153
+version: 1.0.0
+display_name: 多段真皮缝眼累计偏距
+description: 使用相邻两片实际打孔位置叠图，检查长缝末端会不会少配一个孔。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

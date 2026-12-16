@@ -1,0 +1,9 @@
+name: skill-0036
+version: 1.0.0
+display_name: 贝母镶片亮暗朝向
+description: 按每块贝母样片的三方向照片做亮面朝向牌，方便贴成连续的流光效果。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

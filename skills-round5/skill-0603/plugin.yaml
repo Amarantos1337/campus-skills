@@ -1,0 +1,9 @@
+name: skill-0603
+version: 1.0.0
+display_name: 供应商模具出资权属对照
+description: 从合同附件和付款凭证标出共同出资、独占使用、保管与移交约定，生成待确认模具表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

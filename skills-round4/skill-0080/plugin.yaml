@@ -1,0 +1,9 @@
+name: skill-0080
+version: 1.0.0
+display_name: 苏绣色档过渡放样
+description: 按已有绣线色卡和目标面片标出相邻色档交错区，而不推定照片真实颜色。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

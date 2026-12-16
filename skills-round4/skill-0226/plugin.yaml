@@ -1,0 +1,9 @@
+name: skill-0226
+version: 1.0.0
+display_name: 探方坐标正负号纠错
+description: 从参照点照片和坐标记录发现东、西或深度符号写反的批次，输出可复查定位表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

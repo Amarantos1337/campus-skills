@@ -1,0 +1,9 @@
+name: skill-0066
+version: 1.0.0
+display_name: 纱线接头藏位预报
+description: 以余线长度估计和花纹排位，列出接头落在可遮住段还是开孔段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

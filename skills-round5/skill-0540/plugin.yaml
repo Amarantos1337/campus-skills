@@ -1,0 +1,9 @@
+name: skill-0540
+version: 1.0.0
+display_name: 回忆录纪念时间尺度排序
+description: 将倒叙插入的当事时间与出版年份分开，生成不省略读者情绪结构的双时间轴。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

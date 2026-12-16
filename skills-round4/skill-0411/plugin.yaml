@@ -1,0 +1,9 @@
+name: skill-0411
+version: 1.0.0
+display_name: 银幕改编场景继承谱
+description: 用原作章节和各版影片场景清单连接保留、合并、替换的情节单位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

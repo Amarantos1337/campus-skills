@@ -1,0 +1,9 @@
+name: skill-0145
+version: 1.0.0
+display_name: 纸折灯影图案间隔试读
+description: 用普通冷光盒的实拍记录纹样边线投到屏幕上的最小可辨距离。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

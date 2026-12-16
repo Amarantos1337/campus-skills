@@ -1,0 +1,9 @@
+name: skill-0896
+version: 1.0.0
+display_name: 水果拼装组合规范化
+description: 对可交换与不可交换的部件关系定义等价顺序，统计真正不同的产品配置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

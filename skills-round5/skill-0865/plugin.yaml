@@ -1,0 +1,9 @@
+name: skill-0865
+version: 1.0.0
+display_name: OpenEXR 多层通道命名体检
+description: 从渲染示例头部梳理通道命名，辨认图层内部缺色与重复遮罩。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

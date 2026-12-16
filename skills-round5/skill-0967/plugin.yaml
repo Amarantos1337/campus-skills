@@ -1,0 +1,9 @@
+name: skill-0967
+version: 1.0.0
+display_name: 体素补洞邻接选择演示
+description: 在模拟体素块上对照 6 邻接和 26 邻接所判的封闭区域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

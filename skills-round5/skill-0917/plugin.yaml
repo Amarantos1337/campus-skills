@@ -1,0 +1,9 @@
+name: skill-0917
+version: 1.0.0
+display_name: 切罗基大小写映射验算
+description: 给定双排印版本和字母对照，列出大小写转换后无法逐字回溯的样例。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

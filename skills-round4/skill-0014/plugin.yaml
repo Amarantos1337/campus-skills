@@ -1,0 +1,9 @@
+name: skill-0014
+version: 1.0.0
+display_name: 手捏双耳器偏置量
+description: 用正投影标注左右耳的位置和耳孔轴线，给下一件样品制作定位模板。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

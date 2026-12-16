@@ -1,0 +1,9 @@
+name: skill-0779
+version: 1.0.0
+display_name: 民生工程事项编号继承图
+description: 将规划、招标与验收阶段的公开项目号统一映射，防止同名道路项目被合并。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

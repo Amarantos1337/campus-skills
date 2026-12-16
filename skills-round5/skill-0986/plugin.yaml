@@ -1,0 +1,9 @@
+name: skill-0986
+version: 1.0.0
+display_name: 单元格自定义计量显示审计
+description: 将同一测试数字的显示单位、真实值与算式结果并列，指出表面精度误会。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0889
+version: 1.0.0
+display_name: 两版玩具计算器行为等价
+description: 给定按键规则和允许的键序，找出显示文本不一致的最早结果。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

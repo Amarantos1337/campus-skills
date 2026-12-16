@@ -1,0 +1,9 @@
+name: skill-0263
+version: 1.0.0
+display_name: 手绘骨架图部位标号传承
+description: 从早晚两个公开图版对照部位标注，输出改名、改号和方向转换关系。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

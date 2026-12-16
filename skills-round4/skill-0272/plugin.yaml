@@ -1,0 +1,9 @@
+name: skill-0272
+version: 1.0.0
+display_name: 碎裂样品最小个体量复算
+description: 用成对部位、左右侧和排除项计算最小个体数，提供能复核的计数清单。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0676
+version: 1.0.0
+display_name: 配乐片段逐秒使用结算
+description: 按剪辑表中的实际入点出点与合同计费单位，列出计乐段、超时及各片段费用。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

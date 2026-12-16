@@ -1,0 +1,9 @@
+name: skill-0532
+version: 1.0.0
+display_name: 同游者日记观察焦点对照
+description: 将多人日记按同一时空片段配对，列出关注焦点及谁明确没记到哪些环节。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

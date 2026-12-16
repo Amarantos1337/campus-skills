@@ -1,0 +1,9 @@
+name: skill-0675
+version: 1.0.0
+display_name: 投保声明缺页版本清点
+description: 依据册页、目录和签署凭证列出未看到的版本与页码，不推断缺页内容。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0539
+version: 1.0.0
+display_name: 信件代笔程度证据分层
+description: 用公开手稿差异和明确说明区分口授、代署、誊录与全信亲笔，不做笔迹鉴定。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

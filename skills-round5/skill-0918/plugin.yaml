@@ -1,0 +1,9 @@
+name: skill-0918
+version: 1.0.0
+display_name: 韩文分解字母重组演示
+description: 用示例人造词展示字符组合与预组字符怎样映射到相同字面。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

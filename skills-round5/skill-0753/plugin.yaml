@@ -1,0 +1,9 @@
+name: skill-0753
+version: 1.0.0
+display_name: 多语材料脚注编号回勘
+description: 按页和语种报出正文脚注错指、少编号及翻译后被误合并的注释。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

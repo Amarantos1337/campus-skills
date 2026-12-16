@@ -1,0 +1,9 @@
+name: skill-0422
+version: 1.0.0
+display_name: 技术放映制式广告核实
+description: 把广告宣传里的宽银幕或立体声与设备清册对应，划出未证实的营销说法。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

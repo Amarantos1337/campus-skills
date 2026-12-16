@@ -1,0 +1,9 @@
+name: skill-0220
+version: 1.0.0
+display_name: 颗粒长度的量角标注复核
+description: 对比直线长度、折线长度与骨架长度，指出哪种定义更适合弯曲纤维。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

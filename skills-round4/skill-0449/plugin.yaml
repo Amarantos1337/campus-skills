@@ -1,0 +1,9 @@
+name: skill-0449
+version: 1.0.0
+display_name: 社区纪念日命名争议沿革
+description: 从通知、会议纪要与受邀者回忆对比活动冠名，区分胜出方案和曾讨论别名。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

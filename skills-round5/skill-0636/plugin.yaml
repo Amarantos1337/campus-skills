@@ -1,0 +1,9 @@
+name: skill-0636
+version: 1.0.0
+display_name: 专车回程货位保留校验
+description: 将回收容器尺寸、正向卸货点顺序和已有预留对照，画出回程何时才真正有货位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0054
+version: 1.0.0
+display_name: 麻花针交叉朝向字典
+description: 把用户标记的交叉针图例转成统一的绣线前后朝向卡，确保能倒查原符号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

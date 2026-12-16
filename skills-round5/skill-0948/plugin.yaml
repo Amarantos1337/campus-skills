@@ -1,0 +1,9 @@
+name: skill-0948
+version: 1.0.0
+display_name: 视觉查找任务逐行路径观察
+description: 从用户自愿记录的鼠标与键盘动作估计定位长页面条目的搜索轮次。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

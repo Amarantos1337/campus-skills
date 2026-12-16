@@ -1,0 +1,9 @@
+name: skill-0881
+version: 1.0.0
+display_name: 读书打卡容错窗口精化
+description: 给定产品承诺与离线补传实现规格，指出在哪些边界实现违反了抽象承诺。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0157
+version: 1.0.0
+display_name: 皮面印字回弹观察册
+description: 对新压纹和静置后试样做深浅对照，标出哪些细笔随回弹变浅。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0365
+version: 1.0.0
+display_name: 木卫影落复现的时间残差
+description: 用公开视频轮廓与公共星历比对影子轨迹，标出云层与压缩对测量的影响。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

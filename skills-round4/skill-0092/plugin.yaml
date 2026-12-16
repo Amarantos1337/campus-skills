@@ -1,0 +1,9 @@
+name: skill-0092
+version: 1.0.0
+display_name: 布盒折盖回弹观察
+description: 比较同一盖口置于开关状态时的折痕变化，标注布衬建议试样区域。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0290
+version: 1.0.0
+display_name: 低流速读数失真范围
+description: 用公开流速计对照数据找出接近最低可辨速度的偏差，输出可靠量程。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

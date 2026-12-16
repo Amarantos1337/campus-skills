@@ -1,0 +1,9 @@
+name: skill-0919
+version: 1.0.0
+display_name: 彝文音节表格标签宽度
+description: 用用户指定标签和字号排样，列出窄栏不可读条目及可分组方案。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

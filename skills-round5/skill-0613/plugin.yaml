@@ -1,0 +1,9 @@
+name: skill-0613
+version: 1.0.0
+display_name: 采购反向替代不可用清单
+description: 根据供应商互换声明和清单中的适用产品，输出只能从旧件换新件、不可反向的型号表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

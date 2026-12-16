@@ -1,0 +1,9 @@
+name: skill-0084
+version: 1.0.0
+display_name: 布偶足底重心投影
+description: 由脚底轮廓与装饰位置的称重笔记估算摆放偏向，设计无电固定底座。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

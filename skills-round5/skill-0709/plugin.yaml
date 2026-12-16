@@ -1,0 +1,9 @@
+name: skill-0709
+version: 1.0.0
+display_name: 同一零件返新件接力链
+description: 输入更换前后部件序列号与试机记录，每台机保留旧件、替换件和最后验收编号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0585
+version: 1.0.0
+display_name: 陈列照片清洁修复说明边界
+description: 从馆方公开处理日志标出展示图经过何种处理，区别清洁、数字增强和原貌。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

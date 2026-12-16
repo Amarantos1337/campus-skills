@@ -1,0 +1,9 @@
+name: skill-0685
+version: 1.0.0
+display_name: 配方图片原图来源链
+description: 据已提供的下载文件、采购发票和库内重命名历史，恢复同一图片的许可来源。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

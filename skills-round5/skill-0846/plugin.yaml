@@ -1,0 +1,9 @@
+name: skill-0846
+version: 1.0.0
+display_name: 协方差矩阵半正定修单
+description: 输入四舍五入的协方差表，报告微负特征值并比较候选修正后的边际变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

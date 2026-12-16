@@ -1,0 +1,9 @@
+name: skill-0923
+version: 1.0.0
+display_name: 古叙利亚语标点方向教学卡
+description: 把已授权文本的标点及数字在统一双向逻辑下展示为左右顺序图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

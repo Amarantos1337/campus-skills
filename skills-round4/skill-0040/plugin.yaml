@@ -1,0 +1,9 @@
+name: skill-0040
+version: 1.0.0
+display_name: 玻璃画背涂顺序图
+description: 将需从正面看到的线、字和色块转为在可清洗板上试画的反向图层顺序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

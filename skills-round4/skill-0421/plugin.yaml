@@ -1,0 +1,9 @@
+name: skill-0421
+version: 1.0.0
+display_name: 地方译制片声音版本树
+description: 用播映记录和配音表区分重配、删改及电视重播版本，标注可确认来源。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

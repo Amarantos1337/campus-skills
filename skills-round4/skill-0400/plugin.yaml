@@ -1,0 +1,9 @@
+name: skill-0400
+version: 1.0.0
+display_name: 离岸浮标锚泊长度版本回溯
+description: 对照公开部署记录及地图参考深度解释位置波动的可比区间，不提供部署操作。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

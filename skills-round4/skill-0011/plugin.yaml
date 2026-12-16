@@ -1,0 +1,9 @@
+name: skill-0011
+version: 1.0.0
+display_name: 多色釉交界变宽描图
+description: 对照上釉时边界和烧后图标注表现，输出颜色混入区域的宽度分段表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

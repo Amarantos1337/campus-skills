@@ -1,0 +1,9 @@
+name: skill-0074
+version: 1.0.0
+display_name: 立体钩织零件粗定位
+description: 以各片在骨架上覆盖的针目坐标标记缝合对位点，给缺片的方案留空。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

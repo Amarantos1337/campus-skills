@@ -1,0 +1,9 @@
+name: skill-0662
+version: 1.0.0
+display_name: 多险条款同词异义对照
+description: 将两份材料中的定义、范围和举例逐项并列，特别列出名字相同但范围不同的词。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

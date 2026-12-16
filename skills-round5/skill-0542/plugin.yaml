@@ -1,0 +1,9 @@
+name: skill-0542
+version: 1.0.0
+display_name: 民国寄邮费用层级识读
+description: 按当年邮资表拆成基础邮资和加急、挂号附加项，标明旧票超贴未必对应面额。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

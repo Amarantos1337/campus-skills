@@ -1,0 +1,9 @@
+name: skill-0718
+version: 1.0.0
+display_name: 返修结单再抽检分层
+description: 按返修次数、部件和技术员的匿名标记抽样，提供可复现抽样号与证据复查步骤。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

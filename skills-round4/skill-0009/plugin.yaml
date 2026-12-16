@@ -1,0 +1,9 @@
+name: skill-0009
+version: 1.0.0
+display_name: 器身飞边辨位
+description: 对照手作壳模的分块边界与照片，标注属于合模缝和属于纹饰棱边的痕迹。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

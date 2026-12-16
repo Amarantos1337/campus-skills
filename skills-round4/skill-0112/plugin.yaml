@@ -1,0 +1,9 @@
+name: skill-0112
+version: 1.0.0
+display_name: 小册扉页透背测量
+description: 用同一页前后拍摄的遮挡对照估计透背范围，给插衬纸设计留出不盖正文的边界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

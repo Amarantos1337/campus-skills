@@ -1,0 +1,9 @@
+name: skill-0280
+version: 1.0.0
+display_name: 水泵启停测量窗口切分
+description: 读取低压课堂水槽的流速和开关时间，区分初始波动与稳定期计量区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

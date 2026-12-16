@@ -1,0 +1,9 @@
+name: skill-0761
+version: 1.0.0
+display_name: 联合发布译名冻结清单
+description: 把双语发布稿内的专名和释名版本映射到同一冻结日期，列出发布后一方仍用旧版的地方。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

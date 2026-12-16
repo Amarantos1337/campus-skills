@@ -1,0 +1,9 @@
+name: skill-0733
+version: 1.0.0
+display_name: 多项目共用资产占用轨迹
+description: 将基金出资购买的资产和各项目借用期叠在一张图，标记共用条款需核实的日期。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

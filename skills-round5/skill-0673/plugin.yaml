@@ -1,0 +1,9 @@
+name: skill-0673
+version: 1.0.0
+display_name: 费用预付与最终赔付款分拆
+description: 按时间点和收款凭据对同一匿名事件做算术核对，防止预付款被算两次。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

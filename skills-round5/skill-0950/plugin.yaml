@@ -1,0 +1,9 @@
+name: skill-0950
+version: 1.0.0
+display_name: 小屏单手输入撤错机会图
+description: 通过合成单手操作轨迹统计哪些键位最难在提交前撤错，给出布局对照。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

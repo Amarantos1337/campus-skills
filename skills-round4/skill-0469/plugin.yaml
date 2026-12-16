@@ -1,0 +1,9 @@
+name: skill-0469
+version: 1.0.0
+display_name: 配给时期家庭菜谱流通图
+description: 把办事处简报、食谱节录和公开家书串联，区分原刊、转抄和习惯记忆。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

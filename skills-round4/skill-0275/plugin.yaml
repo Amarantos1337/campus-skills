@@ -1,0 +1,9 @@
+name: skill-0275
+version: 1.0.0
+display_name: 古生物矩阵空值释义核对
+description: 把字符矩阵中的未知、不可适用和真实缺失分别着色，防止混用于检索或统计。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

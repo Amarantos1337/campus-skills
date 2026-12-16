@@ -1,0 +1,9 @@
+name: skill-0681
+version: 1.0.0
+display_name: 多人合著版税份额检查
+description: 依据约定的分配比例和结算账，输出比例总和、未认领份额和实际到账差额。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

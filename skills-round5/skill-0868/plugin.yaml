@@ -1,0 +1,9 @@
+name: skill-0868
+version: 1.0.0
+display_name: 古籍扫描页标签顺位核对
+description: 依据 PDF 页标签和用户录入的原页题记区分逻辑编号与物理页序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

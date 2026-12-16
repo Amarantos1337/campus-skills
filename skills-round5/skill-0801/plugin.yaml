@@ -1,0 +1,9 @@
+name: skill-0801
+version: 1.0.0
+display_name: 词法遮蔽层级图
+description: 将带同名变量的教学代码展开成作用域树，让每一次读取都连到实际声明。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

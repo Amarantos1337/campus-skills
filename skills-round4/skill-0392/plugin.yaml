@@ -1,0 +1,9 @@
+name: skill-0392
+version: 1.0.0
+display_name: 公开海水密度产品版本差异表
+description: 将两版网格统一到共用深度层，量化算法变更与原始样本差别。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

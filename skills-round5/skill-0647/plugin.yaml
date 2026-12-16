@@ -1,0 +1,9 @@
+name: skill-0647
+version: 1.0.0
+display_name: 直送与中转时差区间比较
+description: 按同线两套完整历史运输记录分点比较交付时间区间，不以单次最快值代替可预期时效。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

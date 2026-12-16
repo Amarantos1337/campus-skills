@@ -1,0 +1,9 @@
+name: skill-0133
+version: 1.0.0
+display_name: 纸质景深盒亮道透视
+description: 以多块背景纸板的孔洞和孔间距计算不同视角下底图可见区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0457
+version: 1.0.0
+display_name: 历史饮食词的语境搭配剖面
+description: 以成组报刊和广告为输入比较同一词在商品、礼俗和营养宣传的义项变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

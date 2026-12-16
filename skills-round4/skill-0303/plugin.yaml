@@ -1,0 +1,9 @@
+name: skill-0303
+version: 1.0.0
+display_name: 连续采收菜重量换批对账
+description: 从采收日、批次和秤号查找称量重置和重复录入，生成累计采收轨迹。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

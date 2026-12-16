@@ -1,0 +1,9 @@
+name: skill-0788
+version: 1.0.0
+display_name: 公共建设调研采样路径偏差
+description: 用匿名记录和观察路段比较志愿样本的覆盖偏斜，画出有数据与空白区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

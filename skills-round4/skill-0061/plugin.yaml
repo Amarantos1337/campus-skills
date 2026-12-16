@@ -1,0 +1,9 @@
+name: skill-0061
+version: 1.0.0
+display_name: 编绳回扣路径查错
+description: 把绳头经过的编号孔和上下顺序转成穿行拓扑图，让两个相似回扣可以区分。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

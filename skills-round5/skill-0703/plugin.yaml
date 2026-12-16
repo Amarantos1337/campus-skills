@@ -1,0 +1,9 @@
+name: skill-0703
+version: 1.0.0
+display_name: 保内保外单据混贴排查
+description: 按机身序列和每次返修开单日期查找贴错身份的打印件，生成需重审的单号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

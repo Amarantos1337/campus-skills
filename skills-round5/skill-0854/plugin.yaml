@@ -1,0 +1,9 @@
+name: skill-0854
+version: 1.0.0
+display_name: Zarr 切块读量试算
+description: 给定数组尺寸、切片范围及切块配置，计算每次查看要读多少无关块。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

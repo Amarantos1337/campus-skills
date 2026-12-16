@@ -1,0 +1,9 @@
+name: skill-0331
+version: 1.0.0
+display_name: 遥感雪盖名称变化对照
+description: 对不同年份产品图例和类别释义做映射，输出能合并和不能合并的标记。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

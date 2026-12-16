@@ -1,0 +1,9 @@
+name: skill-0398
+version: 1.0.0
+display_name: 海上清晨测量的温盐瞬变标注
+description: 从公开船测和天气记录找短暂剧烈变化，区分按规则剔除和应留待复查的样段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

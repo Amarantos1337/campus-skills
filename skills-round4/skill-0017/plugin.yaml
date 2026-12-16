@@ -1,0 +1,9 @@
+name: skill-0017
+version: 1.0.0
+display_name: 刻花转折回刀卡
+description: 按彩色手绘线样上先后顺序，标出重复划到的尖角并整理练习顺序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

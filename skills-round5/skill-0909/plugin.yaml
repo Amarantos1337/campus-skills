@@ -1,0 +1,9 @@
+name: skill-0909
+version: 1.0.0
+display_name: 尼泊尔数字字型并首对照
+description: 对双文字数字表按实际字符值和字宽排序，保证不同写法指向同一数值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

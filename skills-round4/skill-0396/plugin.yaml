@@ -1,0 +1,9 @@
+name: skill-0396
+version: 1.0.0
+display_name: 深度平均水温的厚度加权复核
+description: 按已有层界及厚度汇总公开剖面，展示逐层简单平均与体积估计的差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

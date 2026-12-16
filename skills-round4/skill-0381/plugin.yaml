@@ -1,0 +1,9 @@
+name: skill-0381
+version: 1.0.0
+display_name: 盐度时间序列的清洗段分离
+description: 依照维护日志、设备自检和公开记录分离维护窗口与自然水团变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

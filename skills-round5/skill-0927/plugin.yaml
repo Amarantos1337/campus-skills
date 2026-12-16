@@ -1,0 +1,9 @@
+name: skill-0927
+version: 1.0.0
+display_name: 眼动停留误触复盘
+description: 用自愿提供的匿名点位轨迹及目标时间窗区分扫过与有意停留。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

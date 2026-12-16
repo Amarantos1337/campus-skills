@@ -1,0 +1,9 @@
+name: skill-0901
+version: 1.0.0
+display_name: 藏文叠字基线试排
+description: 给定已授权的藏文样句和字体，显示叠写字母相对基线的高度与潜在裁切。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

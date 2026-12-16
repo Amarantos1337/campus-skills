@@ -1,0 +1,9 @@
+name: skill-0500
+version: 1.0.0
+display_name: 旧式建筑通风口历史用法参证
+description: 结合旧使用说明和分期平面解释开口用途，区分美学装饰、功能构造和未知。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

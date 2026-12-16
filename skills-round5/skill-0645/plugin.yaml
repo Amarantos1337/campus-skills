@@ -1,0 +1,9 @@
+name: skill-0645
+version: 1.0.0
+display_name: 易碎品叠层单证核对
+description: 按已给的搬运规则和装载照片备注核对叠层等级，输出需重新人工确认的包号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

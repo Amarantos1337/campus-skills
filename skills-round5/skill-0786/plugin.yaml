@@ -1,0 +1,9 @@
+name: skill-0786
+version: 1.0.0
+display_name: 开放预算科目二级映射
+description: 将两年公开部门预算统一映射到共同类目，突出新拆分支出而不是判定预算实增。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0725
+version: 1.0.0
+display_name: 原包装毁损交付风险单
+description: 用储存于系统的包装等级与实际损坏照片记录区分外观破损和结构缺失，生成交还前确认表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

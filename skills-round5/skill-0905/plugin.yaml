@@ -1,0 +1,9 @@
+name: skill-0905
+version: 1.0.0
+display_name: 蒙文竖列断行候选
+description: 按给定列长、字形方向和标点规则，画出原稿在竖排栏的候选分列。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

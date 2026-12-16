@@ -1,0 +1,9 @@
+name: skill-0253
+version: 1.0.0
+display_name: 牙冠磨耗阶次离散复判
+description: 根据牙冠轮廓描线与现有教学阶次，分开磨耗、缺角和拍摄遮挡，输出有依据的阶次分布。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0635
+version: 1.0.0
+display_name: 多式联运窗外等待拆分
+description: 从铁路、汽车、中转场事件把无运输状态时长按已知交接节点切分，输出各阶段等待。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

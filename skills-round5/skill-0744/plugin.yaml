@@ -1,0 +1,9 @@
+name: skill-0744
+version: 1.0.0
+display_name: 捐款票据拆分批次凭证
+description: 从合并入账和分部认领记录定位每笔款项对应的票据区块，单列暂未确认来源的金额。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

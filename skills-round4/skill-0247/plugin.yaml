@@ -1,0 +1,9 @@
+name: skill-0247
+version: 1.0.0
+display_name: 历史事件与考古沉积相容性
+description: 用事件年代、层位记录与搬运扰动注释筛出互相矛盾的解释，制作证据对照。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0781
+version: 1.0.0
+display_name: 节假日公共服务路线改道观察表
+description: 依据主体公开的替代站点时间表与传统站线，标出参照旧公告会等空的站点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

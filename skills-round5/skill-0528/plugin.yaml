@@ -1,0 +1,9 @@
+name: skill-0528
+version: 1.0.0
+display_name: 书信套语年代变化透视
+description: 用书信语料最后两行提取敬语及落款格式的变迁，注明资料群体不能代表所有人。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

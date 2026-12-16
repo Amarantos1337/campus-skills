@@ -1,0 +1,9 @@
+name: skill-0339
+version: 1.0.0
+display_name: 风速仪结冰疑似区间划分
+description: 结合公开气象台时序及质量标志，区分持续零值与同高度对照站的活动变化。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

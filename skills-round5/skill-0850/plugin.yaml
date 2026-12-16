@@ -1,0 +1,9 @@
+name: skill-0850
+version: 1.0.0
+display_name: 加权范数单位一致性
+description: 按变量物理尺度调整用户给的优化损失，分项展示单位选择怎样改写残差占比。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

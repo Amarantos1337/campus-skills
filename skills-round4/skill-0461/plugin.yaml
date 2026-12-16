@@ -1,0 +1,9 @@
+name: skill-0461
+version: 1.0.0
+display_name: 港口食材进口旧单位归一
+description: 读取报表中的净重、桶和包，对照当年口岸定义换算，并保留未明口径。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

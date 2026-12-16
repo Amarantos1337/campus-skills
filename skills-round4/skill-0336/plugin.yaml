@@ -1,0 +1,9 @@
+name: skill-0336
+version: 1.0.0
+display_name: 温湿轮巡仪器换挡断点
+description: 对比记录的采样档位、传感器规格和温湿度序列，定位潜在人为跳变。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

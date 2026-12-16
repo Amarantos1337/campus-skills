@@ -1,0 +1,9 @@
+name: skill-0834
+version: 1.0.0
+display_name: 有理近似的极点探测
+description: 输入采样与拟合区间，指出分母接近零的伪影以及有效范围。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

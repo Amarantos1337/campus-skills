@@ -1,0 +1,9 @@
+name: skill-0877
+version: 1.0.0
+display_name: 排练厅锁门流程活性说明
+description: 输入简化的离场开关与值班交接规则，指出最终无法关门的允许状态组合。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0621
+version: 1.0.0
+display_name: 原材料指数联动基点核算
+description: 以合同约定基期、指数和调价区间计算每期价差，标出指数发布日期晚于开票日的异常项。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

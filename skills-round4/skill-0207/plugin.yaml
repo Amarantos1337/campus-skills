@@ -1,0 +1,9 @@
+name: skill-0207
+version: 1.0.0
+display_name: 圆形视野边界截断估计
+description: 用已标注质心和目标轮廓区分完整目标与边界截断目标，并报告不同纳入规则下的密度。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

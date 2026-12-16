@@ -1,0 +1,9 @@
+name: skill-0664
+version: 1.0.0
+display_name: 续保前后责任完整差异列印
+description: 核对两版本条款责任、除外条件与限制小项，分别列出删去、改窄和新加入部分。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

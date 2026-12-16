@@ -1,0 +1,9 @@
+name: skill-0873
+version: 1.0.0
+display_name: FASTA 序列标签清洁课件
+description: 只用随机模拟串，检验折行、表头名称和重复记录如何影响离线读入。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

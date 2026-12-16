@@ -1,0 +1,9 @@
+name: skill-0530
+version: 1.0.0
+display_name: 日记追补段落证据册
+description: 用公开手稿影像中异墨、页码及事后提到的事件区分同步记录和回填叙述。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

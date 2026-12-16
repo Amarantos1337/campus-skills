@@ -1,0 +1,9 @@
+name: skill-0281
+version: 1.0.0
+display_name: 径流桶采样滞后补偿
+description: 将量桶读数与采集器时间戳对齐，输出流量从实测到档案的延时。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

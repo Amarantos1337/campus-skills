@@ -1,0 +1,9 @@
+name: skill-0048
+version: 1.0.0
+display_name: 小镜片互照路径演示
+description: 输入桌面安全拼镜模型的摆位，画出只涉及反射几何的折线路径和看不到的图案区。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

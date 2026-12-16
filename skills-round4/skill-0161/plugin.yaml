@@ -1,0 +1,9 @@
+name: skill-0161
+version: 1.0.0
+display_name: 皮面护套皱点回推
+description: 用插入模型时两张试件侧图，推断皱纹集中在边角还是固定卡扣。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

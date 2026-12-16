@@ -1,0 +1,9 @@
+name: skill-0922
+version: 1.0.0
+display_name: 注音符号纵排对齐页
+description: 以指定汉字和注音表对比各声调符号位置，输出对齐坐标与越界标记。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

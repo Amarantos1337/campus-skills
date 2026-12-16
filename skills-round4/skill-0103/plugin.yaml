@@ -1,0 +1,9 @@
+name: skill-0103
+version: 1.0.0
+display_name: 经折装侧边错层表
+description: 从折本实测外缘和画轴位置核算闭合厚度，标出页肩在叠放时的台阶。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

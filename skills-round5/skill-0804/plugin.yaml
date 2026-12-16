@@ -1,0 +1,9 @@
+name: skill-0804
+version: 1.0.0
+display_name: 惰性列表求值轨迹
+description: 给定列表变换和取前几项的操作，标记哪些元素真正被计算。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

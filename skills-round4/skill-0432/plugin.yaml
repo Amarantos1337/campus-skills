@@ -1,0 +1,9 @@
+name: skill-0432
+version: 1.0.0
+display_name: 访谈引导问影响辨析
+description: 比较提问用词与随后受访者复用的表述，标出可能被问题框定的回答。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

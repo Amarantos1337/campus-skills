@@ -1,0 +1,9 @@
+name: skill-0499
+version: 1.0.0
+display_name: 历史居住区配套单位覆盖图
+description: 用地图和名录描出各期商店、澡堂、诊所等名录覆盖，不从缺载推断设施没有。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

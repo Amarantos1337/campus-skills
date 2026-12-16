@@ -1,0 +1,9 @@
+name: skill-0047
+version: 1.0.0
+display_name: 玻璃样册通透度序列
+description: 按同一灰卡在各样片后的实拍对比度排序，保留磨砂纹与色调的独立标签。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0666
+version: 1.0.0
+display_name: 保险变更摘要引用核查
+description: 将供应方给的简短变更摘要与保单正文独立核对，标出摘要未提及的新义务和条件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

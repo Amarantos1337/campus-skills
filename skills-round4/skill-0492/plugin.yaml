@@ -1,0 +1,9 @@
+name: skill-0492
+version: 1.0.0
+display_name: 城市纪念广场仪式路径变迁
+description: 按公开活动图和出入口布局对比不同年代的队列流向及消失节点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

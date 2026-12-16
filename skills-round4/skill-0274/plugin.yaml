@@ -1,0 +1,9 @@
+name: skill-0274
+version: 1.0.0
+display_name: 标本旧名读音与标签对照
+description: 对比公开参考字典和本馆旧标签拼写，输出语音引导词表并保留异写。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

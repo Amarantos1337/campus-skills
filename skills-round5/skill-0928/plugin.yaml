@@ -1,0 +1,9 @@
+name: skill-0928
+version: 1.0.0
+display_name: 语音控制命令同音对照
+description: 按用户授权的目标名称与误识别记录找出同音触发组，提出不撞名替代词。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

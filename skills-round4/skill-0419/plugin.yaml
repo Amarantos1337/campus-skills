@@ -1,0 +1,9 @@
+name: skill-0419
+version: 1.0.0
+display_name: 影片片尾署名变动谱
+description: 逐版登记字幕中的工种和署名增删，给出应引用的具体版次和时间码。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

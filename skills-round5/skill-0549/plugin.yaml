@@ -1,0 +1,9 @@
+name: skill-0549
+version: 1.0.0
+display_name: 公开手书边注编年表
+description: 提取后贴的日期、署名和引文线索，把原作者和收藏者的边注分开列证。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

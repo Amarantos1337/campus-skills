@@ -1,0 +1,9 @@
+name: skill-0108
+version: 1.0.0
+display_name: 折叠展签立脚倒转检查
+description: 按标签内外两面的读向和放置方式，出桌面遮挡与倒立文字的样稿图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

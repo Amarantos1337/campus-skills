@@ -1,0 +1,9 @@
+name: skill-0586
+version: 1.0.0
+display_name: 历史图像陈列细节放大选择
+description: 以小样和实测观展距离评估细节是否能被辨认，从不遮原图的局部中推荐图窗位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

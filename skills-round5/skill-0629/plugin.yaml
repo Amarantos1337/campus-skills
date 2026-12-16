@@ -1,0 +1,9 @@
+name: skill-0629
+version: 1.0.0
+display_name: 重货轻泡走法模拟
+description: 按承运商给出的长宽高与计泡规则，对相同包件比较体积重与实际重，给出账单复算过程。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

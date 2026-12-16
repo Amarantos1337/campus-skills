@@ -1,0 +1,9 @@
+name: skill-0363
+version: 1.0.0
+display_name: 星历赤经角度小时混用诊断
+description: 从公开观测单的角度末位与参考星历检测单位混用，输出改读前后残差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

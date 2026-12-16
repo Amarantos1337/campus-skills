@@ -1,0 +1,9 @@
+name: skill-0301
+version: 1.0.0
+display_name: 田间小区边行效应排除
+description: 基于收获行号、种植方向和每行产量比较边行与内行，输出两种口径的效应值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

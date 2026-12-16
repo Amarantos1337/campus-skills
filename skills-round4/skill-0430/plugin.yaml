@@ -1,0 +1,9 @@
+name: skill-0430
+version: 1.0.0
+display_name: 地方集体称呼指代演变
+description: 对读不同代际转录和机构年表，找出同一个称呼不同时期指向谁。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

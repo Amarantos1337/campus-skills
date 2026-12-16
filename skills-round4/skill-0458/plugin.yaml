@@ -1,0 +1,9 @@
+name: skill-0458
+version: 1.0.0
+display_name: 时期菜谱器具沿革图
+description: 从菜谱正文和家用器材广告区分烹饪用具的通称、商品名及出现年代。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0651
+version: 1.0.0
+display_name: 保险等待期起算场景卡
+description: 只按用户提供的条款日期与事件样本标注等待期起算点及未知事项，不判断是否能获赔。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

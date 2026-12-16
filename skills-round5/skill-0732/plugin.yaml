@@ -1,0 +1,9 @@
+name: skill-0732
+version: 1.0.0
+display_name: 基金中期成果可验证性表
+description: 从原承诺提取能否由成果附件支持的指标，输出有证据、缺强证据和表述抽象三类。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

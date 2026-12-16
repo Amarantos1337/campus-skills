@@ -1,0 +1,9 @@
+name: skill-0266
+version: 1.0.0
+display_name: 古河流遗迹动物步道混拓复辨
+description: 对公开描线按左右脚、步幅及重叠位置进行多条轨迹匹配，标注不可归属点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

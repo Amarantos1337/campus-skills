@@ -1,0 +1,9 @@
+name: skill-0025
+version: 1.0.0
+display_name: 手制餐盘边缘重心图
+description: 按称重结果和俯视轮廓估算移盘时重心偏向，给出样品对比页而非承重结论。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

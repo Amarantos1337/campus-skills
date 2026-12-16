@@ -1,0 +1,9 @@
+name: skill-0406
+version: 1.0.0
+display_name: 电影广告用语时代剖面
+description: 抽样按年代与城市分层，比较同一影片宣传中明星、类型和技术表述的侧重。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

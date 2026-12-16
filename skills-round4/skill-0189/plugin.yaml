@@ -1,0 +1,9 @@
+name: skill-0189
+version: 1.0.0
+display_name: 积木车站屋顶分段退拆
+description: 按教学模型连接图画出拆掉屋顶但保持站房不倒的操作顺序。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

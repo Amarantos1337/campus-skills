@@ -1,0 +1,9 @@
+name: skill-0558
+version: 1.0.0
+display_name: 历史音标迁移不确定表
+description: 对照不同整理年代使用的注音体例和语例，输出严格等值和需要人工辨音的符号对。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

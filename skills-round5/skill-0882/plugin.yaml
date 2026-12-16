@@ -1,0 +1,9 @@
+name: skill-0882
+version: 1.0.0
+display_name: 玩具图书柜借还契约测试
+description: 用简单契约生成库存可用量为零和归还后可借等边界测试卡。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

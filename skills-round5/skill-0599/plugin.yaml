@@ -1,0 +1,9 @@
+name: skill-0599
+version: 1.0.0
+display_name: 展览纪念文创来源图案回查
+description: 将商品页面里的历史题材图案匹配到公开展品图或档案图，区分原创再设计主题与逐图临摹。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

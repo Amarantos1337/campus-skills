@@ -1,0 +1,9 @@
+name: skill-0809
+version: 1.0.0
+display_name: 类型类约束来源图
+description: 输入小段带泛型的表达式与类型规则，指出每个推导约束从哪次运算产生。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

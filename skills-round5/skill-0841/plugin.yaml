@@ -1,0 +1,9 @@
+name: skill-0841
+version: 1.0.0
+display_name: 慢变基线与尖峰分离
+description: 用给定带宽和人工标注的基线样本比较两类平滑器，输出对尖峰高度的保真度。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

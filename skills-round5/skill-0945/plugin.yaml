@@ -1,0 +1,9 @@
+name: skill-0945
+version: 1.0.0
+display_name: 常用公共终端纸面退路卡
+description: 把给定的数字服务指引中必须扫码的步骤标出来，整理经提供方证实的非手机入口。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

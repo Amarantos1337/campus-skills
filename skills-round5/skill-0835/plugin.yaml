@@ -1,0 +1,9 @@
+name: skill-0835
+version: 1.0.0
+display_name: 自适应积分节点账
+description: 把每次求积的新增采样点映射到原区间，展示预算主要分给了哪一处不光滑。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

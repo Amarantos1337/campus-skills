@@ -1,0 +1,9 @@
+name: skill-0965
+version: 1.0.0
+display_name: 多边形简化缝隙审查
+description: 给相邻地块的合成轮廓尝试独立简化，量化原共边之间的新缝隙。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

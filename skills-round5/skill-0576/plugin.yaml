@@ -1,0 +1,9 @@
+name: skill-0576
+version: 1.0.0
+display_name: 单对象展签因果主张对证
+description: 对照展签和其引用出处标注因果是否超出来源，将陈述改为有出处的可证范围。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

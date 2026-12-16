@@ -1,0 +1,9 @@
+name: skill-0423
+version: 1.0.0
+display_name: 电影期刊读者来信地域分布
+description: 在已经匿名的来信目录上按当时通信区划计数，输出缺期资料覆盖图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

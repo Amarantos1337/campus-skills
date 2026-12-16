@@ -1,0 +1,9 @@
+name: skill-0632
+version: 1.0.0
+display_name: 装载净重毛重底账回算
+description: 以货物净重、包装皮重和装载单汇总为输入，查明把外包装二次加进毛重的记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

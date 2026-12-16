@@ -1,0 +1,9 @@
+name: skill-0875
+version: 1.0.0
+display_name: WKT 曲线换段偏差预览
+description: 用用户提供的地图曲线与容差，输出采样成折线后误差最大的区段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

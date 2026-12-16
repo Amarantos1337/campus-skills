@@ -1,0 +1,9 @@
+name: skill-0641
+version: 1.0.0
+display_name: 温控运输测点绑定核实
+description: 对照运单中探头编号和车厢分舱示意，标记无法把温度轨迹归到实际货区的记录。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

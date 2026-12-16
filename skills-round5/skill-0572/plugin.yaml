@@ -1,0 +1,9 @@
+name: skill-0572
+version: 1.0.0
+display_name: 方言语料全文与索引频数对账
+description: 核对转录全文、分词与索引中同一词的计数，排除编辑注释与集中朗读造成的假频率。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

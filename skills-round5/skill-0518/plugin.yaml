@@ -1,0 +1,9 @@
+name: skill-0518
+version: 1.0.0
+display_name: 城市公共演出语种统计
+description: 在节目单语种标记里分开演出原语言、译演语言和导赏用语，输出请勿混用的统计。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

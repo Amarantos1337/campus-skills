@@ -1,0 +1,9 @@
+name: skill-0395
+version: 1.0.0
+display_name: 海洋微塑料空白背景扣除
+description: 用已完成实验的空白和计数表估算背景区间，输出不会产生负数的保守结果。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

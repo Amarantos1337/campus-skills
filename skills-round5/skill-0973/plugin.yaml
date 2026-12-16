@@ -1,0 +1,9 @@
+name: skill-0973
+version: 1.0.0
+display_name: 碎片拼接的 Hausdorff 差异图
+description: 用手工描出的候选边缘定位最大未对合距离，防止均值掩盖局部缺口。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

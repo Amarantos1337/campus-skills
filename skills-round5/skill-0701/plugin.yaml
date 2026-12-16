@@ -1,0 +1,9 @@
+name: skill-0701
+version: 1.0.0
+display_name: 替代机租借信用余额
+description: 用维修时间、租借起止和已给授权额度列明可扣与未核对时段，不执行扣费。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

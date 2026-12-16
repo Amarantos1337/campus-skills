@@ -1,0 +1,9 @@
+name: skill-0323
+version: 1.0.0
+display_name: 苗圃跨天搬盘数据接续
+description: 用推车位置照片和托盘顺序串起浇灌及株高日志，找出失去追踪的植株。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

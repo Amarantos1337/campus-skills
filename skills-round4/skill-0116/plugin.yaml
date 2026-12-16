@@ -1,0 +1,9 @@
+name: skill-0116
+version: 1.0.0
+display_name: 孔版印刷岛片桥位
+description: 分析可重复使用的纸质图样中会脱落的小岛，画出最少可见桥位的备选图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0814
+version: 1.0.0
+display_name: 析构顺序局部对象演示
+description: 给定嵌套作用域和正常返回路径，生成解释局部资源回收顺序的事件表。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

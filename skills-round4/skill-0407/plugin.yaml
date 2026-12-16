@@ -1,0 +1,9 @@
+name: skill-0407
+version: 1.0.0
+display_name: 默片现场伴奏曲目溯源
+description: 用现场提示单和演出回忆限定各乐段能确定的曲名，未能识别者保留时间点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

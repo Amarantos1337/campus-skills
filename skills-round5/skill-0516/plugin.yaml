@@ -1,0 +1,9 @@
+name: skill-0516
+version: 1.0.0
+display_name: 历史剧评舞美术语变化词表
+description: 据原文例句解释术语在不同年代指道具、装置或视觉风格，不填写现代固定定义。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

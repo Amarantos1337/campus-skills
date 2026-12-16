@@ -1,0 +1,9 @@
+name: skill-0949
+version: 1.0.0
+display_name: 非语音音效记忆对照
+description: 将设计者自带的提示音和可辨识性试验并表，列出常被记反的两个声音。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0648
+version: 1.0.0
+display_name: 运费折扣跨货类错误定位
+description: 输入费率表、品类标记和运费明细，挑出低价折扣被错用于不包含类别的行。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

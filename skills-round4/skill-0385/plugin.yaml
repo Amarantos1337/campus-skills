@@ -1,0 +1,9 @@
+name: skill-0385
+version: 1.0.0
+display_name: 风浪方向与舷侧测量偏差
+description: 将公开船测角度、转向日志和浪向分组，输出姿态影响明显的读数。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

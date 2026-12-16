@@ -1,0 +1,9 @@
+name: skill-0130
+version: 1.0.0
+display_name: 剪纸阴阳面轮廓配对
+description: 把切出的负形与剩纸正形重叠比对预览双面贴画，自动区分纹样与落刀辅助线。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

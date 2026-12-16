@@ -1,0 +1,9 @@
+name: skill-0256
+version: 1.0.0
+display_name: 腕足壳体非对称复量
+description: 用轮廓图和中轴线输出左右面积差，并区分破损样本带来的偏差。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

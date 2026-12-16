@@ -1,0 +1,9 @@
+name: skill-0494
+version: 1.0.0
+display_name: 道路拓宽保留立面清单
+description: 用拆迁平面与事后影像识别保留外墙、整幢移位及构件再用，不作保护鉴定。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0546
+version: 1.0.0
+display_name: 求学日记写作规训旁证
+description: 对读学校写作要求及学生的公开日记频率，评估主题栏是否由学校指定。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

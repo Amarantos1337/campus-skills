@@ -1,0 +1,9 @@
+name: skill-0870
+version: 1.0.0
+display_name: Parquet 字典字节收益估算
+description: 从合成字段值频及页限制推算字典与直存用量，标出收益消失区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

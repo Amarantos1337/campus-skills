@@ -1,0 +1,9 @@
+name: skill-0600
+version: 1.0.0
+display_name: 展柜多面可视证据读图索引
+description: 按观众可绕行方向和玻璃遮挡把每面证据的位置标在简图，提示正面没看到的细节。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

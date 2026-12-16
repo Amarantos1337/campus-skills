@@ -1,0 +1,9 @@
+name: skill-0096
+version: 1.0.0
+display_name: 袋口装饰带弯折预览
+description: 按带宽与袋口曲线输入生成俯视打褶草图，标出会露出过多底布的外弯。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

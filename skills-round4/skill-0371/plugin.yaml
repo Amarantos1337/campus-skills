@@ -1,0 +1,9 @@
+name: skill-0371
+version: 1.0.0
+display_name: 业余观测首选目标参考亮度稳健性
+description: 统计开放光度目录中有不同曝光、波段或质量标记的参考值，输出可靠区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

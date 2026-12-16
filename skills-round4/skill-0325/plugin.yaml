@@ -1,0 +1,9 @@
+name: skill-0325
+version: 1.0.0
+display_name: 果树挂果抛失标记
+description: 对人工编号结果与分枝复拍记录，区分自然缺失、拍不到和重复挂牌，输出时序状态。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

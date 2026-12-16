@@ -1,0 +1,9 @@
+name: skill-0382
+version: 1.0.0
+display_name: 公开浮游计数样本的稀有类区间
+description: 依据公开抽样水量和已计数个体，估计低计数类别的统计区间，不推断敏感物种定位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0982
+version: 1.0.0
+display_name: 部分总计函数隐藏行区别
+description: 在复制的玩具表上对比手工隐藏和筛选隐藏分别计入哪些数字。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

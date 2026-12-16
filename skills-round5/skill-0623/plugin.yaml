@@ -1,0 +1,9 @@
+name: skill-0623
+version: 1.0.0
+display_name: 来料批签反转追溯
+description: 从合格后重检结论倒查已发往各产线的批次余额，不自动改变处置或质检状态。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

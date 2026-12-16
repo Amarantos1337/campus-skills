@@ -1,0 +1,9 @@
+name: skill-0994
+version: 1.0.0
+display_name: 排序规则与查找前提验收
+description: 比较双语示例表的当前排序与近似查找所需顺序，列出不会命中的查找值。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0212
+version: 1.0.0
+display_name: 显微累计曝光褪色回算
+description: 用不动的荧光标样多帧图拟合亮度漂移，还原时间序列并标出外推点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

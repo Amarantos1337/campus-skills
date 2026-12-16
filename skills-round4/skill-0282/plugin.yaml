@@ -1,0 +1,9 @@
+name: skill-0282
+version: 1.0.0
+display_name: 点流速换算断面流量敏感性
+description: 根据水槽截面和测点高度比较几种面积权重，报告估算流量差异。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

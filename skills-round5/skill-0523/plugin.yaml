@@ -1,0 +1,9 @@
+name: skill-0523
+version: 1.0.0
+display_name: 复排剧目公演版本身份卡
+description: 记录重排原作者、舞台版本年、复排导演与公开素材，输出清晰版本引用。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

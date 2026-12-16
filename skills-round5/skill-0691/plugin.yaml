@@ -1,0 +1,9 @@
+name: skill-0691
+version: 1.0.0
+display_name: 授权付费币种与银行入账差额
+description: 按合同币种、用户提供汇率和实收单拆分换汇、手续费与未明差额。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

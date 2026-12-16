@@ -1,0 +1,9 @@
+name: skill-0968
+version: 1.0.0
+display_name: 扫描线奇偶错误定位
+description: 把具有共享顶点的二维轮廓分成扫描段，标亮不应重复计入的顶点交点。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

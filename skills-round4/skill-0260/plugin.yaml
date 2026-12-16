@@ -1,0 +1,9 @@
+name: skill-0260
+version: 1.0.0
+display_name: 化石组合的搬运筛偏判读
+description: 将破损、磨蚀和粒径的原始分布并置，输出采样筛分或搬运对丰度的可能影响。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

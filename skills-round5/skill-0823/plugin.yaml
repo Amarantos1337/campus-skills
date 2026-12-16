@@ -1,0 +1,9 @@
+name: skill-0823
+version: 1.0.0
+display_name: 解释器环境模型对照
+description: 把同一简化表达式在词法作用域和动态作用域下的绑定逐层展示。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

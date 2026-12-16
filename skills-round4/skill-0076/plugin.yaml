@@ -1,0 +1,9 @@
+name: skill-0076
+version: 1.0.0
+display_name: 双片绣样翻转配准
+description: 从前后两片纹样上各取对应拐点，输出能在双层布上重合的边缘记号。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

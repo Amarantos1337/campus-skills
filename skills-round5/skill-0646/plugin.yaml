@@ -1,0 +1,9 @@
+name: skill-0646
+version: 1.0.0
+display_name: 车厢仓容体积占用归属
+description: 从车型可用尺寸和装载块记录分离货物、垫料、不可用角落的体积，画出剩余区域示意。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

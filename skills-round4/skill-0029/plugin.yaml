@@ -1,0 +1,9 @@
+name: skill-0029
+version: 1.0.0
+display_name: 双面马赛克校正面图
+description: 从正装和反贴两种草图标注纹样朝向，导出文字和人物左右是否镜像的检查页。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

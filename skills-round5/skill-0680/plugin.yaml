@@ -1,0 +1,9 @@
+name: skill-0680
+version: 1.0.0
+display_name: 公益授权转商业触发记录
+description: 从使用日志筛出收费、赞助或广告场景，对照条款列出须重新核对授权的用法。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

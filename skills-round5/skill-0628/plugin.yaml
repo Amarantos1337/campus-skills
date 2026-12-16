@@ -1,0 +1,9 @@
+name: skill-0628
+version: 1.0.0
+display_name: 跨境运单收发角色对照
+description: 把订单、提单和装箱单上的发货人、收货人、通知人并排，按用户规则标明角色错填。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

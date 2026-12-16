@@ -1,0 +1,9 @@
+name: skill-0050
+version: 1.0.0
+display_name: 彩色透明拼画双日照试摆
+description: 比较早晚两组自然光样图，给铺排草图标出在两段光线下都能区别的边界。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

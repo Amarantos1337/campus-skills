@@ -1,0 +1,9 @@
+name: skill-0521
+version: 1.0.0
+display_name: 戏曲乐队声部扩编时间图
+description: 比对演出登记的伴奏人数与声部，区分偶然客串与长期编制扩大。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

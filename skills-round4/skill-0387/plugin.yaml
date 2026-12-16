@@ -1,0 +1,9 @@
+name: skill-0387
+version: 1.0.0
+display_name: 海水样瓶编号的定深错配检查
+description: 用教学记录中的触发时刻、实测深度和瓶号追溯可能错配位置。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

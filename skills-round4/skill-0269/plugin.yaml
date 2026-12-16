@@ -1,0 +1,9 @@
+name: skill-0269
+version: 1.0.0
+display_name: 双壳闭合线方向基准
+description: 从壳铰定位重算双片相对闭合角，分离化石实体偏差和拍摄机位倾斜。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

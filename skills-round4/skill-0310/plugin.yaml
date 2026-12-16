@@ -1,0 +1,9 @@
+name: skill-0310
+version: 1.0.0
+display_name: 果实采样的成熟批混合估计
+description: 基于人工成熟度等级和单果质量，看某批均值变化是否来自等级比例改变。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0598
+version: 1.0.0
+display_name: 历史证据组合对备选解释的区分度
+description: 输入备选解释和来源各自的可预测特征，整理最能区分不同解释的证据。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

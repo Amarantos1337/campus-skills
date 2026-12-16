@@ -1,0 +1,9 @@
+name: skill-0559
+version: 1.0.0
+display_name: 方言语气词句末序列树
+description: 按口语样句建立语气词相邻组合，标出样本支持的顺序及稀见组合。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

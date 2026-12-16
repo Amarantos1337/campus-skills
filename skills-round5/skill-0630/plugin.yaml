@@ -1,0 +1,9 @@
+name: skill-0630
+version: 1.0.0
+display_name: 特殊符号标签打印回读
+description: 对照运输号标准原文和打印扫描结果，分开不可打印字符、视觉混淆字符与真正缺位。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

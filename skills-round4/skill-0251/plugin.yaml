@@ -1,0 +1,9 @@
+name: skill-0251
+version: 1.0.0
+display_name: 化石旁接印模方向复原
+description: 用目录照片上的方向记号与凹凸匹配，把正、负印模对应到同一观察角。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

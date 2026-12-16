@@ -1,0 +1,9 @@
+name: skill-0010
+version: 1.0.0
+display_name: 透明釉试片阶梯栏
+description: 根据试片层数标签和反光描述，排出能看清底纹的层数，保留凹槽积釉例外。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

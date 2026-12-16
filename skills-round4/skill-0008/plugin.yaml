@@ -1,0 +1,9 @@
+name: skill-0008
+version: 1.0.0
+display_name: 压模细字落笔空间
+description: 用软泥样印记录各笔画的完整度，挑出最适合试模校验的字组。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0749
+version: 1.0.0
+display_name: 志愿活动证据最小披露版
+description: 按需提供的服务证明字段从原录入导出关键信息清单，单列应保留内部但不随件发送的字段。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

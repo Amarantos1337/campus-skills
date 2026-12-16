@@ -1,0 +1,9 @@
+name: skill-0062
+version: 1.0.0
+display_name: 纸牌织带翻向步序
+description: 输入自制织带图和翻牌次数，指出何处正反面方向反转并配动作序列卡。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

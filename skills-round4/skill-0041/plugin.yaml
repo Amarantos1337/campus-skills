@@ -1,0 +1,9 @@
+name: skill-0041
+version: 1.0.0
+display_name: 半透明珠串白底对比
+description: 收集不同底色试串照片，记录底色影响边珠识别的位置并输出试摆册。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

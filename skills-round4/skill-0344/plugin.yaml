@@ -1,0 +1,9 @@
+name: skill-0344
+version: 1.0.0
+display_name: 扫描式日照记录纸断点辨析
+description: 对积累纸图的烧痕序列标注晒透、潮湿和机械断裂，输出可用时长区间。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

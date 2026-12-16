@@ -1,0 +1,9 @@
+name: skill-0077
+version: 1.0.0
+display_name: 绷框内图案移动尺
+description: 输入绷框直径和刺绣纹样外框，做出移绷后不能压到厚绣区的摆位图。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0141
+version: 1.0.0
+display_name: 纸岩洞景物前后挡视
+description: 用纸艺立体场景的底座俯视图和观察角度选择人物前后进深。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

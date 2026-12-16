@@ -1,0 +1,9 @@
+name: skill-0049
+version: 1.0.0
+display_name: 水滴形吊饰翻面色偏图
+description: 按翻面后的颜色变化记录列出适合做左右互补组合的成对样件。
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []
