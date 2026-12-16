@@ -1,0 +1,5 @@
+interface:
+  display_name: "易碎品叠层单证核对"
+  short_description: "按已给的搬运规则和装载照片备注核对叠层等级，输出需重新人工确认的包号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

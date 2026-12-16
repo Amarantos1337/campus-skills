@@ -1,0 +1,5 @@
+interface:
+  display_name: "角色授权限定服装版对照"
+  short_description: "用授权角色设定稿、版本号和商品图对照，仅标注衣着样式版本错用和待判处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "舞台面具角色谱系旁证"
+  short_description: "用出版图册和演出影像将面具特征与角色变化相连，避免据单色决定身份。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

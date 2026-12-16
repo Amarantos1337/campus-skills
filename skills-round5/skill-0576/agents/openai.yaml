@@ -1,0 +1,5 @@
+interface:
+  display_name: "单对象展签因果主张对证"
+  short_description: "对照展签和其引用出处标注因果是否超出来源，将陈述改为有出处的可证范围。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

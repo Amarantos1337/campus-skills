@@ -1,0 +1,5 @@
+interface:
+  display_name: "玩具图书柜借还契约测试"
+  short_description: "用简单契约生成库存可用量为零和归还后可借等边界测试卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

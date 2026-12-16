@@ -1,0 +1,5 @@
+interface:
+  display_name: "公益项目行政成本比例列账"
+  short_description: "按资助协议给定的费用边界归类预算，不推测未定义的半行政半直接开支。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

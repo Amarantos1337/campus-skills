@@ -1,0 +1,5 @@
+interface:
+  display_name: "像素中心配准的半格问题"
+  short_description: "比较同一合成图像按整数与半整数采样时标尺线的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

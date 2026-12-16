@@ -1,0 +1,5 @@
+interface:
+  display_name: "指偶木珠插孔朝向标记"
+  short_description: "按木珠串在粗线与薄线上时手指操作方向，选择易控的孔位朝向。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

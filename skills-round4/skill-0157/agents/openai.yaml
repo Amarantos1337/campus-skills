@@ -1,0 +1,5 @@
+interface:
+  display_name: "皮面印字回弹观察册"
+  short_description: "对新压纹和静置后试样做深浅对照，标出哪些细笔随回弹变浅。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

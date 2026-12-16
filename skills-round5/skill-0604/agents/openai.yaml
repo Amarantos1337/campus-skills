@@ -1,0 +1,5 @@
+interface:
+  display_name: "备件停供最后采购窗口"
+  short_description: "根据停供函、已确认在途仓量和替换件验证周期，绘制风险窗口并列出无原厂替换的件号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

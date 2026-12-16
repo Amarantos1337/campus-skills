@@ -1,0 +1,5 @@
+interface:
+  display_name: "图像授权二次裁切许可比对"
+  short_description: "用许可原文和拟用衍生样稿分类标注纯裁边、再配色和重绘，输出需人工确认项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "可转授权层级示意"
+  short_description: "按多版已签协议绘出每层可转授权对象和原件指针，标出最后一层比上游更多的权限。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

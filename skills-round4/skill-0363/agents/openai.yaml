@@ -1,0 +1,5 @@
+interface:
+  display_name: "星历赤经角度小时混用诊断"
+  short_description: "从公开观测单的角度末位与参考星历检测单位混用，输出改读前后残差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

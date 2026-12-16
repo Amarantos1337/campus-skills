@@ -1,0 +1,5 @@
+interface:
+  display_name: "条款分项上限竞合试算"
+  short_description: "为同一匿名虚构损失套入用户给出的分项上限，分别画出各规则优先级下的示意结果。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

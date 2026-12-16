@@ -1,0 +1,5 @@
+interface:
+  display_name: "双片联映节目关系图"
+  short_description: "从套票和节目单抽出影片搭配及放映顺序，输出高频搭配与其出现影院。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

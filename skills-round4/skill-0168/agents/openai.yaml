@@ -1,0 +1,5 @@
+interface:
+  display_name: "木梳齿列齿尖飞边索引"
+  short_description: "用完工实照和实体安全梳模板，标出需人工确认的尖端飞边与误判阴影。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

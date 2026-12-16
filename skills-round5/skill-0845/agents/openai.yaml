@@ -1,0 +1,5 @@
+interface:
+  display_name: "不规则观测谱别名诊断"
+  short_description: "由采样时间和模拟信号画出频率响应的峰，区别真实周期和观测日程伪峰。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

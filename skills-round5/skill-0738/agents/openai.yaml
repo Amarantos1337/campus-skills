@@ -1,0 +1,5 @@
+interface:
+  display_name: "社会组织专家服务利益声明盘点"
+  short_description: "依据专家角色代码及项目事先规则整理需补申报的关系类型，不挖掘真实个人信息。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

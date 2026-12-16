@@ -1,0 +1,5 @@
+interface:
+  display_name: "微缩柜层板插片顺序"
+  short_description: "输入零件编号及插口装配图，找装完后再无法从前面伸手对齐的步骤。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

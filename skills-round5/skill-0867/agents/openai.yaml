@@ -1,0 +1,5 @@
+interface:
+  display_name: "SVG 视窗单位示例"
+  short_description: "把同一图的 viewBox、物理宽高和 preserveAspectRatio 逐步换算成屏幕画框。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

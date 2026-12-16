@@ -1,0 +1,5 @@
+interface:
+  display_name: "海洋微塑料空白背景扣除"
+  short_description: "用已完成实验的空白和计数表估算背景区间，输出不会产生负数的保守结果。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

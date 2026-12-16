@@ -1,0 +1,5 @@
+interface:
+  display_name: "矢量交点相切退化表"
+  short_description: "对小型直线与圆弧例子区分穿越、相切和重合，逐类设计可复验的极限输入。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

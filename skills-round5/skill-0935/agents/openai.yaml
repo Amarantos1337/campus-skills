@@ -1,0 +1,5 @@
+interface:
+  display_name: "触觉提示模式相似度尺"
+  short_description: "基于用户提供的振动时值与辨识练习记录，标记容易互认的几种提醒。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "库存授权后尾货口径试算"
+  short_description: "依据合同给出的清货窗口及库存出入库事件，列出窗口外仍在流转的成品码。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

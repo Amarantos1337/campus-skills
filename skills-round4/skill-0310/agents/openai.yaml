@@ -1,0 +1,5 @@
+interface:
+  display_name: "果实采样的成熟批混合估计"
+  short_description: "基于人工成熟度等级和单果质量，看某批均值变化是否来自等级比例改变。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

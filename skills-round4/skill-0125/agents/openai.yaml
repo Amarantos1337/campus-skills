@@ -1,0 +1,5 @@
+interface:
+  display_name: "粘贴式页眉标识回掀风险"
+  short_description: "根据翻动夹持点和页眉贴纸朝向，列出边缘易被摩擦掀起的样张。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

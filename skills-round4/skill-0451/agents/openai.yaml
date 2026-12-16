@@ -1,0 +1,5 @@
+interface:
+  display_name: "地方菜谱原料称谓语义树"
+  short_description: "结合各版菜谱和同期地方词表区分同名异材，保留证据不足的旧名。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

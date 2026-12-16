@@ -1,0 +1,5 @@
+interface:
+  display_name: "皮边烫线匀速评分"
+  short_description: "从手工样片宽度记录估计刻线偏进偏出，生成返工优先级而非设备参数。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "潮滩横断样本的陆侧零点对齐"
+  short_description: "统一历史采样单与后测距离的起点，根据现场图例标注不可比的变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

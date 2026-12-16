@@ -1,0 +1,5 @@
+interface:
+  display_name: "PNG 伽马声明展示"
+  short_description: "输入两张像素相同但 gAMA 不同的样图，报告显示变亮变暗是否来自元数据。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "新闻短片贴片考证"
+  short_description: "把正片节目单和同日简报的新闻事件日期对上，列出各地实际播放的短片顺序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "译员轮班负荷双轨复盘"
+  short_description: "用发言速度区间和每人预计值班区间，以匿名标记输出实际高密度翻译时长。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

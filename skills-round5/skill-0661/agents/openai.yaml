@@ -1,0 +1,5 @@
+interface:
+  display_name: "保险合同通知送达渠道对照"
+  short_description: "从合同指定渠道与自有发送凭据提取接收轨迹，缺少收件确认的仅标待核。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "半透明珠串白底对比"
+  short_description: "收集不同底色试串照片，记录底色影响边珠识别的位置并输出试摆册。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

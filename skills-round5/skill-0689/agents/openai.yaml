@@ -1,0 +1,5 @@
+interface:
+  display_name: "活动主办方素材转用路径表"
+  short_description: "根据供稿、主办、赞助各方的权限字段绘出二次使用是否需要书面确认的路径。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

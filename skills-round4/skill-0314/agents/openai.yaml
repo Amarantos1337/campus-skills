@@ -1,0 +1,5 @@
+interface:
+  display_name: "田间整枝处理的操作忠实度"
+  short_description: "用试验设计说明、照片与已登记操作次数复核是否按组执行，产出偏差清单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "影片片尾署名变动谱"
+  short_description: "逐版登记字幕中的工种和署名增删，给出应引用的具体版次和时间码。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

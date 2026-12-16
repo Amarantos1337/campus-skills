@@ -1,0 +1,5 @@
+interface:
+  display_name: "透明展舱双层板间隙"
+  short_description: "输入模拟展舱前后板间距和纸样厚度，计算可叠进且能移出的说明卡数量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

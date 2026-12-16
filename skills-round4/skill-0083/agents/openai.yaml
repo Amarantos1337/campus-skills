@@ -1,0 +1,5 @@
+interface:
+  display_name: "缝制布偶填实点位册"
+  short_description: "把同款试偶软硬测试的量感反馈标到截面草图，留给制作者调整填料分布。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "电容笔悬停翻页误记统计"
+  short_description: "基于平板匿名事件流计数悬停被当成翻页的情况，保留原始标注。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

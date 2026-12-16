@@ -1,0 +1,5 @@
+interface:
+  display_name: "历史戏曲节目领票资格表"
+  short_description: "整理票券背面规定及报章广告，归纳普通售票、团体分配及对特定人群的门槛。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

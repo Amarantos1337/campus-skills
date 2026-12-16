@@ -1,0 +1,5 @@
+interface:
+  display_name: "舞蹈记谱方向约定转换"
+  short_description: "给定书写视角和符号表，将舞谱的左、右和正向统一，保留无法转换的符号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

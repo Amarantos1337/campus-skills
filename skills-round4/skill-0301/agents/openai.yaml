@@ -1,0 +1,5 @@
+interface:
+  display_name: "田间小区边行效应排除"
+  short_description: "基于收获行号、种植方向和每行产量比较边行与内行，输出两种口径的效应值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

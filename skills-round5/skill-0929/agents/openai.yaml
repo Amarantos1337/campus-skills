@@ -1,0 +1,5 @@
+interface:
+  display_name: "手写笔低压力阈值账"
+  short_description: "对用户记录的接触压力与起笔漏记，绘制阈值变化时的缺笔与误点对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

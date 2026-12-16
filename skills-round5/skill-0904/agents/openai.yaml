@@ -1,0 +1,5 @@
+interface:
+  display_name: "缅文双编码样本对比"
+  short_description: "在明确来源的公开小样中并排呈现两种编码释读，标记无法可靠转换处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

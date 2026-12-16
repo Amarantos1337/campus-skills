@@ -1,0 +1,5 @@
+interface:
+  display_name: "自筹配套金额现金实物分账"
+  short_description: "用各笔配套承诺与实收证明区分货币到账、估值受限及不计入的劳动时段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "演职员资历履历旁证树"
+  short_description: "将戏班团册、演出名单和公开访谈按时间拼接，不以年表空档否认短期从业。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

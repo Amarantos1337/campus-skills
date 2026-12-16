@@ -1,0 +1,5 @@
+interface:
+  display_name: "棋格织面防误接记号"
+  short_description: "依据棋格织片的开头颜色与翻面方向制作临时扣针的位置表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

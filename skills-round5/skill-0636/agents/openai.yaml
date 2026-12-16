@@ -1,0 +1,5 @@
+interface:
+  display_name: "专车回程货位保留校验"
+  short_description: "将回收容器尺寸、正向卸货点顺序和已有预留对照，画出回程何时才真正有货位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

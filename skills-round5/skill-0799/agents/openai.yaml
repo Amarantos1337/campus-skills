@@ -1,0 +1,5 @@
+interface:
+  display_name: "社区报修承包区域更新影响"
+  short_description: "用公开维护责任分区和匿名地点代号找出地址管辖发生变更的时间窗口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

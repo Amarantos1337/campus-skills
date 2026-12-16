@@ -1,0 +1,5 @@
+interface:
+  display_name: "线下同传引导语音覆盖核对"
+  short_description: "结合已完成听测表和场地标记，找出进入会场后没人说明频道用法的接待路径。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

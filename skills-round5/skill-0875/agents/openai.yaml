@@ -1,0 +1,5 @@
+interface:
+  display_name: "WKT 曲线换段偏差预览"
+  short_description: "用用户提供的地图曲线与容差，输出采样成折线后误差最大的区段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "拉坯壁厚剖片"
+  short_description: "对照带尺的试坯剖面和设计线，画出各高度的壁厚偏差条带。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

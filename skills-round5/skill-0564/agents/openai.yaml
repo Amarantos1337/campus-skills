@@ -1,0 +1,5 @@
+interface:
+  display_name: "方言书写借字还原卡"
+  short_description: "用流传文本与同地录音区分表音借字和语义表记，允许多个读法并列。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

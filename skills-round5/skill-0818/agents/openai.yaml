@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unicode 标识符等价例题"
+  short_description: "对用户提供的玩具标识符列出规范化形式与编译规则判定，不替换代码。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

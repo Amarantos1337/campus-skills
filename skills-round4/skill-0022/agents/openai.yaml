@@ -1,0 +1,5 @@
+interface:
+  display_name: "陶盒铰扣试合图"
+  short_description: "输入盒口和预留扣眼尺寸，绘制泥样开启时配饰可能刮到的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

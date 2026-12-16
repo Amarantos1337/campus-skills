@@ -1,0 +1,5 @@
+interface:
+  display_name: "回形纸插卡备用槽索引"
+  short_description: "以纸层插卡方位为输入，列出桌面展示活动中临时替换卡能插的备用开口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

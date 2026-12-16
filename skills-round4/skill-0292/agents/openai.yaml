@@ -1,0 +1,5 @@
+interface:
+  display_name: "水面电导分层显示"
+  short_description: "把给定剖面的深度与电导样本画成分层色带，单独标注插值跨度过大的区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

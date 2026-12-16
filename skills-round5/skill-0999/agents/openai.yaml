@@ -1,0 +1,5 @@
+interface:
+  display_name: "多工作簿引用版本指认"
+  short_description: "仅查看用户选定的表格引用地址及匹配版本，输出可能读取过时金额的公式清单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

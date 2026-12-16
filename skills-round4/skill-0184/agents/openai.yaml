@@ -1,0 +1,5 @@
+interface:
+  display_name: "泥塑小摆件底座留白"
+  short_description: "比较摆件和小型底牌的占地边界，输出文字版位不被主体压住的候选图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "梯度有限差分步长挑选"
+  short_description: "用用户函数在多档步长下的差分结果估计截断与消去区间，给出可见稳定平台。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

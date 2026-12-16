@@ -1,0 +1,5 @@
+interface:
+  display_name: "骨片部位置信等级复核"
+  short_description: "按公开教学图和既有人工标注整理形态依据，不足以定位时保留多个部位候选。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

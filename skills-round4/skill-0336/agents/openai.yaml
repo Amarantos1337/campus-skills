@@ -1,0 +1,5 @@
+interface:
+  display_name: "温湿轮巡仪器换挡断点"
+  short_description: "对比记录的采样档位、传感器规格和温湿度序列，定位潜在人为跳变。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

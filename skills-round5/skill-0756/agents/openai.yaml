@@ -1,0 +1,5 @@
+interface:
+  display_name: "主讲语种临时切换影响图"
+  short_description: "把实际发言语种时间点映射到依赖该语言作为源的中继频道，标出断供长度。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

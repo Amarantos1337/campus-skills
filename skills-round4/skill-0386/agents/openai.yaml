@@ -1,0 +1,5 @@
+interface:
+  display_name: "单次剖面中的传感器时钟偏离"
+  short_description: "从公开多通道同变事件的时间差估计漂移，保留未对齐的通道记录。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

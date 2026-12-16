@@ -1,0 +1,5 @@
+interface:
+  display_name: "保费分期对账计划"
+  short_description: "依据缴费表和实缴凭据，区分首次首期、补缴及应付未付三类记录，列出每期匹配依据。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

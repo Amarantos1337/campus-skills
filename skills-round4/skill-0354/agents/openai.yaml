@@ -1,0 +1,5 @@
+interface:
+  display_name: "空间站掩星候选复核"
+  short_description: "用公开过境记录和已录视频帧核查候选微弱遮挡，生成时间及位置容差清单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

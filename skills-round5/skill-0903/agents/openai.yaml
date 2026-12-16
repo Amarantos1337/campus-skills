@@ -1,0 +1,5 @@
+interface:
+  display_name: "天城文重排顺序课件"
+  short_description: "逐步画出底层输入字符、合字和前置元音的视觉放置次序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

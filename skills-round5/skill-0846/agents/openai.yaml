@@ -1,0 +1,5 @@
+interface:
+  display_name: "协方差矩阵半正定修单"
+  short_description: "输入四舍五入的协方差表，报告微负特征值并比较候选修正后的边际变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

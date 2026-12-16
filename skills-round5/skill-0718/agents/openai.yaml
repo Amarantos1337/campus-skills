@@ -1,0 +1,5 @@
+interface:
+  display_name: "返修结单再抽检分层"
+  short_description: "按返修次数、部件和技术员的匿名标记抽样，提供可复现抽样号与证据复查步骤。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

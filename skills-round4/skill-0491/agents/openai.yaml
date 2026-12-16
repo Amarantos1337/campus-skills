@@ -1,0 +1,5 @@
+interface:
+  display_name: "工业区厂房分期产线图"
+  short_description: "用已开放的厂房清册和工业地图把历史产线对应到各幢，标记同建筑跨期更换用途。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

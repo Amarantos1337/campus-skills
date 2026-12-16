@@ -1,0 +1,5 @@
+interface:
+  display_name: "水循环台账闭合误差定位"
+  short_description: "将进水、出水、储量变化和称重记录换到统一时间段，逐段列出无法解释的水量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "不等式约束活动集追踪"
+  short_description: "在二维玩具优化问题中按每一步解标亮贴边的约束，区分可行边与触边误差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

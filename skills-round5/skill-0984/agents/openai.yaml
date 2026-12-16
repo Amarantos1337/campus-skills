@@ -1,0 +1,5 @@
+interface:
+  display_name: "报表跨页重复表头实测"
+  short_description: "用测试表的打印区和每页切点生成纸面页序，标出孤立的续表页。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

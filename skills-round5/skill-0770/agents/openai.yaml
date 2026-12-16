@@ -1,0 +1,5 @@
+interface:
+  display_name: "同传成绩注释来源隔离"
+  short_description: "针对培训中匿名评分把对错判据绑定到原文，分开术语失误与设备听不清两类。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "剧场节目停演理由分类"
+  short_description: "把旧策演日历和公告按天气、审批、人员、设施等归类，单列没有公布原因的停演。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

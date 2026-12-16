@@ -1,0 +1,5 @@
+interface:
+  display_name: "手制餐盘边缘重心图"
+  short_description: "按称重结果和俯视轮廓估算移盘时重心偏向，给出样品对比页而非承重结论。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

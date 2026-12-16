@@ -1,0 +1,5 @@
+interface:
+  display_name: "天气卡片过期可观测测试"
+  short_description: "用虚拟时钟与合成预报定义过期展示契约，输出重开页面的边界测试。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

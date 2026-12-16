@@ -1,0 +1,5 @@
+interface:
+  display_name: "必经返回语句教学器"
+  short_description: "给定教学函数的控制流，标出从入口到结束却没有返回值的路径。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

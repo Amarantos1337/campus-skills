@@ -1,0 +1,5 @@
+interface:
+  display_name: "传统行话操作语境卡"
+  short_description: "整理有出处的行业词在不同工序的词义和例句，输出同词异义的对照卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

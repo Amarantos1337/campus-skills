@@ -1,0 +1,5 @@
+interface:
+  display_name: "区域否定助词语用对照"
+  short_description: "从许可语料中挑出反问、婉拒和普通否定的例句，对照不同代群的使用。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

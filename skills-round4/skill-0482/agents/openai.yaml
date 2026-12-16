@@ -1,0 +1,5 @@
+interface:
+  display_name: "不同时代博览会临建追踪"
+  short_description: "从展区图、拆迁通知及转用记录追踪临时展馆后续去向，不推定已拆失。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

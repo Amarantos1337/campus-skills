@@ -1,0 +1,5 @@
+interface:
+  display_name: "压模细字落笔空间"
+  short_description: "用软泥样印记录各笔画的完整度，挑出最适合试模校验的字组。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "提前到货堆存成本模拟"
+  short_description: "从提前天数、可用货位与逐日计费规则估算费用，比较提前到仓和维持原日两种场景。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

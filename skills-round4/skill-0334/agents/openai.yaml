@@ -1,0 +1,5 @@
+interface:
+  display_name: "公开激光雷达盲区层高区间"
+  short_description: "从剖面信噪比和仪器盲区条件标出不宜用于解释的低层高度。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

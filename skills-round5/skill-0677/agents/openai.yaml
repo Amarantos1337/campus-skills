@@ -1,0 +1,5 @@
+interface:
+  display_name: "宣传物地域授权交集"
+  short_description: "对照图片、录音和字体的许可地域集合与发布清单，给出所有组件同时覆盖的地域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

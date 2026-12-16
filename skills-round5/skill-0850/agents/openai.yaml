@@ -1,0 +1,5 @@
+interface:
+  display_name: "加权范数单位一致性"
+  short_description: "按变量物理尺度调整用户给的优化损失，分项展示单位选择怎样改写残差占比。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

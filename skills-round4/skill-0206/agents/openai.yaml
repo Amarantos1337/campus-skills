@@ -1,0 +1,5 @@
+interface:
+  display_name: "显微拼接的重叠计数守恒"
+  short_description: "读取带坐标的相邻视野对象表，按形状和位置消除拼缝重复计数，保留匹配证据。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "多色段染成圈落位"
+  short_description: "用纱线颜色段长和用户试钩的圈周耗线，估算下一圈的撞色点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

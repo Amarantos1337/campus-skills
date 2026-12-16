@@ -1,0 +1,5 @@
+interface:
+  display_name: "壶盖止口留量表"
+  short_description: "用盖钮下缘和壶口实测尺寸分别列出湿坯、干坯和烧后配合间隙。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

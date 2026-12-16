@@ -1,0 +1,5 @@
+interface:
+  display_name: "显露条件导致的化石缺席分析"
+  short_description: "用露出面积、覆盖率和实际镜检工作量，评价样本之间的空白是否可直接比较。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

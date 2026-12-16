@@ -1,0 +1,5 @@
+interface:
+  display_name: "布偶眼鼻前后配距"
+  short_description: "从纸样特征点换算立体填充后的左右间距，给打样者设置临时可撤卸的定位点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

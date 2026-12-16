@@ -1,0 +1,5 @@
+interface:
+  display_name: "杵击皮纹重复排位尺"
+  short_description: "由小范围试压完成的印纹间距给出避免一枚纹样重叠露边的标线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

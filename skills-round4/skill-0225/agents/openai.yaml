@@ -1,0 +1,5 @@
+interface:
+  display_name: "补偿滤光片图像偏色证据卡"
+  short_description: "根据空白视野与对照材料的色值比，归纳批次偏色来源并保留原图定位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

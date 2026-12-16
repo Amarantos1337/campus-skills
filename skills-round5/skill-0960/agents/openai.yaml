@@ -1,0 +1,5 @@
+interface:
+  display_name: "双线性纹理坐标接边说明"
+  short_description: "用两张教学贴图展示像素邻近取值权重，找出从另一子图采到颜色的边线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

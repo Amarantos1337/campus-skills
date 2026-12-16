@@ -1,0 +1,5 @@
+interface:
+  display_name: "秘鲁式与墨西哥式地区词差异表"
+  short_description: "比较已提供的两份西语会务用词，记录场景差异和需要本地人员确认的称谓。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

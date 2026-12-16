@@ -1,0 +1,5 @@
+interface:
+  display_name: "物件纪念来历树"
+  short_description: "从捐赠人口述和照片日期梳理物件制作、取得和转赠，保留缺证的关系边。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

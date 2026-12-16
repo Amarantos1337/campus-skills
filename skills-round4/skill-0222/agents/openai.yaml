@@ -1,0 +1,5 @@
+interface:
+  display_name: "电镜颗粒轮廓缩边误差"
+  short_description: "利用不同工作距离下同一标样的轮廓对比，报告边缘偏移对面积估计的影响。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

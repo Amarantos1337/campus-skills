@@ -1,0 +1,5 @@
+interface:
+  display_name: "双供份额偏差拆解"
+  short_description: "依据采购需求、两家供应商交期和目标份额，分开缺货造成的偏差与主动改单造成的偏差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "日常计量旧说换算脚注"
+  short_description: "用受访者采用的年代、行业和地方度量记录，标注米斗等词的多义数值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

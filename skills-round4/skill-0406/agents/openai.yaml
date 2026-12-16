@@ -1,0 +1,5 @@
+interface:
+  display_name: "电影广告用语时代剖面"
+  short_description: "抽样按年代与城市分层，比较同一影片宣传中明星、类型和技术表述的侧重。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

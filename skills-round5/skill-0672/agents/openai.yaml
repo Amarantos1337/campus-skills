@@ -1,0 +1,5 @@
+interface:
+  display_name: "重签电子保单副本辨认"
+  short_description: "依据签署时间、批次码和正文差异，区分换签副本与再次生效的新保单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

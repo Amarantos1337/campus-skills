@@ -1,0 +1,5 @@
+interface:
+  display_name: "尼泊尔数字字型并首对照"
+  short_description: "对双文字数字表按实际字符值和字宽排序，保证不同写法指向同一数值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

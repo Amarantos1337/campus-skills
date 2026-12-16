@@ -1,0 +1,5 @@
+interface:
+  display_name: "返修包装原附件签收补丁"
+  short_description: "按各阶段拆箱记录查出附属线缆、支架与适配头分别在哪个袋中接收，不猜是否遗失。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

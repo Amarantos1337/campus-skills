@@ -1,0 +1,5 @@
+interface:
+  display_name: "百年店铺街号重排对照"
+  short_description: "按改号公告和连续门牌记录链接各期街号，专列街道并段造成的一对多映射。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "地方戏班跨县巡演年表"
+  short_description: "用票帖和旧报串起连台日期，拆开预计行程和实际抵达的档案证据。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "拼图纸艺试插顺序"
+  short_description: "把可逆试插的连接条件绘成路线图，减少层层装完才发现中部缺片。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

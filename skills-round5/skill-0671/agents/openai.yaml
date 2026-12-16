@@ -1,0 +1,5 @@
+interface:
+  display_name: "保费优惠失效影响表"
+  short_description: "用公开或用户提供的条件和价格作为输入，列出某优惠项不再符合时的账面变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

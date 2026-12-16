@@ -1,0 +1,5 @@
+interface:
+  display_name: "返修范围与新增故障隔离"
+  short_description: "将送修登记、已确认原故障、拆检新发现分栏，用时间戳区分未在初检出现的异常。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

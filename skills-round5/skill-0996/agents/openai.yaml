@@ -1,0 +1,5 @@
+interface:
+  display_name: "模拟报价表条件格式竞合"
+  short_description: "给定优先级、停止条件和样例数字，逐格解释最终应用了哪条显示规则。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

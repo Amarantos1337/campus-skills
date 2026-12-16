@@ -1,0 +1,5 @@
+interface:
+  display_name: "物业服务公示区域表核对"
+  short_description: "用公开楼栋管理边界和服务公示画出共同管理区，标记无来源的片区归属。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

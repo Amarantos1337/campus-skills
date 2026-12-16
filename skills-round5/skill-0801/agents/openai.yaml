@@ -1,0 +1,5 @@
+interface:
+  display_name: "词法遮蔽层级图"
+  short_description: "将带同名变量的教学代码展开成作用域树，让每一次读取都连到实际声明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

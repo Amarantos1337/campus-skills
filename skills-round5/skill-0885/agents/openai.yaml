@@ -1,0 +1,5 @@
+interface:
+  display_name: "巡展路线时钟重置追踪"
+  short_description: "用带等待时钟的路线模型解释为什么中途暂停不会自动恢复全部剩余时长。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

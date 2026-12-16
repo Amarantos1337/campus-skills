@@ -1,0 +1,5 @@
+interface:
+  display_name: "基金项目阶段留存率说明"
+  short_description: "按报名、开通、达到里程和结项匿名代号估算转化率，标注不同日期截点导致的数字差异。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

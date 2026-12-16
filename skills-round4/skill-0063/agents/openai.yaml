@@ -1,0 +1,5 @@
+interface:
+  display_name: "手编流苏齐长样卡"
+  short_description: "用悬挂照片中的各束自由端长度，标记需要重分束而非一刀齐切的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "骨骼褶皱断面组织区别"
+  short_description: "把化石教学样本的标注断面分为实体、合缝与填充区，保留形态依据而不做外推。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

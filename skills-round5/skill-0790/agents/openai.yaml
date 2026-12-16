@@ -1,0 +1,5 @@
+interface:
+  display_name: "街区设施共享管理节点"
+  short_description: "从已公开项目说明列出卫生设施各时间段的管理主体角色，不包含值守人员姓名。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

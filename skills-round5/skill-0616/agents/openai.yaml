@@ -1,0 +1,5 @@
+interface:
+  display_name: "批量采购价格有效期复核"
+  short_description: "依据报价起止日期、订单确认时间和价格币种，列出按错报价周期的订单行。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

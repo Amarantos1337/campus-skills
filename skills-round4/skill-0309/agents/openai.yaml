@@ -1,0 +1,5 @@
+interface:
+  display_name: "园艺插签重号追踪"
+  short_description: "将花盆编号、照片场景与台账对照，找出盆签翻转与同号盆分布。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "视频角色原声可替换范围表"
+  short_description: "从授权条款区分改配音、剪字幕与海报台词引用，逐项标注原文出处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

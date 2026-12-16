@@ -1,0 +1,5 @@
+interface:
+  display_name: "节庆戏台赞助题名释读"
+  short_description: "用台前题匾和地方档辨别赞助人名、职业组织及年份，输出存疑字位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

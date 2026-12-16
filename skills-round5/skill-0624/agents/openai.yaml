@@ -1,0 +1,5 @@
+interface:
+  display_name: "采购订单报价单位差错检查"
+  short_description: "通过每百件、每卷等报价单位和物料用量换算，输出单价差错点与正确换算式。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

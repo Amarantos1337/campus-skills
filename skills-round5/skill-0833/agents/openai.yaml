@@ -1,0 +1,5 @@
+interface:
+  display_name: "运算图条件数标注"
+  short_description: "对小型计算图逐节点标注输入微扰增益，展示误差最大的中间表达式。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

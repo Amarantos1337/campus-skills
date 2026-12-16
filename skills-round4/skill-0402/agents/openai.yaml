@@ -1,0 +1,5 @@
+interface:
+  display_name: "报刊片名误植互证"
+  short_description: "用同日报纸的剧情广告、演员名单和影院栏比对相近片名，分列排字错误与另片。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

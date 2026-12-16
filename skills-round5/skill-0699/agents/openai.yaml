@@ -1,0 +1,5 @@
+interface:
+  display_name: "版权扣款去重归因"
+  short_description: "对照收入、退款和来源渠道结算单，纠出同一退款被冲减两次的版权账项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

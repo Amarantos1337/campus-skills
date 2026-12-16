@@ -1,0 +1,5 @@
+interface:
+  display_name: "寄售库存结算起算点核对"
+  short_description: "对照寄售合同和扫码出库事件，核算已入库未领用与已领用未结算两类货值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

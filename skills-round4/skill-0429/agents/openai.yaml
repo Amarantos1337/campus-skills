@@ -1,0 +1,5 @@
+interface:
+  display_name: "同一家庭多人记忆分歧册"
+  short_description: "按同一生活事件对齐自愿提供的访谈，保持并列说法而不强行裁定。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

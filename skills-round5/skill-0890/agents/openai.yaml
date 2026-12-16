@@ -1,0 +1,5 @@
+interface:
+  display_name: "学生实验数据标签同态映射"
+  short_description: "在合成类别代数上检验重新归类时合并是否与映射交换。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

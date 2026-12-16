@@ -1,0 +1,5 @@
+interface:
+  display_name: "双片绣样翻转配准"
+  short_description: "从前后两片纹样上各取对应拐点，输出能在双层布上重合的边缘记号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

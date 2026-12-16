@@ -1,0 +1,5 @@
+interface:
+  display_name: "晴空短波辐射包络对照"
+  short_description: "从公开实测短波和太阳高度序列拟合晴空参照，并输出被云遮挡的低辐照区段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

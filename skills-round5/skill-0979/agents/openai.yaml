@@ -1,0 +1,5 @@
+interface:
+  display_name: "统计型透视表平均数复核"
+  short_description: "展开人工样例各子组计数，说明平均的平均何时与总平均一致。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "化石边界分层描图者一致性"
+  short_description: "对同一化石图像的两份人工边界叠合，输出需要共同复核的轮廓点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

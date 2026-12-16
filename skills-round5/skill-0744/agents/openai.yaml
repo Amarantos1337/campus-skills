@@ -1,0 +1,5 @@
+interface:
+  display_name: "捐款票据拆分批次凭证"
+  short_description: "从合并入账和分部认领记录定位每笔款项对应的票据区块，单列暂未确认来源的金额。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

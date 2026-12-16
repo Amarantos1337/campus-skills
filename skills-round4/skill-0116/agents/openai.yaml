@@ -1,0 +1,5 @@
+interface:
+  display_name: "孔版印刷岛片桥位"
+  short_description: "分析可重复使用的纸质图样中会脱落的小岛，画出最少可见桥位的备选图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

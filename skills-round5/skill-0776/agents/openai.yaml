@@ -1,0 +1,5 @@
+interface:
+  display_name: "政务因换区产生地址断档定位"
+  short_description: "以历史区划代码与服务地址公开数据为输入，追出新旧区合并导致同一地址落出报表的记录。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

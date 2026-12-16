@@ -1,0 +1,5 @@
+interface:
+  display_name: "节目录像多语音轨并轨质检"
+  short_description: "对照节目单和分离音轨的时间码标出错配、过长空白与标记不明段落。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

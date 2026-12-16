@@ -1,0 +1,5 @@
+interface:
+  display_name: "年报插图授权到期页索引"
+  short_description: "把图片授权日期和年报各版本页号关联，为更新时列出过期插图所在页。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

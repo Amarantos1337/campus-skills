@@ -1,0 +1,5 @@
+interface:
+  display_name: "Voronoi 加权单元消失记"
+  short_description: "以虚构服务点的距离权值画出消失单元和因权值切换而新增的边。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "公交停靠取消消息回滚整理"
+  short_description: "把暂停、恢复和之后撤回的公开公告排序，按站点输出最后有效状态与公告链接。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

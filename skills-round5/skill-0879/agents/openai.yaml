@@ -1,0 +1,5 @@
+interface:
+  display_name: "家族树关系规则不动点"
+  short_description: "在虚构亲属表上逐轮展示规则能推出的关系，指出循环定义不会凭空产生的新边。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

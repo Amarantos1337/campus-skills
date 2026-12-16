@@ -1,0 +1,5 @@
+interface:
+  display_name: "口述访谈时间锚互证"
+  short_description: "用访谈中可核的节庆、迁校和灾害日期限定回忆区间，不把估计当准确年月。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

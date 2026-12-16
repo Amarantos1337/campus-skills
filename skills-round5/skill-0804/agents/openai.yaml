@@ -1,0 +1,5 @@
+interface:
+  display_name: "惰性列表求值轨迹"
+  short_description: "给定列表变换和取前几项的操作，标记哪些元素真正被计算。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

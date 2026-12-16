@@ -1,0 +1,5 @@
+interface:
+  display_name: "维修照明条件拍照盲区"
+  short_description: "用工位拍摄说明和前后照片测出看不清的污渍区域，为人工验收列出补拍位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

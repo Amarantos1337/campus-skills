@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸浮雕高低阶投影"
+  short_description: "按纸层厚度和斜照测试图模拟影边，选择不会盖住文字的叠纸顺位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "双针段落边缘拉扯图"
+  short_description: "根据试织片边缘与中腹宽度数据，画出边针过紧会集中的段落。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

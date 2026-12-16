@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧式饮品铺客群宣传比较"
+  short_description: "将同期广告按渠道及区域分组，统计宣传暗示的受众，而非推断真实顾客结构。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

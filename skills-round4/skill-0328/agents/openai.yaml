@@ -1,0 +1,5 @@
+interface:
+  display_name: "气溶胶光学厚度有效像元账"
+  short_description: "依据公开质量位和云边掩码计算有效采样面积，列出缺测主因。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

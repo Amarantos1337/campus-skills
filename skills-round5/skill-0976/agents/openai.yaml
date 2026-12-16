@@ -1,0 +1,5 @@
+interface:
+  display_name: "动态数组溢出占格预览"
+  short_description: "依据样例的过滤公式与周边现有单元格，输出预计溢出边界和首个障碍格。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

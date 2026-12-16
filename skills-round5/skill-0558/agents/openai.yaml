@@ -1,0 +1,5 @@
+interface:
+  display_name: "历史音标迁移不确定表"
+  short_description: "对照不同整理年代使用的注音体例和语例，输出严格等值和需要人工辨音的符号对。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

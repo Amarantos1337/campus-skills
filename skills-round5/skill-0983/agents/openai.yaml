@@ -1,0 +1,5 @@
+interface:
+  display_name: "Excel 类型提升规则教例"
+  short_description: "展示测试公式中的布尔、数字文本与错误标记如何在特定运算下变值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

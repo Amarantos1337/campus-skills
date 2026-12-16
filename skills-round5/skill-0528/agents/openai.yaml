@@ -1,0 +1,5 @@
+interface:
+  display_name: "书信套语年代变化透视"
+  short_description: "用书信语料最后两行提取敬语及落款格式的变迁，注明资料群体不能代表所有人。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "素色玻璃纹向排布"
+  short_description: "按用户标注的流纹轴线排列预裁片，输出接续或刻意旋转两种草图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

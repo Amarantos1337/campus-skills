@@ -1,0 +1,5 @@
+interface:
+  display_name: "老字号连锁开设年份核对"
+  short_description: "结合分号印章、公开票据和招聘广告，分别推定营业、筹备与搬迁时间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

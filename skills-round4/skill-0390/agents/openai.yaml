@@ -1,0 +1,5 @@
+interface:
+  display_name: "海岸台阶干湿界短时错位"
+  short_description: "将已拍固定位置的干湿边与公开潮时对齐，标记浪涌导致的临时越界。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

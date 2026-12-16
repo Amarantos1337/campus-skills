@@ -1,0 +1,5 @@
+interface:
+  display_name: "戏曲手抄演出本流传痕迹"
+  short_description: "比较开放演出本中的涂改圈点、场口标识和抄手时间，避免混成作者原稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "失传影片画格出处索引"
+  short_description: "将海报、影刊和收藏目录中的画格按边框和署名去重，给出最早可见印刷出处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

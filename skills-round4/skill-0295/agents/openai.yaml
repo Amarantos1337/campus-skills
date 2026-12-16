@@ -1,0 +1,5 @@
+interface:
+  display_name: "容器蒸发的水面面积调节"
+  short_description: "利用各时刻液深和容器内径规格，折算日均蒸发量，区分面积变小造成的影响。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

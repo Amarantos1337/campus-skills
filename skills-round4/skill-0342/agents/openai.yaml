@@ -1,0 +1,5 @@
+interface:
+  display_name: "天空气辉长曝光帧梯度复查"
+  short_description: "利用定标图和邻帧背景区分可见长周期梯度与单帧暗角，输出候选带。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

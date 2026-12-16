@@ -1,0 +1,5 @@
+interface:
+  display_name: "公益接待预约场次取消影响"
+  short_description: "将已完成接待和取消后已改约记录分别计算，输出仍未兑现的服务量，不把重新预约另计。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

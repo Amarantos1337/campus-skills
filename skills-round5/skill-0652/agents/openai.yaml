@@ -1,0 +1,5 @@
+interface:
+  display_name: "累计与逐次免赔对照片"
+  short_description: "给定脱敏费用明细及明确规则，分别跑两种免赔口径，输出计算例和假设。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

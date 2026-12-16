@@ -1,0 +1,5 @@
+interface:
+  display_name: "历史图像陈列细节放大选择"
+  short_description: "以小样和实测观展距离评估细节是否能被辨认，从不遮原图的局部中推荐图窗位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

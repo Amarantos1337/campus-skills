@@ -1,0 +1,5 @@
+interface:
+  display_name: "平面齐次缩放误差检查"
+  short_description: "给定配准点和投影矩阵，把齐次除法前后的误差投到每个像素位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

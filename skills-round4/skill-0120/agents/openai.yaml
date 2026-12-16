@@ -1,0 +1,5 @@
+interface:
+  display_name: "反书口凹槽厚度账"
+  short_description: "收集现有小册折边、护封和闭合皮扣厚度，对三处局部凸起给出互不干涉检查。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "市政问卷重复选项口径对照"
+  short_description: "对同一问题的不同问卷版本检查选项是否部分包含，列出能跨年比较的选项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

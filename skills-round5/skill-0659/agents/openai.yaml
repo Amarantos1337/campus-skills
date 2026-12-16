@@ -1,0 +1,5 @@
+interface:
+  display_name: "保单标的增删时间轴"
+  short_description: "根据变更申请和保险公司确认日期整理标的加入与退出时间，不把申请当天当作生效。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

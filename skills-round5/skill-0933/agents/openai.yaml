@@ -1,0 +1,5 @@
+interface:
+  display_name: "语音输入断句可恢复性测试"
+  short_description: "输入脱敏口述片段和理想句界，点出何时能在同一命令中补救断句。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

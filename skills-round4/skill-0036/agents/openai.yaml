@@ -1,0 +1,5 @@
+interface:
+  display_name: "贝母镶片亮暗朝向"
+  short_description: "按每块贝母样片的三方向照片做亮面朝向牌，方便贴成连续的流光效果。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

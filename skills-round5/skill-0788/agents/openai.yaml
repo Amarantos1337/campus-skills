@@ -1,0 +1,5 @@
+interface:
+  display_name: "公共建设调研采样路径偏差"
+  short_description: "用匿名记录和观察路段比较志愿样本的覆盖偏斜，画出有数据与空白区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "志愿活动证据最小披露版"
+  short_description: "按需提供的服务证明字段从原录入导出关键信息清单，单列应保留内部但不随件发送的字段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

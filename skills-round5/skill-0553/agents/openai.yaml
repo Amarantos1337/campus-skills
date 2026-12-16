@@ -1,0 +1,5 @@
+interface:
+  display_name: "方言趋向词语法定位"
+  short_description: "汇集口语标注样本，统计趋向词位于动词前后以及与否定词共现的方法。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

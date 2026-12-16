@@ -1,0 +1,5 @@
+interface:
+  display_name: "自适应积分节点账"
+  short_description: "把每次求积的新增采样点映射到原区间，展示预算主要分给了哪一处不光滑。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

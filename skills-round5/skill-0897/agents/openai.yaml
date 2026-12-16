@@ -1,0 +1,5 @@
+interface:
+  display_name: "离线电子白板操作交换图"
+  short_description: "输入两人的虚构批注操作，指出哪些可以安全交换顺序而不改变视觉输出。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

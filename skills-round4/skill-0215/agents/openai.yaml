@@ -1,0 +1,5 @@
+interface:
+  display_name: "相衬暗晕范围审计"
+  short_description: "以手工标注边界和背景剖面区分样品与暗晕，给出面积是否明显偏大的批次。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

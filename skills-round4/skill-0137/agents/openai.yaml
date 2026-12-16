@@ -1,0 +1,5 @@
+interface:
+  display_name: "叠纸层边框露白率"
+  short_description: "从多层卡纸成品正视图量度露出的各圈边宽，输出边缘是否需要补贴区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

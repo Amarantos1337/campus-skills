@@ -1,0 +1,5 @@
+interface:
+  display_name: "化石分类名的同物异名歧义"
+  short_description: "用权威分类对照和样本历史，生成一对多命名映射并保留存疑条目。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

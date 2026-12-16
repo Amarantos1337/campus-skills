@@ -1,0 +1,5 @@
+interface:
+  display_name: "藏书票重复压印中心"
+  short_description: "根据两次试印痕的轮廓坐标确定错印偏移，预览下一张定位框。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

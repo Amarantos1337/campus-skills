@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧式电影票面价格口径换算"
+  short_description: "用分区票价、团体折扣和同时期当地币制，分开名义票价与实际应付额。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

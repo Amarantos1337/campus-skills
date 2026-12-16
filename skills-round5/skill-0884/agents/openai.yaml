@@ -1,0 +1,5 @@
+interface:
+  display_name: "家庭照片筛选性质书写"
+  short_description: "以日期、设备和相册筛选规则为例，生成交换滤镜次序应不应同结果的案例。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "层位单据循环依赖核验"
+  short_description: "读取开挖记录里的早晚关系，绘制层位有向图并标记关系闭环及冲突原句。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

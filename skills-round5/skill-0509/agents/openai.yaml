@@ -1,0 +1,5 @@
+interface:
+  display_name: "舞谱单人动作与队形转换对读"
+  short_description: "把公开人物舞谱和队形图按小节并列，标出单人动作无法解释的集体变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

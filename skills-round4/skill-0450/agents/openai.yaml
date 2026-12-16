@@ -1,0 +1,5 @@
+interface:
+  display_name: "口述录制即席补记定位"
+  short_description: "将访谈员场记的补述位置锚定到时间码，区别本人补充与采集者旁注。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

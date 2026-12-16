@@ -1,0 +1,5 @@
+interface:
+  display_name: "层云破口阴影移动关联"
+  short_description: "利用已拍亮度格图和同步风记录评价地面影区边缘与云底走向是否一致。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "植株倒伏后株高记录改口径"
+  short_description: "用倒伏角与测量点标记核对“株长”和“垂直高度”，重建可比较字段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

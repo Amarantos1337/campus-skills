@@ -1,0 +1,5 @@
+interface:
+  display_name: "双头编织错面提示"
+  short_description: "按文字针谱和翻面规则追踪左右手操作，区分正面方向与照片方向。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

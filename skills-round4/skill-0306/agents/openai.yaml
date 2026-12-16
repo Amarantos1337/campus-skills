@@ -1,0 +1,5 @@
+interface:
+  display_name: "温室放风窗附近测点偏置"
+  short_description: "根据温室图和布点记录估计邻近窗口的系统差，输出需独立分层的区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

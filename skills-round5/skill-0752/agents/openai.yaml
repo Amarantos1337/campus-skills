@@ -1,0 +1,5 @@
+interface:
+  display_name: "远程双会场串音来源标点"
+  short_description: "依据监听人记录和通道测试卡归纳串音发生时的会场与源频道，给出复测顺序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

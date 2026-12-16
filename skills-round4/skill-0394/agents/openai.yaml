@@ -1,0 +1,5 @@
+interface:
+  display_name: "海洋站同址异名沿革索引"
+  short_description: "依据公开站名、坐标允许误差及启停年对照不同档案，区分改名与换址。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

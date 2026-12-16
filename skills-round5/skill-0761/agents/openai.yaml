@@ -1,0 +1,5 @@
+interface:
+  display_name: "联合发布译名冻结清单"
+  short_description: "把双语发布稿内的专名和释名版本映射到同一冻结日期，列出发布后一方仍用旧版的地方。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

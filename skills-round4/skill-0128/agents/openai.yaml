@@ -1,0 +1,5 @@
+interface:
+  display_name: "立体纸卡开合碰线"
+  short_description: "输入纸铰链位置和弹出面范围，画卡片半开时两个面相撞的区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

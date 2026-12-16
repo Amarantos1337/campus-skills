@@ -1,0 +1,5 @@
+interface:
+  display_name: "采集批号重启断点追踪"
+  short_description: "从年代、探方与作业日记切分重复启用的批号，生成不混淆的组合索引。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

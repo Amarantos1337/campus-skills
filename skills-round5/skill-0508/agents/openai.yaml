@@ -1,0 +1,5 @@
+interface:
+  display_name: "经典场面调度版本对照"
+  short_description: "用正式演出记录和舞台图对比同一段出入场表，注明复排和原演的不同。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

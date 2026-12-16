@@ -1,0 +1,5 @@
+interface:
+  display_name: "反射望远镜星点非圆方向记录"
+  short_description: "在公开焦点扫描图中量化椭圆方向变化，生成不含维修建议的观测证据簿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

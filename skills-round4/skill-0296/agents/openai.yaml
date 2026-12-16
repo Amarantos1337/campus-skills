@@ -1,0 +1,5 @@
+interface:
+  display_name: "水力梯度阶梯响应分区"
+  short_description: "给低压实验台的水头和流量时序分相，标出阶跃后的稳态响应与短暂滞后。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

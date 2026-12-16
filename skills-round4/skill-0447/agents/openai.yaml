@@ -1,0 +1,5 @@
+interface:
+  display_name: "职业入行路径代际剖面"
+  short_description: "按匿名经历卡区分学徒、正规培训和内部转岗，从年代比较路径比例。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

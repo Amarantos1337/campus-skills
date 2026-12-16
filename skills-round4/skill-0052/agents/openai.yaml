@@ -1,0 +1,5 @@
+interface:
+  display_name: "环钩起始线漂移图"
+  short_description: "从试钩照片标记每圈接起点，画出接缝在外轮廓上的转移曲线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

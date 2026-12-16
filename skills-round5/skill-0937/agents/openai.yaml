@@ -1,0 +1,5 @@
+interface:
+  display_name: "室内导航方向词可辨性"
+  short_description: "用试用记录和匿名房间路线检验左前、正前等语音提示在岔路是否混淆。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

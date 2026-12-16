@@ -1,0 +1,5 @@
+interface:
+  display_name: "小屏单手输入撤错机会图"
+  short_description: "通过合成单手操作轨迹统计哪些键位最难在提交前撤错，给出布局对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "费用预付与最终赔付款分拆"
+  short_description: "按时间点和收款凭据对同一匿名事件做算术核对，防止预付款被算两次。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

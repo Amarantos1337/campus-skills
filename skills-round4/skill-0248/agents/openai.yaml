@@ -1,0 +1,5 @@
+interface:
+  display_name: "墓志异体字置信别名索引"
+  short_description: "对公开释文里的异体、缺字和暧昧释读建别名索引，不把推测混入原文。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

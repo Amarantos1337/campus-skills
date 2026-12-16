@@ -1,0 +1,5 @@
+interface:
+  display_name: "授权付费币种与银行入账差额"
+  short_description: "按合同币种、用户提供汇率和实收单拆分换汇、手续费与未明差额。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "多基金共同资助金额封顶"
+  short_description: "输入公开资助条件、项目成本行和各基金已承担金额，查出同一凭证被申报超过账面金额的部分。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

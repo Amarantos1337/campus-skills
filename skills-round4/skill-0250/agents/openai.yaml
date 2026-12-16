@@ -1,0 +1,5 @@
+interface:
+  display_name: "文化层样品重量归一复算"
+  short_description: "根据筛分前总质量和有效采样量重新比较出土物数量，区分小样波动与密度差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

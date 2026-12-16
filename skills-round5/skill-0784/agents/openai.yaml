@@ -1,0 +1,5 @@
+interface:
+  display_name: "路面开挖完工公开节点对账"
+  short_description: "将开挖许可公告与公开完工消息对照，提示哪条道路只看到延期但没看到恢复记录。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

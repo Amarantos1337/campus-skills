@@ -1,0 +1,5 @@
+interface:
+  display_name: "影评首发与重刊时间线"
+  short_description: "用剪报版次、署名和纸刊日期拆开同一篇影评的首发、节录和再发表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

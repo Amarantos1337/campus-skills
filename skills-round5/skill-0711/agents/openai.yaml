@@ -1,0 +1,5 @@
+interface:
+  display_name: "维修工位防遗落暂存盘"
+  short_description: "根据拆机盘分区、紧固件计数和复装检查，标出可能因配件多算而被误记归位的工位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

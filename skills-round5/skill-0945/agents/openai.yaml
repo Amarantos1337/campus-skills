@@ -1,0 +1,5 @@
+interface:
+  display_name: "常用公共终端纸面退路卡"
+  short_description: "把给定的数字服务指引中必须扫码的步骤标出来，整理经提供方证实的非手机入口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

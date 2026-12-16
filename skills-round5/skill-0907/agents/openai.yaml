@@ -1,0 +1,5 @@
+interface:
+  display_name: "希伯来语经文附点占高检查"
+  short_description: "根据公开短句的附点位置计算上下行安全间距，输出试排预览。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

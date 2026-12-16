@@ -1,0 +1,5 @@
+interface:
+  display_name: "平场光源渐变与探测器响应拆分"
+  short_description: "用不同时刻的平场序列与同一光源位置对照，分开稳定像元差和位置相关光照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

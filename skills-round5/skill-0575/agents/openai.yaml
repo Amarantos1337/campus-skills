@@ -1,0 +1,5 @@
+interface:
+  display_name: "地方说唱词口语词义逃逸检查"
+  short_description: "用近代唱本与同期语例辨识因情节语体造成的特殊词义，不把它当今日日常词义。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

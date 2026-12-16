@@ -1,0 +1,5 @@
+interface:
+  display_name: "室内灯光情景状态合并"
+  short_description: "利用仅开关场景的事件规格识别在任何后续操作下都等价的状态对。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

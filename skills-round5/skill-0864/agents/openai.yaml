@@ -1,0 +1,5 @@
+interface:
+  display_name: "PLY 属性兼容卡"
+  short_description: "把两份合成点云头部属性的元素类型与顺序并排，给出可无损交接的字段映射。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

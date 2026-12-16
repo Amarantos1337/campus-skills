@@ -1,0 +1,5 @@
+interface:
+  display_name: "史料人物别讳互证图"
+  short_description: "从署名、诗文和题签对齐本名、字、号的使用，分开后人假托和不确定归属。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

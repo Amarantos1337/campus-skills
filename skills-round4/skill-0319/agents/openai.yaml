@@ -1,0 +1,5 @@
+interface:
+  display_name: "批次种子小样代表性评估"
+  short_description: "比较样袋来源、取样方式和粒重方差，列出批间差异是否超出抽样误差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

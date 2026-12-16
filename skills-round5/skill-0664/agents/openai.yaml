@@ -1,0 +1,5 @@
+interface:
+  display_name: "续保前后责任完整差异列印"
+  short_description: "核对两版本条款责任、除外条件与限制小项，分别列出删去、改窄和新加入部分。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

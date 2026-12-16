@@ -1,0 +1,5 @@
+interface:
+  display_name: "两站低温日计量时界统一"
+  short_description: "依据日统计定义与逐时记录换算本地日，输出因跨午夜而改变归属的极值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

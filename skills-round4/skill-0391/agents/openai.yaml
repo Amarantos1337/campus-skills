@@ -1,0 +1,5 @@
+interface:
+  display_name: "浮式温度计日晒偏暖识别"
+  short_description: "比较公开浮标表层、较深层与太阳高度，整理独立日晒疑点，不指认故障。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "配给时期家庭菜谱流通图"
+  short_description: "把办事处简报、食谱节录和公开家书串联，区分原刊、转抄和习惯记忆。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "考古材料打包混袋预警"
+  short_description: "基于出土编号、材质与旧袋标签比对装箱影片，列出可能被混放的袋号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

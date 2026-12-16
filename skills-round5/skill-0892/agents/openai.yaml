@@ -1,0 +1,5 @@
+interface:
+  display_name: "礼堂预约承诺细化反例"
+  short_description: "用抽象的可预约状态与含候补的细化模型比较冲突提示是否保持原语义。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

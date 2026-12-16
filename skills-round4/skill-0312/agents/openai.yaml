@@ -1,0 +1,5 @@
+interface:
+  display_name: "滴灌接杯测量的首尾差"
+  short_description: "读取低压园艺滴灌的各测点固定时长接杯量，输出均匀度和误差分布。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

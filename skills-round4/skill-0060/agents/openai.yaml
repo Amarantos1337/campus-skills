@@ -1,0 +1,5 @@
+interface:
+  display_name: "压纱梭来回方向卡"
+  short_description: "按引纬步骤和换色动作记录梭子停在哪侧，输出下一轮接续位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

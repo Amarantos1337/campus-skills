@@ -1,0 +1,5 @@
+interface:
+  display_name: "地方译制片声音版本树"
+  short_description: "用播映记录和配音表区分重配、删改及电视重播版本，标注可确认来源。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

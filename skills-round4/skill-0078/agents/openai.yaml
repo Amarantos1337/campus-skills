@@ -1,0 +1,5 @@
+interface:
+  display_name: "缎面绣针脚变长分区"
+  short_description: "按手绘叶脉方向和轮廓指定变长点，使叶尖和中段针路过渡容易核对。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

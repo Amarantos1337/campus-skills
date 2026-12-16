@@ -1,0 +1,5 @@
+interface:
+  display_name: "数据 GIF 时间精度试算"
+  short_description: "给定科学动画的目标帧时长，将容器时间单位造成的累积漂移逐段列出。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

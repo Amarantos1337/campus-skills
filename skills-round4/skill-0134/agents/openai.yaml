@@ -1,0 +1,5 @@
+interface:
+  display_name: "弹动折纸片槽钩容差"
+  short_description: "用手作样片的试装数据选择较顺畅的槽口区间，记录不适用于该尺寸的孔。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

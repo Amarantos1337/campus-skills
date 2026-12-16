@@ -1,0 +1,5 @@
+interface:
+  display_name: "现成素材署名位置核对"
+  short_description: "将许可要求的署名文字和应出现的位置匹配导出预览，给出具体漏页和缺词。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

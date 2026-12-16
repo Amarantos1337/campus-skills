@@ -1,0 +1,5 @@
+interface:
+  display_name: "展映场次次数上限盘点"
+  short_description: "用合同次数、取消重开规则及历史放映日志，标注每种统计口径下的剩余场次。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

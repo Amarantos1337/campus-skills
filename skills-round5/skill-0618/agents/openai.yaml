@@ -1,0 +1,5 @@
+interface:
+  display_name: "供应商分层分包披露图"
+  short_description: "按正式提供的分包与再分包名单画清工序关系，标出发票主体与实际加工方不能对应的节点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

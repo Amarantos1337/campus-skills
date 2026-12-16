@@ -1,0 +1,5 @@
+interface:
+  display_name: "蜂巢纸球接点色谱"
+  short_description: "把分层粘接图转换成展开展台的颜色序列，标出相邻两列接点对不齐的层。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

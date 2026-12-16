@@ -1,0 +1,5 @@
+interface:
+  display_name: "老挝语上标元音裁边查验"
+  short_description: "用布局区和固定样句扫描附标越出字框的位置，输出可能截断的行。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "空托盘跨网点余数盘账"
+  short_description: "按托盘池周转单和调拨计划统计各点净留存，发现可用托盘数被未卸货托盘虚增的问题。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "杯柄握距手型册"
+  short_description: "按握持照片上标注的指节位置，绘制三个握持动作各自需要的柄内净空。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

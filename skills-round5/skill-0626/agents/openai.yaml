@@ -1,0 +1,5 @@
+interface:
+  display_name: "分单总单包件勾稽"
+  short_description: "根据主单与分单的件数、分票批号和合并声明，找出少算或被双重纳入的包件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

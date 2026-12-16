@@ -1,0 +1,5 @@
+interface:
+  display_name: "递归尾位置识别课件"
+  short_description: "根据表达式返回路径找出真正的尾调用，并说明哪一步后续运算阻止了转换。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

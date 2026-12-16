@@ -1,0 +1,5 @@
+interface:
+  display_name: "讲者换片口译提示时戳合并"
+  short_description: "用讲者实际切片标记和译员记录定位滞后超过约定秒数的页，输出可复盘节点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

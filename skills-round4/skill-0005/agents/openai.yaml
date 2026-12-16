@@ -1,0 +1,5 @@
+interface:
+  display_name: "浅盘支足转印图"
+  short_description: "按平面转印留下的着色点绘出足圈实际落地点，区分局部缺口和整体跷脚。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

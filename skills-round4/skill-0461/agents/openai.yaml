@@ -1,0 +1,5 @@
+interface:
+  display_name: "港口食材进口旧单位归一"
+  short_description: "读取报表中的净重、桶和包，对照当年口岸定义换算，并保留未明口径。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

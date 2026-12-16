@@ -1,0 +1,5 @@
+interface:
+  display_name: "展柜化石受光前后对照"
+  short_description: "配准已有展柜与暗存照片的参考灰卡，区分光线差异和可重复的色差变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

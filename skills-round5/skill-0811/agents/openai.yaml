@@ -1,0 +1,5 @@
+interface:
+  display_name: "生成器委托值传递"
+  short_description: "用主生成器和子生成器示例，将产出值、发入值与子生成器返回值区别展示。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "回忆录纪念时间尺度排序"
+  short_description: "将倒叙插入的当事时间与出版年份分开，生成不省略读者情绪结构的双时间轴。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

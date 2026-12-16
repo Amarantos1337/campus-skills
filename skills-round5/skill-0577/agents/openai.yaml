@@ -1,0 +1,5 @@
+interface:
+  display_name: "展览旧图册与网上说明年代对照"
+  short_description: "逐版比对同一展件说明的定年范围，标出馆方更新和未注明传承的图册旧说。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

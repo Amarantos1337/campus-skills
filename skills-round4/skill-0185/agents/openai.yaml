@@ -1,0 +1,5 @@
+interface:
+  display_name: "白模转台背景极角"
+  short_description: "按白模轮廓、摄像影棚纸宽和拟拍角度选择不会拍出背景侧缘的摆轴位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

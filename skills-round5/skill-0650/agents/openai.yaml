@@ -1,0 +1,5 @@
+interface:
+  display_name: "退运源出库单追链"
+  short_description: "用原运单、退运关联号和回仓签收单区分客户拒收退回与主动召回批次。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

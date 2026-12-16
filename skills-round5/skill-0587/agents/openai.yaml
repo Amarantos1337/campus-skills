@@ -1,0 +1,5 @@
+interface:
+  display_name: "全景复原插图可信度涂层"
+  short_description: "按每块复原区域独立记证据类型和置信度，生成观众能开关查看的证据图例。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

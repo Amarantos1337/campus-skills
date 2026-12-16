@@ -1,0 +1,5 @@
+interface:
+  display_name: "中空陈列模型边缘遮幕"
+  short_description: "依据展示视点标出会看见侧边采空的方向，画出加装遮幕的外轮廓。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

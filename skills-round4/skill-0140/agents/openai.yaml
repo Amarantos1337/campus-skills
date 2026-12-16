@@ -1,0 +1,5 @@
+interface:
+  display_name: "折纸连片收拢包络"
+  short_description: "依据纸片小模型的折合图画出闭合后的最大轮廓，避免容器盒口尺寸误估。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

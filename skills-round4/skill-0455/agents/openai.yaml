@@ -1,0 +1,5 @@
+interface:
+  display_name: "民间点心名称迁移证据图"
+  short_description: "把商标公告、菜单和地方食志按地点及时间与译名连在一起，排除无出处的说法。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

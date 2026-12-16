@@ -1,0 +1,5 @@
+interface:
+  display_name: "接力展借件来源措辞比较"
+  short_description: "将借展协议已获准公开的署名与展厅用语对读，区分长期收藏、来源和当期借出方。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

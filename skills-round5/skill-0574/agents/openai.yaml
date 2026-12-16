@@ -1,0 +1,5 @@
+interface:
+  display_name: "历史韵书条目反切链对读"
+  short_description: "从影印韵书提取上字、下字和被切字，标记相互解释的循环与异本分歧。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

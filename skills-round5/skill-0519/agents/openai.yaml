@@ -1,0 +1,5 @@
+interface:
+  display_name: "不同剧种角色称号对照"
+  short_description: "用地方剧团说明对比相似角色名称在嗓音、剧情任务与程式上的差别。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "售后调查实验服务分层"
+  short_description: "用匿名调查得分和故障层级比较同等级维修的反馈，避免复杂工单比例偏斜影响排名。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

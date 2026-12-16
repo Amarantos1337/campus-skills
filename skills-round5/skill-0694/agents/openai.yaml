@@ -1,0 +1,5 @@
+interface:
+  display_name: "合同图层源文件交付条件核查"
+  short_description: "用文件目录和许可条款映射可交付效果图与限制交付图层，单列需脱敏客户信息的部分。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "许可区域宣传上线冻结表"
+  short_description: "将限制区与素材发布日期和直播开播节点并列，预检哪些素材窗口没有确认授权。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

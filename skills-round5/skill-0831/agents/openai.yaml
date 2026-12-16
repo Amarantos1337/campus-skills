@@ -1,0 +1,5 @@
+interface:
+  display_name: "卷积离散化端点补齐"
+  short_description: "输入短信号与已知核，对比补零、镜像和循环延拓怎样改变边沿点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

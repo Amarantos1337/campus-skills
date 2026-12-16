@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧式建筑通风口历史用法参证"
+  short_description: "结合旧使用说明和分期平面解释开口用途，区分美学装饰、功能构造和未知。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

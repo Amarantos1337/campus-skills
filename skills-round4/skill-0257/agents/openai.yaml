@@ -1,0 +1,5 @@
+interface:
+  display_name: "珊瑚横断条带的缺年下界"
+  short_description: "根据连续环带扫图识别断裂与无法分辨处，仅报告可确证的年数下界。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

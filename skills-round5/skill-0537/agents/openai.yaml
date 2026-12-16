@@ -1,0 +1,5 @@
+interface:
+  display_name: "私人收藏再著录历史"
+  short_description: "从已刊题记、藏印和售书目录串联物品历次著录，不判断价值和真伪。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

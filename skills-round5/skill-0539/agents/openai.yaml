@@ -1,0 +1,5 @@
+interface:
+  display_name: "信件代笔程度证据分层"
+  short_description: "用公开手稿差异和明确说明区分口授、代署、誊录与全信亲笔，不做笔迹鉴定。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

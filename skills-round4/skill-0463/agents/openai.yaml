@@ -1,0 +1,5 @@
+interface:
+  display_name: "副食票证适用范围复原"
+  short_description: "读已公开的票样和地方供应办法，分别记录地域、月份、品类与例外。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

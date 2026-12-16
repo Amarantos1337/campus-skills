@@ -1,0 +1,5 @@
+interface:
+  display_name: "眼动停留误触复盘"
+  short_description: "用自愿提供的匿名点位轨迹及目标时间窗区分扫过与有意停留。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

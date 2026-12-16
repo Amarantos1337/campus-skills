@@ -1,0 +1,5 @@
+interface:
+  display_name: "演出换角前后节目单版本树"
+  short_description: "按印刷日期和改贴位置区分原拟演员、临场替换及媒体误记。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

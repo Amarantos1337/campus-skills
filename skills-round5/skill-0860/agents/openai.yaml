@@ -1,0 +1,5 @@
+interface:
+  display_name: "VOTable 坐标语义映射"
+  short_description: "从公开天文表示例提取 UCD 字段和单位，输出可用于离线读表的列词典。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

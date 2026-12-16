@@ -1,0 +1,5 @@
+interface:
+  display_name: "地方戏口语与舞台词频剖面"
+  short_description: "对齐授权文本的同类表达，比较舞台选择与口语自然分布的差别。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

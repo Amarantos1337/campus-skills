@@ -1,0 +1,5 @@
+interface:
+  display_name: "书信往来节奏缺口表"
+  short_description: "按收件时间画累积曲线，区别信件中确有提及的遗失和可能尚未找到的空期。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

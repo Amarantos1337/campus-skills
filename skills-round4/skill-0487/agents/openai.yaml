@@ -1,0 +1,5 @@
+interface:
+  display_name: "迁建构件旧位置重建表"
+  short_description: "按旧照片上的构件特征和移装档记录原位置、现位置及仅能猜测的关系。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

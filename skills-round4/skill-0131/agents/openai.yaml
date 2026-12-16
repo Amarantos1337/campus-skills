@@ -1,0 +1,5 @@
+interface:
+  display_name: "拼贴纸样颜色借位"
+  short_description: "根据剩料形状、剩料色带和整图缺角，建议再利用哪一片无需另裁。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

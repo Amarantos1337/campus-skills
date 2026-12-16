@@ -1,0 +1,5 @@
+interface:
+  display_name: "苏绣色档过渡放样"
+  short_description: "按已有绣线色卡和目标面片标出相邻色档交错区，而不推定照片真实颜色。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

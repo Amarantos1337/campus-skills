@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧校舍冠名更动与用途表"
+  short_description: "读题匾、开办公告和校志，分别登记建筑命名与校园机构实际使用年代。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "返还设备状态可见信息清单"
+  short_description: "逐项核对专门用于交付的状态照片是否留有非本次工单的信息，给出待审查标记。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "最小采购倍数并单测算"
+  short_description: "用零件需求日、供应商箱规和保管期限，给出能共用同一箱规的订单组合及多买余量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

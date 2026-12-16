@@ -1,0 +1,5 @@
+interface:
+  display_name: "腕足壳体非对称复量"
+  short_description: "用轮廓图和中轴线输出左右面积差，并区分破损样本带来的偏差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

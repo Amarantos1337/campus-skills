@@ -1,0 +1,5 @@
+interface:
+  display_name: "陪展复刻品证物界限卡"
+  short_description: "依据展方注明的复制来源与制作年代解释复刻辅助说明的范围，避免观众误当原件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

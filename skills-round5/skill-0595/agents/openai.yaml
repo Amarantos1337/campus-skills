@@ -1,0 +1,5 @@
+interface:
+  display_name: "单件展品跨文化分类词桥"
+  short_description: "对读馆藏分类与产生地自用术语，给出检索入口和不能直译的空档。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

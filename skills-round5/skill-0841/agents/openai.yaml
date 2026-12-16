@@ -1,0 +1,5 @@
+interface:
+  display_name: "慢变基线与尖峰分离"
+  short_description: "用给定带宽和人工标注的基线样本比较两类平滑器，输出对尖峰高度的保真度。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "曝光头尾时间基准转换"
+  short_description: "把同一批次 FITS 表头的起始、中心和结束时刻统一到一列，并记录UTC与本地钟差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

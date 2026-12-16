@@ -1,0 +1,5 @@
+interface:
+  display_name: "公益演出选曲授权边界"
+  short_description: "用节目单逐条区别彩排、现场、录播和直播，输出用户提供许可下的覆盖矩阵。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "理赔费用单据税额分列"
+  short_description: "按单据原文拆出含税、未税与无法判定的金额，不自行选择补偿口径。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

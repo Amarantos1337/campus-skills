@@ -1,0 +1,5 @@
+interface:
+  display_name: "量水堰零点偏差复算"
+  short_description: "结合量水堰空槽读数、坡比和流量计对照，输出实验曲线对零点漂移的敏感性。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

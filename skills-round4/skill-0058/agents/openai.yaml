@@ -1,0 +1,5 @@
+interface:
+  display_name: "无缝圆肩加针分散表"
+  short_description: "输入装饰段位置和总加针数，给出不把加针点集中在同一条纹上的排布。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

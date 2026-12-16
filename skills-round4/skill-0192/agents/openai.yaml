@@ -1,0 +1,5 @@
+interface:
+  display_name: "微缩雕像标牌视差重影"
+  short_description: "以两种站点看成品姿势是否遮读标牌，给标牌左右微移位置候选。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "湖面剖面取样点深度分层权重"
+  short_description: "用公开水质和水深面积表按水层计算总体均值，避免按测点数量直接平均。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

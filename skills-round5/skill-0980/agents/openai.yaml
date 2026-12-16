@@ -1,0 +1,5 @@
+interface:
+  display_name: "数据表运算输入替换轨迹"
+  short_description: "用合成参数网格展示表格评估时究竟覆盖哪一处输入格。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

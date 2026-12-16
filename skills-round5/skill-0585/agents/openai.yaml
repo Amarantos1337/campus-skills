@@ -1,0 +1,5 @@
+interface:
+  display_name: "陈列照片清洁修复说明边界"
+  short_description: "从馆方公开处理日志标出展示图经过何种处理，区别清洁、数字增强和原貌。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

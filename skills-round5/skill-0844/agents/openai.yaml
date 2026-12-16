@@ -1,0 +1,5 @@
+interface:
+  display_name: "球谐截断误差展示"
+  short_description: "根据用户提供的低阶球谐系数，画出删去某个阶次后的全方向误差带。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

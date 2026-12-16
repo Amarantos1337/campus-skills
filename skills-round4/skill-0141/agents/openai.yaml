@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸岩洞景物前后挡视"
+  short_description: "用纸艺立体场景的底座俯视图和观察角度选择人物前后进深。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

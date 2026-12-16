@@ -1,0 +1,5 @@
+interface:
+  display_name: "双面马赛克校正面图"
+  short_description: "从正装和反贴两种草图标注纹样朝向，导出文字和人物左右是否镜像的检查页。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

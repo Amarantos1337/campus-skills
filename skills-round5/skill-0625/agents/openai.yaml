@@ -1,0 +1,5 @@
+interface:
+  display_name: "随货校准证书使用范围核对"
+  short_description: "用设备序列号、证书量程和采购规格，列出有证书但量程范围不支持采购指标的设备。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

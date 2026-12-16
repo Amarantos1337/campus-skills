@@ -1,0 +1,5 @@
+interface:
+  display_name: "泥坯盖身配号牌"
+  short_description: "按盖身实际可配情况输出成对的耐用编号卡，并单列只和某一件能配的特殊盖。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

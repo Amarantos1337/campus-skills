@@ -1,0 +1,5 @@
+interface:
+  display_name: "历史事件与考古沉积相容性"
+  short_description: "用事件年代、层位记录与搬运扰动注释筛出互相矛盾的解释，制作证据对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

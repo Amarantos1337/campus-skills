@@ -1,0 +1,5 @@
+interface:
+  display_name: "锁线书帖防相邻错针"
+  short_description: "按每帖现成针孔标记生成邻贴线迹对照图，纠正误把角针当作中针。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸伞模型彩边折格表"
+  short_description: "根据扇形薄纸模型的分瓣照片排出一圈后是否存在逆向又叠边的色段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

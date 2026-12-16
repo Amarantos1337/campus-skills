@@ -1,0 +1,5 @@
+interface:
+  display_name: "展物历史修补与损伤记录阅读表"
+  short_description: "根据开放状态报告解释同一处是原使用痕迹、后期补缀还是未认定破损。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

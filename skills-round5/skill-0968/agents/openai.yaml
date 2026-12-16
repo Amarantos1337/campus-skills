@@ -1,0 +1,5 @@
+interface:
+  display_name: "扫描线奇偶错误定位"
+  short_description: "把具有共享顶点的二维轮廓分成扫描段，标亮不应重复计入的顶点交点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

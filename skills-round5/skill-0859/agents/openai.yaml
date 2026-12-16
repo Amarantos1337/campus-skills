@@ -1,0 +1,5 @@
+interface:
+  display_name: "NetCDF 打包缺测值小测"
+  short_description: "用样例字段和 scale_factor 及缺测常量，标出按错误顺序解包时出现的假观测。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

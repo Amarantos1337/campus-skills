@@ -1,0 +1,5 @@
+interface:
+  display_name: "赔款拒付说明事实索引"
+  short_description: "读已提供的拒付通知与合同原文，从逐句指出一般陈述、理由援引和必须补齐的来源。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

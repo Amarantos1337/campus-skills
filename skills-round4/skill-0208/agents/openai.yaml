@@ -1,0 +1,5 @@
+interface:
+  display_name: "针晶取向直方图折叠"
+  short_description: "将显微图上的方向轴按无首尾角度归并，输出取向玫瑰图及主方向置信区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

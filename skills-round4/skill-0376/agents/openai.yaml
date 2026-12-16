@@ -1,0 +1,5 @@
+interface:
+  display_name: "潮位计参考零面记录断点"
+  short_description: "把公开潮位站的仪器更换月报和水尺校准对齐，从长期序列中标注参考面改变的时期。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

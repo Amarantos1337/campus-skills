@@ -1,0 +1,5 @@
+interface:
+  display_name: "温度积算与萌发记录校对"
+  short_description: "依据提供的日温表与公开阈值计算温度积算，定位迟发组及缺测日。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "三角面重心插值校核"
+  short_description: "输入顶点属性与插值点坐标，输出各顶点贡献和退化三角面提示。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

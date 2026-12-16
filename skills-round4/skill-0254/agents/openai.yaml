@@ -1,0 +1,5 @@
+interface:
+  display_name: "化石标签坐标变动沿革"
+  short_description: "对比复查与初录坐标并追溯采用的坐标系统，指出仅是坐标表示变化的记录。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

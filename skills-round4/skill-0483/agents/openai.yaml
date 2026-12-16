@@ -1,0 +1,5 @@
+interface:
+  display_name: "城市夜景历史灯种识别"
+  short_description: "结合灯柱特写、设施采购记录和覆盖地图比较煤气灯与电灯并存区段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

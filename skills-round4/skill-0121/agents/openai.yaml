@@ -1,0 +1,5 @@
+interface:
+  display_name: "信封半开可见区推算"
+  short_description: "按邀卡上元素位置模拟抽出一半时能看到的版面，标出称呼是否先露出。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

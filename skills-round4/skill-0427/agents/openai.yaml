@@ -1,0 +1,5 @@
+interface:
+  display_name: "多人叙述观察位置复原"
+  short_description: "对照访谈者讲述的所在楼层及街段，区分能亲见的部分和听来的部分。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "化石旁接印模方向复原"
+  short_description: "用目录照片上的方向记号与凹凸匹配，把正、负印模对应到同一观察角。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

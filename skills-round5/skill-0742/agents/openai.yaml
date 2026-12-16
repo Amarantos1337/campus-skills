@@ -1,0 +1,5 @@
+interface:
+  display_name: "小额扶持预算调拨上限示意"
+  short_description: "由已给定的各费用类上限模拟调拨方案，输出触发审批的规则出处而不代填申请。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

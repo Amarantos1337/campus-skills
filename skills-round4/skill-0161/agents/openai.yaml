@@ -1,0 +1,5 @@
+interface:
+  display_name: "皮面护套皱点回推"
+  short_description: "用插入模型时两张试件侧图，推断皱纹集中在边角还是固定卡扣。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "样条边界条件响应"
+  short_description: "比较自然、夹持和周期边界的端点斜率与曲率差异，导出局部曲线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

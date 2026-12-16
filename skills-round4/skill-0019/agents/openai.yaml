@@ -1,0 +1,5 @@
+interface:
+  display_name: "空心雕塑检视镜路线"
+  short_description: "在手作模型平面图上规划从开口查看内部支撑痕迹的角度，列出看不到的区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

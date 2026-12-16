@@ -1,0 +1,5 @@
+interface:
+  display_name: "方言语料全文与索引频数对账"
+  short_description: "核对转录全文、分词与索引中同一词的计数，排除编辑注释与集中朗读造成的假频率。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

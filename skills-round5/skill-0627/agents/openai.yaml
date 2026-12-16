@@ -1,0 +1,5 @@
+interface:
+  display_name: "集装箱免用期与免堆期分账"
+  short_description: "输入起止事件和合同免费天数，分别计数承运人箱体占用和码头堆场占用，不混用起算日。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

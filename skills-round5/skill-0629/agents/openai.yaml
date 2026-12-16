@@ -1,0 +1,5 @@
+interface:
+  display_name: "重货轻泡走法模拟"
+  short_description: "按承运商给出的长宽高与计泡规则，对相同包件比较体积重与实际重，给出账单复算过程。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

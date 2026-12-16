@@ -1,0 +1,5 @@
+interface:
+  display_name: "来料批签反转追溯"
+  short_description: "从合格后重检结论倒查已发往各产线的批次余额，不自动改变处置或质检状态。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

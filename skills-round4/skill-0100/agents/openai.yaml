@@ -1,0 +1,5 @@
+interface:
+  display_name: "拼布同色舍入标签"
+  short_description: "依据实拍中的色温变化，区分真正重复布样和照片看起来相同的错认。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

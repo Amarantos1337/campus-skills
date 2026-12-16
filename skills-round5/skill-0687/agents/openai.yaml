@@ -1,0 +1,5 @@
+interface:
+  display_name: "字体嵌入模式许可分栏"
+  short_description: "把许可原文里的印刷、可编辑嵌入和网页托管条款映射到拟发布文件类型。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

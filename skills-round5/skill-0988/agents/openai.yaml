@@ -1,0 +1,5 @@
+interface:
+  display_name: "顺序排名的同分后空位演示"
+  short_description: "用匿名虚构比赛成绩比较密集排名与竞争排名的序号变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "箱门封志改签证据链"
+  short_description: "合并签封、验封和经授权换封的三段记录，输出换封理由、相邻凭据及断点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

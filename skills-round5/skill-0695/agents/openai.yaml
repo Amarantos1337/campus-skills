@@ -1,0 +1,5 @@
+interface:
+  display_name: "跨字幕版本署名平行清单"
+  short_description: "对照字幕各语种版本里的版权尾卡，查找译名不统一、未保留指定字串的轨。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

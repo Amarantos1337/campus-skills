@@ -1,0 +1,5 @@
+interface:
+  display_name: "花编成品正反配图"
+  short_description: "根据实物特征配对正反面照片，输出适合后续写针谱的细节索引。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

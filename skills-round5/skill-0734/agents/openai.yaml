@@ -1,0 +1,5 @@
+interface:
+  display_name: "志愿服务时长证明重叠拆分"
+  short_description: "对照同一匿名志愿者的多站点记录，发现双报时段并输出不重叠的实算时间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "陶器纹带展开登记"
+  short_description: "用环绕照片和标尺把纹带对应到周向角度，输出连续展开示意及未拍区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

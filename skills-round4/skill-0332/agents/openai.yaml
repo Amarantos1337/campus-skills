@@ -1,0 +1,5 @@
+interface:
+  display_name: "地表通量代表性风足迹"
+  short_description: "读取公开站的平均风向、采样高度与地表参照图，输出仅用于分层比较的扇区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

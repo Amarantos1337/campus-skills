@@ -1,0 +1,5 @@
+interface:
+  display_name: "APNG 帧处置对照"
+  short_description: "用用户给的帧局部矩形和合成规则，按时间画出“保留”和“还原”的差别。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

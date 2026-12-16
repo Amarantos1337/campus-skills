@@ -1,0 +1,5 @@
+interface:
+  display_name: "露地播种间隔的缺苗区分"
+  short_description: "读取种子定点图和出苗照片，区分播位缺失、出苗间隔不匀和拍摄漏区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

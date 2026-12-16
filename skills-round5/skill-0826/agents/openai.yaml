@@ -1,0 +1,5 @@
+interface:
+  display_name: "复步微分适用性筛查"
+  short_description: "给定实函数运算清单，指出绝对值等不支持复步的节点并报告替代差分的误差对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

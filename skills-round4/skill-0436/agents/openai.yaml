@@ -1,0 +1,5 @@
+interface:
+  display_name: "口述未知者匿名一致表"
+  short_description: "对同一匿名受访者的多卷转录分配稳定代号，区分真实同人和简称碰撞。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

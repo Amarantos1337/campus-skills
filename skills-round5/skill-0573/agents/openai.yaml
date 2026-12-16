@@ -1,0 +1,5 @@
+interface:
+  display_name: "招牌地方辞令用字语用谱"
+  short_description: "从公开老招牌及地域报纸提取本地委婉语，输出词义层级和实际出处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

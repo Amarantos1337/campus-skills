@@ -1,0 +1,5 @@
+interface:
+  display_name: "材料证书炉批链核对"
+  short_description: "把原料炉号、分切批号和下游生产批次串起来，列出不能回到源证书的材料批。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

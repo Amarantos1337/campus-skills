@@ -1,0 +1,5 @@
+interface:
+  display_name: "拼车玩具匹配公平性模型"
+  short_description: "输入匿名模拟车位与等候例子，检测最久等候规则在取消情况下是否保持。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

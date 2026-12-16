@@ -1,0 +1,5 @@
+interface:
+  display_name: "盆形叠放接触圈"
+  short_description: "用两件同型样盆截面曲线标出可能卡死的位置和首先接触的环带。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

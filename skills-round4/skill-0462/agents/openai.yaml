@@ -1,0 +1,5 @@
+interface:
+  display_name: "食谱改良替代料分支图"
+  short_description: "逐版标注特定时期贵料、紧缺原料与所列替代项，注明实际采用不明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

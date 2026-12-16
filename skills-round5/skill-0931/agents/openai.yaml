@@ -1,0 +1,5 @@
+interface:
+  display_name: "点显器缩写模式切换卡"
+  short_description: "记录盲文阅读器的合成操作事件，输出需要反复切换缩写模式的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

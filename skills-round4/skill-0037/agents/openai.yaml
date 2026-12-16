@@ -1,0 +1,5 @@
+interface:
+  display_name: "珍珠釉彩显色观察单"
+  short_description: "将不同光源的同角度照片放一起，记录偏色持续在哪些灯光组合。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

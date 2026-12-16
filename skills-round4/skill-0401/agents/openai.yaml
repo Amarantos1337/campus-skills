@@ -1,0 +1,5 @@
+interface:
+  display_name: "影院排片首轮窗口重算"
+  short_description: "从有日期的报纸排片页区分首映、预映和首轮连映，画出各地首映窗口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

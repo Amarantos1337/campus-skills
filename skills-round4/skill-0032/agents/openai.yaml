@@ -1,0 +1,5 @@
+interface:
+  display_name: "陈列玻璃片边缘反射构图"
+  short_description: "对展台顶视图标出拍摄时可能看到的背景反射带，列明替代拍摄站位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

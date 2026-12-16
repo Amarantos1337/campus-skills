@@ -1,0 +1,5 @@
+interface:
+  display_name: "僧伽罗文合字回退试样"
+  short_description: "输入合法授权的组合序列和字体列表，定位必要合字未形成时的回退片段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

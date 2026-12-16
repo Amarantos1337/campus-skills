@@ -1,0 +1,5 @@
+interface:
+  display_name: "证物不在场展示缺口说明"
+  short_description: "依据有记录但暂不展示的理由，制作缺席展件解释卡并区分借离、休展与未入藏。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

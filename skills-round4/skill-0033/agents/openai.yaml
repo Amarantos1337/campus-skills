@@ -1,0 +1,5 @@
+interface:
+  display_name: "镜面贴片缝隙遮印表"
+  short_description: "用反射样图区分缝隙本身与缝隙遮住的图案，标注需要换背景查看的区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

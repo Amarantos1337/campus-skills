@@ -1,0 +1,5 @@
+interface:
+  display_name: "格埃兹音节字库覆盖图"
+  short_description: "按基本字形家族组织示例字的已覆盖与缺失表，制作字体验收字卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

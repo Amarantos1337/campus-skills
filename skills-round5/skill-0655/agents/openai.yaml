@@ -1,0 +1,5 @@
+interface:
+  display_name: "理赔补件往返凭据目录"
+  short_description: "把补件通知中要求的页与已提供材料成对定位，标明已传一次但仍被请求的文件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

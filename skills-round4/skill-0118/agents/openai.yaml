@@ -1,0 +1,5 @@
+interface:
+  display_name: "装订样册页边绕孔线"
+  short_description: "依据线装试册的实物孔距及页内图形位置，标注纸边或插图可能被线压到的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

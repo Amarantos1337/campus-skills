@@ -1,0 +1,5 @@
+interface:
+  display_name: "配方图片原图来源链"
+  short_description: "据已提供的下载文件、采购发票和库内重命名历史，恢复同一图片的许可来源。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

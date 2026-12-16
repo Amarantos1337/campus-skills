@@ -1,0 +1,5 @@
+interface:
+  display_name: "STL 坐标单位恢复提示"
+  short_description: "比较网格包围盒与用户给的标准件尺度，列出合理单位候选和不可消歧处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

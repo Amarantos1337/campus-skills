@@ -1,0 +1,5 @@
+interface:
+  display_name: "替代机租借信用余额"
+  short_description: "用维修时间、租借起止和已给授权额度列明可扣与未核对时段，不执行扣费。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

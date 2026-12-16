@@ -1,0 +1,5 @@
+interface:
+  display_name: "家书季节性路线拥堵记录"
+  short_description: "用邮船公告、公开信封与路线归类投递延迟，附样本稀疏月份而非声称普遍。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "单开关扫描层级试用"
+  short_description: "输入虚构操作路径和可配置循环谱，比较单层与分组扫描的平均点击等待。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "版画套色定位影边"
+  short_description: "比对纸板上三色拍照记录，输出每色偏移矢量和试纸基准线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

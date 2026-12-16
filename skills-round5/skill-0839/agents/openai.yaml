@@ -1,0 +1,5 @@
+interface:
+  display_name: "区间算术包络过宽解释"
+  short_description: "对于含重复变量的表达式比较自然区间与代数重写，标出依赖导致的额外宽度。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

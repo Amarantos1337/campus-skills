@@ -1,0 +1,5 @@
+interface:
+  display_name: "碎片拼接的 Hausdorff 差异图"
+  short_description: "用手工描出的候选边缘定位最大未对合距离，防止均值掩盖局部缺口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

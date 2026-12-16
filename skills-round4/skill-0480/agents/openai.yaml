@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧铁路站房候车流线考证"
+  short_description: "从分年代平面图、旧票和站场照片还原进站至候车的历史路径。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

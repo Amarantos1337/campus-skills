@@ -1,0 +1,5 @@
+interface:
+  display_name: "微型水槽突破曲线体积分数"
+  short_description: "从入口剂量和出口浓度曲线积分，列出被检测与未被回收的体积分数。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

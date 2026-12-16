@@ -1,0 +1,5 @@
+interface:
+  display_name: "资助公示数字反向复算"
+  short_description: "从已授权发布的公示草稿把累计与周期数据拆开，与月度台账对齐，输出算术不合处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

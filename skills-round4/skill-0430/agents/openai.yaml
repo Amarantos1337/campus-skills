@@ -1,0 +1,5 @@
+interface:
+  display_name: "地方集体称呼指代演变"
+  short_description: "对读不同代际转录和机构年表，找出同一个称呼不同时期指向谁。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

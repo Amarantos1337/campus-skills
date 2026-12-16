@@ -1,0 +1,5 @@
+interface:
+  display_name: "公共广播地方音变比较"
+  short_description: "对公开录音中同一类格式语句比较音节时长和声调差异，呈现正式播音与日常话语边界。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

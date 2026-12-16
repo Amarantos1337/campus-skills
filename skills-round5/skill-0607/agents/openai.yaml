@@ -1,0 +1,5 @@
+interface:
+  display_name: "样件批准量产边界追踪"
+  short_description: "读样件放行单、量产批标签和批准适用范围，点出把仅限试制的批准用于量产的数量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

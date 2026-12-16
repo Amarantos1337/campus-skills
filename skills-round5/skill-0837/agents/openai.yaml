@@ -1,0 +1,5 @@
+interface:
+  display_name: "线性方程预条件收益"
+  short_description: "用用户给的玩具稀疏矩阵比较预条件前后的迭代残差和每轮计算量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

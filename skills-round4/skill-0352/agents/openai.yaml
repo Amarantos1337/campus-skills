@@ -1,0 +1,5 @@
+interface:
+  display_name: "天文档案滤镜代号对照"
+  short_description: "按照仪器元数据和透过曲线把旧档案中的滤镜缩写规范化，保留不能唯一映射的项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

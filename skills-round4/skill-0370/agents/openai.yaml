@@ -1,0 +1,5 @@
+interface:
+  display_name: "星座历史边界交叉引用"
+  short_description: "比较不同公开年代图册的星名和边界标准，输出旧标名映射到当前区域的依据。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

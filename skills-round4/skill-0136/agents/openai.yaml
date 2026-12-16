@@ -1,0 +1,5 @@
+interface:
+  display_name: "可翻面剪纸挂卡镜像位"
+  short_description: "在孩子制作的安全纸样上确定哪段文字需做不同前后版本，而不是简单镜像。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

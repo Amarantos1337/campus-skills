@@ -1,0 +1,5 @@
+interface:
+  display_name: "定稿后新增引文翻译定位"
+  short_description: "比较两版讲稿，找出后增但未译的完整引文，保留作者标记和上下文段号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "造纸浆压花偏印地图"
+  short_description: "把花叶模板与湿压后纸面的印痕位置匹配，标出按压时向哪一侧失准。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

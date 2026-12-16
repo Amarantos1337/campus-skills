@@ -1,0 +1,5 @@
+interface:
+  display_name: "多色釉交界变宽描图"
+  short_description: "对照上釉时边界和烧后图标注表现，输出颜色混入区域的宽度分段表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

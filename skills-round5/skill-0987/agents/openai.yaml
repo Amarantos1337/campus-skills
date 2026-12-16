@@ -1,0 +1,5 @@
+interface:
+  display_name: "数据验证跨表引用图"
+  short_description: "输入用户自有的无隐私表格，连接下拉选项和来源区，定位断开的标签区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

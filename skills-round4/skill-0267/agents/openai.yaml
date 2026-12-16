@@ -1,0 +1,5 @@
+interface:
+  display_name: "岩芯记录与化石列表时间对齐"
+  short_description: "使用照片的深度牌与采样深度区间，给孤立化石记录匹配可能的上下层范围。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

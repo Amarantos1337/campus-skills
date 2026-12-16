@@ -1,0 +1,5 @@
+interface:
+  display_name: "手捏双耳器偏置量"
+  short_description: "用正投影标注左右耳的位置和耳孔轴线，给下一件样品制作定位模板。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

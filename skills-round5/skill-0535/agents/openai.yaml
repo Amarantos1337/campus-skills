@@ -1,0 +1,5 @@
+interface:
+  display_name: "公共书信用信纸来源线索"
+  short_description: "对照公开信纸的抬头、印记与机构沿革，标志书写场合能否确定。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

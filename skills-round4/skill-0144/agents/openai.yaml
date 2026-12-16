@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸板悬挂拉线穿路板"
+  short_description: "从不承重大物的教室纸艺样本绘出细线在纸层穿孔的路径，突出可拆结尾。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

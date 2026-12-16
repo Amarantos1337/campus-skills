@@ -1,0 +1,5 @@
+interface:
+  display_name: "配乐片段逐秒使用结算"
+  short_description: "按剪辑表中的实际入点出点与合同计费单位，列出计乐段、超时及各片段费用。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

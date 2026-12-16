@@ -1,0 +1,5 @@
+interface:
+  display_name: "项目视频非预期入镜处置名单"
+  short_description: "用后审镜头标注和活动许可范围识别需复查的片段，完整匿名标记不输出人名。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

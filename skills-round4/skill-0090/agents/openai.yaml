@@ -1,0 +1,5 @@
+interface:
+  display_name: "旗帜装饰贴花目视距离"
+  short_description: "用多张不同拍摄距离的成品样图记录贴花依然能辨识的最远实测点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

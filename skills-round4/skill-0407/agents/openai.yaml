@@ -1,0 +1,5 @@
+interface:
+  display_name: "默片现场伴奏曲目溯源"
+  short_description: "用现场提示单和演出回忆限定各乐段能确定的曲名，未能识别者保留时间点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

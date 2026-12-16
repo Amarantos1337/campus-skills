@@ -1,0 +1,5 @@
+interface:
+  display_name: "小镜片互照路径演示"
+  short_description: "输入桌面安全拼镜模型的摆位，画出只涉及反射几何的折线路径和看不到的图案区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

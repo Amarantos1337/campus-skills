@@ -1,0 +1,5 @@
+interface:
+  display_name: "历史事件展墙并列叙事冲突册"
+  short_description: "提取主展墙及配套展册对同一节点的表述，给策展人并排原句及出处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

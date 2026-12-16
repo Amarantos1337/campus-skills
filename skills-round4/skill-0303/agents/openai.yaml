@@ -1,0 +1,5 @@
+interface:
+  display_name: "连续采收菜重量换批对账"
+  short_description: "从采收日、批次和秤号查找称量重置和重复录入，生成累计采收轨迹。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

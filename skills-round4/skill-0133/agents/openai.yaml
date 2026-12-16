@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸质景深盒亮道透视"
+  short_description: "以多块背景纸板的孔洞和孔间距计算不同视角下底图可见区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "泥印尺寸印前印后换算"
+  short_description: "依据实验泥印成型、干燥尺寸，输出可逆尺度估计和不能比较的形变量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "方言拟声词对象反查"
+  short_description: "读已标注拟声词和使用场合，建立从声源检索到拟声词例句的索引。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

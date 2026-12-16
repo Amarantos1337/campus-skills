@@ -1,0 +1,5 @@
+interface:
+  display_name: "植物表型照片中的尺规倾斜"
+  short_description: "借用已知平面标记还原拍摄透视，输出仅限同平面的可靠尺寸。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

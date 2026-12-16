@@ -1,0 +1,5 @@
+interface:
+  display_name: "教育素材授权学员类型映射"
+  short_description: "按许可范围和课程名单的匿名类别标记适用的课堂、培训班或访客使用，不采集真实身份。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

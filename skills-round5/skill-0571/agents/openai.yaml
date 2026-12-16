@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧歌谣变韵读法条件表"
+  short_description: "把录音韵尾和公开刊本押韵位置并列，找出需考虑变音或宽韵的字位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

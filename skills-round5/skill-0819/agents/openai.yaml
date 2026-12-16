@@ -1,0 +1,5 @@
+interface:
+  display_name: "接口方法分发说明"
+  short_description: "把接口、两个实现和调用对象实际类型整理成静态签名与动态目标对照图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "保修承诺附件页缺口"
+  short_description: "从购买时保存的文字、承诺截图和后续服务版本提取同条承诺出现和缺失的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

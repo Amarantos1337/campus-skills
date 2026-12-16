@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧藏出土位置粒度分级"
+  short_description: "区分只知遗址、探方与层位的馆藏记录，生成坐标定位精度的分级清单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

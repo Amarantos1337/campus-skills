@@ -1,0 +1,5 @@
+interface:
+  display_name: "模式匹配不可达分支"
+  short_description: "读取代数数据类型和分支顺序，列出被更宽模式完全遮住的分支。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

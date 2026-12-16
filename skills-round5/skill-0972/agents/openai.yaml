@@ -1,0 +1,5 @@
+interface:
+  display_name: "掩模相接处 Alpha 缝实验"
+  short_description: "输入透明图层与遮罩，对照预乘和非预乘如何改变薄边颜色。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

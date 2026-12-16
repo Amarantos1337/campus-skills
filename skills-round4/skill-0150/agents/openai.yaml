@@ -1,0 +1,5 @@
+interface:
+  display_name: "异形纸牌印纹压缩预警"
+  short_description: "在已画好的几何形牌面中排孔标和图示，标出缩小后剩余可手切的边距。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

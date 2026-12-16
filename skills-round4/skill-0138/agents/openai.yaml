@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸花瓣皱褶停留曲线"
+  short_description: "从同一花瓣轻卷后连续照片量宽度变化，比较不同厚度卡纸保持卷曲的时间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

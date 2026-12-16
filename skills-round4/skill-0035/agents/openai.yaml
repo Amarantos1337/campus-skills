@@ -1,0 +1,5 @@
+interface:
+  display_name: "半透遮片边缘掩幅计算"
+  short_description: "从灯面和外壳投影图找遮片遮住的发亮区域，输出遮挡宽度上下界。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

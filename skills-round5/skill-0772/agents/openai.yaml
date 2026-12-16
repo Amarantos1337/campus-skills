@@ -1,0 +1,5 @@
+interface:
+  display_name: "冷门语方向中继术语失真追踪"
+  short_description: "把人工标好的源文、中继和最终译文配对，找出意义首次发生偏离的一段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "小木相框卡背滑槽定位"
+  short_description: "从相框样件和软质封底板的尺寸推算容易装卸的插入方向，生成纸模型。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

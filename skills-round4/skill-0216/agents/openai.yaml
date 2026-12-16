@@ -1,0 +1,5 @@
+interface:
+  display_name: "标样中心与边缘分辨比较"
+  short_description: "读取同张刻线标样多个位置的线对照片，输出能分辨的最细间距及视场分布。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

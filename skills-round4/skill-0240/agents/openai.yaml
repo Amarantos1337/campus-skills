@@ -1,0 +1,5 @@
+interface:
+  display_name: "陶片边缘磨损影响判断"
+  short_description: "利用高分辨图上的裂口、磨圆度和缺损方向，区分可拼接边与二次磨耗边候选。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

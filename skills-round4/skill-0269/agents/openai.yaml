@@ -1,0 +1,5 @@
+interface:
+  display_name: "双壳闭合线方向基准"
+  short_description: "从壳铰定位重算双片相对闭合角，分离化石实体偏差和拍摄机位倾斜。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

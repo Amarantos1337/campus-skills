@@ -1,0 +1,5 @@
+interface:
+  display_name: "CBOR 二进制到可读树"
+  short_description: "读取离线合成数据并标注标签、定长与不定长容器，输出逐字节边界图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

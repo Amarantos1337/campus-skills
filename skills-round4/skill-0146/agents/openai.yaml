@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸塑浮面折脊回退"
+  short_description: "在折好的试样图上找出若先按折脊、后立侧壁会无法伸手的折线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

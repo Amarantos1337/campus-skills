@@ -1,0 +1,5 @@
+interface:
+  display_name: "突发停水公告地名重叠区提取"
+  short_description: "从公开公告所列社区和道路绘出确定覆盖区及同名含混点，不代替官方范围。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "史料照片情景摆拍判读标签"
+  short_description: "结合目录、摄影师记录和明确摆拍线索，标出事件记录、演示复现或尚未辨明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "织带穿扣折返净长"
+  short_description: "计算试扣时厚度、折返消耗和图案居中量，列出不同扣型的剩余可见段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

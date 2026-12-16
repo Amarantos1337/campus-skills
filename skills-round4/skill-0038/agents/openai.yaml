@@ -1,0 +1,5 @@
+interface:
+  display_name: "透明展示底座气泡遮位"
+  short_description: "以透明模型中气泡坐标和展品投影区，提出摆位后被展品挡住的气泡组合。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

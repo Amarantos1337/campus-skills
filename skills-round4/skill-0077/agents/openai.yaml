@@ -1,0 +1,5 @@
+interface:
+  display_name: "绷框内图案移动尺"
+  short_description: "输入绷框直径和刺绣纹样外框，做出移绷后不能压到厚绣区的摆位图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

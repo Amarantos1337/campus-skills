@@ -1,0 +1,5 @@
+interface:
+  display_name: "旅人礼物转交链复原"
+  short_description: "从公开行记、寄递清册与收据匹配礼物去向，注明哪些只是拟赠。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

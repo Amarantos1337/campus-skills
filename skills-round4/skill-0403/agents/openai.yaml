@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧片发行区域权链"
+  short_description: "用发行合约摘录和接片单标明每段地域权的起讫与交接，悬空地段标待考。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

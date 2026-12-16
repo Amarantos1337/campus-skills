@@ -1,0 +1,5 @@
+interface:
+  display_name: "可调阅读标尺同步图"
+  short_description: "用现有段落行数据生成标尺滚动锚点，指出多栏文章切换时跳过的行。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

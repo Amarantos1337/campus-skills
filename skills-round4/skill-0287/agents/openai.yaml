@@ -1,0 +1,5 @@
+interface:
+  display_name: "抽样水瓶的滞留气泡影响"
+  short_description: "对照有无可见气泡的重复体积读数，为校准曲线附上气泡标记。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

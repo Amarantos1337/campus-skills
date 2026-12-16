@@ -1,0 +1,5 @@
+interface:
+  display_name: "求学日记写作规训旁证"
+  short_description: "对读学校写作要求及学生的公开日记频率，评估主题栏是否由学校指定。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

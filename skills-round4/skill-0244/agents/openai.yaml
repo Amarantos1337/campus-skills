@@ -1,0 +1,5 @@
+interface:
+  display_name: "人工绘制地层颜面重合核验"
+  short_description: "把遗迹照片中的已标点与线描轮廓配准，指出绘制边缘和可见边界差异。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "布偶可换衣试套档案"
+  short_description: "把各件样衣的实际穿脱顺序制成卡，记录夹在扣子或袖口的不可达配件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

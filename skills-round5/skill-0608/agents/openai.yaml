@@ -1,0 +1,5 @@
+interface:
+  display_name: "不同工序外协回执拼链"
+  short_description: "用工序流转单和外协发回记录还原同批物料的加工顺序，标出重返同工序和缺签收批件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

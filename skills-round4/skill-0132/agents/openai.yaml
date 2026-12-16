@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸扇褶叠文字露点"
+  short_description: "跟踪连续扇面在开合程度不同的位置，输出字句分段放哪道褶可连读。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

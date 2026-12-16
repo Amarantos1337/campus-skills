@@ -1,0 +1,5 @@
+interface:
+  display_name: "苗圃跨天搬盘数据接续"
+  short_description: "用推车位置照片和托盘顺序串起浇灌及株高日志，找出失去追踪的植株。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

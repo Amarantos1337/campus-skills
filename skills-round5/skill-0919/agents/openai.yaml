@@ -1,0 +1,5 @@
+interface:
+  display_name: "彝文音节表格标签宽度"
+  short_description: "用用户指定标签和字号排样，列出窄栏不可读条目及可分组方案。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

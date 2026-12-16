@@ -1,0 +1,5 @@
+interface:
+  display_name: "木皮拼花端面优选"
+  short_description: "根据刨切饰片纹路朝向和色块样板，形成不改变纹理主线的排花草图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

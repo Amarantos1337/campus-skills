@@ -1,0 +1,5 @@
+interface:
+  display_name: "光栅行列超采样对照"
+  short_description: "依据指定亚像素采样点计算不同线段覆盖率，解释锯齿的周期位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "博物馆导览机时间逻辑翻译"
+  short_description: "将播放完成后须回主页等白话约束转换成带边界的时序断言与例子。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

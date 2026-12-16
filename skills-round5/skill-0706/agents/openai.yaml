@@ -1,0 +1,5 @@
+interface:
+  display_name: "故障偶发行走路径采样"
+  short_description: "对照设备搬动时段与用户描述，输出只在某路段出现的问题观察图，不给出伪确定原因。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

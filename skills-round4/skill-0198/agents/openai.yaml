@@ -1,0 +1,5 @@
+interface:
+  display_name: "瓦楞微缩屋檐纹向图"
+  short_description: "为瓦楞纸模型的檐沿和墙面生成正背纹理转向表，区分装反与设计反差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

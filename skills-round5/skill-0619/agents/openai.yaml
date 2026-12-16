@@ -1,0 +1,5 @@
+interface:
+  display_name: "合同分阶段数量释放台账"
+  short_description: "根据主合同上限和各追单数量，显示已释放未交付、尚可释放和超额承诺的数量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

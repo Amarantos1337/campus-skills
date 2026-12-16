@@ -1,0 +1,5 @@
+interface:
+  display_name: "剪纸阴阳面轮廓配对"
+  short_description: "把切出的负形与剩纸正形重叠比对预览双面贴画，自动区分纹样与落刀辅助线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

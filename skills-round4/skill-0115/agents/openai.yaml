@@ -1,0 +1,5 @@
+interface:
+  display_name: "橡皮图章阴文留白描图"
+  short_description: "将计划刻的文字与空白在数字样稿上对照，显示细笔之间可能粘连的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

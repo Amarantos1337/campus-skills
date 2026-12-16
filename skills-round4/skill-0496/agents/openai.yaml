@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧园林门券游览路线版次图"
+  short_description: "对齐各版门券说明及景区图，标出各年代入口、围栏和游客可行路线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

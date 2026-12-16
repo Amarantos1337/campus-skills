@@ -1,0 +1,5 @@
+interface:
+  display_name: "星系尺度测量波段依赖"
+  short_description: "使用已有等光度轮廓和波段标签，输出同一星系的波段尺寸差和遮挡区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

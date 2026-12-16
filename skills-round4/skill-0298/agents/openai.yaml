@@ -1,0 +1,5 @@
+interface:
+  display_name: "水样化学测量的空白上扣核查"
+  short_description: "利用现有空白、平行样与定量限记录复算分析表，标注不能验证的项目。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

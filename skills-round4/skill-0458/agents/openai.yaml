@@ -1,0 +1,5 @@
+interface:
+  display_name: "时期菜谱器具沿革图"
+  short_description: "从菜谱正文和家用器材广告区分烹饪用具的通称、商品名及出现年代。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

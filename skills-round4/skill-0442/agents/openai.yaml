@@ -1,0 +1,5 @@
+interface:
+  display_name: "工厂班次生活节奏复原"
+  short_description: "把班表、食堂时间和访谈时间锚组合成一日轴，显示因年代不同而冲突的段落。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

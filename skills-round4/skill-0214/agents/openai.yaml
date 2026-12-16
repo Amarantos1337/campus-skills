@@ -1,0 +1,5 @@
+interface:
+  display_name: "明场分割阈值稳定性测绘"
+  short_description: "让同组图像走过不同阈值，输出计数和面积何时开始对阈值敏感的图表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

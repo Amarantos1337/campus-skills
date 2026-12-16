@@ -1,0 +1,5 @@
+interface:
+  display_name: "玻璃样册通透度序列"
+  short_description: "按同一灰卡在各样片后的实拍对比度排序，保留磨砂纹与色调的独立标签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

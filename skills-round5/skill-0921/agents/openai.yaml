@@ -1,0 +1,5 @@
+interface:
+  display_name: "日文片假名音长横竖变体"
+  short_description: "按横排、竖排两种样式逐字比对音长符方向，导出需要人工校样的格。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

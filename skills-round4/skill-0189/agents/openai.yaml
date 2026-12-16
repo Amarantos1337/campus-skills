@@ -1,0 +1,5 @@
+interface:
+  display_name: "积木车站屋顶分段退拆"
+  short_description: "按教学模型连接图画出拆掉屋顶但保持站房不倒的操作顺序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

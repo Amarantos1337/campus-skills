@@ -1,0 +1,5 @@
+interface:
+  display_name: "城市公共演出语种统计"
+  short_description: "在节目单语种标记里分开演出原语言、译演语言和导赏用语，输出请勿混用的统计。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

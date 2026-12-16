@@ -1,0 +1,5 @@
+interface:
+  display_name: "公开便民地图图例例外清单"
+  short_description: "对照图例和用户给的点位说明，找出吸烟区、母婴室等设施没有区分室内外的符号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

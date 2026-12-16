@@ -1,0 +1,5 @@
+interface:
+  display_name: "跨境运单收发角色对照"
+  short_description: "把订单、提单和装箱单上的发货人、收货人、通知人并排，按用户规则标明角色错填。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "书衣悬垂翻片长度"
+  short_description: "测不同硬度套纸在同一书上的悬垂量，出翻片检验表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "样式参考与直接引用标记"
+  short_description: "从设计过程稿区分仅参考布局与粘入实际素材，建立逐层来源待核表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

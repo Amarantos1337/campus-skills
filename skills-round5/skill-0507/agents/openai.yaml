@@ -1,0 +1,5 @@
+interface:
+  display_name: "骑缝演出合同责任定位"
+  short_description: "仅整理开放历史合同中剧团、场地方的场次和道具责任分担，输出原页引用。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

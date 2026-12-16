@@ -1,0 +1,5 @@
+interface:
+  display_name: "玻璃微珠圆心重复标注盲评"
+  short_description: "比较同一批微珠由多位操作者给出的圆心，输出人工差异和需要复标的点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

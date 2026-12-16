@@ -1,0 +1,5 @@
+interface:
+  display_name: "口述历史反复叙述删增图"
+  short_description: "比较同一受访者公开的两次叙述，标注新增、移序、细化而不猜动机。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

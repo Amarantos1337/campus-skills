@@ -1,0 +1,5 @@
+interface:
+  display_name: "成套方言密度与语类对照"
+  short_description: "从故事、闲谈、问路统一采样规则后比较方言成分，不让某单一长篇决定整体。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

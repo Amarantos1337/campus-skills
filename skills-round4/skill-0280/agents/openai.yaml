@@ -1,0 +1,5 @@
+interface:
+  display_name: "水泵启停测量窗口切分"
+  short_description: "读取低压课堂水槽的流速和开关时间，区分初始波动与稳定期计量区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

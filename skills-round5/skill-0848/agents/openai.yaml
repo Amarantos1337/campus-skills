@@ -1,0 +1,5 @@
+interface:
+  display_name: "分段多项式连续阶检验"
+  short_description: "给定每段系数和拼接点，输出函数值及各阶导数的左右跳变量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

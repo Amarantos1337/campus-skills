@@ -1,0 +1,5 @@
+interface:
+  display_name: "拼布正缝暗线辨认"
+  short_description: "在课堂试样正反面图上标出可拆标记色与真正承载缝线的区别。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

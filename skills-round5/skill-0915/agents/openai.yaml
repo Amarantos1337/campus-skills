@@ -1,0 +1,5 @@
+interface:
+  display_name: "马拉雅拉姆新旧字形对照页"
+  short_description: "为指定公共文本并列展示两种字形风格，明确不等于拼写订正。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

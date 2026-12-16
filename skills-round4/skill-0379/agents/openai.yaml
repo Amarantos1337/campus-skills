@@ -1,0 +1,5 @@
+interface:
+  display_name: "声学潮流剖面的空白格解释"
+  short_description: "读取公开质量位和换能器姿态，区分波束缺失、靠底盲区和低信噪比。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

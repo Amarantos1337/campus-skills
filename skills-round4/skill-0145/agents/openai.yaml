@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸折灯影图案间隔试读"
+  short_description: "用普通冷光盒的实拍记录纹样边线投到屏幕上的最小可辨距离。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

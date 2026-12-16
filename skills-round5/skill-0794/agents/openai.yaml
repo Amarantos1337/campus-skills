@@ -1,0 +1,5 @@
+interface:
+  display_name: "开放数据限期覆盖提示"
+  short_description: "以公开数据注明的授权期和拟长期使用的场景为输入，列出必须去源头复核的使用期限。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

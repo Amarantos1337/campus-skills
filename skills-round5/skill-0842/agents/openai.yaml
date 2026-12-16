@@ -1,0 +1,5 @@
+interface:
+  display_name: "傅里叶旁瓣权衡卡"
+  short_description: "对同一模拟窄带信号更换窗函数，展示偏频、主瓣宽度和近旁漏出差别。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"
