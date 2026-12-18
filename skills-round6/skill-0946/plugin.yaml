@@ -1,0 +1,9 @@
+name: skill-0946
+version: 1.0.0
+display_name: "设备保修基础检查留档"
+description: "型号与现象出现条件 → 写适合报修而非拆机的说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

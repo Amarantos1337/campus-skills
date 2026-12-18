@@ -1,0 +1,9 @@
+name: skill-0756
+version: 1.0.0
+display_name: "多语言按钮裁字诊断"
+description: "测试截图和公开字符串 → 列空格、标签高宽与字体问题。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

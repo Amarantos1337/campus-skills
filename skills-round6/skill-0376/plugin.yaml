@@ -1,0 +1,9 @@
+name: skill-0376
+version: 1.0.0
+display_name: "卡套厚度洗牌手感"
+description: "试套牌堆高度与人手反馈 → 比较整副握持体积。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

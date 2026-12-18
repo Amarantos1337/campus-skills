@@ -1,0 +1,9 @@
+name: skill-0771
+version: 1.0.0
+display_name: "面料湿干摩擦比较"
+description: "试布和安全滑块 → 分别计算相同压力的滚动差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

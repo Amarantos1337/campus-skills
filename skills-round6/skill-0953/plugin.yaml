@@ -1,0 +1,9 @@
+name: skill-0953
+version: 1.0.0
+display_name: "机械时钟静音针秒走位"
+description: "低速视频与机械时标 → 比较静音时段缓慢偏移。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

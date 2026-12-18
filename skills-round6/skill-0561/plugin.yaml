@@ -1,0 +1,9 @@
+name: skill-0561
+version: 1.0.0
+display_name: "决定重开触发条件"
+description: "会议中自定阈值和决定 → 列什么证据出现才重议。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

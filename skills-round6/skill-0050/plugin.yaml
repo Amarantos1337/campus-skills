@@ -1,0 +1,9 @@
+name: skill-0050
+version: 1.0.0
+display_name: "电瓶静置电压日记"
+description: "按相同等待时长录的数据 → 画衰减曲线，提示异常由维修方检查。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

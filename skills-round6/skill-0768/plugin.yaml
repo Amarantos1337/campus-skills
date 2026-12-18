@@ -1,0 +1,9 @@
+name: skill-0768
+version: 1.0.0
+display_name: "牙刷手柄重量偏好"
+description: "日用品质量和主观操作反馈 → 对照前重与后重。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

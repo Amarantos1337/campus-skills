@@ -1,0 +1,9 @@
+name: skill-0212
+version: 1.0.0
+display_name: "线路延伸前后站序"
+description: "运营方两版站序 → 让历史截屏不被误读。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

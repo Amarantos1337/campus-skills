@@ -1,0 +1,9 @@
+name: skill-0617
+version: 1.0.0
+display_name: "果盘切口朝向对比"
+description: "上桌和半时后图 → 标受挤压的露面。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

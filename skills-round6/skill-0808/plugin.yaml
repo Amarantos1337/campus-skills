@@ -1,0 +1,9 @@
+name: skill-0808
+version: 1.0.0
+display_name: "转机还书寻路"
+description: "开放服务点和步行时长 → 避开不能二次进入的区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

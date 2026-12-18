@@ -1,0 +1,9 @@
+name: skill-0347
+version: 1.0.0
+display_name: "景区可携带物列表"
+description: "公开规则与用户给出的物品 → 标允许、拒绝和需问明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

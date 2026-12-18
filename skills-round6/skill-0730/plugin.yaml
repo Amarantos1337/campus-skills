@@ -1,0 +1,9 @@
+name: skill-0730
+version: 1.0.0
+display_name: "邮局旧地址迁移链"
+description: "馆方历史资料和发布日期 → 连接地址变更并保留过渡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

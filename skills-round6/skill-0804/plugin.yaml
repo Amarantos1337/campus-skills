@@ -1,0 +1,9 @@
+name: skill-0804
+version: 1.0.0
+display_name: "城市双机场同名误选"
+description: "机场码及交通图 → 列去错机场的常见歧义。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

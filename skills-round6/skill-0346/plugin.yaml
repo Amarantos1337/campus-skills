@@ -1,0 +1,9 @@
+name: skill-0346
+version: 1.0.0
+display_name: "公共寄存柜占用时长"
+description: "公布计费分段及本人取件计划 → 算各备选柜费用。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

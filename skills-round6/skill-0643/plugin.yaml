@@ -1,0 +1,9 @@
+name: skill-0643
+version: 1.0.0
+display_name: "线上账单字号试印"
+description: "用户的脱敏样张 → 从常用坐距比可读字高。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

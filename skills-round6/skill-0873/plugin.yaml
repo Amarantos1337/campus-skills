@@ -1,0 +1,9 @@
+name: skill-0873
+version: 1.0.0
+display_name: "高光金属反射条带分离"
+description: "两角度照片 → 标划痕与环境反射难分的段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

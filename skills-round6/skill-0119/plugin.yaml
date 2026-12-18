@@ -1,0 +1,9 @@
+name: skill-0119
+version: 1.0.0
+display_name: "饮水机按钮误碰观察"
+description: "自家物品摆位和操作记录 → 输出易挤压按键的位置清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

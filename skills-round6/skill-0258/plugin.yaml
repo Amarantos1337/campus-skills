@@ -1,0 +1,9 @@
+name: skill-0258
+version: 1.0.0
+display_name: "水电阶梯重置月识别"
+description: "公示阶梯周期和账单读数 → 标哪些月份不能沿用累计。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

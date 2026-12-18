@@ -1,0 +1,9 @@
+name: skill-0284
+version: 1.0.0
+display_name: "水草剪前后遮挡图"
+description: "同视角图和灯距日志 → 对比景观层覆盖变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

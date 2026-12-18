@@ -1,0 +1,9 @@
+name: skill-0141
+version: 1.0.0
+display_name: "手冲绕圈覆盖图"
+description: "顶视注水视频与滤杯边界 → 标久未淋到的粉区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

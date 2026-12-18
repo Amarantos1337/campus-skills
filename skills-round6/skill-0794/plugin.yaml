@@ -1,0 +1,9 @@
+name: skill-0794
+version: 1.0.0
+display_name: "分批纸件序号含义"
+description: "两份材料收讫单 → 区分件数、小页数和主案号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

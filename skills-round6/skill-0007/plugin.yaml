@@ -1,0 +1,9 @@
+name: skill-0007
+version: 1.0.0
+display_name: "数码相框连播去骤变"
+description: "候选照片明暗和构图摘要 → 按过渡平滑度排播放顺序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

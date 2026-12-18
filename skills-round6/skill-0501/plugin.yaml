@@ -1,0 +1,9 @@
+name: skill-0501
+version: 1.0.0
+display_name: "摄像录屏内容预检"
+description: "用户截图和拟分享范围 → 列浮窗、姓名和路径可见处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

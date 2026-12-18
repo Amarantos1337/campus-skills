@@ -1,0 +1,9 @@
+name: skill-0211
+version: 1.0.0
+display_name: "雨季换乘无遮段"
+description: "站厅与站外连廊图 → 单列必须露天步行的距离。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

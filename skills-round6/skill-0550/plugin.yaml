@@ -1,0 +1,9 @@
+name: skill-0550
+version: 1.0.0
+display_name: "本地屏幕缩放窗口最小值"
+description: "应用窗口截图及系统倍率 → 标最低可完整操作缩放。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

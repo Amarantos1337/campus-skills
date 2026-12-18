@@ -1,0 +1,9 @@
+name: skill-0762
+version: 1.0.0
+display_name: "同香型标签暗示实验"
+description: "自由香样盲评和原品牌 → 对比看标前后的词变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0035
+version: 1.0.0
+display_name: "广播节目语言切换摘表"
+description: "多语节目的起止标注 → 按语种导出索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0671
+version: 1.0.0
+display_name: "原创设定中的尺度参照"
+description: "物件、街区和角色身高 → 找画面物理比例矛盾。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

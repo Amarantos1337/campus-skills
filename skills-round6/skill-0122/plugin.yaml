@@ -1,0 +1,9 @@
+name: skill-0122
+version: 1.0.0
+display_name: "面包切面孔径直方图"
+description: "带标尺的切片图 → 与成品重量并列展示孔洞分布。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

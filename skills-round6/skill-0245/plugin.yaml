@@ -1,0 +1,9 @@
+name: skill-0245
+version: 1.0.0
+display_name: "递延返现达成表"
+description: "用户提供的返现门槛与合格订单 → 剔除退货金额再累计。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

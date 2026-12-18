@@ -1,0 +1,9 @@
+name: skill-0630
+version: 1.0.0
+display_name: "桌面吸音屏绕边声音"
+description: "三种站位的实测 → 画侧边漏声位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

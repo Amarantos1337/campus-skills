@@ -1,0 +1,9 @@
+name: skill-0353
+version: 1.0.0
+display_name: "迷路服务点会合语句"
+description: "清晰门牌和人流方向 → 草拟便于家人复述的位置描述。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0287
+version: 1.0.0
+display_name: "鱼缸喂食记录合并"
+description: "多照看人共享日志 → 找重复或漏写的喂食时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

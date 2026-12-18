@@ -1,0 +1,9 @@
+name: skill-0109
+version: 1.0.0
+display_name: "桌面风型体感校对"
+description: "风量档位和坐姿反馈 → 推荐可重复的舒适组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

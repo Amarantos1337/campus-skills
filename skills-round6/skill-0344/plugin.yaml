@@ -1,0 +1,9 @@
+name: skill-0344
+version: 1.0.0
+display_name: "景点轮椅借用卡"
+description: "公开借用条件与服务台地图 → 列归还地、时间和押金核对项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

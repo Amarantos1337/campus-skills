@@ -1,0 +1,9 @@
+name: skill-0015
+version: 1.0.0
+display_name: "拍摄位置回忆问卡"
+description: "照片中场所线索和家庭故事 → 生成不带暗示的追问。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

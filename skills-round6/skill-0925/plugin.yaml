@@ -1,0 +1,9 @@
+name: skill-0925
+version: 1.0.0
+display_name: "共用楼层照明耗用分账"
+description: "公开分摊规则和分表值 → 演示按户或按面积的差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

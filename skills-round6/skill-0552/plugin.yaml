@@ -1,0 +1,9 @@
+name: skill-0552
+version: 1.0.0
+display_name: "触控板掌压记录"
+description: "用户试用输入轨迹 → 帮定位误移动发生的打字区段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

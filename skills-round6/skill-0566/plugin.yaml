@@ -1,0 +1,9 @@
+name: skill-0566
+version: 1.0.0
+display_name: "例会时间箱溢出账"
+description: "议程品类和计时 → 展示经常抢占下一议题的类型。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

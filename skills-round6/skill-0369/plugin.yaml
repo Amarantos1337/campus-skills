@@ -1,0 +1,9 @@
+name: skill-0369
+version: 1.0.0
+display_name: "纸牌磨损指纹分类"
+description: "自用同副牌的背面细节 → 决定何时整副退役，不教作弊。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

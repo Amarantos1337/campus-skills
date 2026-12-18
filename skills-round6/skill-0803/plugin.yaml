@@ -1,0 +1,9 @@
+name: skill-0803
+version: 1.0.0
+display_name: "联程行李交付机场识读"
+description: "订单文案与客服已确认信息 → 区别托运至哪站与人到哪站。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

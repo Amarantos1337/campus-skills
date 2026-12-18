@@ -1,0 +1,9 @@
+name: skill-0736
+version: 1.0.0
+display_name: "家庭文物开放展览稿"
+description: "授权回忆和可展示范围 → 写不包含隐私字段的说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

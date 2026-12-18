@@ -1,0 +1,9 @@
+name: skill-0177
+version: 1.0.0
+display_name: "快递再用标签可见审查"
+description: "旧单、地址残留和待贴位置 → 标提醒遮盖的版面。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

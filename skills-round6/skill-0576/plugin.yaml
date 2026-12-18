@@ -1,0 +1,9 @@
+name: skill-0576
+version: 1.0.0
+display_name: "临时代理权范围卡"
+description: "团队委托与可决定事项 → 区分能签和仅能准备。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

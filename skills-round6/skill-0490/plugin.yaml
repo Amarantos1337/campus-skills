@@ -1,0 +1,9 @@
+name: skill-0490
+version: 1.0.0
+display_name: "旧工程依赖离线备份"
+description: "自有项目与外部依赖清单 → 列无网时还缺哪些组件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

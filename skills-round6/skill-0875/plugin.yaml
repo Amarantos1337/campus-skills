@@ -1,0 +1,9 @@
+name: skill-0875
+version: 1.0.0
+display_name: "手机拍摄HDR肤色回退"
+description: "授权样照和白平衡参照 → 保留色差作前后对比。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

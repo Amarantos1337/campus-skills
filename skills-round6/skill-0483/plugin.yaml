@@ -1,0 +1,9 @@
+name: skill-0483
+version: 1.0.0
+display_name: "外接盘完整验收"
+description: "出厂容量说明与本机只读测量 → 记录实际识别容量和连接速率。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

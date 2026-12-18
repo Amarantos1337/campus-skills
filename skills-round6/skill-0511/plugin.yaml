@@ -1,0 +1,9 @@
+name: skill-0511
+version: 1.0.0
+display_name: "语音转录校对员角色视图"
+description: "模拟片段及参与角色 → 拆任务不给不必要身份资料。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

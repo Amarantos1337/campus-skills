@@ -1,0 +1,9 @@
+name: skill-0181
+version: 1.0.0
+display_name: "三维家具过门旋姿"
+description: "门框、家具投影和走廊转角 → 比对可通行姿态与误差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

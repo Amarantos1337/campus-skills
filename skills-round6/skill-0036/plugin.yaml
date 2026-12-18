@@ -1,0 +1,9 @@
+name: skill-0036
+version: 1.0.0
+display_name: "调幅两侧带课堂图"
+description: "公开广播测试录音的频谱 → 比较上下侧带对称性。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

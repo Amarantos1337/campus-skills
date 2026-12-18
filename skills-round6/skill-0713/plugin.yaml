@@ -1,0 +1,9 @@
+name: skill-0713
+version: 1.0.0
+display_name: "图层打样空白比例"
+description: "版面轮廓和用户目标 → 计算未用空间而非删字。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

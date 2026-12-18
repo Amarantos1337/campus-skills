@@ -1,0 +1,9 @@
+name: skill-0014
+version: 1.0.0
+display_name: "家庭影像寄存分配"
+description: "相册来源和继承人意愿 → 区分原件保管与复制件领取。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

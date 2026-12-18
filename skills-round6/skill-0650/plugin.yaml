@@ -1,0 +1,9 @@
+name: skill-0650
+version: 1.0.0
+display_name: "网络课程音画检查卡"
+description: "合法课堂试播录音 → 标听见与看见的自检步骤。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

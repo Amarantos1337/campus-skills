@@ -1,0 +1,9 @@
+name: skill-0152
+version: 1.0.0
+display_name: "茶盘排水残留体积"
+description: "同量试倒后容器称重 → 比较台面倾角下残水。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

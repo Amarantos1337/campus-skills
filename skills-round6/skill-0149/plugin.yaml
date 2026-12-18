@@ -1,0 +1,9 @@
+name: skill-0149
+version: 1.0.0
+display_name: "咖啡券杯量换算"
+description: "店方标注毫升和整单价 → 输出比价统一口径。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

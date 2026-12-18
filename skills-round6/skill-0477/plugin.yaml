@@ -1,0 +1,9 @@
+name: skill-0477
+version: 1.0.0
+display_name: "数组子区间半开口"
+description: "原始元素和操作日志 → 逐步画末索引排除的区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

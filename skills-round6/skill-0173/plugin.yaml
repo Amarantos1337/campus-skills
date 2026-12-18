@@ -1,0 +1,9 @@
+name: skill-0173
+version: 1.0.0
+display_name: "瓶罐贴纸标签拆卸档"
+description: "浸泡与未浸泡对照 → 归档可完整剥离的用旧标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

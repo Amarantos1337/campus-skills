@@ -1,0 +1,9 @@
+name: skill-0138
+version: 1.0.0
+display_name: "年糕冷切等厚定位"
+description: "已成型厚度和目标片重 → 出刻线草图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

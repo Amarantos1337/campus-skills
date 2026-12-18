@@ -1,0 +1,9 @@
+name: skill-0128
+version: 1.0.0
+display_name: "面团分摊加水校正"
+description: "麸皮含水记录和配方目标 → 给出含水率调账。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

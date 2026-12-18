@@ -1,0 +1,9 @@
+name: skill-0200
+version: 1.0.0
+display_name: "住址变更办事依赖图"
+description: "各服务公开的地址变更字段 → 区分要先改地址再更新的服务。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

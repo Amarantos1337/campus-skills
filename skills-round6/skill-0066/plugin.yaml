@@ -1,0 +1,9 @@
+name: skill-0066
+version: 1.0.0
+display_name: "自行车座包防水回潮"
+description: "可控喷水后的内衬称重 → 记录进水区和完全干燥所需时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

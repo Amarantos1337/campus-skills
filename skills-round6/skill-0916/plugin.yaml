@@ -1,0 +1,9 @@
+name: skill-0916
+version: 1.0.0
+display_name: "图书退补逾期日复核"
+description: "本人借阅日期与节假日馆规 → 标是否计闭馆日。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

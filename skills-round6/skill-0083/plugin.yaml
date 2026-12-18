@@ -1,0 +1,9 @@
+name: skill-0083
+version: 1.0.0
+display_name: "被套被芯四角配套"
+description: "规格实测和固定扣位 → 生成不会装反的配套标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

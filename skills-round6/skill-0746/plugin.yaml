@@ -1,0 +1,9 @@
+name: skill-0746
+version: 1.0.0
+display_name: "两层筛选条件可见性"
+description: "过滤器和结果总数 → 给隐藏筛选的恢复证据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

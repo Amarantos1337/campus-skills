@@ -1,0 +1,9 @@
+name: skill-0602
+version: 1.0.0
+display_name: "豆浆滤渣出率"
+description: "豆量与分离后质量 → 比较不同滤料的留渣。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

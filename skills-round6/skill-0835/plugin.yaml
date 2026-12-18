@@ -1,0 +1,9 @@
+name: skill-0835
+version: 1.0.0
+display_name: "保价金额证据匹配"
+description: "本人申报金额与合法交易凭据 → 列财物和包装费用不同项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

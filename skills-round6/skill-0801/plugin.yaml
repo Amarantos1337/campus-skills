@@ -1,0 +1,9 @@
+name: skill-0801
+version: 1.0.0
+display_name: "航班跨日时刻翻译"
+description: "两端时区与票面日期 → 分起飞与落地日。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0806
+version: 1.0.0
+display_name: "登机时间与关门时间"
+description: "票面时点与航司说明 → 做截止分层卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

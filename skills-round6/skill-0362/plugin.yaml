@@ -1,0 +1,9 @@
+name: skill-0362
+version: 1.0.0
+display_name: "桥牌叫牌系统速查卡"
+description: "队友自定义约定与术语 → 制竞叫前公开说明卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0184
+version: 1.0.0
+display_name: "家电移动后复位证据"
+description: "位置、脚垫和拆下小零件图 → 输出回装对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

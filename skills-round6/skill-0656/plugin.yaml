@@ -1,0 +1,9 @@
+name: skill-0656
+version: 1.0.0
+display_name: "中文输入词组候选选错"
+description: "家人自写样句 → 指出如何返回重选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

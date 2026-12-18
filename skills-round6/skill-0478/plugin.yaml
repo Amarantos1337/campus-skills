@@ -1,0 +1,9 @@
+name: skill-0478
+version: 1.0.0
+display_name: "构造器必填字段旁路误用"
+description: "自有类公开方法 → 标应补做的防御校验点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

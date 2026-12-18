@@ -1,0 +1,9 @@
+name: skill-0779
+version: 1.0.0
+display_name: "茶具擦洗手感分级"
+description: "器具外缘和安全试握 → 记手滑多发的持握位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

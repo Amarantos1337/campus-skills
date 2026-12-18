@@ -1,0 +1,9 @@
+name: skill-0139
+version: 1.0.0
+display_name: "自用烘焙过敏配方标记"
+description: "使用者自给的需避免成分与原料原文 → 标明确命中和未知项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

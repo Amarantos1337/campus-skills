@@ -1,0 +1,9 @@
+name: skill-0023
+version: 1.0.0
+display_name: "跨午夜播表本地化"
+description: "UTC播表和时区 → 输出日期不串日的收听计划。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

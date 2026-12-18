@@ -1,0 +1,9 @@
+name: skill-0228
+version: 1.0.0
+display_name: "公园桥高参照拍照"
+description: "远近两机位实照与公共标尺 → 避免用单张照片猜高度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

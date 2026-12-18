@@ -1,0 +1,9 @@
+name: skill-0845
+version: 1.0.0
+display_name: "词卡接龙连续同题提示"
+description: "历史词表和玩法 → 划新词与重复联想。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

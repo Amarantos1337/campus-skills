@@ -1,0 +1,9 @@
+name: skill-0732
+version: 1.0.0
+display_name: "土地名边界史图"
+description: "公开地图版年和图例 → 标图上实际表示范围，不外推。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0135
+version: 1.0.0
+display_name: "饼干冷却脆化复听"
+description: "断裂录音和固定冷却时刻 → 记录第一次达到预设口感的时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

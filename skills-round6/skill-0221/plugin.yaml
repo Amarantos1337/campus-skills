@@ -1,0 +1,9 @@
+name: skill-0221
+version: 1.0.0
+display_name: "徒步高度累计去抖"
+description: "有噪声的轨迹和基准点 → 并排原累计与平滑估算。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

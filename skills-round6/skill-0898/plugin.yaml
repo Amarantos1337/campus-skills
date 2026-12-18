@@ -1,0 +1,9 @@
+name: skill-0898
+version: 1.0.0
+display_name: "习惯单位转换向本地人提问"
+description: "长度、重量等真实数据 → 给自然简洁的问法。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

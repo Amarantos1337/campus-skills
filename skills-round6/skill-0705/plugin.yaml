@@ -1,0 +1,9 @@
+name: skill-0705
+version: 1.0.0
+display_name: "铅芯编号误读对照"
+description: "样本标签和线迹 → 列外包装和笔管标识的差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

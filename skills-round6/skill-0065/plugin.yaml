@@ -1,0 +1,9 @@
+name: skill-0065
+version: 1.0.0
+display_name: "转动件周期异响定类"
+description: "手拨轮和曲柄的次数标记 → 判断更接近轮转周期还是踏频。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0504
+version: 1.0.0
+display_name: "家庭智能屏语音记录定位"
+description: "设备官方说明与权限截图 → 指向用户可选的自查入口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

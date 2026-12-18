@@ -1,0 +1,9 @@
+name: skill-0906
+version: 1.0.0
+display_name: "馆藏地图折页插袋顺位"
+description: "实拍及编号 → 给不会看漏附页的查找路径。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

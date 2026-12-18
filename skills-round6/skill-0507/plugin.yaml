@@ -1,0 +1,9 @@
+name: skill-0507
+version: 1.0.0
+display_name: "截图二次遮盖测试"
+description: "本人拟公开成品 → 核不透明遮盖与可搜索文字是否都清除。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

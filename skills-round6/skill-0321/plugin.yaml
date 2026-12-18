@@ -1,0 +1,9 @@
+name: skill-0321
+version: 1.0.0
+display_name: "邮票齿孔缺口读尺"
+description: "扫描及实尺参考 → 核齿孔度和破损处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

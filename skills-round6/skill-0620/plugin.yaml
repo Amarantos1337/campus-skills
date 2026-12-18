@@ -1,0 +1,9 @@
+name: skill-0620
+version: 1.0.0
+display_name: "香味描述一致性小词典"
+description: "参与者感官词与样本号 → 找同词不同指称。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

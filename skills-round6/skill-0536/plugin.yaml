@@ -1,0 +1,9 @@
+name: skill-0536
+version: 1.0.0
+display_name: "网络办公开票双账"
+description: "ISP自家合同和账单 → 拆月租、安装、设备押金。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

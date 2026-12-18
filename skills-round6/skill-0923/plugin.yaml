@@ -1,0 +1,9 @@
+name: skill-0923
+version: 1.0.0
+display_name: "断路器名称对应调查表"
+description: "自家标记与公开面板说明 → 留人工确认区，不安排触碰带电器件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

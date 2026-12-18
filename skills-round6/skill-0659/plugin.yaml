@@ -1,0 +1,9 @@
+name: skill-0659
+version: 1.0.0
+display_name: "家族会议远程入会彩排"
+description: "测试会议权限和麦克风状态 → 产出加入不黑屏流程。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

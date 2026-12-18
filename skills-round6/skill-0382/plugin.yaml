@@ -1,0 +1,9 @@
+name: skill-0382
+version: 1.0.0
+display_name: "新词地域用法听录"
+description: "用户采集的公开例句 → 保留使用地、语境和异说。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

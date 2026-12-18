@@ -1,0 +1,9 @@
+name: skill-0013
+version: 1.0.0
+display_name: "祖辈笔迹样本分层"
+description: "带确证签名的样张和出处 → 输出可靠样本与存疑样本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

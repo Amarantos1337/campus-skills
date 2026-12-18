@@ -1,0 +1,9 @@
+name: skill-0957
+version: 1.0.0
+display_name: "消耗品硒鼓封条复位说明"
+description: "公开打印机帮助和包装图 → 生成首次安装检查表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

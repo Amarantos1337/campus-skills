@@ -1,0 +1,9 @@
+name: skill-0107
+version: 1.0.0
+display_name: "扫地机器人地毯卷边"
+description: "清扫前后地毯轮廓图 → 标记可重复被卷起的角。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

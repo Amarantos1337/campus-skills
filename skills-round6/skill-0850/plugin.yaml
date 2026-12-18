@@ -1,0 +1,9 @@
+name: skill-0850
+version: 1.0.0
+display_name: "家庭寻宝提示强度"
+description: "原创线索及试猜数据 → 标第一条就泄露答案的线索。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

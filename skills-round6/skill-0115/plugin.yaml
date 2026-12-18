@@ -1,0 +1,9 @@
+name: skill-0115
+version: 1.0.0
+display_name: "冰箱隔板光照盲区"
+description: "开门照明图和存放篮高度 → 画灯易被挡住的区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

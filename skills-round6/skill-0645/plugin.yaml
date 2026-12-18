@@ -1,0 +1,9 @@
+name: skill-0645
+version: 1.0.0
+display_name: "误点通话录音按钮提示"
+description: "官方界面图及受试者笔记 → 加恢复原状的图卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

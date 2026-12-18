@@ -1,0 +1,9 @@
+name: skill-0788
+version: 1.0.0
+display_name: "便民车代办站走读"
+description: "公开公告和服务地点 → 图库区分正式受理与帮办。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

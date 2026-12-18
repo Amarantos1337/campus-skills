@@ -1,0 +1,9 @@
+name: skill-0680
+version: 1.0.0
+display_name: "漫画页翻手势隐藏信息"
+description: "页面草图和阅读方式 → 把翻页前不应出现的线索标出来。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

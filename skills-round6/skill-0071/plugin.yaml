@@ -1,0 +1,9 @@
+name: skill-0071
+version: 1.0.0
+display_name: "车铃重复声源分辨"
+description: "录音和有人报告方位 → 对比路口的方向辨识。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

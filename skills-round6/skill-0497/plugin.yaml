@@ -1,0 +1,9 @@
+name: skill-0497
+version: 1.0.0
+display_name: "长期备份格式依赖卡"
+description: "自有备份的容器后缀和打开工具 → 找将来缺少解码器的历史档，禁止记录秘密。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

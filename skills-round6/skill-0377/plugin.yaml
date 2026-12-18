@@ -1,0 +1,9 @@
+name: skill-0377
+version: 1.0.0
+display_name: "纸牌接龙退无可退解释"
+description: "虚拟牌局及移动历史 → 输出造成卡死的首个约束。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

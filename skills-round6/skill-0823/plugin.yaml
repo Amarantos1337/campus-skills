@@ -1,0 +1,9 @@
+name: skill-0823
+version: 1.0.0
+display_name: "单件商品配件退货计数"
+description: "本人出退货清单与实拍 → 查分散放置的小件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

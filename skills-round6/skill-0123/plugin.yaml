@@ -1,0 +1,9 @@
+name: skill-0123
+version: 1.0.0
+display_name: "吐司侧腰回缩观察"
+description: "出炉和冷却照片 → 定位回缩开始时间与侧面幅度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

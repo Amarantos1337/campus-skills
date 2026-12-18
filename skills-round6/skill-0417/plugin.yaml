@@ -1,0 +1,9 @@
+name: skill-0417
+version: 1.0.0
+display_name: "概率条件方向例册"
+description: "频数表 → 同时计算两种相反条件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

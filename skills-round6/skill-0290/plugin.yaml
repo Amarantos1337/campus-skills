@@ -1,0 +1,9 @@
+name: skill-0290
+version: 1.0.0
+display_name: "隔离小缸独立用材签"
+description: "器具编号和照看区域 → 输出避免错拿的视觉标。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

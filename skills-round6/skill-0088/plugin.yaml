@@ -1,0 +1,9 @@
+name: skill-0088
+version: 1.0.0
+display_name: "滚筒异物来源筛选"
+description: "滤网发现物及衣服掉件记录 → 列有限来源候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

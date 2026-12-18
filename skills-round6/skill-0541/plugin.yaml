@@ -1,0 +1,9 @@
+name: skill-0541
+version: 1.0.0
+display_name: "键盘两指覆盖区域"
+description: "自愿键位测试及手部偏好 → 给高频键记忆卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

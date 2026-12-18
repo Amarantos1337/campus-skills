@@ -1,0 +1,9 @@
+name: skill-0386
+version: 1.0.0
+display_name: "生僻汉字部件拆件路径"
+description: "字形图及规范字典 → 画拆件顺序和辨混笔。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

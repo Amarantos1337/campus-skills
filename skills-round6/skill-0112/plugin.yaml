@@ -1,0 +1,9 @@
+name: skill-0112
+version: 1.0.0
+display_name: "空气循环扇进出风辨识"
+description: "常温风向测试和家具位置 → 画不误把回流当直吹的平面图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

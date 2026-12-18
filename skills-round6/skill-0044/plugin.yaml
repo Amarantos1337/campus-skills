@@ -1,0 +1,9 @@
+name: skill-0044
+version: 1.0.0
+display_name: "混动车纯电片段标签"
+description: "手工记下的仪表状态和路线 → 画发动机介入点，不推断故障。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

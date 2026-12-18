@@ -1,0 +1,9 @@
+name: skill-0715
+version: 1.0.0
+display_name: "钢笔斜持断线图"
+description: "试写位置和方向角 → 区分朝上、朝下和转腕。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

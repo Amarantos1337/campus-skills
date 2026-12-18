@@ -1,0 +1,9 @@
+name: skill-0484
+version: 1.0.0
+display_name: "快照保留区间棋盘"
+description: "自有保留规则和测试日期 → 画过期前后可回滚日期。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

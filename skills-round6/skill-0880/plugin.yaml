@@ -1,0 +1,9 @@
+name: skill-0880
+version: 1.0.0
+display_name: "商品细纹摩尔纹复拍"
+description: "前后二组试拍 → 归档不同距离的伪纹。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

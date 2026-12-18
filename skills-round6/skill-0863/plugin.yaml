@@ -1,0 +1,9 @@
+name: skill-0863
+version: 1.0.0
+display_name: "家电铭牌曲面消光"
+description: "转动拍摄角与可读字 → 排列需补拍的编号段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

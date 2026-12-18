@@ -1,0 +1,9 @@
+name: skill-0242
+version: 1.0.0
+display_name: "家庭组套餐边际价"
+description: "自填成员数及各档费用 → 找加第几人开始少花。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

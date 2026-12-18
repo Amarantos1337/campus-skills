@@ -1,0 +1,9 @@
+name: skill-0551
+version: 1.0.0
+display_name: "多显示器从休眠后布局"
+description: "前后窗口矩形记录 → 排常被挪走的工作位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0829
+version: 1.0.0
+display_name: "包裹重量突然变化查单"
+description: "自有物流节点记录 → 只定位需客服联系的节点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

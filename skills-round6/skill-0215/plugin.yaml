@@ -1,0 +1,9 @@
+name: skill-0215
+version: 1.0.0
+display_name: "终点站同站台折返认读"
+description: "官方行车方向和站台显示 → 列到达与再出发的不同识别项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

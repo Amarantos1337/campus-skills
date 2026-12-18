@@ -1,0 +1,9 @@
+name: skill-0581
+version: 1.0.0
+display_name: "旧电脑公益交接字段"
+description: "捐方清单和接收方规格 → 打印最低可用配置卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

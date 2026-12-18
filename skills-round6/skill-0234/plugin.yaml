@@ -1,0 +1,9 @@
+name: skill-0234
+version: 1.0.0
+display_name: "行山手杖高度速记"
+description: "固定平地与斜坡舒适档记录 → 制个人刻度贴。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0712
+version: 1.0.0
+display_name: "贴签可移留痕时间"
+description: "纸品类型与贴放天数 → 标最先残胶的组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

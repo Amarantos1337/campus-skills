@@ -1,0 +1,9 @@
+name: skill-0944
+version: 1.0.0
+display_name: "电视遥控器按压回弹"
+description: "断电部件与逐键手感记录 → 列卡滞键位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

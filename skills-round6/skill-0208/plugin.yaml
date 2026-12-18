@@ -1,0 +1,9 @@
+name: skill-0208
+version: 1.0.0
+display_name: "间歇式扶梯启动反馈"
+description: "合法现场记录和启动标识 → 整理误认为停机的情形。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

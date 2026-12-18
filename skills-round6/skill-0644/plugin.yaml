@@ -1,0 +1,9 @@
+name: skill-0644
+version: 1.0.0
+display_name: "遥控器按键缩减卡"
+description: "设备功能与家人最常用操作 → 只画需要的少数键。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

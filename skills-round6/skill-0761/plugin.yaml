@@ -1,0 +1,9 @@
+name: skill-0761
+version: 1.0.0
+display_name: "暗室小指示灯烦扰量"
+description: "主观试记与老照片 → 按位置记录最影响的光点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

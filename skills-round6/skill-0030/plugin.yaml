@@ -1,0 +1,9 @@
+name: skill-0030
+version: 1.0.0
+display_name: "电台远距离接收卡"
+description: "频率和信号报告 → 填写收听报告草稿，不自行发送。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

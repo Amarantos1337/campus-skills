@@ -1,0 +1,9 @@
+name: skill-0548
+version: 1.0.0
+display_name: "自定义快捷键跨软件冲突"
+description: "多个自有程序快捷表 → 找在同一前台生效冲突。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0646
+version: 1.0.0
+display_name: "自家网盘相册分享演练"
+description: "测试相册与授权者清单 → 演示怎样发单张而不是整本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0772
+version: 1.0.0
+display_name: "眼镜盒阻尼握力观察"
+description: "家庭自愿测试 → 整理易打开但不易掉的款式要素。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

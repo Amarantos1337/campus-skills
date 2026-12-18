@@ -1,0 +1,9 @@
+name: skill-0001
+version: 1.0.0
+display_name: "手写影集人物待认"
+description: "背题和合照标注 → 按照片列待问人物，不自动认脸。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

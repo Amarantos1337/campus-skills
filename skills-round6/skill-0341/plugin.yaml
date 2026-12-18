@@ -1,0 +1,9 @@
+name: skill-0341
+version: 1.0.0
+display_name: "公共厕所厕位类型索引"
+description: "场地图和用者核验笔记 → 标哪些厕位支持坐便及轮椅。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

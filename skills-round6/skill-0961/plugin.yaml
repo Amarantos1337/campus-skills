@@ -1,0 +1,9 @@
+name: skill-0961
+version: 1.0.0
+display_name: "合约附件优先级画条"
+description: "主文和附件里的约定 → 区分明确优先与尚有冲突。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

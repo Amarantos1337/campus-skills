@@ -1,0 +1,9 @@
+name: skill-0199
+version: 1.0.0
+display_name: "关水断电离房快照"
+description: "本人操作记录和设备清单 → 生成交房前复核顺序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

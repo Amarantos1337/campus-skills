@@ -1,0 +1,9 @@
+name: skill-0597
+version: 1.0.0
+display_name: "暑期闲置学具借用卡"
+description: "本人记录的规格和可归还窗口 → 匹配年级和时间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

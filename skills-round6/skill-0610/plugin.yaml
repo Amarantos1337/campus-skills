@@ -1,0 +1,9 @@
+name: skill-0610
+version: 1.0.0
+display_name: "果皮刨丝方向差"
+description: "同果分区试样 → 比较厚薄和带白皮比例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

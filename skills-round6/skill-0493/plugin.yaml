@@ -1,0 +1,9 @@
+name: skill-0493
+version: 1.0.0
+display_name: "离线笔记未同步冲突"
+description: "两台自有设备版本历史 → 列手工合并冲突段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

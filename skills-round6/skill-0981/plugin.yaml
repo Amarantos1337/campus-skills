@@ -1,0 +1,9 @@
+name: skill-0981
+version: 1.0.0
+display_name: "早餐铺开窗光线变迁"
+description: "获得许可的街景局部 → 记季节里最常见的布置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0459
+version: 1.0.0
+display_name: "误差条类型标签审查"
+description: "区间与图注 → 区分标准差、标准误和置信区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

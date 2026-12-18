@@ -1,0 +1,9 @@
+name: skill-0481
+version: 1.0.0
+display_name: "多个手机相册汇聚关系"
+description: "人工标的储存目录和设备源 → 区分唯一原图及导出本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

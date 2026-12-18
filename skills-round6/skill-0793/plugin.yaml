@@ -1,0 +1,9 @@
+name: skill-0793
+version: 1.0.0
+display_name: "证明材料联系人委托草案"
+description: "用户授权范围和现有表述 → 写不越权限的代交表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

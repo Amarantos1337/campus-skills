@@ -1,0 +1,9 @@
+name: skill-0525
+version: 1.0.0
+display_name: "家庭网络访客边界读图"
+description: "自有设置截图及共享服务 → 列应跟主网隔离的设备。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

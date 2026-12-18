@@ -1,0 +1,9 @@
+name: skill-0350
+version: 1.0.0
+display_name: "公共洗手位身高覆盖记录"
+description: "场地图与本人观察 → 标水龙头较低的洗手位及无台阶入口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

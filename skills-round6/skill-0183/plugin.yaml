@@ -1,0 +1,9 @@
+name: skill-0183
+version: 1.0.0
+display_name: "异地搬迁短期周转箱"
+description: "新旧钥匙日期和生活物品 → 安排先开箱与可晚取件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

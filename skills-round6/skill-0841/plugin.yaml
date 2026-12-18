@@ -1,0 +1,9 @@
+name: skill-0841
+version: 1.0.0
+display_name: "室内积木一层缺块重配"
+description: "结构照片与积木库存 → 列可补齐原外形的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

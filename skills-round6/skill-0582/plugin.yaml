@@ -1,0 +1,9 @@
+name: skill-0582
+version: 1.0.0
+display_name: "志愿排班远近照顾"
+description: "义工自报可去区域及岗位 → 先配能达到的点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

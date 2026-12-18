@@ -1,0 +1,9 @@
+name: skill-0421
+version: 1.0.0
+display_name: "停止采样规则草案"
+description: "计划功效与经费窗口 → 写预先约定的终止点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0428
+version: 1.0.0
+display_name: "开放材料复现许可"
+description: "原文许可与拟公开条目 → 列可公开附件和需获准材料。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

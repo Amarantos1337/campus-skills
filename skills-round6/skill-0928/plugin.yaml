@@ -1,0 +1,9 @@
+name: skill-0928
+version: 1.0.0
+display_name: "窗扇防回弹间隙"
+description: "样窗静态开关观察 → 标手指应避开的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

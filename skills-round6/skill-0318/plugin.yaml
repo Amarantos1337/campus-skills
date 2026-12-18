@@ -1,0 +1,9 @@
+name: skill-0318
+version: 1.0.0
+display_name: "猫包占用公共交通尺寸"
+description: "实测外廓与运营规则 → 生成出行前核对卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

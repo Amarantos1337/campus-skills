@@ -1,0 +1,9 @@
+name: skill-0942
+version: 1.0.0
+display_name: "焊前旧板照片连接编号"
+description: "断电板上插头标记图 → 做不涉及带电的复装清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

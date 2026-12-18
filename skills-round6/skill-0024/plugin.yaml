@@ -1,0 +1,9 @@
+name: skill-0024
+version: 1.0.0
+display_name: "呼号字母听录练习"
+description: "公共广播录音和人工答案 → 生成逐字复听定位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

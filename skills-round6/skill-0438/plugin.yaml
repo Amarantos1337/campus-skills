@@ -1,0 +1,9 @@
+name: skill-0438
+version: 1.0.0
+display_name: "重复剔除前后数量树"
+description: "纳排列表 → 生成可复算的分支人数图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0266
+version: 1.0.0
+display_name: "足球补时事件时标转换"
+description: "场上记分符号与录像起点 → 换成可跳转秒数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

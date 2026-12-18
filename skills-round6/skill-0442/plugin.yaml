@@ -1,0 +1,9 @@
+name: skill-0442
+version: 1.0.0
+display_name: "按组均值合并陷阱"
+description: "组统计与组规模 → 对照加权、不加权均值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

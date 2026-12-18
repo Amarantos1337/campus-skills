@@ -1,0 +1,9 @@
+name: skill-0231
+version: 1.0.0
+display_name: "水边装备晾晒归包"
+description: "使用后含水物和离开时间 → 排湿袋和干袋分装。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

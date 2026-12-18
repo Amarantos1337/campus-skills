@@ -1,0 +1,9 @@
+name: skill-0579
+version: 1.0.0
+display_name: "会议说法版本修订表"
+description: "会议纪要与会后纠错 → 仅更新确认改动并保存原说法。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

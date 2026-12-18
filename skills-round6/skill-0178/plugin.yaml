@@ -1,0 +1,9 @@
+name: skill-0178
+version: 1.0.0
+display_name: "破盒结构示教卡"
+description: "照片中的断口、裂纹和扣位 → 按损坏形态给同类物留档。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

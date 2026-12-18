@@ -1,0 +1,9 @@
+name: skill-0896
+version: 1.0.0
+display_name: "电话接线识别名词"
+description: "虚构来电内容和本地术语 → 做抄号码与时间的听写。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

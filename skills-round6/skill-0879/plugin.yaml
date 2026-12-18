@@ -1,0 +1,9 @@
+name: skill-0879
+version: 1.0.0
+display_name: "长视频封面脸部遮眼检测"
+description: "已获授权镜头帧与眼睛标记 → 筛闭眼或被遮挡帧。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

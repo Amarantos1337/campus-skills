@@ -1,0 +1,9 @@
+name: skill-0960
+version: 1.0.0
+display_name: "电子体温计显示自检"
+description: "厂商手册和开机屏照片 → 指出数字缺段，不解释医学读数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

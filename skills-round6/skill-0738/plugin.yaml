@@ -1,0 +1,9 @@
+name: skill-0738
+version: 1.0.0
+display_name: "馆藏年龄署名时序"
+description: "艺术家公开年表和落款 → 查虚岁和实岁产生的差值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

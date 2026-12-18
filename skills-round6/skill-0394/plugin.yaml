@@ -1,0 +1,9 @@
+name: skill-0394
+version: 1.0.0
+display_name: "叠词语用强度阶梯"
+description: "同核心词不同重叠格式 → 显示动作事态轻重区别。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0043
+version: 1.0.0
+display_name: "汽车保养下次节点"
+description: "手册的时间里程双条件及当前记录 → 取先到条件提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

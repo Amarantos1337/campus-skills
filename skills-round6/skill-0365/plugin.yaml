@@ -1,0 +1,9 @@
+name: skill-0365
+version: 1.0.0
+display_name: "线下扑克座次换台预演"
+description: "虚拟座次及人数变动 → 标试玩轮次重复对位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

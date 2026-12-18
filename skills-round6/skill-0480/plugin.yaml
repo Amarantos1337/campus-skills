@@ -1,0 +1,9 @@
+name: skill-0480
+version: 1.0.0
+display_name: "静态属性引用跨实例"
+description: "最小课堂类 → 演示共享值和实例值的差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0278
+version: 1.0.0
+display_name: "校园联赛弃权积分单"
+description: "参赛队和联赛公告 → 同时列比分与积分的适用规则。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

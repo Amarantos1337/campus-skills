@@ -1,0 +1,9 @@
+name: skill-0355
+version: 1.0.0
+display_name: "临水步道共用方向标识"
+description: "双向箭头照片和时间 → 标自行车与步行者易混方向。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

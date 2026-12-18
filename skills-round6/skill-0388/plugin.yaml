@@ -1,0 +1,9 @@
+name: skill-0388
+version: 1.0.0
+display_name: "成语句法误放位置"
+description: "例句及公开释义 → 标不能作该句法成分的用例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

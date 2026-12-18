@@ -1,0 +1,9 @@
+name: skill-0313
+version: 1.0.0
+display_name: "猫门方向训练打卡"
+description: "主人定义的试用事件 → 分别计顺向、逆向、自助与引导。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

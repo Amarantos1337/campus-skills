@@ -1,0 +1,9 @@
+name: skill-0575
+version: 1.0.0
+display_name: "智力劳动隐性步骤统计"
+description: "交接时间和实际做过项 → 标准备或返工是否漏算。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

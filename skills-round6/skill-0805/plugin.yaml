@@ -1,0 +1,9 @@
+name: skill-0805
+version: 1.0.0
+display_name: "机舱座位字母缺号"
+description: "航司公开座位布局 → 生成不按字母猜窗位的索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0091
+version: 1.0.0
+display_name: "洗衣耗材用量分担"
+description: "多住户洗涤次数和用量 → 分摊共享耗材不混入机器电费。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0453
+version: 1.0.0
+display_name: "反向坐标轴读图卡"
+description: "轴截屏及图注 → 明确视觉上下与真正数值梯度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

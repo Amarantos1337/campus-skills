@@ -1,0 +1,9 @@
+name: skill-0069
+version: 1.0.0
+display_name: "骑行补给点可靠性"
+description: "饮水点开放记录与绕行长度 → 做备用点册。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

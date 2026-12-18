@@ -1,0 +1,9 @@
+name: skill-0412
+version: 1.0.0
+display_name: "复数绕原点主辐角"
+description: "复数点列 → 展示跳变及连续展开差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

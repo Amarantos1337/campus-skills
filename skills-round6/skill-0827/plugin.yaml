@@ -1,0 +1,9 @@
+name: skill-0827
+version: 1.0.0
+display_name: "跨平台同款规格核验"
+description: "不同订单字段与选项图 → 先对比型号再比较退款条件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

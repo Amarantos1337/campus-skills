@@ -1,0 +1,9 @@
+name: skill-0613
+version: 1.0.0
+display_name: "冻莓搅拌色纹对比"
+description: "同量反复试杯图 → 对比颗粒与色带持久度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0789
+version: 1.0.0
+display_name: "工作日特例手册"
+description: "机关公示与日历 → 标调休、下午闭窗和常规工作日。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

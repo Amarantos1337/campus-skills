@@ -1,0 +1,9 @@
+name: skill-0209
+version: 1.0.0
+display_name: "车站双编号消歧"
+description: "线路编号、出口旧称及现名 → 生成一站多名对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

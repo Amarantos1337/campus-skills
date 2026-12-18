@@ -1,0 +1,9 @@
+name: skill-0526
+version: 1.0.0
+display_name: "老设备无法加入加密方式"
+description: "型号说明和自有路由设置 → 标协议不兼容，不建议降低安全性。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

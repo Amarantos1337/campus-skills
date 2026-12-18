@@ -1,0 +1,9 @@
+name: skill-0662
+version: 1.0.0
+display_name: "反派动机先显后藏"
+description: "原创剧情摘要 → 标何时留下线索、何时揭底。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0886
+version: 1.0.0
+display_name: "交谈中断句的不客气风险"
+description: "用户拟写对话与关系 → 给不生硬的接话选项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

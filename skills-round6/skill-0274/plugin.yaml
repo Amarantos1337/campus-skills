@@ -1,0 +1,9 @@
+name: skill-0274
+version: 1.0.0
+display_name: "跳远风读数字段复核"
+description: "公布成绩的风速、试跳次序 → 标风读数缺载不作资格定论。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

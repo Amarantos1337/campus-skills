@@ -1,0 +1,9 @@
+name: skill-0711
+version: 1.0.0
+display_name: "学生作文本续行箭头"
+description: "习作样张和页边框 → 设计不抢正文行距的指示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

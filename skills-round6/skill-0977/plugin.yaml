@@ -1,0 +1,9 @@
+name: skill-0977
+version: 1.0.0
+display_name: "青少年活动监护授权范围"
+description: "主办公开流程与监护自定界限 → 列接送、拍照、医疗等各栏。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

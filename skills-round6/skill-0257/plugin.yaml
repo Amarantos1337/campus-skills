@@ -1,0 +1,9 @@
+name: skill-0257
+version: 1.0.0
+display_name: "预算断档通知稿"
+description: "账单客观缺口和预计入账日 → 输出不含账号的内部沟通草稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

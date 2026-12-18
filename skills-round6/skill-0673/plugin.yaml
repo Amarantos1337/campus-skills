@@ -1,0 +1,9 @@
+name: skill-0673
+version: 1.0.0
+display_name: "儿童文句隐含时间"
+description: "自写绘本段和图稿 → 标画面需要补的时间信号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

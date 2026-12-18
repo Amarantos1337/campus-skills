@@ -1,0 +1,9 @@
+name: skill-0294
+version: 1.0.0
+display_name: "造景留缝清捞可达度"
+description: "实绘水景和维护工具宽度 → 标清洁够不到处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

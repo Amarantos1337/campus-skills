@@ -1,0 +1,9 @@
+name: skill-0068
+version: 1.0.0
+display_name: "折叠车携行进站备忘"
+description: "运营方公布尺寸及本人量值 → 输出尺寸、包装和复核项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

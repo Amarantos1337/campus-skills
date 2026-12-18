@@ -1,0 +1,9 @@
+name: skill-0269
+version: 1.0.0
+display_name: "赛艇桨频船速错位"
+description: "测速与划桨时标 → 画加速相对桨频变化的延后。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

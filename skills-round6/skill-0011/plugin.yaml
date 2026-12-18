@@ -1,0 +1,9 @@
+name: skill-0011
+version: 1.0.0
+display_name: "纪念册关系称呼适配"
+description: "亲属关系及目标读者 → 为同一人物生成不同读者的称呼。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0966
+version: 1.0.0
+display_name: "课程选修先修要求析取"
+description: "课表说法和教务公告 → 画满足其一还是都满足。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

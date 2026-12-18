@@ -1,0 +1,9 @@
+name: skill-0201
+version: 1.0.0
+display_name: "站内入口关闭替代图"
+description: "公开入口时段与步行图 → 画可用进站链。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

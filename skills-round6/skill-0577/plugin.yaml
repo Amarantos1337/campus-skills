@@ -1,0 +1,9 @@
+name: skill-0577
+version: 1.0.0
+display_name: "共用采购审批额累计"
+description: "自定义限额和既有付款 → 按项目而非按单判断是否需升级。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

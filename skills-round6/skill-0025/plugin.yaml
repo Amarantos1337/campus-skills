@@ -1,0 +1,9 @@
+name: skill-0025
+version: 1.0.0
+display_name: "节目片尾归属取证"
+description: "台标音、片尾词与排播 → 按证据强弱排列节目候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

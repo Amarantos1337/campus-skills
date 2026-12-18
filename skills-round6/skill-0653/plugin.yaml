@@ -1,0 +1,9 @@
+name: skill-0653
+version: 1.0.0
+display_name: "文字放大后按钮被裁"
+description: "家人使用截图 → 给可复现的报障说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

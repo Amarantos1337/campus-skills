@@ -1,0 +1,9 @@
+name: skill-0487
+version: 1.0.0
+display_name: "云盘共享引用清退表"
+description: "本人授权发出的共享项 → 按是否撤销及到期时间做清册。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0195
+version: 1.0.0
+display_name: "大型箱分次预约容量"
+description: "楼宇允许的时段与电梯负荷参数 → 设计分趟停靠表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0936
+version: 1.0.0
+display_name: "应急灯可见标识层高"
+description: "公区合规观察照片 → 画标识被寄存物遮住处并留报修说明草稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

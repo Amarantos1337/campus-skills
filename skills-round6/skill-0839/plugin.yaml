@@ -1,0 +1,9 @@
+name: skill-0839
+version: 1.0.0
+display_name: "转寄箱重复贴签"
+description: "本人拆箱前后照片 → 检查原始单号部分误露。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

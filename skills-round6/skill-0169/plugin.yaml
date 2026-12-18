@@ -1,0 +1,9 @@
+name: skill-0169
+version: 1.0.0
+display_name: "修补成本代替购新"
+description: "自给工时估价与材料预算 → 做可比的非品质损失估算。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

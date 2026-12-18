@@ -1,0 +1,9 @@
+name: skill-0232
+version: 1.0.0
+display_name: "凉亭占用代理观测"
+description: "分时段空位计数 → 输出样本不足时段与备选点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

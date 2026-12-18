@@ -1,0 +1,9 @@
+name: skill-0868
+version: 1.0.0
+display_name: "夜景合成运动鬼影"
+description: "本人许可样片和拍摄记录 → 区分人物重影与背景抖动。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

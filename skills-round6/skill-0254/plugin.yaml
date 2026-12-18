@@ -1,0 +1,9 @@
+name: skill-0254
+version: 1.0.0
+display_name: "代缴项目家庭分账"
+description: "每项缴费覆盖者和分摊比例 → 导出成员核对单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0423
+version: 1.0.0
+display_name: "样本划分软泄漏"
+description: "去识别源ID和分组 → 找同源个体落到训练和测试的证据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

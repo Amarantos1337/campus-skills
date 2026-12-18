@@ -1,0 +1,9 @@
+name: skill-0489
+version: 1.0.0
+display_name: "备份变更删除量预览"
+description: "两份目录快照 → 用类别汇总删改而不执行。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

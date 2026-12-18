@@ -1,0 +1,9 @@
+name: skill-0282
+version: 1.0.0
+display_name: "观赏缸阴影停留统计"
+description: "不惊扰拍摄与光照分区 → 列不同时段区域占比。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0939
+version: 1.0.0
+display_name: "定期检修提醒的预约依赖"
+description: "楼宇公开通知和本人日历 → 标需在场的时段区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

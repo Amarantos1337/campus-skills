@@ -1,0 +1,9 @@
+name: skill-0243
+version: 1.0.0
+display_name: "续费涨价幅度拆解"
+description: "两期账单列项 → 拆基础价、税费与抵扣变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

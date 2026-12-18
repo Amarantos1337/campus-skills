@@ -1,0 +1,9 @@
+name: skill-0615
+version: 1.0.0
+display_name: "淀粉糊光泽观察"
+description: "成品同光拍摄 → 标可观察差异，不归因成分。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0571
+version: 1.0.0
+display_name: "自愿任务投入封顶"
+description: "报名意向与工作量自报 → 提示同人是否超过其自定上限。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

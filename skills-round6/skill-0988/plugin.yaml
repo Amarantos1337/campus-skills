@@ -1,0 +1,9 @@
+name: skill-0988
+version: 1.0.0
+display_name: "铺面广告遮挡门牌"
+description: "公共街景图 → 列可用的替代地点辨识标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

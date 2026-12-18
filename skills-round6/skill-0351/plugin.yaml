@@ -1,0 +1,9 @@
+name: skill-0351
+version: 1.0.0
+display_name: "体育馆泳池淋浴开启窗口"
+description: "公开开放时间和进出站路线 → 算能洗漱的分钟数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

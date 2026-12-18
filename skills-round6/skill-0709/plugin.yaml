@@ -1,0 +1,9 @@
+name: skill-0709
+version: 1.0.0
+display_name: "名片正反材质纹"
+description: "拇指盲摸结果和照片 → 核正反识别不依赖颜色。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

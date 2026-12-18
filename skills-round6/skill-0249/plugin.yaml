@@ -1,0 +1,9 @@
+name: skill-0249
+version: 1.0.0
+display_name: "旅行押金冻结释放记"
+description: "授权、结算、释放的银行记录 → 标未释放不等于已扣款。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

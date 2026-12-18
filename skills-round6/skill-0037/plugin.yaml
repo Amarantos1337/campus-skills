@@ -1,0 +1,9 @@
+name: skill-0037
+version: 1.0.0
+display_name: "便携收音机耗电记"
+description: "电池容量及不同音量续航 → 估算可比工况下的使用时长。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

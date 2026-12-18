@@ -1,0 +1,9 @@
+name: skill-0529
+version: 1.0.0
+display_name: "家庭设备厂商更新提醒"
+description: "用户提供的型号和公告 → 做记录不自动刷机。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0429
+version: 1.0.0
+display_name: "逐样本处理耗时偏差"
+description: "各批入组时间与处理时长 → 找与分组重叠的时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

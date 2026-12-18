@@ -1,0 +1,9 @@
+name: skill-0364
+version: 1.0.0
+display_name: "麻将手牌隐含单张检查"
+description: "本人练习牌谱和牌型目标 → 列单张不能组成哪类面子。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

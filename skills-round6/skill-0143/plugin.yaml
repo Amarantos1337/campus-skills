@@ -1,0 +1,9 @@
+name: skill-0143
+version: 1.0.0
+display_name: "咖啡粉罐底残留"
+description: "换批前后称重 → 估算上批粉残留比例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

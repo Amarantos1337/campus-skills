@@ -1,0 +1,9 @@
+name: skill-0931
+version: 1.0.0
+display_name: "厨下储物管壁接触"
+description: "安全静态实测 → 找软袋堆挤到水管的坐标。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

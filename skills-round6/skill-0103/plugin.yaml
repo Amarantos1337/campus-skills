@@ -1,0 +1,9 @@
+name: skill-0103
+version: 1.0.0
+display_name: "冰箱门开关回温"
+description: "门开时刻和温度记录 → 画开门后恢复时间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

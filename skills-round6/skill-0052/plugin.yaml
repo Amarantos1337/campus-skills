@@ -1,0 +1,9 @@
+name: skill-0052
+version: 1.0.0
+display_name: "车门胶条局部透光记"
+description: "静态夹纸或照明观察 → 对比压紧区和松动区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

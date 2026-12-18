@@ -1,0 +1,9 @@
+name: skill-0655
+version: 1.0.0
+display_name: "线下扫码乘车新手回放"
+description: "运营方教程与模拟步骤 → 做不要求现场支付的走读版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0633
+version: 1.0.0
+display_name: "书房风口嘶声频段"
+description: "不同风档录音 → 输出突出的带域与时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

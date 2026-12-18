@@ -1,0 +1,9 @@
+name: skill-0770
+version: 1.0.0
+display_name: "透明杯壁凝水触感"
+description: "冰水样与隔热杯比较 → 记录首次凝水的时间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

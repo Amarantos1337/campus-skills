@@ -1,0 +1,9 @@
+name: skill-0434
+version: 1.0.0
+display_name: "两张图共用样本辨识"
+description: "图注与发放的源表 → 区分重复绘图和独立重复。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

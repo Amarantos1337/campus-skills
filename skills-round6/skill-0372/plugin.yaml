@@ -1,0 +1,9 @@
+name: skill-0372
+version: 1.0.0
+display_name: "策略桌游回合缩写本"
+description: "规则书和玩家术语 → 做关键阶段一页说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

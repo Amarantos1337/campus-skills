@@ -1,0 +1,9 @@
+name: skill-0041
+version: 1.0.0
+display_name: "轮胎四角磨耗梯度"
+description: "轮位、里中外胎纹深度 → 区分左右及内外磨耗并列复测位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

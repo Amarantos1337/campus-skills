@@ -1,0 +1,9 @@
+name: skill-0648
+version: 1.0.0
+display_name: "居住电梯按钮误层辨识"
+description: "公开面板图及日常经验 → 做地库、首层和复式编号卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0604
+version: 1.0.0
+display_name: "橙子按瓣出汁变异"
+description: "多瓣单测 → 输出同果内和不同果间差距。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

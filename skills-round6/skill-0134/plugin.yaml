@@ -1,0 +1,9 @@
+name: skill-0134
+version: 1.0.0
+display_name: "同款面团蒸烤重量差"
+description: "进出锅的质量 → 分别计算蒸与烤的损失。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

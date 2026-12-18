@@ -1,0 +1,9 @@
+name: skill-0180
+version: 1.0.0
+display_name: "包装替换公平称重"
+description: "内容物等量时的新旧包材重量 → 拆出主体与封签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

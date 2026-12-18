@@ -1,0 +1,9 @@
+name: skill-0897
+version: 1.0.0
+display_name: "旅行遗物告知短信"
+description: "物品外形和发现地点 → 出不暴露隐私的联系草稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

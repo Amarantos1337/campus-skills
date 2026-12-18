@@ -1,0 +1,9 @@
+name: skill-0384
+version: 1.0.0
+display_name: "双关解读层数"
+description: "原创谜面与答案 → 分别摘 字面义 和言外机制。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

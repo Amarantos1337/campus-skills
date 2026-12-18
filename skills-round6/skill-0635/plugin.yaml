@@ -1,0 +1,9 @@
+name: skill-0635
+version: 1.0.0
+display_name: "收音设备夹具摩擦声"
+description: "不同夹位试听 → 标振动力从何处传入外壳。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

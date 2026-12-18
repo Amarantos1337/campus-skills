@@ -1,0 +1,9 @@
+name: skill-0322
+version: 1.0.0
+display_name: "首日封邮戳时间冲突"
+description: "封面、戳记和馆方目录 → 把实际戳印和发行日分开。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

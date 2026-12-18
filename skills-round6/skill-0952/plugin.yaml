@@ -1,0 +1,9 @@
+name: skill-0952
+version: 1.0.0
+display_name: "笔记本风扇噪声引导页"
+description: "本人录音与已知电源模式 → 画用相同负载重复的条件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

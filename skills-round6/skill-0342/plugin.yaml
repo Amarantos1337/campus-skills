@@ -1,0 +1,9 @@
+name: skill-0342
+version: 1.0.0
+display_name: "公共直饮水标识区分"
+description: "现场公示和自绘位置 → 分直饮、洗手、饮用性未知。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

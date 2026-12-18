@@ -1,0 +1,9 @@
+name: skill-0681
+version: 1.0.0
+display_name: "指法跨把跨度图"
+description: "自填琴格或键位和谱 → 标同一手形最远移动。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

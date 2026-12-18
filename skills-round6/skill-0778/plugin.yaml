@@ -1,0 +1,9 @@
+name: skill-0778
+version: 1.0.0
+display_name: "净味材料气味留时"
+description: "相同地点定点笔记 → 标记打开一小时与一天后的差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0167
+version: 1.0.0
+display_name: "快递填充物分类存取"
+description: "现有不同材质与未来包裹尺寸 → 排最少占位的存放箱。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

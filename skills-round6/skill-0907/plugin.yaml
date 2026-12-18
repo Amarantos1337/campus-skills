@@ -1,0 +1,9 @@
+name: skill-0907
+version: 1.0.0
+display_name: "地方志地域沿革借阅推荐"
+description: "馆方检索结果和自定年代 → 按隶属与版本聚类。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

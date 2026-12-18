@@ -1,0 +1,9 @@
+name: skill-0070
+version: 1.0.0
+display_name: "后货架包脚跟干涉"
+description: "停车状态的踏板轨迹与包位置 → 画碰脚区和可移动量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

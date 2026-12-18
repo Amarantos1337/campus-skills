@@ -1,0 +1,9 @@
+name: skill-0776
+version: 1.0.0
+display_name: "提示音听觉疲劳对比"
+description: "低强度短试听和自评 → 记录连续重复适宜度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0754
+version: 1.0.0
+display_name: "二次确认危险动作边缘"
+description: "虚拟删除/撤单界面 → 标选错后无法挽回的环节。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

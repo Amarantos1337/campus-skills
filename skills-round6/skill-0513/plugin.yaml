@@ -1,0 +1,9 @@
+name: skill-0513
+version: 1.0.0
+display_name: "对外导出空行与页眉残留"
+description: "个人拟共享报表 → 扫超出正文区域的抬头或样本数据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

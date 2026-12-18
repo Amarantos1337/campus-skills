@@ -1,0 +1,9 @@
+name: skill-0163
+version: 1.0.0
+display_name: "一次性替换次数账"
+description: "旧耗材用量和替代品寿命 → 计算达到减少件数的切换点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

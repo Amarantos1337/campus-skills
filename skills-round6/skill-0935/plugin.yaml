@@ -1,0 +1,9 @@
+name: skill-0935
+version: 1.0.0
+display_name: "走廊门同时开启摆角"
+description: "本人画的门扇和常用开度 → 标相互干涉区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0684
+version: 1.0.0
+display_name: "分轨合奏拍点漂移"
+description: "乐器样片与公共节拍 → 区分固定延迟及逐段漂。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

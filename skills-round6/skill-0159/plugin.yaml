@@ -1,0 +1,9 @@
+name: skill-0159
+version: 1.0.0
+display_name: "手冲水柱高度量规"
+description: "侧拍标尺和连续帧 → 输出高度波动时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

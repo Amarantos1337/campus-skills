@@ -1,0 +1,9 @@
+name: skill-0638
+version: 1.0.0
+display_name: "架空地面脚步双声"
+description: "已标走步重复轨 → 区分同步直达与延迟回响。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

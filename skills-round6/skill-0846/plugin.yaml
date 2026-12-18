@@ -1,0 +1,9 @@
+name: skill-0846
+version: 1.0.0
+display_name: "家庭剧本道具可替换性"
+description: "原创小剧角色与手边物品 → 选可以兼作两角的道具。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

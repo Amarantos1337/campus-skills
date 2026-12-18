@@ -1,0 +1,9 @@
+name: skill-0445
+version: 1.0.0
+display_name: "均值柱状遮掩双峰"
+description: "原始样本 → 切换柱、蜂群与分布图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

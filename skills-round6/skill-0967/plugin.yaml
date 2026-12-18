@@ -1,0 +1,9 @@
+name: skill-0967
+version: 1.0.0
+display_name: "商品七天条款前提表"
+description: "商家规则及公开消费者指南 → 列时间、品类和适用例外待核。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

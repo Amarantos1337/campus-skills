@@ -1,0 +1,9 @@
+name: skill-0685
+version: 1.0.0
+display_name: "民乐泛音谱读法卡"
+description: "授权谱例和乐器说明 → 做标识到手法的参考关系。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

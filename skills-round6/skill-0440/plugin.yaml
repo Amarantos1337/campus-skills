@@ -1,0 +1,9 @@
+name: skill-0440
+version: 1.0.0
+display_name: "交叉试验顺序与携带区分"
+description: "模拟次序及评分 → 分开呈现先后与残留效应。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

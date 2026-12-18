@@ -1,0 +1,9 @@
+name: skill-0218
+version: 1.0.0
+display_name: "城际站无票区会合位"
+description: "公开站图及客流方向 → 画双方都能抵达的集合点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0866
+version: 1.0.0
+display_name: "手机保护壳挡微距灯"
+description: "不同外壳和物距样照 → 报告遮挡明显的组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0466
+version: 1.0.0
+display_name: "命令帮助实例废弃项"
+description: "自写工具帮助与当前参数 → 标已移除值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

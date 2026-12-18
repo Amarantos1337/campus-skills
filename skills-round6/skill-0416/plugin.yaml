@@ -1,0 +1,9 @@
+name: skill-0416
+version: 1.0.0
+display_name: "根式平方增根追踪"
+description: "原式和变形 → 逐项代回排除无效根。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

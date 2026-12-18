@@ -1,0 +1,9 @@
+name: skill-0333
+version: 1.0.0
+display_name: "邮资票多币金额比较"
+description: "各地发行说明与历史面值 → 保留币制改名而非随手换算。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

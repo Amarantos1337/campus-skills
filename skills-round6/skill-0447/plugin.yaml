@@ -1,0 +1,9 @@
+name: skill-0447
+version: 1.0.0
+display_name: "累积量误解日量"
+description: "同一图里的累计序列 → 转换并标说明单位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

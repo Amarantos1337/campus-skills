@@ -1,0 +1,9 @@
+name: skill-0281
+version: 1.0.0
+display_name: "鱼缸水面蒸发刻度"
+description: "液位与室温湿度日志 → 生成例行补水记录模板。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

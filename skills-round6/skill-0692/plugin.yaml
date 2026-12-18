@@ -1,0 +1,9 @@
+name: skill-0692
+version: 1.0.0
+display_name: "音乐排练乐句编号"
+description: "自制谱例和排练位置 → 生成口头点名用的短编号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

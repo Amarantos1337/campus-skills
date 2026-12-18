@@ -1,0 +1,9 @@
+name: skill-0244
+version: 1.0.0
+display_name: "跨币种卡账汇差复盘"
+description: "小票原币与账单入账币 → 展示汇差及单列手续费。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

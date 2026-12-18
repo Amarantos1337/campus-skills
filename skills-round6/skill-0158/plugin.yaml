@@ -1,0 +1,9 @@
+name: skill-0158
+version: 1.0.0
+display_name: "搅拌勺挂液比较"
+description: "搅拌后勺前后重量 → 做器具带走液量对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

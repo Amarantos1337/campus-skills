@@ -1,0 +1,9 @@
+name: skill-0642
+version: 1.0.0
+display_name: "家庭联系人名称排行"
+description: "姓名、关系和读者偏好 → 输出找得快的显示名。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

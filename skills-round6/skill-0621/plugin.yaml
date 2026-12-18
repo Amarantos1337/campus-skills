@@ -1,0 +1,9 @@
+name: skill-0621
+version: 1.0.0
+display_name: "木地板走动吱响坐标"
+description: "步点录像 → 定位重复响声格。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

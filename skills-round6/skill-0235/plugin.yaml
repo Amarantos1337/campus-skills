@@ -1,0 +1,9 @@
+name: skill-0235
+version: 1.0.0
+display_name: "野外垃圾回带称量"
+description: "进出物品与废品重量 → 解释重量差和漏项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

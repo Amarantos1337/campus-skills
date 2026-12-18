@@ -1,0 +1,9 @@
+name: skill-0922
+version: 1.0.0
+display_name: "水表末位小盘方向"
+description: "表盘静照和读数手册 → 区分红字小数和黑字整量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

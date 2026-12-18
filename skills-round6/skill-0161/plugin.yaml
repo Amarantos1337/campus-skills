@@ -1,0 +1,9 @@
+name: skill-0161
+version: 1.0.0
+display_name: "单瓶泵头余料评估"
+description: "泵不出时和刮净后重量 → 算不可泵余量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

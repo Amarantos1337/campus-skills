@@ -1,0 +1,9 @@
+name: skill-0094
+version: 1.0.0
+display_name: "织物护理图标故障字典"
+description: "实拍洗标与厂家说明 → 出模糊符号待确认表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

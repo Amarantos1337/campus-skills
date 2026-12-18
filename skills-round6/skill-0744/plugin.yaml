@@ -1,0 +1,9 @@
+name: skill-0744
+version: 1.0.0
+display_name: "浮层压盖导航"
+description: "不同视口的浏览器样例 → 圈哪个控件被遮挡而不可达。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

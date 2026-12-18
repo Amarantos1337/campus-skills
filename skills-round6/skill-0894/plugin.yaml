@@ -1,0 +1,9 @@
+name: skill-0894
+version: 1.0.0
+display_name: "场馆志愿者遇到听不懂时"
+description: "活动信息和限制 → 编复述、确认与转求翻译句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0998
+version: 1.0.0
+display_name: "社区慢跑计距地贴巡扫"
+description: "字面标示与实际路线 → 查断掉及复写的号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

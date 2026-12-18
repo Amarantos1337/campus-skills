@@ -1,0 +1,9 @@
+name: skill-0591
+version: 1.0.0
+display_name: "手语志愿当值需求范围"
+description: "服务场景需求与志愿者自报能力 → 列需专业协助的场景。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

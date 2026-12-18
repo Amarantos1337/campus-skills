@@ -1,0 +1,9 @@
+name: skill-0825
+version: 1.0.0
+display_name: "分期交货不齐记录"
+description: "订单套件与逐件到货 → 恢复应有和已收数量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

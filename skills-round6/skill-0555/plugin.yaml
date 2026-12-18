@@ -1,0 +1,9 @@
+name: skill-0555
+version: 1.0.0
+display_name: "机械键轴声音证据页"
+description: "同一测试动作录音与轴样本 → 对比底音、回弹和空格杂音。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

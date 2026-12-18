@@ -1,0 +1,9 @@
+name: skill-0855
+version: 1.0.0
+display_name: "无字图书共读视线"
+description: "自有书页布局和阅读记录 → 给跳页最明显的提问。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

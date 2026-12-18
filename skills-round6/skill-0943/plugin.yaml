@@ -1,0 +1,9 @@
+name: skill-0943
+version: 1.0.0
+display_name: "充电线插头摆幅"
+description: "自家样线低风险机械观察 → 区分外壳松动和线尾弯折。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

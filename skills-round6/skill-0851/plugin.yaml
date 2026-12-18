@@ -1,0 +1,9 @@
+name: skill-0851
+version: 1.0.0
+display_name: "盲摸购物清单游戏"
+description: "安全日用品和同意关系 → 生成形状提示卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

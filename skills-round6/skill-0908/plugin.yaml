@@ -1,0 +1,9 @@
+name: skill-0908
+version: 1.0.0
+display_name: "盲文馆藏借阅试摸字段"
+description: "馆方格式和预约页面 → 标不同规格的触读材料。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

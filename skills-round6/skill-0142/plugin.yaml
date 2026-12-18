@@ -1,0 +1,9 @@
+name: skill-0142
+version: 1.0.0
+display_name: "滤纸折边出水偏移"
+description: "各试冲的水线和中心标记 → 记录是否总向同一侧偏。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

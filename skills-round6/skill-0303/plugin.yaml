@@ -1,0 +1,9 @@
+name: skill-0303
+version: 1.0.0
+display_name: "宠物寄养物品双清单"
+description: "交接照片与物品编号 → 区分托管方可用与退还物。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

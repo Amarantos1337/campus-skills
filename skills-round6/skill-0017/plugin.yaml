@@ -1,0 +1,9 @@
+name: skill-0017
+version: 1.0.0
+display_name: "老照片页脚异读复核"
+description: "两份独立抄写 → 标出辨认不一致的字位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

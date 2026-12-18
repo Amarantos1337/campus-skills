@@ -1,0 +1,9 @@
+name: skill-0312
+version: 1.0.0
+display_name: "家猫窗边拖影辨读"
+description: "相机帧率和原始图 → 区分反射、宠物与窗外景物。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

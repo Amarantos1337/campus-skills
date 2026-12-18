@@ -1,0 +1,9 @@
+name: skill-0999
+version: 1.0.0
+display_name: "河边水位刻度背景干扰"
+description: "公示照片与远近机位 → 区分读数模糊和真实涨落。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

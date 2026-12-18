@@ -1,0 +1,9 @@
+name: skill-0979
+version: 1.0.0
+display_name: "报名表唯一陈述核对"
+description: "本人草稿与实际凭据 → 标无法证实的承诺不代填。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0222
+version: 1.0.0
+display_name: "山区失去定位留档"
+description: "自有轨迹断点和公开图 → 标历史空白不猜路线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

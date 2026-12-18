@@ -1,0 +1,9 @@
+name: skill-0987
+version: 1.0.0
+display_name: "公共艺术品与参观影线"
+description: "公共版权允许的照片和站位 → 记录影形清楚的时间段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

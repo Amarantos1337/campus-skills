@@ -1,0 +1,9 @@
+name: skill-0385
+version: 1.0.0
+display_name: "方位词参照物测试"
+description: "带视角的示意图和句子 → 给不同观察方位下的解读。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

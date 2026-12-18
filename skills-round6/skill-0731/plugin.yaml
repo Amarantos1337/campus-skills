@@ -1,0 +1,9 @@
+name: skill-0731
+version: 1.0.0
+display_name: "建筑铭牌年份来源"
+description: "纪念牌照片与公开建造文档 → 比较建成、重建与挂牌。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

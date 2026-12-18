@@ -1,0 +1,9 @@
+name: skill-0647
+version: 1.0.0
+display_name: "电子地图两点互教"
+description: "家人自选会合点与手机截图 → 给描述地标和发定位的练习。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

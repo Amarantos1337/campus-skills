@@ -1,0 +1,9 @@
+name: skill-0890
+version: 1.0.0
+display_name: "自助机错误回退用语"
+description: "正规界面错误提示 → 用双语解释是重来还是接着填。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

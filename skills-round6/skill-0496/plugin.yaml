@@ -1,0 +1,9 @@
+name: skill-0496
+version: 1.0.0
+display_name: "长期版本冷读抽检"
+description: "历史摘要和可读样本 → 按年龄覆盖抽样并给缺口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

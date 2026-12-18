@@ -1,0 +1,9 @@
+name: skill-0640
+version: 1.0.0
+display_name: "卫生间滴水节律稿"
+description: "本人空间录音与水景记录 → 识别重复周期，不断言管路故障。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

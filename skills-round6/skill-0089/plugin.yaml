@@ -1,0 +1,9 @@
+name: skill-0089
+version: 1.0.0
+display_name: "衬衫反面免烫试穿"
+description: "熨前后试穿图和折痕位置 → 找仍需单独处理部位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

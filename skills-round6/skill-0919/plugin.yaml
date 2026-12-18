@@ -1,0 +1,9 @@
+name: skill-0919
+version: 1.0.0
+display_name: "外文译著原版日期收敛"
+description: "书版权页和馆藏证据 → 把当前版原作初版分开。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

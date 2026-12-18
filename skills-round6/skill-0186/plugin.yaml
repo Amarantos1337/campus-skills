@@ -1,0 +1,9 @@
+name: skill-0186
+version: 1.0.0
+display_name: "门禁电池切换交接"
+description: "厂家公开换电说明和交接清单 → 生成用户操作提示，不涉及绕锁。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

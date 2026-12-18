@@ -1,0 +1,9 @@
+name: skill-0520
+version: 1.0.0
+display_name: "虚构数据姓名避像签核"
+description: "生成测试名和本人提供排除词 → 筛剔相似项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

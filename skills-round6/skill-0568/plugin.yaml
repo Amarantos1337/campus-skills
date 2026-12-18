@@ -1,0 +1,9 @@
+name: skill-0568
+version: 1.0.0
+display_name: "共识不等于全员同意"
+description: "会议记录与表决名单 → 列异议未决与正式通过两种事实。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

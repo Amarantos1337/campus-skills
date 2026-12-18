@@ -1,0 +1,9 @@
+name: skill-0535
+version: 1.0.0
+display_name: "家庭访客网络时限指标"
+description: "可见租期与手记访客时段 → 区分无线登录时限和地址续租。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

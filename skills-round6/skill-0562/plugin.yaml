@@ -1,0 +1,9 @@
+name: skill-0562
+version: 1.0.0
+display_name: "包容式异议索引"
+description: "匿名提案和支持反对理由 → 将敢表达与赞成分开统计。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

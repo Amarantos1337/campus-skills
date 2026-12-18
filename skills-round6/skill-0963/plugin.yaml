@@ -1,0 +1,9 @@
+name: skill-0963
+version: 1.0.0
+display_name: "电子邮件来回承诺引用"
+description: "用户相关邮件摘句 → 输出时间先后和待核原件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

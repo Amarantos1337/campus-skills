@@ -1,0 +1,9 @@
+name: skill-0985
+version: 1.0.0
+display_name: "市集摊车轮径外观分型"
+description: "公开示意及非品牌特征 → 登记运输车类型。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0929
+version: 1.0.0
+display_name: "地面走线裸露长度"
+description: "本人家居照片和标尺 → 画优先收纳线材位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

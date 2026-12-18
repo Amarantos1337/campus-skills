@@ -1,0 +1,9 @@
+name: skill-0515
+version: 1.0.0
+display_name: "会议录像公开留存条款"
+description: "同意文本及目标频道 → 列同意撤回与下载控制选项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

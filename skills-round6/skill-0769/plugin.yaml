@@ -1,0 +1,9 @@
+name: skill-0769
+version: 1.0.0
+display_name: "夜灯起夜导航对照"
+description: "家居平面和本人体验 → 留既能辨台阶又不直照的样点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

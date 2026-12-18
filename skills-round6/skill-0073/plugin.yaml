@@ -1,0 +1,9 @@
+name: skill-0073
+version: 1.0.0
+display_name: "轮组更换前后周长误差"
+description: "实际滚动周长和码表设置 → 估算距离读数偏移。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

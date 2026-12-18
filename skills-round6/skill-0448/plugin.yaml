@@ -1,0 +1,9 @@
+name: skill-0448
+version: 1.0.0
+display_name: "跨区色块面积误读"
+description: "区域值和面积 → 给面积无权重的点图替代。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

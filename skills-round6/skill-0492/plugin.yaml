@@ -1,0 +1,9 @@
+name: skill-0492
+version: 1.0.0
+display_name: "虚拟机快照依赖去留"
+description: "磁盘和快照的本地元数据 → 标依赖父子关系不自行删。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0121
+version: 1.0.0
+display_name: "面团膨大读数校正"
+description: "直壁容器刻度和时间序列 → 把外形变化与实际体积增长分开。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

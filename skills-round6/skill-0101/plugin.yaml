@@ -1,0 +1,9 @@
+name: skill-0101
+version: 1.0.0
+display_name: "空调摆风覆盖实测"
+description: "轻纸条方向和室内网格 → 画停风位以及强吹位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

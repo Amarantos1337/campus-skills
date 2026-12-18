@@ -1,0 +1,9 @@
+name: skill-0452
+version: 1.0.0
+display_name: "抽样权重图例制"
+description: "人群总体与调查权重 → 标弱代表性类别。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0286
+version: 1.0.0
+display_name: "水族背景板明暗试摆"
+description: "同缸同曝光对照图 → 列视觉可读性差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

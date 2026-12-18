@@ -1,0 +1,9 @@
+name: skill-0203
+version: 1.0.0
+display_name: "无障碍出站断链"
+description: "电梯开放公告与跨层路径 → 定位首个无法通行节点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

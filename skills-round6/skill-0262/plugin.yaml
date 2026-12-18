@@ -1,0 +1,9 @@
+name: skill-0262
+version: 1.0.0
+display_name: "乒乓球局间换边追踪"
+description: "局分与发球位置记录 → 把拍摄侧和选手侧分开。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

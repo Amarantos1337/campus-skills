@@ -1,0 +1,9 @@
+name: skill-0137
+version: 1.0.0
+display_name: "面条煮后长度统计"
+description: "单束切前后实量 → 区分断条与膨胀。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

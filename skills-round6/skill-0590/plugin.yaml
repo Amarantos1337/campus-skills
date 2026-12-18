@@ -1,0 +1,9 @@
+name: skill-0590
+version: 1.0.0
+display_name: "闲置桌椅编号翻新"
+description: "测量记录与零件状态 → 列可互换支脚和待补件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

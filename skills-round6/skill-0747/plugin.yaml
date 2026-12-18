@@ -1,0 +1,9 @@
+name: skill-0747
+version: 1.0.0
+display_name: "模拟文件上传进度退档"
+description: "测试环境事件流 → 记录进度条回落及说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0378
+version: 1.0.0
+display_name: "西洋跳棋多跳终点索引"
+description: "样例格局及规则版本 → 整理必须继续跳的分支。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

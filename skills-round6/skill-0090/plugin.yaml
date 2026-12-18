@@ -1,0 +1,9 @@
+name: skill-0090
+version: 1.0.0
+display_name: "床单更换双套轮换"
+description: "备用套数与晾干窗口 → 排按库存可兑现的轮换表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

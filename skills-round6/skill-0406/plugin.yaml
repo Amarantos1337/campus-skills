@@ -1,0 +1,9 @@
+name: skill-0406
+version: 1.0.0
+display_name: "积分变量边界重画"
+description: "原区域和变量交换 → 生成积分域对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

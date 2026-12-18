@@ -1,0 +1,9 @@
+name: skill-0765
+version: 1.0.0
+display_name: "纸面摩擦音辨认"
+description: "同笔同速录样 → 标粗糙与速度差可能混淆处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

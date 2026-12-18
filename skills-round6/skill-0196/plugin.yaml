@@ -1,0 +1,9 @@
+name: skill-0196
+version: 1.0.0
+display_name: "室内地毯方向适配"
+description: "家具落点和通道图 → 画移动后不会挡门的备选摆位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

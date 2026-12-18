@@ -1,0 +1,9 @@
+name: skill-0509
+version: 1.0.0
+display_name: "浏览器自动填充演示隔离"
+description: "自有资料与演示流程 → 建议用无私密数据的演示配置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

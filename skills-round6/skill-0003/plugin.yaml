@@ -1,0 +1,9 @@
+name: skill-0003
+version: 1.0.0
+display_name: "相册缺页线索"
+description: "页码和跨页影像 → 列出疑似被抽走的页及依据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

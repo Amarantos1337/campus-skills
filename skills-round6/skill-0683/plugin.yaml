@@ -1,0 +1,9 @@
+name: skill-0683
+version: 1.0.0
+display_name: "电子鼓边击与鼓心映射"
+description: "合法设备输出的击打数据 → 记各打击区的音色号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

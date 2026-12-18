@@ -1,0 +1,9 @@
+name: skill-0775
+version: 1.0.0
+display_name: "键帽触点定位"
+description: "不同凸点位置与闭眼手测 → 选最一致的定位方式。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

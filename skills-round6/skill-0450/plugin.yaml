@@ -1,0 +1,9 @@
+name: skill-0450
+version: 1.0.0
+display_name: "排行榜小样本警示"
+description: "比率、样本数与同分规则 → 在排序表加可信度提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

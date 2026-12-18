@@ -1,0 +1,9 @@
+name: skill-0611
+version: 1.0.0
+display_name: "调味料洒漏口分配"
+description: "相同倾角的实测量 → 选不易误倒的口径。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0338
+version: 1.0.0
+display_name: "磁吸章配板摩擦区"
+description: "底面材质和开合实图 → 画常磨损的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

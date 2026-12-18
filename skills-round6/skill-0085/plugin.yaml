@@ -1,0 +1,9 @@
+name: skill-0085
+version: 1.0.0
+display_name: "毛巾晾干称重曲线"
+description: "不同挂法称重 → 将干燥时间和最终残留分开。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

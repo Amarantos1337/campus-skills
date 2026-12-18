@@ -1,0 +1,9 @@
+name: skill-0441
+version: 1.0.0
+display_name: "治疗率分母误导例"
+description: "合成百分比和分组人数 → 恢复分子及基率。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

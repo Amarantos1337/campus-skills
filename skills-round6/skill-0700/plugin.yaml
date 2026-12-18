@@ -1,0 +1,9 @@
+name: skill-0700
+version: 1.0.0
+display_name: "电子键盘触键曲线盲评"
+description: "同句MIDI和音色固定条件 → 比较触键响应灵敏范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

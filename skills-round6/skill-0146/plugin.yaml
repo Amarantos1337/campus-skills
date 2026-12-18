@@ -1,0 +1,9 @@
+name: skill-0146
+version: 1.0.0
+display_name: "茶夹开合持杯测试"
+description: "空杯及夹口接触图 → 记容易滑动的杯型。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

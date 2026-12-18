@@ -1,0 +1,9 @@
+name: skill-0949
+version: 1.0.0
+display_name: "显示器色块故障区摘录"
+description: "本机纯色测试图和视觉反馈 → 给客服可复核的区位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

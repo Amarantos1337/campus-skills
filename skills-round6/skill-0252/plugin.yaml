@@ -1,0 +1,9 @@
+name: skill-0252
+version: 1.0.0
+display_name: "账单的当月与账期区分"
+description: "银行日期字段和周期规则 → 输出两套不混合的月汇总。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

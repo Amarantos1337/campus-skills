@@ -1,0 +1,9 @@
+name: skill-0444
+version: 1.0.0
+display_name: "置信区间相交解释"
+description: "公开研究示例区间 → 解释何时仍不能由眼判断检验。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

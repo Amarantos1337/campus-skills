@@ -1,0 +1,9 @@
+name: skill-0207
+version: 1.0.0
+display_name: "站内盲道临占取证图"
+description: "同地点不含人脸的分时照片 → 标可重复遮挡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

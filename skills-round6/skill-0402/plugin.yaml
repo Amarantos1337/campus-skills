@@ -1,0 +1,9 @@
+name: skill-0402
+version: 1.0.0
+display_name: "证明取逆方向"
+description: "原命题与等价改写 → 标只有单向成立处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

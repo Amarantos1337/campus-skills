@@ -1,0 +1,9 @@
+name: skill-0474
+version: 1.0.0
+display_name: "示例相对路径基点图"
+description: "入口、工作目录和所需文件 → 画三种启动方式的相对位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

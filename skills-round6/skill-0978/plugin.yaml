@@ -1,0 +1,9 @@
+name: skill-0978
+version: 1.0.0
+display_name: "公共办法例外触发图"
+description: "已公开条文 → 用流程图专门画进入例外的证据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

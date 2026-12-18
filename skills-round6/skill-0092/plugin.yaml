@@ -1,0 +1,9 @@
+name: skill-0092
+version: 1.0.0
+display_name: "儿童衣物尺码跃迁"
+description: "实量尺码与试穿反馈 → 按可穿区间整理交换批次。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

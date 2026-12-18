@@ -1,0 +1,9 @@
+name: skill-0075
+version: 1.0.0
+display_name: "头盔标签年限追溯"
+description: "外壳生产日期与厂商说明 → 生成更换提醒与撞击后人工核对项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

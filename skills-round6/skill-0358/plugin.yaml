@@ -1,0 +1,9 @@
+name: skill-0358
+version: 1.0.0
+display_name: "公共空间无声告警可视范围"
+description: "只读查看既有指示位置 → 记录是否能从入口辨识。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

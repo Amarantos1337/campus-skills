@@ -1,0 +1,9 @@
+name: skill-0600
+version: 1.0.0
+display_name: "志愿误解纠正卡片"
+description: "现场实际问题与主办规定 → 改写通俗澄清不外发。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

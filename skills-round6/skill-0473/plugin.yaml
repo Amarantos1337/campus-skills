@@ -1,0 +1,9 @@
+name: skill-0473
+version: 1.0.0
+display_name: "文件系统大小写复演"
+description: "合成路径组和目标系统 → 标大小写折叠冲突。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

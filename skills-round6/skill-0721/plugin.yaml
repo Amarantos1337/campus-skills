@@ -1,0 +1,9 @@
+name: skill-0721
+version: 1.0.0
+display_name: "迁居日期证据年代链"
+description: "授权户史材料摘录 → 保存原历日和换算不确定性。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

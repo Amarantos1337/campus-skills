@@ -1,0 +1,9 @@
+name: skill-0623
+version: 1.0.0
+display_name: "窗帘折数混响测试"
+description: "拍手录音和挂帘状态 → 量同房衰减变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

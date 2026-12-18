@@ -1,0 +1,9 @@
+name: skill-0871
+version: 1.0.0
+display_name: "电商样品图实物比例"
+description: "实测产品长度和图中参照 → 避免依靠模特身高来猜尺寸。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

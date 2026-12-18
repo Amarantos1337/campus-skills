@@ -1,0 +1,9 @@
+name: skill-0518
+version: 1.0.0
+display_name: "问卷敏感答题跳过路径"
+description: "自有问卷和字段定义 → 生成跳过与撤回示意。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

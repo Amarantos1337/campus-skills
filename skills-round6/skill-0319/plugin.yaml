@@ -1,0 +1,9 @@
+name: skill-0319
+version: 1.0.0
+display_name: "自行洗宠时间估计"
+description: "分段记录与不同干燥方式 → 分出弄湿、清理和晾干用时。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

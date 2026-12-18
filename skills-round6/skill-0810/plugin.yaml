@@ -1,0 +1,9 @@
+name: skill-0810
+version: 1.0.0
+display_name: "机票各段值机主体"
+description: "共享航班信息 → 分承运方与售票渠道。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

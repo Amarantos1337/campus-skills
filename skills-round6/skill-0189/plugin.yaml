@@ -1,0 +1,9 @@
+name: skill-0189
+version: 1.0.0
+display_name: "双地址邮件过渡清单"
+description: "自填来信来源及重要性 → 按自己更新和查验分栏。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

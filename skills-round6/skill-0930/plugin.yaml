@@ -1,0 +1,9 @@
+name: skill-0930
+version: 1.0.0
+display_name: "双层窗结露在哪面"
+description: "许可自家照片与观察记载 → 整理内侧、夹层、外侧状态。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

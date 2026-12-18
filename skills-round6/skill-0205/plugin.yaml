@@ -1,0 +1,9 @@
+name: skill-0205
+version: 1.0.0
+display_name: "末班车换乘担保辨读"
+description: "运营方文案与时刻 → 区分末班可搭与有候车承诺。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

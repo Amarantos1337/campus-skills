@@ -1,0 +1,9 @@
+name: skill-0668
+version: 1.0.0
+display_name: "角色知道的秘密矩阵"
+description: "章节和每人获知事件 → 找提前透露的对白。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

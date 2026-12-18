@@ -1,0 +1,9 @@
+name: skill-0363
+version: 1.0.0
+display_name: "围棋提子过程核谱"
+description: "公开棋谱与棋盘历史 → 标打劫与普通提子的分界。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

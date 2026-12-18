@@ -1,0 +1,9 @@
+name: skill-0980
+version: 1.0.0
+display_name: "规章里的引用年份错读"
+description: "正式发布页和被引文件 → 列修订、施行与发布日期并排。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

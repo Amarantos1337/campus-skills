@@ -1,0 +1,9 @@
+name: skill-0773
+version: 1.0.0
+display_name: "玻璃罩声透过测试"
+description: "同一声源与罩面试样 → 对比罩内外的录音差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

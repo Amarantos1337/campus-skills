@@ -1,0 +1,9 @@
+name: skill-0934
+version: 1.0.0
+display_name: "厨房台面接缝色差时间线"
+description: "相同光线实拍 → 分原有缝、染色和待查变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

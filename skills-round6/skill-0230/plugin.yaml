@@ -1,0 +1,9 @@
+name: skill-0230
+version: 1.0.0
+display_name: "户外相机雨罩结露记录"
+description: "不同湿度下镜头罩实测 → 标暂时遮挡而非镜头损伤。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

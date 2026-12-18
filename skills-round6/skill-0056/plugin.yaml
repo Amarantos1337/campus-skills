@@ -1,0 +1,9 @@
+name: skill-0056
+version: 1.0.0
+display_name: "原车配件改款适用分界"
+description: "官方件号和出厂月份信息 → 标记不确定的适配过渡期。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

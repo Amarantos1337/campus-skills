@@ -1,0 +1,9 @@
+name: skill-0546
+version: 1.0.0
+display_name: "数字笔按压误触"
+description: "便签笔迹及标记 → 区分起笔过轻与触控手势误判。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

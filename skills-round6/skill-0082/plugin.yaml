@@ -1,0 +1,9 @@
+name: skill-0082
+version: 1.0.0
+display_name: "衣柜返潮位置格点"
+description: "同柜多层温湿读数 → 区分靠墙和靠门的长期差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

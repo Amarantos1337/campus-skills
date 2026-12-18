@@ -1,0 +1,9 @@
+name: skill-0618
+version: 1.0.0
+display_name: "饭团配料抓取顺序"
+description: "自定制作动作和器具 → 画不用跨手的组装链。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

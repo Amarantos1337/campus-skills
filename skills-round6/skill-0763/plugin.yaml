@@ -1,0 +1,9 @@
+name: skill-0763
+version: 1.0.0
+display_name: "餐具唇感评分散布"
+description: "个人盲品反馈与口沿实测 → 画每款得分分布。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

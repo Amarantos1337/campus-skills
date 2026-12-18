@@ -1,0 +1,9 @@
+name: skill-0921
+version: 1.0.0
+display_name: "电表常数读码训练"
+description: "正面铭牌与抄表图 → 分脉冲常数与倍率字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

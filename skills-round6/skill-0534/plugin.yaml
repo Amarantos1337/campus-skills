@@ -1,0 +1,9 @@
+name: skill-0534
+version: 1.0.0
+display_name: "地址段重叠家用读图"
+description: "本人网络地址和掩码 → 发现局域网之间不可区分的地址段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

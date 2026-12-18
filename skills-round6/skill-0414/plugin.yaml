@@ -1,0 +1,9 @@
+name: skill-0414
+version: 1.0.0
+display_name: "向量投影符号核算"
+description: "小型坐标例 → 区分带符号分量与长度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

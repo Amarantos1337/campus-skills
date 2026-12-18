@@ -1,0 +1,9 @@
+name: skill-0327
+version: 1.0.0
+display_name: "票券版号字符区截选"
+description: "扫描与公开版式参照 → 裁出处号疑点的复核页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

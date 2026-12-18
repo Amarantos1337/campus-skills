@@ -1,0 +1,9 @@
+name: skill-0470
+version: 1.0.0
+display_name: "样例配置默认值注释"
+description: "自有配置与文档 → 标未传字段的大致值来源。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

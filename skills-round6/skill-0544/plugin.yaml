@@ -1,0 +1,9 @@
+name: skill-0544
+version: 1.0.0
+display_name: "语音输入停顿误切分"
+description: "自录文本与系统转写 → 标插入标点与语速关系。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

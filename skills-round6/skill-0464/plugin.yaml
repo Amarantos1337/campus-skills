@@ -1,0 +1,9 @@
+name: skill-0464
+version: 1.0.0
+display_name: "正则边界单元卡"
+description: "自有表达式和样本文本 → 列意外缺失与多命中。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

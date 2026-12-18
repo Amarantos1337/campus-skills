@@ -1,0 +1,9 @@
+name: skill-0370
+version: 1.0.0
+display_name: "休闲纸牌无对手练习器"
+description: "公开牌型规则和模拟手牌 → 给每种动作对输赢概率的解释。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0893
+version: 1.0.0
+display_name: "诊所挂号术语译表"
+description: "正规告示和已出现的术语 → 解释窗口，不做诊断。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

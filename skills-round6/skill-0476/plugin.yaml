@@ -1,0 +1,9 @@
+name: skill-0476
+version: 1.0.0
+display_name: "序列化枚举未知值"
+description: "造好的配置值和目标版本 → 列兼容读写测试卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

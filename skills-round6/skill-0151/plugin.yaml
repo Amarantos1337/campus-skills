@@ -1,0 +1,9 @@
+name: skill-0151
+version: 1.0.0
+display_name: "带柄杯盲握试摆"
+description: "不同手尺寸试握反馈 → 汇总柄孔够用但杯沿仍晃的组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

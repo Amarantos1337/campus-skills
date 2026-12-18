@@ -1,0 +1,9 @@
+name: skill-0682
+version: 1.0.0
+display_name: "练琴触键不均记录"
+description: "同一节反复MIDI → 图强度和速度的分离。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

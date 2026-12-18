@@ -1,0 +1,9 @@
+name: skill-0586
+version: 1.0.0
+display_name: "公益捐赠品受赠适配"
+description: "机构已公布需求与现有物 → 分合适、过时和需咨询。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

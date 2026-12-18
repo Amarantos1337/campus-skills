@@ -1,0 +1,9 @@
+name: skill-0595
+version: 1.0.0
+display_name: "公益物资尺寸换算标签"
+description: "实测规格和接收仓规则 → 规范到同单位再确认。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

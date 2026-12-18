@@ -1,0 +1,9 @@
+name: skill-0532
+version: 1.0.0
+display_name: "终端省电断联时段"
+description: "电池状态和网络事件日志 → 定位息屏后断联的周期。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

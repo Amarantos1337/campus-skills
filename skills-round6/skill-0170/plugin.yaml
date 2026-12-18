@@ -1,0 +1,9 @@
+name: skill-0170
+version: 1.0.0
+display_name: "绳袋循环耐久跟踪"
+description: "每次负荷和缝线观察 → 记录退役点，不作承重认证。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

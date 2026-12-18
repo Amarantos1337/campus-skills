@@ -1,0 +1,9 @@
+name: skill-0345
+version: 1.0.0
+display_name: "母婴室门口开放核查"
+description: "现场公告和日期 → 分实际可进与地图上标有。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

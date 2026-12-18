@@ -1,0 +1,9 @@
+name: skill-0664
+version: 1.0.0
+display_name: "小说插叙回归点"
+description: "用户原稿及文本时标 → 标读者应何时回到主叙事。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

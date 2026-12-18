@@ -1,0 +1,9 @@
+name: skill-0627
+version: 1.0.0
+display_name: "冰水杯响声与桌面传导"
+description: "不同垫面录音 → 对比桌面贡献。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0325
+version: 1.0.0
+display_name: "钱币封装编号对应"
+description: "包装标识和物件正反图 → 查装错夹的候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0305
+version: 1.0.0
+display_name: "狗狗散步路线气温标签"
+description: "出门时段和遮阴量 → 给主人标较凉路线选项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

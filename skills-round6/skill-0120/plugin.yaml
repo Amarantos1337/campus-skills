@@ -1,0 +1,9 @@
+name: skill-0120
+version: 1.0.0
+display_name: "落地电器插头净空"
+description: "墙面位置和插座图 → 核对贴墙布置能否拔插。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

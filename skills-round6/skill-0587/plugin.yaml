@@ -1,0 +1,9 @@
+name: skill-0587
+version: 1.0.0
+display_name: "公共阅览角书标签健康"
+description: "书卡使用频次和污损区域 → 生成换签优先级。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

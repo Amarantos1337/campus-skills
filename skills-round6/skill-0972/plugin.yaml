@@ -1,0 +1,9 @@
+name: skill-0972
+version: 1.0.0
+display_name: "许可开放数据转载界限"
+description: "当地公开许可和拟用字段 → 分再发布、链接与需说明来源。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

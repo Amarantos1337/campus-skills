@@ -1,0 +1,9 @@
+name: skill-0366
+version: 1.0.0
+display_name: "国际象棋触子判例课堂"
+description: "公开规则节录和示意局面 → 整理不同动作的结果，不涉及比赛代打。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

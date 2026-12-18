@@ -1,0 +1,9 @@
+name: skill-0079
+version: 1.0.0
+display_name: "车架贴膜撤除记录"
+description: "贴膜使用年限和移除后线索 → 标注留胶位置和补拍点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

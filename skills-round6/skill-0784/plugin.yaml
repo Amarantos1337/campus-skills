@@ -1,0 +1,9 @@
+name: skill-0784
+version: 1.0.0
+display_name: "跨市材料可复用矩阵"
+description: "两地公开清单与现有材料 → 分复印件、原件和未说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

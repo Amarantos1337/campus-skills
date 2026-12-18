@@ -1,0 +1,9 @@
+name: skill-0190
+version: 1.0.0
+display_name: "空间光照布置复现"
+description: "搬前各工作位朝向和受光照片 → 匹配新家可比工位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

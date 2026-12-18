@@ -1,0 +1,9 @@
+name: skill-0398
+version: 1.0.0
+display_name: "字谜拼合反向验算"
+description: "答案字形与拆分假设 → 排除必须乱增笔画的解法。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

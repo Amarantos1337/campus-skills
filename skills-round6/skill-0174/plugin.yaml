@@ -1,0 +1,9 @@
+name: skill-0174
+version: 1.0.0
+display_name: "学校旧书可用页判定"
+description: "缺页、笔记、涂损和课程版本 → 形成流转或回收条件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

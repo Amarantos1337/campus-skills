@@ -1,0 +1,9 @@
+name: skill-0422
+version: 1.0.0
+display_name: "终点定义报告漂移"
+description: "前注册与报告 → 标事后改名或更改阈值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

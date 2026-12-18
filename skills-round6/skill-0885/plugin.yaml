@@ -1,0 +1,9 @@
+name: skill-0885
+version: 1.0.0
+display_name: "公共告示禁止与建议区分"
+description: "原文与地点 → 输出禁令、建议及说明的对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

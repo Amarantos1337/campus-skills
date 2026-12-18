@@ -1,0 +1,9 @@
+name: skill-0989
+version: 1.0.0
+display_name: "街边报刊亭改用途史"
+description: "公开地图年代与回忆证据 → 区分曾经开业和现时用途。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

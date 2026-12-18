@@ -1,0 +1,9 @@
+name: skill-0693
+version: 1.0.0
+display_name: "唱段字头字尾对齐"
+description: "演唱稿及音符录音 → 找同声部收尾分散处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

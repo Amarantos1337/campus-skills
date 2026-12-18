@@ -1,0 +1,9 @@
+name: skill-0937
+version: 1.0.0
+display_name: "楼道地垫厚度排查"
+description: "门扇净空与地垫实量 → 标门底会刮到的区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

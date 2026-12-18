@@ -1,0 +1,9 @@
+name: skill-0106
+version: 1.0.0
+display_name: "空气净化器传感滞后"
+description: "两台设备的读数和放置点 → 区分时滞和位置差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

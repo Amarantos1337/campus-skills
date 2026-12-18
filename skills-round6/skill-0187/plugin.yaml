@@ -1,0 +1,9 @@
+name: skill-0187
+version: 1.0.0
+display_name: "两处住所网费重叠表"
+description: "开通、迁移、停机日期和条款 → 算重复缴费区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

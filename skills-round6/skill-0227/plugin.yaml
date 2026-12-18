@@ -1,0 +1,9 @@
+name: skill-0227
+version: 1.0.0
+display_name: "海岸潮汐行程转时"
+description: "官方潮表时区和步行计划 → 标信息适用港及保守回程时刻。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

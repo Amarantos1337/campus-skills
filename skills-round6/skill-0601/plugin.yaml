@@ -1,0 +1,9 @@
+name: skill-0601
+version: 1.0.0
+display_name: "果干复水质地梯度"
+description: "重量与盲评 → 找重量稳定但口感仍变的时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

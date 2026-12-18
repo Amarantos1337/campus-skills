@@ -1,0 +1,9 @@
+name: skill-0116
+version: 1.0.0
+display_name: "洗碗机喷臂触碰检查"
+description: "机内摆放测量和手转观察 → 找碰到餐具的方向。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

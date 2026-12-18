@@ -1,0 +1,9 @@
+name: skill-0219
+version: 1.0.0
+display_name: "地铁出口编号跨地图一致性"
+description: "两张正式地图及更新日 → 找编号不同的同位置出口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

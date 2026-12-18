@@ -1,0 +1,9 @@
+name: skill-0379
+version: 1.0.0
+display_name: "空位桌游人数适配"
+description: "候选规则的公开角色数 → 生成可玩的组合与缺位说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0329
+version: 1.0.0
+display_name: "邮票叠压背印归档"
+description: "按实物微距图片 → 区分面值文字与邮电戳迹。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

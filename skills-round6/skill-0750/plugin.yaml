@@ -1,0 +1,9 @@
+name: skill-0750
+version: 1.0.0
+display_name: "余额空态零态对比"
+description: "虚构状态和截图 → 标未开通、查不到和余额为零的区别。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

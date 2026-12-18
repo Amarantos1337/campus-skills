@@ -1,0 +1,9 @@
+name: skill-0913
+version: 1.0.0
+display_name: "多语书目读者选译本"
+description: "读者水平与正式馆藏译本 → 按注释与导读辅助排序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

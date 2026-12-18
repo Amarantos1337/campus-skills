@@ -1,0 +1,9 @@
+name: skill-0877
+version: 1.0.0
+display_name: "照片时间线同秒冲突"
+description: "多设备相册时间和序号 → 保留可分清的相对顺序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

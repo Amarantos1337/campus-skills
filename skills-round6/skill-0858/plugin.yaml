@@ -1,0 +1,9 @@
+name: skill-0858
+version: 1.0.0
+display_name: "合照站位视线遮挡"
+description: "家人同意的座高与背景图 → 标半脸遮挡的站位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

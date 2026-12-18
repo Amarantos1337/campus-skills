@@ -1,0 +1,9 @@
+name: skill-0495
+version: 1.0.0
+display_name: "恢复目标磁盘预估"
+description: "待恢复大小及临时空间 → 列真正需预留的容量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

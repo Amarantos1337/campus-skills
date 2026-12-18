@@ -1,0 +1,9 @@
+name: skill-0537
+version: 1.0.0
+display_name: "简易网速测试口径统一"
+description: "缓存状态、文件大小和秒数 → 明确位、字节及局域网结果。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

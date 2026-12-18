@@ -1,0 +1,9 @@
+name: skill-0405
+version: 1.0.0
+display_name: "求和起点搬移"
+description: "含偏移序列的式子 → 列换指标前后首尾项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0737
+version: 1.0.0
+display_name: "档案批注笔色分层"
+description: "授权扫描和颜色实测 → 区分同阶段推定与观测。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

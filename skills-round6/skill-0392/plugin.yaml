@@ -1,0 +1,9 @@
+name: skill-0392
+version: 1.0.0
+display_name: "量词搭配替换半径"
+description: "给定名词集合和实证例句 → 列常规、比喻与不常见。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

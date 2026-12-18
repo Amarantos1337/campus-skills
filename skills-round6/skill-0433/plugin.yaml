@@ -1,0 +1,9 @@
+name: skill-0433
+version: 1.0.0
+display_name: "方法统计口径断层"
+description: "方法学与结果同行 → 列报告了却未交代算法的数值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

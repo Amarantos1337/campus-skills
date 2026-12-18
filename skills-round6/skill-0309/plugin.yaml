@@ -1,0 +1,9 @@
+name: skill-0309
+version: 1.0.0
+display_name: "猫玩具绳磨损退役记"
+description: "同玩具新旧图 → 标散丝或破口的对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

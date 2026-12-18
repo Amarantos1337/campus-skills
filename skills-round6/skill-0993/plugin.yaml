@@ -1,0 +1,9 @@
+name: skill-0993
+version: 1.0.0
+display_name: "城市护栏昼夜视觉反差"
+description: "白天和夜间同位图 → 记录晚上消失的轮廓线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

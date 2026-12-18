@@ -1,0 +1,9 @@
+name: skill-0612
+version: 1.0.0
+display_name: "香草去梗成品率"
+description: "去梗前后质量 → 算净叶比例与批间差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

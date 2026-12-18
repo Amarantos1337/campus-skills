@@ -1,0 +1,9 @@
+name: skill-0401
+version: 1.0.0
+display_name: "最后一项反例筛"
+description: "量化命题与候选域 → 指出最小验证实例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

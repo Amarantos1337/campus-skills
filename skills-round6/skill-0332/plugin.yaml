@@ -1,0 +1,9 @@
+name: skill-0332
+version: 1.0.0
+display_name: "邮品藏本位置树"
+description: "盒、册、页与插袋号 → 导出两级以上查找索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

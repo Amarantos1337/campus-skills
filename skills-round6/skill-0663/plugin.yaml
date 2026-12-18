@@ -1,0 +1,9 @@
+name: skill-0663
+version: 1.0.0
+display_name: "双人同时发言面板顺序"
+description: "格内气泡位置和对白 → 重排读序不改台词。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

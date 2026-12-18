@@ -1,0 +1,9 @@
+name: skill-0229
+version: 1.0.0
+display_name: "露营包背负物品取用顺"
+description: "物品使用顺序与主副仓 → 挪出必须随手取的层。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

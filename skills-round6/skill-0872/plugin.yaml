@@ -1,0 +1,9 @@
+name: skill-0872
+version: 1.0.0
+display_name: "静物阴影三点估算"
+description: "拍摄对象及光源移动记录 → 列不会遮挡铭牌的补光位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0816
+version: 1.0.0
+display_name: "常旅客里程入账复算"
+description: "自有凭据和公开累积规则 → 标有效航段，不测未来兑换价值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

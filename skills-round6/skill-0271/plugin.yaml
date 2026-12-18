@@ -1,0 +1,9 @@
+name: skill-0271
+version: 1.0.0
+display_name: "保龄球记分空格与中断区别"
+description: "自造记分表及击球历史 → 解释空格是下一球未发生，还是有效的零分。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

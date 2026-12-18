@@ -1,0 +1,9 @@
+name: skill-0876
+version: 1.0.0
+display_name: "背景人脸位置遮盖建议"
+description: "自有图及分享目的 → 列需裁掉的路人区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

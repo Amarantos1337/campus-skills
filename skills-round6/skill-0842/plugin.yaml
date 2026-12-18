@@ -1,0 +1,9 @@
+name: skill-0842
+version: 1.0.0
+display_name: "儿童桌游耐心轮次"
+description: "经监护同意的试玩观察 → 找等待超过可接受时长的段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

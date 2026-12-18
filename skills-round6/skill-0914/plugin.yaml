@@ -1,0 +1,9 @@
+name: skill-0914
+version: 1.0.0
+display_name: "音像附盘读不了报障卡"
+description: "合法借阅物和播放器日志 → 列兼容类型和原始介质状态。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

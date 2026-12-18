@@ -1,0 +1,9 @@
+name: skill-0748
+version: 1.0.0
+display_name: "退出账号当前设备提示"
+description: "自家原型与会话模型 → 界定只退出目前或所有设备。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

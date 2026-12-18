@@ -1,0 +1,9 @@
+name: skill-0032
+version: 1.0.0
+display_name: "无线电博物馆旋钮题卡"
+description: "馆方提供的静态面板图和说明书 → 出功能定位练习。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

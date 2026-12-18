@@ -1,0 +1,9 @@
+name: skill-0408
+version: 1.0.0
+display_name: "特征值重复不等同对角化"
+description: "样例矩阵 → 比较几何重数及代数重数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

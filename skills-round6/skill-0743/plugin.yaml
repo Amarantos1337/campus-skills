@@ -1,0 +1,9 @@
+name: skill-0743
+version: 1.0.0
+display_name: "开关禁用文案一览"
+description: "截图和开关前置条件 → 要求解释灰掉原因。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

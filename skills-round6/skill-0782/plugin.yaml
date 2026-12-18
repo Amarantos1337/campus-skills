@@ -1,0 +1,9 @@
+name: skill-0782
+version: 1.0.0
+display_name: "双证件姓名拼写校对"
+description: "本人脱敏抄录和受理规则 → 标同音字、空格和连字符差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

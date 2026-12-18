@@ -1,0 +1,9 @@
+name: skill-0021
+version: 1.0.0
+display_name: "电台时标摘录"
+description: "录音时码和整点口播 → 汇总对时校验记录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

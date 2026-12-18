@@ -1,0 +1,9 @@
+name: skill-0193
+version: 1.0.0
+display_name: "分房电器归属"
+description: "入住时自填共有和个人出资 → 生成离开时不混账的清册。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

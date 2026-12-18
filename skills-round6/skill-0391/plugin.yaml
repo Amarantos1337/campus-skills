@@ -1,0 +1,9 @@
+name: skill-0391
+version: 1.0.0
+display_name: "人称语域转折演练"
+description: "自写对话和场景关系 → 做分寸变化的并列示例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

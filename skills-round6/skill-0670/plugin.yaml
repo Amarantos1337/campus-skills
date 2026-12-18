@@ -1,0 +1,9 @@
+name: skill-0670
+version: 1.0.0
+display_name: "有声书旁白切换提示"
+description: "授权脚本和配音角色号 → 输出不读出角色指令的提示版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

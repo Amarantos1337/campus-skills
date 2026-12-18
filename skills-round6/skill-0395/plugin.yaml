@@ -1,0 +1,9 @@
+name: skill-0395
+version: 1.0.0
+display_name: "数词虚指断言识别"
+description: "例文、语体说明 → 标是否可据字面算数量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

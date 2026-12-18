@@ -1,0 +1,9 @@
+name: skill-0564
+version: 1.0.0
+display_name: "负责人单点空白"
+description: "岗位表与决策节点 → 标下班后无替代人的任务。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

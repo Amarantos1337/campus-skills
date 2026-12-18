@@ -1,0 +1,9 @@
+name: skill-0062
+version: 1.0.0
+display_name: "多段通勤坡长分色"
+description: "路线高程与长度 → 输出连续上坡段，不以最大瞬时值误判。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

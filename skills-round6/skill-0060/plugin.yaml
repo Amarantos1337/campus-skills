@@ -1,0 +1,9 @@
+name: skill-0060
+version: 1.0.0
+display_name: "二手车原件返还清册"
+description: "交车双方确认的随车物品 → 列每件实交数量与核对签栏。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

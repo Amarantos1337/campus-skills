@@ -1,0 +1,9 @@
+name: skill-0380
+version: 1.0.0
+display_name: "镶嵌走棋自制边界"
+description: "原有棋盘和已有合法格 → 导出可供打印的边界编号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

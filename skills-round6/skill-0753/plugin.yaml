@@ -1,0 +1,9 @@
+name: skill-0753
+version: 1.0.0
+display_name: "统计仪表数字缩写还原"
+description: "小屏视觉与真实数值 → 标缩写精度会误解的阈值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

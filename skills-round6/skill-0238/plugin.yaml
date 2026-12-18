@@ -1,0 +1,9 @@
+name: skill-0238
+version: 1.0.0
+display_name: "户外头灯色温盲选"
+description: "公开场地低光图与读图正确率 → 比较近读与远辨表现。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

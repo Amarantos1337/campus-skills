@@ -1,0 +1,9 @@
+name: skill-0415
+version: 1.0.0
+display_name: "集合积投影丢配"
+description: "有序对样例 → 演示投影再相乘出现的额外对。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

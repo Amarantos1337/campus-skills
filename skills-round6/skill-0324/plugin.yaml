@@ -1,0 +1,9 @@
+name: skill-0324
+version: 1.0.0
+display_name: "成套邮品缺枚清点"
+description: "目录编号与现有放置页 → 生成按套的待找表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

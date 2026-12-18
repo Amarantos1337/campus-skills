@@ -1,0 +1,9 @@
+name: skill-0304
+version: 1.0.0
+display_name: "猫爬架使用层级观察"
+description: "定时图上的平台编号 → 统计哪些层长期少用。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0547
+version: 1.0.0
+display_name: "蓝牙单耳字幕延迟记录"
+description: "本机重复对照音视频样片 → 画听到与看见的时间差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

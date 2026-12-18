@@ -1,0 +1,9 @@
+name: skill-0974
+version: 1.0.0
+display_name: "版权页复制范围分类"
+description: "原版权说明和课程用途 → 整理需获准、不确定和可引用条件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

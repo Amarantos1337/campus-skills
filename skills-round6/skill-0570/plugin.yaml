@@ -1,0 +1,9 @@
+name: skill-0570
+version: 1.0.0
+display_name: "场地共用例外单"
+description: "双方约定时段和例外 → 分一次性例外和长期冲突。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

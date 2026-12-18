@@ -1,0 +1,9 @@
+name: skill-0479
+version: 1.0.0
+display_name: "文档中的行号稳定锚"
+description: "本地文档和源码符号 → 建议可跨行号变动的链接。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

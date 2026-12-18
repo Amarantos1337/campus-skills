@@ -1,0 +1,9 @@
+name: skill-0976
+version: 1.0.0
+display_name: "书面异议保留原话"
+description: "本人草稿和日历 → 整理不同意见及待确认理由。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0589
+version: 1.0.0
+display_name: "社区共用钥匙借用历史"
+description: "公共场所签退记录 → 列钥匙件数未对上日期。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

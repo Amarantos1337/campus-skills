@@ -1,0 +1,9 @@
+name: skill-0057
+version: 1.0.0
+display_name: "混合季节用车开销拆分"
+description: "里程、年费和耗材账 → 分出按月固定和随里程变化的费用。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

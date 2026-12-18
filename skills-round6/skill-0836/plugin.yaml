@@ -1,0 +1,9 @@
+name: skill-0836
+version: 1.0.0
+display_name: "上门取件约时窗拥挤"
+description: "本人收寄计划和窗口规则 → 生成不冲突的预约选择。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

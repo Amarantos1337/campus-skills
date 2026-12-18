@@ -1,0 +1,9 @@
+name: skill-0706
+version: 1.0.0
+display_name: "活页卡角落撕裂路线"
+description: "试样破口图 → 比较打孔变体的可能试验位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

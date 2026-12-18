@@ -1,0 +1,9 @@
+name: skill-0760
+version: 1.0.0
+display_name: "缩略图宽高焦点保留"
+description: "已授权样图与目标比 → 圈出自动裁切会切掉的内容。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

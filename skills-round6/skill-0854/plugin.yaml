@@ -1,0 +1,9 @@
+name: skill-0854
+version: 1.0.0
+display_name: "拼图分类容器色标"
+description: "碎片类别和已有收纳盒 → 选不与碎片色混淆的标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

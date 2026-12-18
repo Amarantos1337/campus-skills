@@ -1,0 +1,9 @@
+name: skill-0802
+version: 1.0.0
+display_name: "航站楼外出再进成本"
+description: "公开通关流程和转机间隔 → 列需重新走的节点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

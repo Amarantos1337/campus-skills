@@ -1,0 +1,9 @@
+name: skill-0027
+version: 1.0.0
+display_name: "节假日特别节目漏录"
+description: "常规表和特别节目表 → 标记录音窗口缺口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

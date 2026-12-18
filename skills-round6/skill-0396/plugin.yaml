@@ -1,0 +1,9 @@
+name: skill-0396
+version: 1.0.0
+display_name: "绕口令声母干扰分组"
+description: "原创文本及普通话注音 → 按最易串音处切练习段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

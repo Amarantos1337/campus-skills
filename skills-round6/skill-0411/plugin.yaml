@@ -1,0 +1,9 @@
+name: skill-0411
+version: 1.0.0
+display_name: "可逆映射原像分层"
+description: "一个有限函数表 → 标无原像、一个和多个原像。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

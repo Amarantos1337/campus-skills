@@ -1,0 +1,9 @@
+name: skill-0531
+version: 1.0.0
+display_name: "家用网关发热日记"
+description: "环境温度与自报重启记录 → 画事件与温度的同期情况。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

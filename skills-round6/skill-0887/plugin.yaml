@@ -1,0 +1,9 @@
+name: skill-0887
+version: 1.0.0
+display_name: "日语小票项目辨识"
+description: "脱敏小票和图例 → 标折扣、积分与实付。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

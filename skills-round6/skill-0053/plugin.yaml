@@ -1,0 +1,9 @@
+name: skill-0053
+version: 1.0.0
+display_name: "车辆加油跨箱统计"
+description: "满箱点、不满箱点和里程 → 只在满箱闭合区算油耗。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0403
+version: 1.0.0
+display_name: "严格界与最值分流"
+description: "不等式和定义域 → 区分上确界与可取最大值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

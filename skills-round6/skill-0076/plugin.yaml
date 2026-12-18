@@ -1,0 +1,9 @@
+name: skill-0076
+version: 1.0.0
+display_name: "随车备品共用规格"
+description: "多辆自有车的阀嘴、轮胎和快拆规格 → 标出可以和不可以共用的备件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0275
+version: 1.0.0
+display_name: "定向赛公共打卡顺序"
+description: "后台公开分段记录 → 标快速认错站和已作废成绩。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

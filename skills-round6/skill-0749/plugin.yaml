@@ -1,0 +1,9 @@
+name: skill-0749
+version: 1.0.0
+display_name: "手势拖拽不可用替代"
+description: "交互稿与核心任务 → 给按钮等价路径清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0733
+version: 1.0.0
+display_name: "历史温度表单位译差"
+description: "气象记录与栏头 → 校核不同温标译写。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

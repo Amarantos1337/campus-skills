@@ -1,0 +1,9 @@
+name: skill-0323
+version: 1.0.0
+display_name: "邮票背胶状态证据卡"
+description: "用户照片和原说明 → 记录折痕、薄点和未拍到处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

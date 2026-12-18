@@ -1,0 +1,9 @@
+name: skill-0588
+version: 1.0.0
+display_name: "互助账户受助名隐去"
+description: "模拟分发清单与可看角色 → 只给当班人需要的信息。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

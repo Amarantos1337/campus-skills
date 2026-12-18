@@ -1,0 +1,9 @@
+name: skill-0210
+version: 1.0.0
+display_name: "公交区间车终点理解"
+description: "票面、站牌与首末站信息 → 提示非全线终到。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

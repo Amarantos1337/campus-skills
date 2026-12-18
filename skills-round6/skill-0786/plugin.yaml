@@ -1,0 +1,9 @@
+name: skill-0786
+version: 1.0.0
+display_name: "统一窗口转派编号"
+description: "自有纸票和后续短信 → 做同件不同编号家谱。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

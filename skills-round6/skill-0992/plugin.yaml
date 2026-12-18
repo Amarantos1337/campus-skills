@@ -1,0 +1,9 @@
+name: skill-0992
+version: 1.0.0
+display_name: "桥栏图案辨位游戏"
+description: "公共可用纹样与编号地图 → 出安全步行观察卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

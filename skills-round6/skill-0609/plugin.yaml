@@ -1,0 +1,9 @@
+name: skill-0609
+version: 1.0.0
+display_name: "炸物酥声消退记录"
+description: "样本录音和冷却时刻 → 标感官变化明显段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

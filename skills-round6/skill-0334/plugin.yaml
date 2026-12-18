@@ -1,0 +1,9 @@
+name: skill-0334
+version: 1.0.0
+display_name: "钱币来源链断点"
+description: "个人记载的转让与收购凭据 → 标未知的前手区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

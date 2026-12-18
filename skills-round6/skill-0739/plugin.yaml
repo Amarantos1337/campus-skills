@@ -1,0 +1,9 @@
+name: skill-0739
+version: 1.0.0
+display_name: "地名沿革行政层级"
+description: "公示年代和县市关系 → 制作何时能称作哪个隶属关系的时间图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

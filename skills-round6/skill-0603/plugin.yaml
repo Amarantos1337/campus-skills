@@ -1,0 +1,9 @@
+name: skill-0603
+version: 1.0.0
+display_name: "果酱抹刀轨迹"
+description: "试抹照片 → 对比厚薄与残留。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

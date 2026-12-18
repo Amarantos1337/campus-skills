@@ -1,0 +1,9 @@
+name: skill-0006
+version: 1.0.0
+display_name: "家庭录像片头分段"
+description: "手录标题和时间码 → 生成可跳转章节。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

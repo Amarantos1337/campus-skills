@@ -1,0 +1,9 @@
+name: skill-0657
+version: 1.0.0
+display_name: "手机存储清理前分流"
+description: "模拟照片与软件缓存列表 → 画什么可随手清理、什么需先备份。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

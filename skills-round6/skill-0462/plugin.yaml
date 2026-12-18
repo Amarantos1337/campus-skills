@@ -1,0 +1,9 @@
+name: skill-0462
+version: 1.0.0
+display_name: "抽象类示例绑定"
+description: "定义与空白示例 → 补齐继承最小实现。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

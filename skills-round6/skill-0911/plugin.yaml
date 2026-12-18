@@ -1,0 +1,9 @@
+name: skill-0911
+version: 1.0.0
+display_name: "专题书目版权创作年代"
+description: "书目与作品权利状态说明 → 列可改编性待证出处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

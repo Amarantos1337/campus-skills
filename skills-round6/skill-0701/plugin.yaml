@@ -1,0 +1,9 @@
+name: skill-0701
+version: 1.0.0
+display_name: "钢笔墨水透纸方向"
+description: "同纸不同书写面试样 → 区分洇和透。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

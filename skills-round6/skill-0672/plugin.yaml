@@ -1,0 +1,9 @@
+name: skill-0672
+version: 1.0.0
+display_name: "戏剧黑场保护时间"
+description: "剧本黑场与演员换位距离 → 列可能来不及的部位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

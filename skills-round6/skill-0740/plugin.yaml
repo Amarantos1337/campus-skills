@@ -1,0 +1,9 @@
+name: skill-0740
+version: 1.0.0
+display_name: "可公开报刊剪贴修辞"
+description: "原段和来源 → 只摘要带判断语气的报道主张。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0198
+version: 1.0.0
+display_name: "租住押金扣项证据对列"
+description: "对方列项和自存交接件 → 整理分类证据，不作法律结论。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

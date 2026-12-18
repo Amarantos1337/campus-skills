@@ -1,0 +1,9 @@
+name: skill-0019
+version: 1.0.0
+display_name: "影像公开摘选最小范围"
+description: "用途和相册勾选框 → 生成最小发布清单及排除理由。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

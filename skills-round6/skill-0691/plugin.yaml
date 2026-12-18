@@ -1,0 +1,9 @@
+name: skill-0691
+version: 1.0.0
+display_name: "五线谱工作坊改调说明"
+description: "学员授权谱例和目标音域 → 给可唱区间与替代方案。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

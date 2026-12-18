@@ -1,0 +1,9 @@
+name: skill-0699
+version: 1.0.0
+display_name: "管乐按键组合谱签"
+description: "熟练者提供的指法资料 → 印便于课上翻的标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

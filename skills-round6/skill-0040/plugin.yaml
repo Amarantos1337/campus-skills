@@ -1,0 +1,9 @@
+name: skill-0040
+version: 1.0.0
+display_name: "广播接收复测日历"
+description: "错峰采样计划和历史成功时段 → 列出最能验证差异的复听窗口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

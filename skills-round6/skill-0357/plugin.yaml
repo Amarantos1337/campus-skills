@@ -1,0 +1,9 @@
+name: skill-0357
+version: 1.0.0
+display_name: "雨棚坐席实雨避湿分区"
+description: "回忆录和屋檐线图 → 标会被风吹雨湿到的位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

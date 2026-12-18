@@ -1,0 +1,9 @@
+name: skill-0431
+version: 1.0.0
+display_name: "固定测序位置虚拟例"
+description: "模拟反应板位置与观测值 → 说明位置效应不等同组间效应。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

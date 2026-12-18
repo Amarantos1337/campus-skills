@@ -1,0 +1,9 @@
+name: skill-0932
+version: 1.0.0
+display_name: "更换花洒支架前后高度"
+description: "实测站位和最大行程 → 比较易拿下的调节范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0540
+version: 1.0.0
+display_name: "网络装机照片地址遮挡"
+description: "本人设备照片 → 提示分享前遮掉出厂密码与住宅标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

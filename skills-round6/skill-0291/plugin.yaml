@@ -1,0 +1,9 @@
+name: skill-0291
+version: 1.0.0
+display_name: "缸盖冷凝回落定位"
+description: "低频延时图和盖板角度 → 画积滴部位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

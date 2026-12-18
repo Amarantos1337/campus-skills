@@ -1,0 +1,9 @@
+name: skill-0624
+version: 1.0.0
+display_name: "书架堆叠碰振挂签"
+description: "现有物件和按点观察 → 标共振松动来源。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

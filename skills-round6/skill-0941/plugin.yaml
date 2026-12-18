@@ -1,0 +1,9 @@
+name: skill-0941
+version: 1.0.0
+display_name: "电池仓极性读图"
+description: "自有遥控器刻字和手册 → 做正确摆位图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

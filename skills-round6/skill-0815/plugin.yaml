@@ -1,0 +1,9 @@
+name: skill-0815
+version: 1.0.0
+display_name: "航班返航新闻叙事时间"
+description: "官方时间轴及公开报道 → 分现场发生与媒体发布。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

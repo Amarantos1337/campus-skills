@@ -1,0 +1,9 @@
+name: skill-0565
+version: 1.0.0
+display_name: "风险登记回头测"
+description: "自有风险表和处理日志 → 给重新评估日与失效依据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

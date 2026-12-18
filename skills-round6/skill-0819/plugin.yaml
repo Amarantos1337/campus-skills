@@ -1,0 +1,9 @@
+name: skill-0819
+version: 1.0.0
+display_name: "机场寄存行李取出步行时间"
+description: "楼层图和实际移动速度 → 算离开区间的提醒。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

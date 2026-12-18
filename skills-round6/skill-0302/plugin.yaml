@@ -1,0 +1,9 @@
+name: skill-0302
+version: 1.0.0
+display_name: "走失宠物信息脱敏海报"
+description: "本人确认的识别特征与联系范围 → 出不含住址的张贴稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

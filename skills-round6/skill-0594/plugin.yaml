@@ -1,0 +1,9 @@
+name: skill-0594
+version: 1.0.0
+display_name: "暑期互助签到最小化"
+description: "自填出勤与角色权限 → 按用途留签名或只保次数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

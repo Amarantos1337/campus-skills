@@ -1,0 +1,9 @@
+name: skill-0499
+version: 1.0.0
+display_name: "迁机恢复后的关联应用"
+description: "目标设备文件类型和已装工具 → 输出打开失败的关联缺口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

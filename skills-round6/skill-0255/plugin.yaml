@@ -1,0 +1,9 @@
+name: skill-0255
+version: 1.0.0
+display_name: "电子回单盖章保留"
+description: "原始回单及页面截图片段 → 按法律用途提醒用原件，不替代验真。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0097
+version: 1.0.0
+display_name: "两人共用衣架容量"
+description: "挂杆净长及现有衣物宽度 → 规划不压缩褶皱的占用区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0080
+version: 1.0.0
+display_name: "骑行路线旧封闭核验"
+description: "自记通行日志和公开通告 → 保留仍未验证的路段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0300
+version: 1.0.0
+display_name: "多缸断电后时钟校对"
+description: "电器时间与停电记载 → 指出需重新设钟的设备。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

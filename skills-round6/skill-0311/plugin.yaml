@@ -1,0 +1,9 @@
+name: skill-0311
+version: 1.0.0
+display_name: "安静居家摄像盲区"
+description: "屋内自画平面和摄像范围 → 标宠物休息区的隐私边界。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

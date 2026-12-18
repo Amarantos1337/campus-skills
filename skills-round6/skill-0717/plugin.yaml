@@ -1,0 +1,9 @@
+name: skill-0717
+version: 1.0.0
+display_name: "油墨擦拭留墨比例"
+description: "同样擦试后的标记 → 找标记受损区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

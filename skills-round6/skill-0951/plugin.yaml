@@ -1,0 +1,9 @@
+name: skill-0951
+version: 1.0.0
+display_name: "电池充电器状态灯词典"
+description: "厂家说明和自愿观察 → 列电满、接触差及未知灯态。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

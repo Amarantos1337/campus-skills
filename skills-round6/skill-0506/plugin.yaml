@@ -1,0 +1,9 @@
+name: skill-0506
+version: 1.0.0
+display_name: "长期授权归属回顾"
+description: "自有账户授权列表与用途 → 做手工保留或撤销清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

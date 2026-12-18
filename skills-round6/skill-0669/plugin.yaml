@@ -1,0 +1,9 @@
+name: skill-0669
+version: 1.0.0
+display_name: "情绪转换步距评分"
+description: "用户故事板 → 标从平静到激烈跳过中间原因的段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

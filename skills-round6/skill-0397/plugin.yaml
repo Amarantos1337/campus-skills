@@ -1,0 +1,9 @@
+name: skill-0397
+version: 1.0.0
+display_name: "谜面线索独立度核算"
+description: "创作者线索与候选答案 → 标哪条线索没有缩小范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

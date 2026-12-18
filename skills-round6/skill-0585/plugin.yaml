@@ -1,0 +1,9 @@
+name: skill-0585
+version: 1.0.0
+display_name: "故事授权撤回状态"
+description: "当事人授权词句与平台副本 → 标需移除的已公开版本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0164
+version: 1.0.0
+display_name: "可重复餐盒损耗履历"
+description: "借出、返还及变形日志 → 估计实际重复次数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

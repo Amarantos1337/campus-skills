@@ -1,0 +1,9 @@
+name: skill-0400
+version: 1.0.0
+display_name: "句末语气词分寸试读"
+description: "自己写的短句与表达意图 → 生成亲近、提醒与确认三种读法。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

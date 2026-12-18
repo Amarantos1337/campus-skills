@@ -1,0 +1,9 @@
+name: skill-0780
+version: 1.0.0
+display_name: "长时间使用后的纹理磨平"
+description: "常接触部位照片及原纹 → 归档触感变化程度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

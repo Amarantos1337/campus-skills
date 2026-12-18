@@ -1,0 +1,9 @@
+name: skill-0690
+version: 1.0.0
+display_name: "钢琴联弹手位碰撞"
+description: "四手谱与各手最低最高键 → 绘同小节重叠范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

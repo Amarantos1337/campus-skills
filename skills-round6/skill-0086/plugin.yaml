@@ -1,0 +1,9 @@
+name: skill-0086
+version: 1.0.0
+display_name: "衣领汗渍位置复拍"
+description: "洗前后同角度图片 → 标同一处复洗前后的变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

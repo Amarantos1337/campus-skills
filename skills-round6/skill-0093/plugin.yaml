@@ -1,0 +1,9 @@
+name: skill-0093
+version: 1.0.0
+display_name: "收纳袋透气差异记录"
+description: "同批干布存放称重和湿度 → 记录环境影响。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

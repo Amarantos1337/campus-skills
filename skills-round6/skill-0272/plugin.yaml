@@ -1,0 +1,9 @@
+name: skill-0272
+version: 1.0.0
+display_name: "皮划艇公开赛弯道耗时账"
+description: "官方分段时间和赛道标记 → 对比弯道与相近长度直道的平均耗时。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

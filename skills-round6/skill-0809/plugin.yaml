@@ -1,0 +1,9 @@
+name: skill-0809
+version: 1.0.0
+display_name: "旅途药袋留存随访问单"
+description: "自用说明和公开行李规定 → 列待向相关专业方确认项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

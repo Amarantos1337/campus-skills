@@ -1,0 +1,9 @@
+name: skill-0523
+version: 1.0.0
+display_name: "家庭打印机地址变化排查"
+description: "自有网段与租期日志 → 画变动前后路径。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0822
+version: 1.0.0
+display_name: "多个包裹同收件识别"
+description: "包裹尾号、尺寸和提示时间 → 制取件顺序卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

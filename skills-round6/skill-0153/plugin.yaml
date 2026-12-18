@@ -1,0 +1,9 @@
+name: skill-0153
+version: 1.0.0
+display_name: "冷泡咖啡沉淀避取"
+description: "瓶形尺寸和沉淀高度 → 做最后一杯倒取损耗估计。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

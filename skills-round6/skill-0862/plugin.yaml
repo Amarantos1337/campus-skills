@@ -1,0 +1,9 @@
+name: skill-0862
+version: 1.0.0
+display_name: "手机近摄阴影挡字"
+description: "不同手持位的实拍 → 给文档无暗区的方向。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

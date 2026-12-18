@@ -1,0 +1,9 @@
+name: skill-0917
+version: 1.0.0
+display_name: "地方报更正启事检索页"
+description: "馆方公开报纸索引与新闻关键词 → 把初刊和后续更正放入同一检索页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

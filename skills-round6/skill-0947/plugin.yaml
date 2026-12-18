@@ -1,0 +1,9 @@
+name: skill-0947
+version: 1.0.0
+display_name: "旧耳机腔体左右贴标"
+description: "序列尾号、佩戴方向和颜色 → 做互不遮挡的标贴。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

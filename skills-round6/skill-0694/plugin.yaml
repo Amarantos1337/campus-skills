@@ -1,0 +1,9 @@
+name: skill-0694
+version: 1.0.0
+display_name: "电子合成器参数回忆页"
+description: "自有面板照片和音色名 → 存下绘制时去掉设备号的设置图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

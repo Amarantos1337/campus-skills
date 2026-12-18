@@ -1,0 +1,9 @@
+name: skill-0010
+version: 1.0.0
+display_name: "老录像声音人物对应"
+description: "手工标出的发言段及口述证据 → 列说话者候选与未知段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

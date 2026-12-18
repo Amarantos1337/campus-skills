@@ -1,0 +1,9 @@
+name: skill-0306
+version: 1.0.0
+display_name: "宠物笼门卡扣复位图"
+description: "产品手册与已标录照片 → 生成闭合状态核对图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

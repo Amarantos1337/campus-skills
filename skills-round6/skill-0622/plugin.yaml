@@ -1,0 +1,9 @@
+name: skill-0622
+version: 1.0.0
+display_name: "卧室门缝低频对照"
+description: "同音箱两侧录音 → 比较门开闭响度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

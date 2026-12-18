@@ -1,0 +1,9 @@
+name: skill-0320
+version: 1.0.0
+display_name: "老年宠物家居路径门槛"
+description: "自家平面门槛和宠物活动日志 → 列需主人现场确认的阻碍。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

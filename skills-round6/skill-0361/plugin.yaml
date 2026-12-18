@@ -1,0 +1,9 @@
+name: skill-0361
+version: 1.0.0
+display_name: "双陆棋落点合法性"
+description: "局面与骰点 → 列能走满双骰和至少一骰的动作。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

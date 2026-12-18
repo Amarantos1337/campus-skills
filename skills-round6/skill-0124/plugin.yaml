@@ -1,0 +1,9 @@
+name: skill-0124
+version: 1.0.0
+display_name: "饺子馅用量标准化"
+description: "每只实测皮馅质量 → 生成按目标只数估算的重量范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

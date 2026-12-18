@@ -1,0 +1,9 @@
+name: skill-0127
+version: 1.0.0
+display_name: "酵种续养余量计算"
+description: "现存种量和下一次用量 → 推算可保留与可用的质量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0343
+version: 1.0.0
+display_name: "公共休息位起坐试读"
+description: "坐高和扶手实测 → 统计每段路可供借力的座椅。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

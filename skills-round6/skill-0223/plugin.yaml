@@ -1,0 +1,9 @@
+name: skill-0223
+version: 1.0.0
+display_name: "一日徒步返程时钟"
+description: "自填日落、交通班次和配速 → 画最迟折返触发点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

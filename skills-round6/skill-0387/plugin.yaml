@@ -1,0 +1,9 @@
+name: skill-0387
+version: 1.0.0
+display_name: "外来词初见出处线索"
+description: "可引用的出版扫描 → 将见刊年与实际流行年区分。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

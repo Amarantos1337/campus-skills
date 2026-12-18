@@ -1,0 +1,9 @@
+name: skill-0639
+version: 1.0.0
+display_name: "睡前无声音提示方案"
+description: "设备设置与个人作息 → 对比亮屏、震动和静音提醒。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

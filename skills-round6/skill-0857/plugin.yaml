@@ -1,0 +1,9 @@
+name: skill-0857
+version: 1.0.0
+display_name: "家庭歌单打断点"
+description: "拥有播放权的曲目和当日流程 → 标休息时不切歌词处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

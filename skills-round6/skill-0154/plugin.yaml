@@ -1,0 +1,9 @@
+name: skill-0154
+version: 1.0.0
+display_name: "玻璃滤壶折射刻度修正"
+description: "秤实测和眼读水位 → 建立视角造成的读数误差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

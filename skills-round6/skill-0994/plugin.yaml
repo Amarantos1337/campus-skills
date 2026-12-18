@@ -1,0 +1,9 @@
+name: skill-0994
+version: 1.0.0
+display_name: "旧公交站撤牌时间证据"
+description: "通告与不同日期公开截图 → 只得出确定变更区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

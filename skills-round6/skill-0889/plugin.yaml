@@ -1,0 +1,9 @@
+name: skill-0889
+version: 1.0.0
+display_name: "英语预约改期礼貌程度"
+description: "原文、时间和关系 → 生成普通与更客气版本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

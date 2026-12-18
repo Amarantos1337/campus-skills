@@ -1,0 +1,9 @@
+name: skill-0718
+version: 1.0.0
+display_name: "电纸书阅读笔记对应纸本"
+description: "页面段落和正文首句 → 标不同版页码映射。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0046
+version: 1.0.0
+display_name: "车窗隔热对照记录"
+description: "同场地空调前后的车厢温度 → 按玻璃朝向整理可比组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

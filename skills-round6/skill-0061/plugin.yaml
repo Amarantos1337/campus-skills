@@ -1,0 +1,9 @@
+name: skill-0061
+version: 1.0.0
+display_name: "折叠车折后外廓"
+description: "打开及折叠实测 → 核对可进电梯和存放位的方向。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

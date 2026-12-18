@@ -1,0 +1,9 @@
+name: skill-0828
+version: 1.0.0
+display_name: "旧物交易面交验收便笺"
+description: "买方自定检查项与卖方说明 → 列可现场完成的观察动作。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

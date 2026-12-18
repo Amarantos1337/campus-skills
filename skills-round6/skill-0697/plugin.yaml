@@ -1,0 +1,9 @@
+name: skill-0697
+version: 1.0.0
+display_name: "混音参考母带电平齐平"
+description: "用户授权片段及响度值 → 输出等响试听对比。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

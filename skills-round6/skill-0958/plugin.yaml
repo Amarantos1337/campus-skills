@@ -1,0 +1,9 @@
+name: skill-0958
+version: 1.0.0
+display_name: "无线耳机盒开合传感日志"
+description: "自有设备电量和开合时点 → 标单边未唤醒的条件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

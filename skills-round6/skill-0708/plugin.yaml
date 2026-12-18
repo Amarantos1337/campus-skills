@@ -1,0 +1,9 @@
+name: skill-0708
+version: 1.0.0
+display_name: "橡皮屑滚动边界"
+description: "清扫前后图 → 看屑集中在哪里。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

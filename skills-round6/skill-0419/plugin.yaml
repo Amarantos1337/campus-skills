@@ -1,0 +1,9 @@
+name: skill-0419
+version: 1.0.0
+display_name: "有限图对称性举证"
+description: "状态转移图 → 列保持邻接的重命名方案。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

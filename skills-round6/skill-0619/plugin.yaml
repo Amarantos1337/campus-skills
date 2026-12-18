@@ -1,0 +1,9 @@
+name: skill-0619
+version: 1.0.0
+display_name: "汤勺口沿回滴角度"
+description: "常温水试倒 → 比较沾杯边或回落。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

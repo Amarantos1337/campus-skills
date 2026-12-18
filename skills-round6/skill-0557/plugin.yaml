@@ -1,0 +1,9 @@
+name: skill-0557
+version: 1.0.0
+display_name: "云端远程桌面本地字符混入"
+description: "设备键盘布局与测试输入 → 找物理键与输入法不一致。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

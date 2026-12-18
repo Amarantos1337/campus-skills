@@ -1,0 +1,9 @@
+name: skill-0903
+version: 1.0.0
+display_name: "馆际互借时限叠算"
+description: "两馆公开规则补充用户时点 → 算实际到期窗口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

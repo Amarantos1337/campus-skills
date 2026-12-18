@@ -1,0 +1,9 @@
+name: skill-0446
+version: 1.0.0
+display_name: "公共统计图伪起点检测"
+description: "坐标标签与网页图值 → 标截断造成的视觉放大。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0485
+version: 1.0.0
+display_name: "恢复演练止步证据"
+description: "人手恢复步骤和成功凭据 → 明示只挂载还是能打开原件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

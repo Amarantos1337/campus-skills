@@ -1,0 +1,9 @@
+name: skill-0224
+version: 1.0.0
+display_name: "露营防潮垫自测曲线"
+description: "安全台面上同工况温度记录 → 对比热量散失形态。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0368
+version: 1.0.0
+display_name: "塔罗图像史排序"
+description: "馆方图像及年代说明 → 整理风格沿革而非个人占卜。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

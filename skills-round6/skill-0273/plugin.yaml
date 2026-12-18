@@ -1,0 +1,9 @@
+name: skill-0273
+version: 1.0.0
+display_name: "飞盘比赛赛点转换"
+description: "比分及公布的时间规则 → 回放终局目标为何变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

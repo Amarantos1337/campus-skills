@@ -1,0 +1,9 @@
+name: skill-0455
+version: 1.0.0
+display_name: "上年基准跳年风险"
+description: "时期不齐的序列 → 提醒不把跨两年增幅当同比。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

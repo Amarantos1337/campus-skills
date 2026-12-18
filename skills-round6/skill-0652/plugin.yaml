@@ -1,0 +1,9 @@
+name: skill-0652
+version: 1.0.0
+display_name: "旧座机与手机转号码"
+description: "本人同意的联系人纸页 → 制作非自动发送的录入校对表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

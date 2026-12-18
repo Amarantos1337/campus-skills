@@ -1,0 +1,9 @@
+name: skill-0296
+version: 1.0.0
+display_name: "自然苔面光斑留档"
+description: "固定机位和时刻照片 → 整理光照前后色差参照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

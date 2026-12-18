@@ -1,0 +1,9 @@
+name: skill-0968
+version: 1.0.0
+display_name: "空间租用附件图边界"
+description: "租赁草图和正式文本 → 列没有明确写进主文的区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0381
+version: 1.0.0
+display_name: "汉字部首误认纠偏卡"
+description: "易混字和字典查部记录 → 展示可定位而非猜形的路径。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

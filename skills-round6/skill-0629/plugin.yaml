@@ -1,0 +1,9 @@
+name: skill-0629
+version: 1.0.0
+display_name: "钢管桌腿空腔响应"
+description: "安全轻敲声样与桌脚编号 → 对比重复音色。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

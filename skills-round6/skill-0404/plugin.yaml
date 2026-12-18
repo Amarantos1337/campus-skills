@@ -1,0 +1,9 @@
+name: skill-0404
+version: 1.0.0
+display_name: "分段极限接缝卡"
+description: "各段表达式与边界 → 分左右极限及函数值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

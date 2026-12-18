@@ -1,0 +1,9 @@
+name: skill-0838
+version: 1.0.0
+display_name: "平台单号跨运段改号"
+description: "自有运单号码和追踪摘要 → 归并前后承运的身份链。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

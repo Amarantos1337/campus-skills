@@ -1,0 +1,9 @@
+name: skill-0315
+version: 1.0.0
+display_name: "主人轮休照看重叠"
+description: "空闲与已完成事件 → 避免同一日重复安排。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

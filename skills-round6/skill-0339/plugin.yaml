@@ -1,0 +1,9 @@
+name: skill-0339
+version: 1.0.0
+display_name: "同款邮戳早晚场辨读"
+description: "邮戳局部和刻面时段读数 → 把疑似数字分组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

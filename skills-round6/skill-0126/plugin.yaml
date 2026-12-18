@@ -1,0 +1,9 @@
+name: skill-0126
+version: 1.0.0
+display_name: "包子褶口留缝统计"
+description: "二发前后俯拍图 → 区分闭口配方和开口样件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

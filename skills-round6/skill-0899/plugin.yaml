@@ -1,0 +1,9 @@
+name: skill-0899
+version: 1.0.0
+display_name: "照片发布先问同意"
+description: "社交语境与可见范围 → 给清楚表达受众的征询句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

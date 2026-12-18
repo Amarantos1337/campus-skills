@@ -1,0 +1,9 @@
+name: skill-0982
+version: 1.0.0
+display_name: "巷口店铺招牌更新节奏"
+description: "不同日期公开街景 → 生成不涉及店主个人的沿革。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

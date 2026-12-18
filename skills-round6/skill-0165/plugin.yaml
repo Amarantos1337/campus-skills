@@ -1,0 +1,9 @@
+name: skill-0165
+version: 1.0.0
+display_name: "家庭可修包材拼套"
+description: "无损配件尺寸和待修容器 → 找可共用的盖与扣。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

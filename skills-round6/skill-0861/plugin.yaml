@@ -1,0 +1,9 @@
+name: skill-0861
+version: 1.0.0
+display_name: "窗户玻璃倒影叠影"
+description: "同点双机位照片 → 识别倒影和实际室外物。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

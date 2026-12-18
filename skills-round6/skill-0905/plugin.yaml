@@ -1,0 +1,9 @@
+name: skill-0905
+version: 1.0.0
+display_name: "谱牒阅览仅馆内提示"
+description: "馆规与可预约资源 → 标不可外借与不能复制的区别。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

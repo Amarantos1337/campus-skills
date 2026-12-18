@@ -1,0 +1,9 @@
+name: skill-0517
+version: 1.0.0
+display_name: "公开评分样本中引用反搜"
+description: "自写假示例与原句 → 给改写后不直接暴露来源的比较。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

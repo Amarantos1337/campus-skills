@@ -1,0 +1,9 @@
+name: skill-0424
+version: 1.0.0
+display_name: "现场评分观察者漂移"
+description: "锚定样本的分时打分 → 显示评分者自身漂移。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

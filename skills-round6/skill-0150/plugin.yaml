@@ -1,0 +1,9 @@
+name: skill-0150
+version: 1.0.0
+display_name: "泡茶水温降落"
+description: "壶、杯和室温日志 → 标每种杯到目标饮用温度的时点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0545
+version: 1.0.0
+display_name: "可调桌扶腕触压观测"
+description: "坐姿角度和自评疲劳 → 整理可比摆位不作诊断。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

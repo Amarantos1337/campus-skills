@@ -1,0 +1,9 @@
+name: skill-0449
+version: 1.0.0
+display_name: "曲线平滑过界"
+description: "原始带自然下限的记录 → 标拟合跌出可能取值范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0179
+version: 1.0.0
+display_name: "零件共享抽屉去向"
+description: "常用紧固件存量与借用归还 → 生成可直接取用的存量签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

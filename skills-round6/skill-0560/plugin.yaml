@@ -1,0 +1,9 @@
+name: skill-0560
+version: 1.0.0
+display_name: "静音键状态视觉图例"
+description: "桌面应用图标与实际状态 → 分麦克风静音和扬声器静音。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

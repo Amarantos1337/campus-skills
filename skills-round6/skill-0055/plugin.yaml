@@ -1,0 +1,9 @@
+name: skill-0055
+version: 1.0.0
+display_name: "家车出发前胎压记录版"
+description: "车辆铭牌参考值和冷态实测 → 生成轮位对照单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

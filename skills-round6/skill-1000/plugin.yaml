@@ -1,0 +1,9 @@
+name: skill-1000
+version: 1.0.0
+display_name: "小路清扫后路面材质留档"
+description: "同日不同节点的安全照片 → 分落叶清理和地面翻新变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

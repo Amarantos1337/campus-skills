@@ -1,0 +1,9 @@
+name: skill-0202
+version: 1.0.0
+display_name: "列车车厢楼梯对应"
+description: "站台平面与车厢停靠标 → 查下车就近楼梯。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

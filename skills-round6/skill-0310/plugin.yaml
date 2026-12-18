@@ -1,0 +1,9 @@
+name: skill-0310
+version: 1.0.0
+display_name: "宠物车内托运物归位"
+description: "收纳位置和日常外出用品 → 出座位使用互斥表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

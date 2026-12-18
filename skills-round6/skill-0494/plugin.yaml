@@ -1,0 +1,9 @@
+name: skill-0494
+version: 1.0.0
+display_name: "眼前备份和长期冷存区分"
+description: "目录更新频次与价值标签 → 划各保留档的归属。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

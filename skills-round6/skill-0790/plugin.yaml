@@ -1,0 +1,9 @@
+name: skill-0790
+version: 1.0.0
+display_name: "证明开具事由缺栏"
+description: "脱敏原表与申请目标 → 列要写什么但不虚构证明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

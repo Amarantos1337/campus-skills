@@ -1,0 +1,9 @@
+name: skill-0516
+version: 1.0.0
+display_name: "日历繁忙状态去主题"
+description: "模拟日历和对外可见范围 → 输出只保留忙闲的计划表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

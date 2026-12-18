@@ -1,0 +1,9 @@
+name: skill-0247
+version: 1.0.0
+display_name: "退款原路多笔勾稽"
+description: "交易号、时间和打回金额 → 识别分笔及尚未配对项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

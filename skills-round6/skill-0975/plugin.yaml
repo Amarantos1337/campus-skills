@@ -1,0 +1,9 @@
+name: skill-0975
+version: 1.0.0
+display_name: "现场告示照片和正文对称"
+description: "公开规则及现场标点图 → 标谁在何时看得到该规则。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

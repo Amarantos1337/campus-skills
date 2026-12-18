@@ -1,0 +1,9 @@
+name: skill-0241
+version: 1.0.0
+display_name: "试用扣费倒计时"
+description: "订单的试用结束和扣费时区 → 生成本地日历提醒。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

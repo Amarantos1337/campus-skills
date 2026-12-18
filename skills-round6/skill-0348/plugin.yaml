@@ -1,0 +1,9 @@
+name: skill-0348
+version: 1.0.0
+display_name: "游客中心同址多柜分流"
+description: "柜台办理事项和门牌图 → 生成一步到位的服务索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

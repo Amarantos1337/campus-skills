@@ -1,0 +1,9 @@
+name: skill-0755
+version: 1.0.0
+display_name: "验证码重发用户理解"
+description: "自建页面状态机 → 检查重发计时是否清楚。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

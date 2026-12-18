@@ -1,0 +1,9 @@
+name: skill-0250
+version: 1.0.0
+display_name: "会员叠加期间不可加总"
+description: "购买与赠送有效期 → 对照是否覆盖同一天。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

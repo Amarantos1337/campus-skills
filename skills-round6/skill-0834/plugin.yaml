@@ -1,0 +1,9 @@
+name: skill-0834
+version: 1.0.0
+display_name: "防潮袋封口剩余厚度"
+description: "封口条和试装尺寸 → 设不会被袋内物顶开的留位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

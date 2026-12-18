@@ -1,0 +1,9 @@
+name: skill-0265
+version: 1.0.0
+display_name: "网球抢七接发核对"
+description: "逐分记载与比赛方规则 → 输出错写的接发顺序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

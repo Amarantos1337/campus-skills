@@ -1,0 +1,9 @@
+name: skill-0118
+version: 1.0.0
+display_name: "室内设备同时噪声对照"
+description: "单机和组合录音 → 展示低频叠加与可听差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0674
+version: 1.0.0
+display_name: "悬疑梗概剧透粒度"
+description: "拟公开简介与隐藏点清单 → 产出不同公开范围的梗概。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0140
+version: 1.0.0
+display_name: "冷冻面坯解封批次账"
+description: "制作、分装和取用记录 → 区分尚冻、同日取出、信息不明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

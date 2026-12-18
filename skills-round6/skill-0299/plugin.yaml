@@ -1,0 +1,9 @@
+name: skill-0299
+version: 1.0.0
+display_name: "水族软管编号方向牌"
+description: "自有布管草图及进出水标记 → 生成班次可读的流向贴。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

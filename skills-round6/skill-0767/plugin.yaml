@@ -1,0 +1,9 @@
+name: skill-0767
+version: 1.0.0
+display_name: "镜面照度刺眼自评"
+description: "自家摆位与模拟反光 → 标活动时段能换位的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0298
+version: 1.0.0
+display_name: "石面水垢清理面积对照"
+description: "维护前后位置图 → 登记是否同区复现。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

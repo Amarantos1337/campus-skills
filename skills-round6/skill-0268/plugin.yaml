@@ -1,0 +1,9 @@
+name: skill-0268
+version: 1.0.0
+display_name: "田径手计时末位舍入"
+description: "原始人工记录及赛事规则 → 列上榜成绩和保留原记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0335
+version: 1.0.0
+display_name: "集邮长卷故事线样稿"
+description: "版号、地区和私人笔记 → 按自选主题排非重复页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

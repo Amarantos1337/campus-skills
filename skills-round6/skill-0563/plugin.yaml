@@ -1,0 +1,9 @@
+name: skill-0563
+version: 1.0.0
+display_name: "范围暂停与取消追踪"
+description: "团队决议和历史待办 → 输出恢复可能性不同的状态。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

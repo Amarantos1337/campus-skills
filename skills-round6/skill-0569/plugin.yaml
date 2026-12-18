@@ -1,0 +1,9 @@
+name: skill-0569
+version: 1.0.0
+display_name: "预算请求折返次数"
+description: "请求时间和退回理由 → 区分缺字段与政策交接。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

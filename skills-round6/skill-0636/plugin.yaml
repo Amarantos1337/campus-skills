@@ -1,0 +1,9 @@
+name: skill-0636
+version: 1.0.0
+display_name: "共用墙临时声源自查"
+description: "自家设备启动时点 → 匹配自家声源，不监视邻居。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0133
+version: 1.0.0
+display_name: "面饼叠放互粘测试"
+description: "不同垫片使用记录 → 输出分离时粘破面积对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

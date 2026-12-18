@@ -1,0 +1,9 @@
+name: skill-0475
+version: 1.0.0
+display_name: "异常重抛上下文保留"
+description: "本地源代码及示例栈 → 展示何处丢失原因链。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

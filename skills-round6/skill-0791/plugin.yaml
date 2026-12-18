@@ -1,0 +1,9 @@
+name: skill-0791
+version: 1.0.0
+display_name: "政策问答原文定位"
+description: "用户问题和公开规范 → 给条款、版本及时间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

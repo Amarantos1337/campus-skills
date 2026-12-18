@@ -1,0 +1,9 @@
+name: skill-0696
+version: 1.0.0
+display_name: "段落表情术语清扫"
+description: "谱面文本和演奏记录 → 区分必须遵守与可解释空间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

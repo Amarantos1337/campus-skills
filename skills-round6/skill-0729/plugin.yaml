@@ -1,0 +1,9 @@
+name: skill-0729
+version: 1.0.0
+display_name: "供销票面等级比较"
+description: "旧票公档和使用简章 → 区分印刷等级与可换项目。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

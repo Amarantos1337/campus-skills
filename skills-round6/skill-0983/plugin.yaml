@@ -1,0 +1,9 @@
+name: skill-0983
+version: 1.0.0
+display_name: "城市河岸长椅向阳小时段"
+description: "实访与日照方位 → 做座椅日晒粗略时段图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

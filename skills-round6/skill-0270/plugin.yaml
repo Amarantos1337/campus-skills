@@ -1,0 +1,9 @@
+name: skill-0270
+version: 1.0.0
+display_name: "跳绳失误与停顿区分"
+description: "逐段录像和比赛定义 → 统计绊绳及主动停顿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

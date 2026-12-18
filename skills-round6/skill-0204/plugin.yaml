@@ -1,0 +1,9 @@
+name: skill-0204
+version: 1.0.0
+display_name: "车站拥挤方向反转"
+description: "同窗口分方向人流观察 → 画潮汐进出站变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

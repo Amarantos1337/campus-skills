@@ -1,0 +1,9 @@
+name: skill-0724
+version: 1.0.0
+display_name: "同一纪念日多种设立稿"
+description: "公文与纪念文 → 区分发布日和举行日。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0034
+version: 1.0.0
+display_name: "国际时号点阵题"
+description: "授权时号录音 → 标点、划、静音并推算整点位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

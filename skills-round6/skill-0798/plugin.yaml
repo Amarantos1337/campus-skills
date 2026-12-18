@@ -1,0 +1,9 @@
+name: skill-0798
+version: 1.0.0
+display_name: "电子签章原稿验真索引"
+description: "签署文件和签发方公开方法 → 列随文件附带证据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

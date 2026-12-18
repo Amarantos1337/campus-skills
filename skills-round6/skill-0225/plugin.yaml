@@ -1,0 +1,9 @@
+name: skill-0225
+version: 1.0.0
+display_name: "野餐桌营位阴影变化"
+description: "自绘场地朝向和分时实照 → 估计划定时段可遮阴部分。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0067
+version: 1.0.0
+display_name: "公路车胎宽实测关系"
+description: "轮圈内宽与装好后的胎宽 → 按实测而非标称归档。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

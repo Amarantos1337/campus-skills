@@ -1,0 +1,9 @@
+name: skill-0028
+version: 1.0.0
+display_name: "接收噪声家电对照"
+description: "设备开关日志与接收机噪声读数 → 找可重复重合时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

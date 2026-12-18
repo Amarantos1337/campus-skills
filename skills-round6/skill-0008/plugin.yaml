@@ -1,0 +1,9 @@
+name: skill-0008
+version: 1.0.0
+display_name: "肖像照授权层级"
+description: "家人自填意愿和照片编号 → 分为私藏、可家传、可公开。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

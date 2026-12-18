@@ -1,0 +1,9 @@
+name: skill-0528
+version: 1.0.0
+display_name: "交换机线缆标签双向"
+description: "自有线缆插口与端头记录 → 生成机侧和墙侧对照贴。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

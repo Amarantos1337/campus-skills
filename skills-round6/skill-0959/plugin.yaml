@@ -1,0 +1,9 @@
+name: skill-0959
+version: 1.0.0
+display_name: "多插座低压供电头易混分类"
+description: "厂商额定标签及用途 → 逐一对应设备，不尝试混插。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

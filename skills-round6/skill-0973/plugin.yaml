@@ -1,0 +1,9 @@
+name: skill-0973
+version: 1.0.0
+display_name: "专利年费公示项目白话"
+description: "官方通知和用户提供版本 → 注明不同日期字段不是一个概念。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0236
+version: 1.0.0
+display_name: "旅途洗漱包防漏测试"
+description: "倒置空水试样和容器号 → 区分密封处与接合处渗漏。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

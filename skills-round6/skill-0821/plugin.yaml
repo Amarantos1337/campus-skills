@@ -1,0 +1,9 @@
+name: skill-0821
+version: 1.0.0
+display_name: "自提柜开门对象核实"
+description: "自有短信和公开柜号 → 标平台业务名与真实取件点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

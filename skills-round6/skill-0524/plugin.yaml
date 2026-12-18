@@ -1,0 +1,9 @@
+name: skill-0524
+version: 1.0.0
+display_name: "视频卡顿无线有线对照"
+description: "同设备两轮吞吐和延迟 → 区分Wi-Fi与上游波动。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

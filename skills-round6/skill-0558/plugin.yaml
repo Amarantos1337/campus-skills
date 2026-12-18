@@ -1,0 +1,9 @@
+name: skill-0558
+version: 1.0.0
+display_name: "屏幕镜像文字边缘采样"
+description: "同一界面两路径截屏 → 标出画质差在输出端或采集端。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

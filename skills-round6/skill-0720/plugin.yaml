@@ -1,0 +1,9 @@
+name: skill-0720
+version: 1.0.0
+display_name: "儿童握笔套左右方向"
+description: "家长提供安全实拍 → 做不翻转左右手的取用卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

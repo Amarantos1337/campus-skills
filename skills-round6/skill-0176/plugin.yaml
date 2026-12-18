@@ -1,0 +1,9 @@
+name: skill-0176
+version: 1.0.0
+display_name: "塑料盖材质待识别"
+description: "本人拍下的编码和容器用途 → 分已确认与不可凭外观判定。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

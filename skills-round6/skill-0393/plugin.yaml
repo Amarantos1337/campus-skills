@@ -1,0 +1,9 @@
+name: skill-0393
+version: 1.0.0
+display_name: "缩略词展开专名确认"
+description: "用户文段与主题 → 输出同缩写可能的多个展开项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0608
+version: 1.0.0
+display_name: "干饭湿饭含水估计"
+description: "封闭称重对照 → 分出放凉失水。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

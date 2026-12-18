@@ -1,0 +1,9 @@
+name: skill-0948
+version: 1.0.0
+display_name: "插线器连接图说明书"
+description: "公开产品端口图 → 圈不用尝试就能确认的输入与输出。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

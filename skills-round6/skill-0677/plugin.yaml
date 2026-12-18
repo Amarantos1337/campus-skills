@@ -1,0 +1,9 @@
+name: skill-0677
+version: 1.0.0
+display_name: "剧情地图移动耗时"
+description: "自建地图与情节日程 → 标转场时间不足处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

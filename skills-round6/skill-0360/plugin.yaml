@@ -1,0 +1,9 @@
+name: skill-0360
+version: 1.0.0
+display_name: "公共设施报修点位说明"
+description: "用户照片与设施编号 → 生成可复制的定位描述，不自行上报。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

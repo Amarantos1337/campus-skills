@@ -1,0 +1,9 @@
+name: skill-0874
+version: 1.0.0
+display_name: "雨中玻璃拍摄焦点"
+description: "原图和前景标注 → 区分平面水珠与窗外字。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

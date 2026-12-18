@@ -1,0 +1,9 @@
+name: skill-0830
+version: 1.0.0
+display_name: "尾款账单编号别名"
+description: "订单号、服务单号和账单文案 → 归并追溯链。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

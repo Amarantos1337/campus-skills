@@ -1,0 +1,9 @@
+name: skill-0795
+version: 1.0.0
+display_name: "同一县市迁址办事图"
+description: "老地点与新地点公告 → 按启用日期对应可办范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

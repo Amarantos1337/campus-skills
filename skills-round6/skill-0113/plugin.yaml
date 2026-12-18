@@ -1,0 +1,9 @@
+name: skill-0113
+version: 1.0.0
+display_name: "滤网提示提前量估算"
+description: "厂家寿命规则和自有使用时数 → 分开展示建议更换和实际计时。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

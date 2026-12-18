@@ -1,0 +1,9 @@
+name: skill-0058
+version: 1.0.0
+display_name: "车内物品刹车滑移静态审查"
+description: "座舱照片及储物位置 → 列有盖储位和需收纳件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

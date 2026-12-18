@@ -1,0 +1,9 @@
+name: skill-0679
+version: 1.0.0
+display_name: "虚构报纸登载顺序"
+description: "稿件日期及故事内事件 → 避免报纸写到未发生事件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

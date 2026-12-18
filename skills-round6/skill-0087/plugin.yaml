@@ -1,0 +1,9 @@
+name: skill-0087
+version: 1.0.0
+display_name: "拉链洗后变形留档"
+description: "洗涤条件和原、现长度 → 区别缩水主体与拉链起拱。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0498
+version: 1.0.0
+display_name: "隐藏文件备份范围"
+description: "本地文件清单和排除规则 → 标被省略的设置与缓存。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

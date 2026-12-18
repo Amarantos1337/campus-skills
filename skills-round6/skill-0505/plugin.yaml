@@ -1,0 +1,9 @@
+name: skill-0505
+version: 1.0.0
+display_name: "公开表格组合识别风险"
+description: "模拟字段和小样人数 → 找能把单个记录筛出来的组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

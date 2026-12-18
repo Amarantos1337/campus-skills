@@ -1,0 +1,9 @@
+name: skill-0856
+version: 1.0.0
+display_name: "纸巾盒布偶剧伙伴轮换"
+description: "原创角色和操作者能力 → 排不相邻登场的双角色。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

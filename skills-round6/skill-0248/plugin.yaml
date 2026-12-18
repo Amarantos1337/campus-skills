@@ -1,0 +1,9 @@
+name: skill-0248
+version: 1.0.0
+display_name: "纸票掉色保全"
+description: "未完全褪色的个人票与订单 → 输出能看清的原图索引与人工复录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

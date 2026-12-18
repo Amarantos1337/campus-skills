@@ -1,0 +1,9 @@
+name: skill-0182
+version: 1.0.0
+display_name: "合租水电抄表交接"
+description: "入住退租读数和票据日期 → 算各人占用期内可核账用量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

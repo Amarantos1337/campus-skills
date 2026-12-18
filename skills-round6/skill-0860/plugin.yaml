@@ -1,0 +1,9 @@
+name: skill-0860
+version: 1.0.0
+display_name: "家庭午后静听投票"
+description: "候选音频及匿名反馈 → 产出不追问未投票者的舒适排序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

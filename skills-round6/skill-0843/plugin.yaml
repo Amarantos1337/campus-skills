@@ -1,0 +1,9 @@
+name: skill-0843
+version: 1.0.0
+display_name: "沙发靠垫迷宫站位"
+description: "安全平面草图与儿童路线 → 标需大人移走的绊脚物。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

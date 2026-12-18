@@ -1,0 +1,9 @@
+name: skill-0667
+version: 1.0.0
+display_name: "非主线物件伏笔回收"
+description: "原创草稿和道具表 → 列出现过却未解释去处的物品。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

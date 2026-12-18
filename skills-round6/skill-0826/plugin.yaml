@@ -1,0 +1,9 @@
+name: skill-0826
+version: 1.0.0
+display_name: "小件保护气泡袋统计"
+description: "打包前尺寸和可用袋宽 → 匹配不会压折的候选袋。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

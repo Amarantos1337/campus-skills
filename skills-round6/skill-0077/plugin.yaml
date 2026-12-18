@@ -1,0 +1,9 @@
+name: skill-0077
+version: 1.0.0
+display_name: "车架水壶取放行程"
+description: "停车时量出的手部轨迹和三角区 → 做可拔取空间草图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

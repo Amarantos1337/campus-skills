@@ -1,0 +1,9 @@
+name: skill-0598
+version: 1.0.0
+display_name: "非正式互助转介边界"
+description: "志愿岗位说明及来访自述 → 区分能提供的信息与需专业机构。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

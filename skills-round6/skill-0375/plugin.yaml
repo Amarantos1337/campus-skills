@@ -1,0 +1,9 @@
+name: skill-0375
+version: 1.0.0
+display_name: "战棋地形视觉标签"
+description: "虚构游戏棋盘和官方阻挡格 → 输出读图用贴图，不涉真实作战。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

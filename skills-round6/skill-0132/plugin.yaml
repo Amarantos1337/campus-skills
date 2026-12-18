@@ -1,0 +1,9 @@
+name: skill-0132
+version: 1.0.0
+display_name: "面粉袋批次切换试煮"
+description: "批号与同工序成品观察 → 独立标注批次更换而非混样。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

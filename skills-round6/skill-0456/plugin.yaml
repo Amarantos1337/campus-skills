@@ -1,0 +1,9 @@
+name: skill-0456
+version: 1.0.0
+display_name: "双轴虚拟吻合拆图"
+description: "两条不同量纲序列 → 演示调整刻度可制造重合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

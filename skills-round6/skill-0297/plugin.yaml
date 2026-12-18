@@ -1,0 +1,9 @@
+name: skill-0297
+version: 1.0.0
+display_name: "湿生桌面景观透明窗"
+description: "盖板通风条件与结雾照片 → 找不影响观赏的拍摄时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

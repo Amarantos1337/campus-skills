@@ -1,0 +1,9 @@
+name: skill-0599
+version: 1.0.0
+display_name: "同批捐物多收据勾稽"
+description: "搬运单和签收人逐批记录 → 识别重复填与尚未确认入仓。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

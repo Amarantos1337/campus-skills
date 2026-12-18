@@ -1,0 +1,9 @@
+name: skill-0904
+version: 1.0.0
+display_name: "图书封面污损状态图"
+description: "借前借后照片 → 按位置对照原有磨痕。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0383
+version: 1.0.0
+display_name: "对偶上下文不对称"
+description: "短句对与对称目标 → 定位词性或意义失衡处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

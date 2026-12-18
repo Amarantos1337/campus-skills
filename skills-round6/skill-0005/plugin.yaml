@@ -1,0 +1,9 @@
+name: skill-0005
+version: 1.0.0
+display_name: "胶卷底片条序复位"
+description: "边缘帧号 → 按卷还原顺序并列缺帧。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

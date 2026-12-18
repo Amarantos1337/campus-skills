@@ -1,0 +1,9 @@
+name: skill-0741
+version: 1.0.0
+display_name: "表单「不适用」出口验证"
+description: "自建测试表单和假场景 → 标可和不可退出的必填项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0783
+version: 1.0.0
+display_name: "办理回执期限起算点"
+description: "公开办事说明与收件时间 → 区分申请日、补齐日和受理日。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

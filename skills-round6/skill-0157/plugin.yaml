@@ -1,0 +1,9 @@
+name: skill-0157
+version: 1.0.0
+display_name: "咖啡袋阀外观目录"
+description: "样袋图与购入日 → 区分阀结构与包装破损线索。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

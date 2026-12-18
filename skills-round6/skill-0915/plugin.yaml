@@ -1,0 +1,9 @@
+name: skill-0915
+version: 1.0.0
+display_name: "预约柜号变更跟随"
+description: "自有通知历史和分馆公告 → 找最新有效一条。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

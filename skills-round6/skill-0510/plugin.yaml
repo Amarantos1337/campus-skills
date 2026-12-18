@@ -1,0 +1,9 @@
+name: skill-0510
+version: 1.0.0
+display_name: "共享电脑剪贴板保留时间"
+description: "本人开关状态及测试字符串 → 记录跨退出后可见性。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

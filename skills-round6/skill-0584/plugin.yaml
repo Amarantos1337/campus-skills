@@ -1,0 +1,9 @@
+name: skill-0584
+version: 1.0.0
+display_name: "互助物品损耗证据"
+description: "交出和返还拍照标注 → 注明原有与新出现的痕迹。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

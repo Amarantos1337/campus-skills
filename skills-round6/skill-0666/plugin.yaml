@@ -1,0 +1,9 @@
+name: skill-0666
+version: 1.0.0
+display_name: "轻小说群像首登表"
+description: "角色名与出场段 → 列仅首登才需解释的形象要点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

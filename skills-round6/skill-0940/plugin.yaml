@@ -1,0 +1,9 @@
+name: skill-0940
+version: 1.0.0
+display_name: "外窗进风路径纸条测试"
+description: "安全内侧轻带与风向记录 → 观察漏风疑点供物业复核。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

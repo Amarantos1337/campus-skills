@@ -1,0 +1,9 @@
+name: skill-0240
+version: 1.0.0
+display_name: "雨后鞋底泥附着率"
+description: "同段步道的实测归来重量 → 做净重与附着重量对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

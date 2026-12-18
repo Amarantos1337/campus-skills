@@ -1,0 +1,9 @@
+name: skill-0214
+version: 1.0.0
+display_name: "铁路站候车口迁移提示"
+description: "本人订单非敏感字段和官方站图 → 生成检票口变更核对卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

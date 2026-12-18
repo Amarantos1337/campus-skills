@@ -1,0 +1,9 @@
+name: skill-0698
+version: 1.0.0
+display_name: "琴房预约空档利用"
+description: "在线时段和个人曲目 → 按短时与长时切练习块。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0197
+version: 1.0.0
+display_name: "录入遗留设施缺陷更新"
+description: "入住说明和当前照片 → 按已修、原有、新发现分栏。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

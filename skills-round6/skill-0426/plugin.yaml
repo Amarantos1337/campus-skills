@@ -1,0 +1,9 @@
+name: skill-0426
+version: 1.0.0
+display_name: "多中心测量协议不一致"
+description: "各点仪器流程 → 画不可合并字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

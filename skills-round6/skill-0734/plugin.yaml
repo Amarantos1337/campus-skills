@@ -1,0 +1,9 @@
+name: skill-0734
+version: 1.0.0
+display_name: "史料卷中空白实体页"
+description: "馆方数字卷页码 → 区别未扫描与原本留白。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

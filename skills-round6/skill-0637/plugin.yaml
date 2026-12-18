@@ -1,0 +1,9 @@
+name: skill-0637
+version: 1.0.0
+display_name: "试听自动增益偏差"
+description: "同一场景开关增益的录音 → 标背景声被抬高的时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

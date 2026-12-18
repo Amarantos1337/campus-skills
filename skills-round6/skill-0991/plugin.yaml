@@ -1,0 +1,9 @@
+name: skill-0991
+version: 1.0.0
+display_name: "广场钟点报时同频别认"
+description: "钟面照片与计时 → 核报时慢快的差值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

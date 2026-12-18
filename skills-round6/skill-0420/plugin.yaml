@@ -1,0 +1,9 @@
+name: skill-0420
+version: 1.0.0
+display_name: "抽屉原理容器空缺"
+description: "课堂集合例 → 给最低必有重复次数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

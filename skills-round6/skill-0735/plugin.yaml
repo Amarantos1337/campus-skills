@@ -1,0 +1,9 @@
+name: skill-0735
+version: 1.0.0
+display_name: "匿名书评作者线索"
+description: "公开期刊题签和笔名来源 → 生成不做实名推断的证据册。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

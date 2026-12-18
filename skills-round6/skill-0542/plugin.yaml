@@ -1,0 +1,9 @@
+name: skill-0542
+version: 1.0.0
+display_name: "鼠标拖选疲劳用时"
+description: "多种指向设置的自测 → 对比拖选成功率和主观负担。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0084
+version: 1.0.0
+display_name: "叠放衣物取用扰动"
+description: "两种摆法的抽取测试 → 比较抽一件带倒几件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

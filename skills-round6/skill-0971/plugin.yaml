@@ -1,0 +1,9 @@
+name: skill-0971
+version: 1.0.0
+display_name: "课程考核缺勤申诉要件"
+description: "正式校规和本人自记时间 → 对照自证材料与受理时限。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

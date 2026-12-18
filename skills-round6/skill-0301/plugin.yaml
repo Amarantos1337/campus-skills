@@ -1,0 +1,9 @@
+name: skill-0301
+version: 1.0.0
+display_name: "猫砂清理重量漂移"
+description: "每次补砂和清出量 → 指出新增耗材或纸袋称重误差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

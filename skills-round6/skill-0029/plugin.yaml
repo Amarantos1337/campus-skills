@@ -1,0 +1,9 @@
+name: skill-0029
+version: 1.0.0
+display_name: "信号衰落周期摘记"
+description: "分钟级强度记录 → 提取起伏周期并保留低可信段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

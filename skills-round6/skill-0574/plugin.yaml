@@ -1,0 +1,9 @@
+name: skill-0574
+version: 1.0.0
+display_name: "追签依赖上下游链"
+description: "多级审批流程和时点 → 计算下一张票何时可开。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

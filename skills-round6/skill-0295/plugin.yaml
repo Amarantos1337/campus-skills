@@ -1,0 +1,9 @@
+name: skill-0295
+version: 1.0.0
+display_name: "鱼缸观察日志术语分离"
+description: "像是、疑似、已测等原句 → 分事实与猜测。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

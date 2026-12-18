@@ -1,0 +1,9 @@
+name: skill-0409
+version: 1.0.0
+display_name: "勾股逆命题整数拼图"
+description: "候选三边 → 显示直角成立或不成立的证据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

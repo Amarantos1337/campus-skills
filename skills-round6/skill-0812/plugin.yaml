@@ -1,0 +1,9 @@
+name: skill-0812
+version: 1.0.0
+display_name: "行李三边量尺校核"
+description: "箱体和含轮外廓 → 单列两种尺寸。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

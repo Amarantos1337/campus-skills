@@ -1,0 +1,9 @@
+name: skill-0723
+version: 1.0.0
+display_name: "旧地字号归属比较"
+description: "报馆广告和商业索引 → 列不同店名是否同址的证据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

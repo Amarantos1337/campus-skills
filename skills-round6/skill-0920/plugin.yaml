@@ -1,0 +1,9 @@
+name: skill-0920
+version: 1.0.0
+display_name: "考前自习位起止信息牌"
+description: "馆方开放和用者设置 → 生成不留个人姓名的离席提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

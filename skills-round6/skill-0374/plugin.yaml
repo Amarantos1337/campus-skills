@@ -1,0 +1,9 @@
+name: skill-0374
+version: 1.0.0
+display_name: "合作桌游可见信息筛选"
+description: "开局规则、玩家手牌公开约定 → 列可言说与不可相互展示内容。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

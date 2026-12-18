@@ -1,0 +1,9 @@
+name: skill-0022
+version: 1.0.0
+display_name: "同频电台排播交叉表"
+description: "节目时刻与频率表 → 列可能同时播出的台。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

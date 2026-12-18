@@ -1,0 +1,9 @@
+name: skill-0114
+version: 1.0.0
+display_name: "家电耗电待机分解"
+description: "插座功率计记录及使用时段 → 输出待机与使用耗电比例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

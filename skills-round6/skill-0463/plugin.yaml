@@ -1,0 +1,9 @@
+name: skill-0463
+version: 1.0.0
+display_name: "依赖图可选组件分支"
+description: "项目清单和安装选项 → 图区分必装与按需。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

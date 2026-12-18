@@ -1,0 +1,9 @@
+name: skill-0833
+version: 1.0.0
+display_name: "海外商品税金文案归类"
+description: "平台公开文案和完税单据 → 区别预缴与到货代收。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

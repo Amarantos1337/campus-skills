@@ -1,0 +1,9 @@
+name: skill-0884
+version: 1.0.0
+display_name: "双语租赁紧急电话页"
+description: "公开电话与本地语言原文 → 只列官方联系人方法。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

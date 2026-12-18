@@ -1,0 +1,9 @@
+name: skill-0108
+version: 1.0.0
+display_name: "电饭锅保温结束提醒"
+description: "家中实际保温标识和时间 → 生成须核对的手册节点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

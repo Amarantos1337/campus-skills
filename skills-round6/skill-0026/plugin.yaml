@@ -1,0 +1,9 @@
+name: skill-0026
+version: 1.0.0
+display_name: "短波传播日夜对照"
+description: "收听信号和两端日照时刻 → 画同频白天夜间的实测对比。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

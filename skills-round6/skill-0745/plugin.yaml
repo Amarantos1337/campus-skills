@@ -1,0 +1,9 @@
+name: skill-0745
+version: 1.0.0
+display_name: "公共预约日期选择跨周"
+description: "原型和日期样例 → 标换月切换是否保留用户选择。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

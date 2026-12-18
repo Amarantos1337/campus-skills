@@ -1,0 +1,9 @@
+name: skill-0651
+version: 1.0.0
+display_name: "云相册删除可逆性教学"
+description: "测试照片与官方说明 → 表明恢复期限和备份区别。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

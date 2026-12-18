@@ -1,0 +1,9 @@
+name: skill-0631
+version: 1.0.0
+display_name: "门铃可辨认室内动线"
+description: "定点人工测试 → 找用普通音量听不到的点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

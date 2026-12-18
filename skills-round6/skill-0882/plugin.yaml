@@ -1,0 +1,9 @@
+name: skill-0882
+version: 1.0.0
+display_name: "旅行菜单素食标签含义"
+description: "餐厅公开菜单和语言 → 找可能含鱼露或高汤的项待询。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

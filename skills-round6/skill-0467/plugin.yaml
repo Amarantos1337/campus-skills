@@ -1,0 +1,9 @@
+name: skill-0467
+version: 1.0.0
+display_name: "公开改名兼容映射"
+description: "旧新函数列表和调用点 → 安排保留别名和废弃告警。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

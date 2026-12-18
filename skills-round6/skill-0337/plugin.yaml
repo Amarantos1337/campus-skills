@@ -1,0 +1,9 @@
+name: skill-0337
+version: 1.0.0
+display_name: "失效票证孔印对照"
+description: "公开作废样式和实物孔印 → 整理孔位类别，不判断真伪。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

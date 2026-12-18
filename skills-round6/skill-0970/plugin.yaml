@@ -1,0 +1,9 @@
+name: skill-0970
+version: 1.0.0
+display_name: "法规引述上位条标识"
+description: "公开条文的引用链 → 链到现有原文和版次。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

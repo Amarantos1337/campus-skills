@@ -1,0 +1,9 @@
+name: skill-0616
+version: 1.0.0
+display_name: "煎饼锅边温差代理"
+description: "同批小样上色 → 画不均的可复测试位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

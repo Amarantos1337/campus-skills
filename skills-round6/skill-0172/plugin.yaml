@@ -1,0 +1,9 @@
+name: skill-0172
+version: 1.0.0
+display_name: "重复补装容器补装计价"
+description: "净装量、容器折价和散装价格 → 算分装后每百克成本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0110
+version: 1.0.0
+display_name: "加湿器补水余量标贴"
+description: "净箱容量与每档用水测记 → 制作看得懂的剩余时长签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

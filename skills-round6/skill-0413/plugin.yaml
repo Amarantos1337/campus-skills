@@ -1,0 +1,9 @@
+name: skill-0413
+version: 1.0.0
+display_name: "递推初值不足诊断"
+description: "递推阶数与起始项 → 指出可行解不唯一原因。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0665
+version: 1.0.0
+display_name: "场景断声音镜"
+description: "自写剧本和舞台方位 → 识别应该在台外听见的动静。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

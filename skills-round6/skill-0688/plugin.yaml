@@ -1,0 +1,9 @@
+name: skill-0688
+version: 1.0.0
+display_name: "吹奏合奏换气点错开"
+description: "自有分谱与呼吸标点 → 给不同声部错开的候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

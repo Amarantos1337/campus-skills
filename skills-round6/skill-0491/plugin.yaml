@@ -1,0 +1,9 @@
+name: skill-0491
+version: 1.0.0
+display_name: "读取链路单点图"
+description: "本人自建工具和储存位置 → 展示解密与读取需要的凭据种类。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

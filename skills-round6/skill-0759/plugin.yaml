@@ -1,0 +1,9 @@
+name: skill-0759
+version: 1.0.0
+display_name: "旧内容折叠发布日期"
+description: "自有资讯原型 → 区分发布时间、更新时间和折叠状态。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

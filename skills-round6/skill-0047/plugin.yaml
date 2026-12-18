@@ -1,0 +1,9 @@
+name: skill-0047
+version: 1.0.0
+display_name: "停车坡道坡度读法"
+description: "水平尺或测斜读数 → 区分角度与百分比并标适用限制。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0136
+version: 1.0.0
+display_name: "馒头防粘底纸尺寸"
+description: "胚体和成品底宽 → 计算不挡蒸格孔的纸片候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

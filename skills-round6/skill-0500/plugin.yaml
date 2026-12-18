@@ -1,0 +1,9 @@
+name: skill-0500
+version: 1.0.0
+display_name: "拼写变体共存副本"
+description: "原件目录与拼写候选 → 展示少字重影的资料对，不自动合并。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

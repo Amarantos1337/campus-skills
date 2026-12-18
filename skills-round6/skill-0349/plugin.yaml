@@ -1,0 +1,9 @@
+name: skill-0349
+version: 1.0.0
+display_name: "展馆免费时段预约量"
+description: "官方发布规则与可见名额 → 列各场仍可约状态。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

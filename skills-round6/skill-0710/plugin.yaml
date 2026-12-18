@@ -1,0 +1,9 @@
+name: skill-0710
+version: 1.0.0
+display_name: "胶棒有效铺涂面积"
+description: "称重及纸上覆盖格 → 估算同样质量可涂范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

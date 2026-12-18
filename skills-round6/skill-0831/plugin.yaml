@@ -1,0 +1,9 @@
+name: skill-0831
+version: 1.0.0
+display_name: "购买赠品随件范围"
+description: "本人订单明细和促销页 → 确认赠品与主件是否分别寄。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

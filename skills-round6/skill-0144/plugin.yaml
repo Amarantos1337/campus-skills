@@ -1,0 +1,9 @@
+name: skill-0144
+version: 1.0.0
+display_name: "单杯萃后杯液重量"
+description: "注水量与杯中液体重量 → 算同配方保水差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

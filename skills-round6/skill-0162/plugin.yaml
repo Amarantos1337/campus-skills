@@ -1,0 +1,9 @@
+name: skill-0162
+version: 1.0.0
+display_name: "回收袋污染判别图"
+description: "本人分类样品和本地投放规则 → 列无法判定材料。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

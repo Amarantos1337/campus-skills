@@ -1,0 +1,9 @@
+name: skill-0522
+version: 1.0.0
+display_name: "分频SSID用途卡"
+description: "本人网络名称和终端能力 → 注明仅支持低频段的设备。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

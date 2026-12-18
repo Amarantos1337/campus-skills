@@ -1,0 +1,9 @@
+name: skill-0373
+version: 1.0.0
+display_name: "纸牌点数异版归一"
+description: "不同语文版插图及牌面 → 按玩法的真实点数对应。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

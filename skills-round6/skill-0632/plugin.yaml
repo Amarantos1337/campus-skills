@@ -1,0 +1,9 @@
+name: skill-0632
+version: 1.0.0
+display_name: "同城雨声的窗台材质差"
+description: "同窗不同托盘录音 → 仅比较接触面。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

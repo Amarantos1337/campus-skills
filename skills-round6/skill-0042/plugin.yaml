@@ -1,0 +1,9 @@
+name: skill-0042
+version: 1.0.0
+display_name: "雨刮残水弧线"
+description: "刮拭录像和玻璃区划 → 区分固定盲区与偶发回带。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

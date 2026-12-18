@@ -1,0 +1,9 @@
+name: skill-0797
+version: 1.0.0
+display_name: "材料空字段原因提示"
+description: "公开表单及合成样本 → 区分应填无、留下空白和打勾。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

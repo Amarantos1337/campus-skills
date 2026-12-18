@@ -1,0 +1,9 @@
+name: skill-0330
+version: 1.0.0
+display_name: "纪念章套盒垫片配套"
+description: "盒尺寸和垫片轮廓 → 记空槽对应的形状。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

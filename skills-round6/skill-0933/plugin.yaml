@@ -1,0 +1,9 @@
+name: skill-0933
+version: 1.0.0
+display_name: "卫生间防臭盖冲洗计划"
+description: "现存厂家维护说明与时点 → 只生成检查记录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

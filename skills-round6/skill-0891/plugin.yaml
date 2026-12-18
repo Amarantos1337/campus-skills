@@ -1,0 +1,9 @@
+name: skill-0891
+version: 1.0.0
+display_name: "递礼对象称呼匹配"
+description: "本人和收礼人的关系 → 离析姓、名与职业敬称。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0130
+version: 1.0.0
+display_name: "整形打结面点用绳定位"
+description: "样品尺寸图和卷绕顺序 → 输出不遮断花纹的示意。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

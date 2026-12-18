@@ -1,0 +1,9 @@
+name: skill-0654
+version: 1.0.0
+display_name: "急联卡非秘密版"
+description: "家人授权的联系方式和可公开范围 → 生成适合随身携带的精简卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

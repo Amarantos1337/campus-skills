@@ -1,0 +1,9 @@
+name: skill-0559
+version: 1.0.0
+display_name: "桌面计时器听觉可辨性"
+description: "用户自选音色和室内噪声记录 → 选听得出但不扰人的样本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

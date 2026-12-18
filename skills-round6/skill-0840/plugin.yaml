@@ -1,0 +1,9 @@
+name: skill-0840
+version: 1.0.0
+display_name: "商品说明书找旧款"
+description: "铭牌货号和公开下载列表 → 分外观像但版本不同的手册。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

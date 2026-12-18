@@ -1,0 +1,9 @@
+name: skill-0596
+version: 1.0.0
+display_name: "清扫轮值遗漏跟踪"
+description: "自定义责任段和实际标记 → 用可重新安排的空段代替问责。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

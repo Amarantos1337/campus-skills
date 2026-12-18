@@ -1,0 +1,9 @@
+name: skill-0912
+version: 1.0.0
+display_name: "图书推荐实际可获得性"
+description: "公开库存和用户分馆 → 区分已荐、有电子版和可就近借。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

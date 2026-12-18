@@ -1,0 +1,9 @@
+name: skill-0009
+version: 1.0.0
+display_name: "同一事件多机位时间对齐"
+description: "不同设备录像中的共同声音或事件 → 给出时钟偏移和误差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

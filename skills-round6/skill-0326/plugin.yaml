@@ -1,0 +1,9 @@
+name: skill-0326
+version: 1.0.0
+display_name: "收藏章面浮雕方向"
+description: "物件正反特征与旋转角 → 记人像对轴方式。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

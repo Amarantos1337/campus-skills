@@ -1,0 +1,9 @@
+name: skill-0502
+version: 1.0.0
+display_name: "求职附件残余标识检查"
+description: "拟对外文件副本与作者字段 → 列待清元数据项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

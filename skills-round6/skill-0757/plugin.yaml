@@ -1,0 +1,9 @@
+name: skill-0757
+version: 1.0.0
+display_name: "支付页免订阅回归"
+description: "站内自测购物样例 → 标默认勾选会带来额外支出的项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

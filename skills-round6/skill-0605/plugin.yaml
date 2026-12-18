@@ -1,0 +1,9 @@
+name: skill-0605
+version: 1.0.0
+display_name: "蔬菜断口褐化分区"
+description: "多时点图片 → 圈出先变色的切面。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

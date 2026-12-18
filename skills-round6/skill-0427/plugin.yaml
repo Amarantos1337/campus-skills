@@ -1,0 +1,9 @@
+name: skill-0427
+version: 1.0.0
+display_name: "纸笔测验耗损原因簇"
+description: "跟进次数和退出编码 → 区分未联系与拒绝。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

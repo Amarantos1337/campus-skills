@@ -1,0 +1,9 @@
+name: skill-0962
+version: 1.0.0
+display_name: "公共通知生效日排序"
+description: "旧新版本公开文本 → 列当前执行文本和过渡期。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

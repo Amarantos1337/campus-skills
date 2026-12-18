@@ -1,0 +1,9 @@
+name: skill-0081
+version: 1.0.0
+display_name: "滚筒洗衣耗时分相"
+description: "机器剩余时长和阶段记录 → 找估时跳变所在程序段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

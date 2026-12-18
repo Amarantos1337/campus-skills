@@ -1,0 +1,9 @@
+name: skill-0031
+version: 1.0.0
+display_name: "公共广播节目重复轮次"
+description: "节目标题和播出片段 → 区分首播、重播与内容修订。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

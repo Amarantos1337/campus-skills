@@ -1,0 +1,9 @@
+name: skill-0853
+version: 1.0.0
+display_name: "扑克牌无人计时合作题"
+description: "合成牌型与用时约定 → 练不靠速度的协商。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

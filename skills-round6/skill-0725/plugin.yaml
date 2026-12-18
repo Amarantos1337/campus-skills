@@ -1,0 +1,9 @@
+name: skill-0725
+version: 1.0.0
+display_name: "碑刻修补缺字括注"
+description: "公有拓片和释文 → 分能见字、补字与空处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0267
+version: 1.0.0
+display_name: "游泳分段节奏对比"
+description: "分段触壁时刻 → 画配速曲线和每段变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

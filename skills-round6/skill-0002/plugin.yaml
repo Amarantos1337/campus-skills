@@ -1,0 +1,9 @@
+name: skill-0002
+version: 1.0.0
+display_name: "老照片同一地点沿革"
+description: "不同时期同视角照片 → 标记可定位的恒常地标。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

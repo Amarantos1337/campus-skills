@@ -1,0 +1,9 @@
+name: skill-0051
+version: 1.0.0
+display_name: "车辆维修工单重复部件"
+description: "历次工单件号与轮位 → 列近期间重复更换项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

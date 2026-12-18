@@ -1,0 +1,9 @@
+name: skill-0817
+version: 1.0.0
+display_name: "座舱路线登机方向"
+description: "公开站桥位置及座位图 → 列需反向入座的通道。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

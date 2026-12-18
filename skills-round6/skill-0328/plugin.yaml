@@ -1,0 +1,9 @@
+name: skill-0328
+version: 1.0.0
+display_name: "藏品拍卖图再用授权"
+description: "图源条款与使用范围 → 列可引、需授权和仅私览。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

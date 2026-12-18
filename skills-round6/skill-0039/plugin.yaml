@@ -1,0 +1,9 @@
+name: skill-0039
+version: 1.0.0
+display_name: "节目断续保真提示"
+description: "录波中已标静噪片段 → 生成明确标缺的转录草案。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

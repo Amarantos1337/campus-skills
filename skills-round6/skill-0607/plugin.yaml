@@ -1,0 +1,9 @@
+name: skill-0607
+version: 1.0.0
+display_name: "粗盐与细盐匙量对照"
+description: "称重 → 输出同一匙的质量差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

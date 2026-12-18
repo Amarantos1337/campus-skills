@@ -1,0 +1,9 @@
+name: skill-0432
+version: 1.0.0
+display_name: "文献结论引导词强度"
+description: "摘要和数据支持级别 → 标用因果字眼的关联发现。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0686
+version: 1.0.0
+display_name: "钢琴踏板半程日志"
+description: "踏板MIDI值和音符 → 标该段过早或晚抬的证据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0969
+version: 1.0.0
+display_name: "有效期按签发或领受分流"
+description: "公开依据和样例时间 → 画两种起算解释差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

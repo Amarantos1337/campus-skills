@@ -1,0 +1,9 @@
+name: skill-0251
+version: 1.0.0
+display_name: "带限制代金券有效价值"
+description: "适用商品、最低额和购物清单 → 按可用环节估实际抵扣。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

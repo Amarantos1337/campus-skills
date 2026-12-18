@@ -1,0 +1,9 @@
+name: skill-0824
+version: 1.0.0
+display_name: "签收公共区域定位图"
+description: "本人小区公开取件点图 → 生成不含自家地址的找件路径。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

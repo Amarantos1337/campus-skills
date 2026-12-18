@@ -1,0 +1,9 @@
+name: skill-0799
+version: 1.0.0
+display_name: "到件预约号码复用核查"
+description: "用户自己的公开预约规则 → 明确能否改期或需另约。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0792
+version: 1.0.0
+display_name: "申请受理告知方式切换"
+description: "公开要求和用户偏好 → 明确是电子确认还是需要留电话。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

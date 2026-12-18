@@ -1,0 +1,9 @@
+name: skill-0580
+version: 1.0.0
+display_name: "意见匿名反馈复述核验"
+description: "已匿名意见和汇总稿 → 确保分组不泄露具体人。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

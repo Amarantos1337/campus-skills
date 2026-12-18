@@ -1,0 +1,9 @@
+name: skill-0530
+version: 1.0.0
+display_name: "传输网口协商降速"
+description: "自有链路两端系统读值 → 区分协商速度和应用吞吐。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

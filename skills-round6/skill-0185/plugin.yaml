@@ -1,0 +1,9 @@
+name: skill-0185
+version: 1.0.0
+display_name: "租屋原始污点定位"
+description: "带日期原图和墙面编号 → 出只读交接页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

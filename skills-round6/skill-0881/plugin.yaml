@@ -1,0 +1,9 @@
+name: skill-0881
+version: 1.0.0
+display_name: "英文客服时间承诺尺度"
+description: "原始对话与能兑现的日期 → 区分估计和保证。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

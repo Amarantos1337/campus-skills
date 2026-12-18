@@ -1,0 +1,9 @@
+name: skill-0945
+version: 1.0.0
+display_name: "USB线能力标签核验"
+description: "厂方公开规格和本人识别数据 → 分充电、数据和显示能力。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

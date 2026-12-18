@@ -1,0 +1,9 @@
+name: skill-0472
+version: 1.0.0
+display_name: "代码注释事实过期"
+description: "注释和对应代码分支 → 逐句指出行为对不上之处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

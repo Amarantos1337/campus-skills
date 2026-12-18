@@ -1,0 +1,9 @@
+name: skill-0521
+version: 1.0.0
+display_name: "无线漫游黏连日志"
+description: "自家终端信号和接入点时序 → 标靠近新接入点没切换的时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

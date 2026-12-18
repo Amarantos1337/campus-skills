@@ -1,0 +1,9 @@
+name: skill-0155
+version: 1.0.0
+display_name: "杯底咖啡渍扩散比较"
+description: "相同清洁前照片和杯面纹理 → 圈出较难触达区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

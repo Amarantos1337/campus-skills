@@ -1,0 +1,9 @@
+name: skill-0660
+version: 1.0.0
+display_name: "儿童闹钟周末例外画卡"
+description: "家庭授权时刻与钟面 → 做周末不同规则的示意。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

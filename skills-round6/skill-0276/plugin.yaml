@@ -1,0 +1,9 @@
+name: skill-0276
+version: 1.0.0
+display_name: "跳台体操失效评分回看"
+description: "规则版本与官方裁判记录 → 列有无成绩及理由。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

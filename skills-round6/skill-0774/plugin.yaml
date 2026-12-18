@@ -1,0 +1,9 @@
+name: skill-0774
+version: 1.0.0
+display_name: "文字间距读串行"
+description: "自造短段与不同字距 → 记录容易串行的条件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

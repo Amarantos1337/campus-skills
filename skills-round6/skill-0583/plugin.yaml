@@ -1,0 +1,9 @@
+name: skill-0583
+version: 1.0.0
+display_name: "爱心餐取用无障碍说明"
+description: "公开领用动线与进出条件 → 输出最少步骤的领取卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

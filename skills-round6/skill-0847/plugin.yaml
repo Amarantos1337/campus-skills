@@ -1,0 +1,9 @@
+name: skill-0847
+version: 1.0.0
+display_name: "节日晚会节目音量级"
+description: "家人自报接受范围及音量测试 → 给需空场调音的节目。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

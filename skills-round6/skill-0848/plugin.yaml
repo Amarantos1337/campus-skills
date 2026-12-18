@@ -1,0 +1,9 @@
+name: skill-0848
+version: 1.0.0
+display_name: "纸杯叠高观察形状"
+description: "同杯试叠图 → 比较不同底圈的静态偏斜。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0171
+version: 1.0.0
+display_name: "废弃前赠出资格册"
+description: "需让渡物品的功能和破损信息 → 标适合捐赠与应先修。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

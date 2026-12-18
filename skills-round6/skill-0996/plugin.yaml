@@ -1,0 +1,9 @@
+name: skill-0996
+version: 1.0.0
+display_name: "社区花箱季节更换记"
+description: "公开区域固定角照片 → 排从常绿与季花更迭线索。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

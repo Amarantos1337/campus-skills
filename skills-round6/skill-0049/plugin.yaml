@@ -1,0 +1,9 @@
+name: skill-0049
+version: 1.0.0
+display_name: "行车记录仪循环覆盖预算"
+description: "锁定文件量、码率和卡容量 → 估算普通录像保留范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

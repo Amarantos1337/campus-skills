@@ -1,0 +1,9 @@
+name: skill-0758
+version: 1.0.0
+display_name: "导航面包屑父级歧义"
+description: "原型和结构图 → 让相似名称可区分所属页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0054
+version: 1.0.0
+display_name: "车机触屏告警归档"
+description: "停车状态的故障提示和系统版本 → 产出原文触发条件卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

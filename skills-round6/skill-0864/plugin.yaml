@@ -1,0 +1,9 @@
+name: skill-0864
+version: 1.0.0
+display_name: "室内拍灯频闪育样"
+description: "不同快门测试照片 → 查可见条带和亮度一致性。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

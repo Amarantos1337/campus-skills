@@ -1,0 +1,9 @@
+name: skill-0237
+version: 1.0.0
+display_name: "山野同伴步距停靠点"
+description: "两人历史步速和安全停靠位 → 排合流点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

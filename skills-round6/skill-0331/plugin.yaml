@@ -1,0 +1,9 @@
+name: skill-0331
+version: 1.0.0
+display_name: "收藏物件表面彩斑误判"
+description: "不同光源下的样图 → 标反射导致的假线索。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

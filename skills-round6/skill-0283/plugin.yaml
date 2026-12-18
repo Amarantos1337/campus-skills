@@ -1,0 +1,9 @@
+name: skill-0283
+version: 1.0.0
+display_name: "鱼缸滤材更替时间线"
+description: "自填滤层摆放和处理日期 → 提示哪些滤材同时动过。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

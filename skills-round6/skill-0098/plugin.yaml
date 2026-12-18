@@ -1,0 +1,9 @@
+name: skill-0098
+version: 1.0.0
+display_name: "换季布艺收存防错袋"
+description: "家庭自有物品清单和使用房间 → 编不混床位的袋贴。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

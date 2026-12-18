@@ -1,0 +1,9 @@
+name: skill-0451
+version: 1.0.0
+display_name: "零值缺报分色"
+description: "原表的空标规则 → 白色与零值不再共用。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

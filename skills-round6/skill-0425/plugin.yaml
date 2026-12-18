@@ -1,0 +1,9 @@
+name: skill-0425
+version: 1.0.0
+display_name: "研究负结果证据卡"
+description: "分析脚本摘要和置信区间 → 区分没证据和支持无差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

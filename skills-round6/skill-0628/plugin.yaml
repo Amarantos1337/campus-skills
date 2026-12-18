@@ -1,0 +1,9 @@
+name: skill-0628
+version: 1.0.0
+display_name: "低音箱地板耦合对照"
+description: "同响度、不同放置方式 → 呈现相邻房实测差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0538
+version: 1.0.0
+display_name: "邻居无线重合只读观察"
+description: "终端合法Wi-Fi观察日志 → 只呈现频道热度不识别个人。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

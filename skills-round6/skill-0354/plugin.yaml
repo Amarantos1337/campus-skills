@@ -1,0 +1,9 @@
+name: skill-0354
+version: 1.0.0
+display_name: "公区共享插座电源标志"
+description: "公开用途标识和点位 → 区分面向顾客与仅工作人员。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

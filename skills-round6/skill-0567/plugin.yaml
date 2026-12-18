@@ -1,0 +1,9 @@
+name: skill-0567
+version: 1.0.0
+display_name: "方案对比证据缺角"
+description: "两套方案试测数据 → 标只测了其中一套的维度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0702
+version: 1.0.0
+display_name: "荧光笔叠色可读量"
+description: "自测字幕片和底色笔记 → 生成能留正文的配对。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

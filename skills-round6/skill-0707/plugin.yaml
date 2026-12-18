@@ -1,0 +1,9 @@
+name: skill-0707
+version: 1.0.0
+display_name: "书皮覆砂反光图"
+description: "同光多角拍摄 → 选择拍样不出强反区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

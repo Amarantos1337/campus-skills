@@ -1,0 +1,9 @@
+name: skill-0578
+version: 1.0.0
+display_name: "跨年龄讨论语言桥"
+description: "同一提案给不同人群的解释 → 转换例子而不改变承诺。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

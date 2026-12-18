@@ -1,0 +1,9 @@
+name: skill-0965
+version: 1.0.0
+display_name: "投诉证据遮盖原件分流"
+description: "本人照片和预期收件方 → 保留原件并生成最小字段副本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

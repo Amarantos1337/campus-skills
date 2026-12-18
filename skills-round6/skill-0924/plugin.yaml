@@ -1,0 +1,9 @@
+name: skill-0924
+version: 1.0.0
+display_name: "地暖温控左右机位"
+description: "住户自写坐标和显示值 → 归并哪个房控到哪组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

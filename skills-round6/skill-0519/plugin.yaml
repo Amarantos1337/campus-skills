@@ -1,0 +1,9 @@
+name: skill-0519
+version: 1.0.0
+display_name: "转发邮件附件全量提示"
+description: "拟转发副本和附件树 → 列出不在当前正文提及的旧附件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

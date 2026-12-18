@@ -1,0 +1,9 @@
+name: skill-0317
+version: 1.0.0
+display_name: "犬只社会化触发距离日志"
+description: "主人观察与距离估算 → 整理地点和反应，不做训练诊疗。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

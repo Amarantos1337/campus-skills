@@ -1,0 +1,9 @@
+name: skill-0239
+version: 1.0.0
+display_name: "游客窗口跨区票组合"
+description: "各景点公布的预约时段 → 排赶不上时可替换的场次。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

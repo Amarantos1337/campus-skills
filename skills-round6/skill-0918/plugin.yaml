@@ -1,0 +1,9 @@
+name: skill-0918
+version: 1.0.0
+display_name: "分馆同书失效报告去偏"
+description: "公开馆藏状态和有限实访样本 → 不把一次空架当长期失藏。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

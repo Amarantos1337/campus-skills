@@ -1,0 +1,9 @@
+name: skill-0226
+version: 1.0.0
+display_name: "岩景观景点遮挡方向"
+description: "相机方位与公开展望图 → 出季节植被干扰对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

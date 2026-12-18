@@ -1,0 +1,9 @@
+name: skill-0460
+version: 1.0.0
+display_name: "粗粒度绘图匿名化"
+description: "小组样本数和展示限制 → 合并过小单元并注明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0454
+version: 1.0.0
+display_name: "平均乘数对称性示例"
+description: "收益变化的合成示例 → 对照涨跌基数不同。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

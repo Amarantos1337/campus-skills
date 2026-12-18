@@ -1,0 +1,9 @@
+name: skill-0634
+version: 1.0.0
+display_name: "瓷砖走廊声尾地图"
+description: "同源多站位 → 画能听到回尾的段落。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

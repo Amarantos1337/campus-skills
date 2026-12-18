@@ -1,0 +1,9 @@
+name: skill-0954
+version: 1.0.0
+display_name: "音箱连接线颜色映射"
+description: "已断电的插线标贴 → 生成不依赖颜色的文字标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

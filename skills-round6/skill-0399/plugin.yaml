@@ -1,0 +1,9 @@
+name: skill-0399
+version: 1.0.0
+display_name: "双音节轻声误义例"
+description: "同写法语音和语境 → 标轻、重读义项差别。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

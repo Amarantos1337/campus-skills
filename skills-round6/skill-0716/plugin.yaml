@@ -1,0 +1,9 @@
+name: skill-0716
+version: 1.0.0
+display_name: "照片打印相纸颗粒比较"
+description: "两张同图试印扫描 → 并列粗糙度与视觉细节。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

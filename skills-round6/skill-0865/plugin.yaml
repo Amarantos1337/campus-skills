@@ -1,0 +1,9 @@
+name: skill-0865
+version: 1.0.0
+display_name: "饮料杯实拍液面读数"
+description: "侧视镜头和曲线杯壁 → 标杯形造成的读数错觉。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

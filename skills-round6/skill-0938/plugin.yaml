@@ -1,0 +1,9 @@
+name: skill-0938
+version: 1.0.0
+display_name: "内墙挂画落钉图"
+description: "不破墙的试摆照片 → 给装饰挂点对齐，不建议盲钻。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

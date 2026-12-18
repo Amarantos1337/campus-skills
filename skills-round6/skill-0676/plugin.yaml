@@ -1,0 +1,9 @@
+name: skill-0676
+version: 1.0.0
+display_name: "虚构方言词典一致性"
+description: "原创词样与人物使用频率 → 做设定内例外卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

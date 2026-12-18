@@ -1,0 +1,9 @@
+name: skill-0554
+version: 1.0.0
+display_name: "大型触摸屏误点热区"
+description: "模拟任务点击数据 → 标热门目标间操作冲突。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

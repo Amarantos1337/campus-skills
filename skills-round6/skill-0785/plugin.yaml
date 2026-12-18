@@ -1,0 +1,9 @@
+name: skill-0785
+version: 1.0.0
+display_name: "证书换领到期前窗口"
+description: "证书非秘密字段和公开期限 → 列用户需要查看的日期。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0148
+version: 1.0.0
+display_name: "磨豆机刻度回零"
+description: "自家磨豆机不同方向复位实测 → 标刻度间隙及记录基准。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

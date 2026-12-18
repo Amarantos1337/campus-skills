@@ -1,0 +1,9 @@
+name: skill-0549
+version: 1.0.0
+display_name: "个人色温偏好跨时间段"
+description: "环境灯与用者打分 → 生成非医疗的换色偏好。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

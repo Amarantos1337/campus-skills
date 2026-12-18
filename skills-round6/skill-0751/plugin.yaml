@@ -1,0 +1,9 @@
+name: skill-0751
+version: 1.0.0
+display_name: "网页超长片段阅读恢复"
+description: "同文跳转任务和测试记录 → 对比回到原读位置的成功率。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

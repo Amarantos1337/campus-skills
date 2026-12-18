@@ -1,0 +1,9 @@
+name: skill-0168
+version: 1.0.0
+display_name: "纸包装胶带剥离分组"
+description: "实测剥离后的残带面积 → 形成分离难易标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

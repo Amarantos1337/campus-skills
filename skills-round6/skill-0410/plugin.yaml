@@ -1,0 +1,9 @@
+name: skill-0410
+version: 1.0.0
+display_name: "离散平均数不实现例"
+description: "类别权值与样本点 → 产出均值不在样本中的实例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

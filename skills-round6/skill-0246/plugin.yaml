@@ -1,0 +1,9 @@
+name: skill-0246
+version: 1.0.0
+display_name: "电商满减门槛反推"
+description: "商品池和优惠细则 → 列凑单额与真实多花金额。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

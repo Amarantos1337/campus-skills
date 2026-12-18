@@ -1,0 +1,9 @@
+name: skill-0096
+version: 1.0.0
+display_name: "吸尘头与织面适配"
+description: "多种吸头清洁照片和挂线记录 → 给出需避用的组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

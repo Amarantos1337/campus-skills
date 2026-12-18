@@ -1,0 +1,9 @@
+name: skill-0859
+version: 1.0.0
+display_name: "轻运动骰子动作替代"
+description: "用户选的安全动作和器材 → 给不能跳跃时等价备选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

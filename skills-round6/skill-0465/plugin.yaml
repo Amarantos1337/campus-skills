@@ -1,0 +1,9 @@
+name: skill-0465
+version: 1.0.0
+display_name: "输入验证先后证据"
+description: "本地参数约束和报错 → 列外层错误掩盖的约束。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

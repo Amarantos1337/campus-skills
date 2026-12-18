@@ -1,0 +1,9 @@
+name: skill-0436
+version: 1.0.0
+display_name: "审稿回复逐条归属"
+description: "虚构评语和稿件改动 → 生成条目证据矩阵。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

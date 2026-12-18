@@ -1,0 +1,9 @@
+name: skill-0800
+version: 1.0.0
+display_name: "退件原因分类复提交"
+description: "本人退件通知及已提交版本 → 列下一次必改和可选补充。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

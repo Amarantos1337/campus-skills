@@ -1,0 +1,9 @@
+name: skill-0016
+version: 1.0.0
+display_name: "录像磁带停录断点"
+description: "播放日志和信号断点 → 输出换段标志与转存清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

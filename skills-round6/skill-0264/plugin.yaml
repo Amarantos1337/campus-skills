@@ -1,0 +1,9 @@
+name: skill-0264
+version: 1.0.0
+display_name: "排球替补回场身份卡"
+description: "技术记录和赛制 → 按局标记替补与被替下球员，区分自由人与普通换人。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

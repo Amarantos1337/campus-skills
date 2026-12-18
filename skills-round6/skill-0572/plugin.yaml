@@ -1,0 +1,9 @@
+name: skill-0572
+version: 1.0.0
+display_name: "同一任务两主管口径"
+description: "任务单与主管意见 → 列相同点、冲突点与待定项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

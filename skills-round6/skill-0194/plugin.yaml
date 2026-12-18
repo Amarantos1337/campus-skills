@@ -1,0 +1,9 @@
+name: skill-0194
+version: 1.0.0
+display_name: "家具保护膜留临时识别"
+description: "包裹前照片和目的房号 → 输出包裹后仍可辨认的箱签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

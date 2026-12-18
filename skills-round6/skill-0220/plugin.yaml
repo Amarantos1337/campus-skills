@@ -1,0 +1,9 @@
+name: skill-0220
+version: 1.0.0
+display_name: "同城一站双制票价解释"
+description: "票制说明和合成里程 → 展示跨站接续如何计费。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

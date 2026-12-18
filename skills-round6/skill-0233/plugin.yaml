@@ -1,0 +1,9 @@
+name: skill-0233
+version: 1.0.0
+display_name: "低光游线台阶识别"
+description: "本人走线照与照明情况 → 圈照明缺口，不保证通行。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

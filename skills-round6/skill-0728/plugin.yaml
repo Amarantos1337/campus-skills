@@ -1,0 +1,9 @@
+name: skill-0728
+version: 1.0.0
+display_name: "公开史志版本差勘"
+description: "不同印次的章节 → 标删改页及原文出处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

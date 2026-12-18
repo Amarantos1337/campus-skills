@@ -1,0 +1,9 @@
+name: skill-0261
+version: 1.0.0
+display_name: "羽毛球鹰眼复核等待时长"
+description: "公开赛后记载及录像标注 → 分开实际打球与挑战后的等待时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

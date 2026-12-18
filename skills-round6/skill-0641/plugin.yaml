@@ -1,0 +1,9 @@
+name: skill-0641
+version: 1.0.0
+display_name: "手机来电三步演练"
+description: "家人同意的界面与任务 → 做接听、挂断和回拨练习卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

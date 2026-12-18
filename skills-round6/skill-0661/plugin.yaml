@@ -1,0 +1,9 @@
+name: skill-0661
+version: 1.0.0
+display_name: "漫画分格信息省略"
+description: "已有线稿与对白 → 找可以由画面传达而不用重复说的句子。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

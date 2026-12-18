@@ -1,0 +1,9 @@
+name: skill-0217
+version: 1.0.0
+display_name: "轮椅席等候位置核验"
+description: "运营方车厢标注与用户观察 → 区分安排处与实际到站处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

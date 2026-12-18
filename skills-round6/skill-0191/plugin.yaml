@@ -1,0 +1,9 @@
+name: skill-0191
+version: 1.0.0
+display_name: "工具包入场开箱序"
+description: "卸装计划和工具依赖 → 把先装物需要的工具留在最先开箱。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

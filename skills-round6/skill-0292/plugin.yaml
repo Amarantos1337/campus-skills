@@ -1,0 +1,9 @@
+name: skill-0292
+version: 1.0.0
+display_name: "鱼缸沉水装饰占量"
+description: "装饰入缸前后水位 → 估算装饰排水体积。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

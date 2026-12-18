@@ -1,0 +1,9 @@
+name: skill-0956
+version: 1.0.0
+display_name: "电子秤去皮记忆验证"
+description: "标准物及操作试次 → 标断电后是否仍保留去皮。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0260
+version: 1.0.0
+display_name: "短租设备押金暴露总额"
+description: "多份借用合同与冻结期 → 画同时占用资金峰值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

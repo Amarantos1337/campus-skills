@@ -1,0 +1,9 @@
+name: skill-0336
+version: 1.0.0
+display_name: "收藏盒硅胶更换节奏"
+description: "变色观察与湿度日志 → 建立不靠单次颜色作结论的记录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

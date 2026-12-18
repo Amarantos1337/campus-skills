@@ -1,0 +1,9 @@
+name: skill-0018
+version: 1.0.0
+display_name: "家庭纪念日版本记载"
+description: "不同亲友记录和日期出处 → 保存并列版本而非定论。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

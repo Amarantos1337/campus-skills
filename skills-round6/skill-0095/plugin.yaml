@@ -1,0 +1,9 @@
+name: skill-0095
+version: 1.0.0
+display_name: "衣柜门开启散气时长"
+description: "闭门和开门的湿度日志 → 对比回到室内湿度所需时间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

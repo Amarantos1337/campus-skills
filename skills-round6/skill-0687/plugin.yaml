@@ -1,0 +1,9 @@
+name: skill-0687
+version: 1.0.0
+display_name: "吉他空弦不响排查录"
+description: "多根空弦对比录音 → 制作给老师的最小复现资料。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

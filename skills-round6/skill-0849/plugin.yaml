@@ -1,0 +1,9 @@
+name: skill-0849
+version: 1.0.0
+display_name: "影子剧动作连贯草图"
+description: "灯幕距离和自制道具 → 画移动时的手影接续位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

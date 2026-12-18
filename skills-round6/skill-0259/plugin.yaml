@@ -1,0 +1,9 @@
+name: skill-0259
+version: 1.0.0
+display_name: "多人旅行小费分配"
+description: "自愿比例和票据现金部分 → 使含小费与未含的小票不双计。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0482
+version: 1.0.0
+display_name: "NAS照片删除同步预演"
+description: "自有同步说明和模拟文件 → 标本地删除会传播到哪端。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0340
+version: 1.0.0
+display_name: "民间券藏印刷更名纪要"
+description: "店名与票券原图 → 追踪同店同地址的版面演变。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

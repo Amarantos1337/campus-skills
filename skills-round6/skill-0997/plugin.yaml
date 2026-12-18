@@ -1,0 +1,9 @@
+name: skill-0997
+version: 1.0.0
+display_name: "共享活动场雨后开放观察"
+description: "运营公告和自愿足迹 → 划不确定重开时刻。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

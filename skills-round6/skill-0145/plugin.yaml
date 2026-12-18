@@ -1,0 +1,9 @@
+name: skill-0145
+version: 1.0.0
+display_name: "茶汤冷热词卡"
+description: "同泡不同饮用温度的笔记 → 并排整理香气、涩感和未知。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

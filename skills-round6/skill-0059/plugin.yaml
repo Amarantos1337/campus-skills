@@ -1,0 +1,9 @@
+name: skill-0059
+version: 1.0.0
+display_name: "泊车影像镜像确认牌"
+description: "停车画面与地面左右标记 → 标出显示方向对应关系。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

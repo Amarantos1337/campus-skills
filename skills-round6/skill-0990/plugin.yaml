@@ -1,0 +1,9 @@
+name: skill-0990
+version: 1.0.0
+display_name: "社区树荫午休移动路线"
+description: "自采阴影点和步行路线 → 画能在阴影下休息的选择。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

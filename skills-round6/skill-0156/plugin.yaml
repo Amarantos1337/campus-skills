@@ -1,0 +1,9 @@
+name: skill-0156
+version: 1.0.0
+display_name: "茶饮拼配盲编号复原"
+description: "内部编号和品饮记录 → 开盲后列重复判定差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

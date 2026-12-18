@@ -1,0 +1,9 @@
+name: skill-0964
+version: 1.0.0
+display_name: "公开案例姓名去识别摘要"
+description: "已公开材料与目标课堂 → 保留事实和裁判理由不复述敏感个人项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

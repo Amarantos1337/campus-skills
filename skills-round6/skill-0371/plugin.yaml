@@ -1,0 +1,9 @@
+name: skill-0371
+version: 1.0.0
+display_name: "国产桌游组件缺失教学"
+description: "厂方物件总表和现有计数 → 标不影响试玩的替代件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

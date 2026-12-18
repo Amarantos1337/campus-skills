@@ -1,0 +1,9 @@
+name: skill-0359
+version: 1.0.0
+display_name: "入口台阶数接近提示"
+description: "不同入口的实测步数 → 绘尽量少台阶的到达方案。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

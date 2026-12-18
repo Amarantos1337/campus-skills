@@ -1,0 +1,9 @@
+name: skill-0486
+version: 1.0.0
+display_name: "手机导出元数据丢项"
+description: "两种导出图片的字段 → 列时间、时区、位置信息差别。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

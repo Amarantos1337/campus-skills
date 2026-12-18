@@ -1,0 +1,9 @@
+name: skill-0592
+version: 1.0.0
+display_name: "社区读书提案轮换"
+description: "议题历史和读者报名 → 减少同一种主题连续占位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

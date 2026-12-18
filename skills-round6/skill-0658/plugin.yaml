@@ -1,0 +1,9 @@
+name: skill-0658
+version: 1.0.0
+display_name: "电视输入源选择"
+description: "面板名称和实际外接设备 → 贴开机后该选哪一路。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

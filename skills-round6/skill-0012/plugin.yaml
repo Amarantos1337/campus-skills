@@ -1,0 +1,9 @@
+name: skill-0012
+version: 1.0.0
+display_name: "合照队列标注打印"
+description: "手录前后排位置与名字 → 制成可放相册的轮廓编号卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0074
+version: 1.0.0
+display_name: "骑行反光条夜间辨识对照"
+description: "同站位照片与照度 → 比较各朝向，不当作合规认证。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

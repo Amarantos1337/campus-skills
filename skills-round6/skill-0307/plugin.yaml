@@ -1,0 +1,9 @@
+name: skill-0307
+version: 1.0.0
+display_name: "多宠分食碗轮换"
+description: "进食顺序与碗号 → 生成不会拿错的分区状态牌。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

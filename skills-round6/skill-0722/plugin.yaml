@@ -1,0 +1,9 @@
+name: skill-0722
+version: 1.0.0
+display_name: "报刊误植更正位置"
+description: "原报与更正栏 → 链接错条、更正和版面。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

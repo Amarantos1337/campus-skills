@@ -1,0 +1,9 @@
+name: skill-0787
+version: 1.0.0
+display_name: "线上申请材料压页可读"
+description: "拟提交文件和公开尺寸上限 → 检查压缩后仍看得清的页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

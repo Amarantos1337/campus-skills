@@ -1,0 +1,9 @@
+name: skill-0469
+version: 1.0.0
+display_name: "导入时初始化副作用"
+description: "项目模块引用与输出样例 → 画触发初始化的路径。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

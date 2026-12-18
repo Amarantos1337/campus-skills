@@ -1,0 +1,9 @@
+name: skill-0852
+version: 1.0.0
+display_name: "雨天亲子非屏幕选表"
+description: "可用时长与材料存量 → 选立即能开始的短活动。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

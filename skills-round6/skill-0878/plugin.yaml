@@ -1,0 +1,9 @@
+name: skill-0878
+version: 1.0.0
+display_name: "相机点测光参照隔离"
+description: "安全室内测试与相同曝光 → 记录不同测光区域影响。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

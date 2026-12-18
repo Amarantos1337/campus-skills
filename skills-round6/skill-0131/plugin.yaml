@@ -1,0 +1,9 @@
+name: skill-0131
+version: 1.0.0
+display_name: "发糕内外颜色样页"
+description: "切开前后同色卡图 → 记录着色主要出现在表层还是内部。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0533
+version: 1.0.0
+display_name: "路由器备份脱敏归档预览"
+description: "自有配置导出字段 → 标需删账户秘密的字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0125
+version: 1.0.0
+display_name: "面皮回弹等待记录"
+description: "擀后不同等待时间的直径 → 建立同批面坯回弹曲线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

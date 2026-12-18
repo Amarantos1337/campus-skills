@@ -1,0 +1,9 @@
+name: skill-0995
+version: 1.0.0
+display_name: "巷名换牌字体对照"
+description: "公开牌示与日期 → 展示识读差异不推测政策原因。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

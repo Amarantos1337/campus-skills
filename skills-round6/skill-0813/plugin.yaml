@@ -1,0 +1,9 @@
+name: skill-0813
+version: 1.0.0
+display_name: "机场末班巴士错列核对"
+description: "航班日期和班线公告 → 给当夜可赶上的车。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

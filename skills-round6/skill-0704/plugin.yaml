@@ -1,0 +1,9 @@
+name: skill-0704
+version: 1.0.0
+display_name: "可擦笔重复擦写残影"
+description: "页样与明暗拍照 → 标残痕还能被看见的试次。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

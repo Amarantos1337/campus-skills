@@ -1,0 +1,9 @@
+name: skill-0045
+version: 1.0.0
+display_name: "车辆长停胎压走向"
+description: "冷态胎压、轮位和环境温度 → 分离季节趋势和单轮异常。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

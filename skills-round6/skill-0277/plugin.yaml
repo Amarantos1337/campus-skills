@@ -1,0 +1,9 @@
+name: skill-0277
+version: 1.0.0
+display_name: "乒乓球器械馆使用峰值"
+description: "公共设备实际占用分钟 → 划可练球时段的观测样本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

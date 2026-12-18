@@ -1,0 +1,9 @@
+name: skill-0727
+version: 1.0.0
+display_name: "口述回忆一致假象"
+description: "多人采访时间和来源 → 标是否可能来自同一转述。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

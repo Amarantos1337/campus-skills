@@ -1,0 +1,9 @@
+name: skill-0986
+version: 1.0.0
+display_name: "城市早晚施工灯遮光"
+description: "公共可见观察和法规只读参照 → 生成影响位置报告草稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

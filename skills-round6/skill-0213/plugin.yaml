@@ -1,0 +1,9 @@
+name: skill-0213
+version: 1.0.0
+display_name: "上下车门组织观察"
+description: "站点和地面排队标线 → 显示左右开门导致的交叉。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

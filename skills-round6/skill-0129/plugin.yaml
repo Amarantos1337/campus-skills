@@ -1,0 +1,9 @@
+name: skill-0129
+version: 1.0.0
+display_name: "烤箱同层上色差图"
+description: "同批试饼摆放图 → 区分近门和靠后过深的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0471
+version: 1.0.0
+display_name: "语言版本语法迁移反例"
+description: "已有版本语法样例 → 给最小可读替换。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

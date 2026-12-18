@@ -1,0 +1,9 @@
+name: skill-0695
+version: 1.0.0
+display_name: "童声童谣响度平衡对照"
+description: "授权的短段录音 → 逐句标独唱与齐唱突变。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

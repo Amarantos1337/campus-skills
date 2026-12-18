@@ -1,0 +1,9 @@
+name: skill-0512
+version: 1.0.0
+display_name: "二级子目录继承分享"
+description: "自有分享设置导出与目录树 → 标继承范围不用改权限。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

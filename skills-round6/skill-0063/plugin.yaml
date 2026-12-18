@@ -1,0 +1,9 @@
+name: skill-0063
+version: 1.0.0
+display_name: "骑行服迎风分层试记"
+description: "相同强度的穿着反馈和风温 → 形成个人层次对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

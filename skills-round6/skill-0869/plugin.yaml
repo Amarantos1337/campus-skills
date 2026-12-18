@@ -1,0 +1,9 @@
+name: skill-0869
+version: 1.0.0
+display_name: "微距焦平面歪斜留档"
+description: "试拍网格纸与各格清晰度 → 画镜头平面可能的倾斜轴。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

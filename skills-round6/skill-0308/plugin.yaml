@@ -1,0 +1,9 @@
+name: skill-0308
+version: 1.0.0
+display_name: "宠物疫苗证明资料摘录"
+description: "用户自给的记录 → 仅按日期和医院字段排序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

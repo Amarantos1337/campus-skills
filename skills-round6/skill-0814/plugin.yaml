@@ -1,0 +1,9 @@
+name: skill-0814
+version: 1.0.0
+display_name: "大件器材随身替代袋"
+description: "航司规则与器材无电规格 → 分可拆后可能装下与不行。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0764
+version: 1.0.0
+display_name: "材质手温初触对比"
+description: "相同室温的个人反馈 → 制作初触和握持后两轴感官卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

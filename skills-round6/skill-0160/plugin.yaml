@@ -1,0 +1,9 @@
+name: skill-0160
+version: 1.0.0
+display_name: "同豆多机研磨公平样"
+description: "进料量和筛分计量 → 产出按粒度区间归一的对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

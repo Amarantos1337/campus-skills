@@ -1,0 +1,9 @@
+name: skill-0293
+version: 1.0.0
+display_name: "水族喂料匙容量差异"
+description: "标称与实称干料重量 → 建立每匙误差记录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

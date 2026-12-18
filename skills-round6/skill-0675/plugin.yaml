@@ -1,0 +1,9 @@
+name: skill-0675
+version: 1.0.0
+display_name: "续集角色变化档"
+description: "前作与续作的既定事件 → 列年龄及称呼的合理改动。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

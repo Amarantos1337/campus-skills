@@ -1,0 +1,9 @@
+name: skill-0389
+version: 1.0.0
+display_name: "一句话多重停顿对照"
+description: "原创句和几种断句 → 生成不同含义的朗读卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

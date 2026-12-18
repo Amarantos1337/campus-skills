@@ -1,0 +1,9 @@
+name: skill-0206
+version: 1.0.0
+display_name: "轻轨站间折返成本"
+description: "上下行步行及候车时间 → 比较坐过站与步行补救。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0714
+version: 1.0.0
+display_name: "文件夹夹脊错拿率"
+description: "读者模拟取件记录 → 找字看得到却仍错拿的原因。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

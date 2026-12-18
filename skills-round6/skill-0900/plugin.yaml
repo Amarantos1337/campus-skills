@@ -1,0 +1,9 @@
+name: skill-0900
+version: 1.0.0
+display_name: "菜单辣度与过敏区别话术"
+description: "用户给定忌口和沟通目的 → 保留不确定时求证用语。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0703
+version: 1.0.0
+display_name: "信纸抬头对折位置"
+description: "纸张与信封窗口 → 标折后不会露正文的范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

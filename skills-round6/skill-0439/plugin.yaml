@@ -1,0 +1,9 @@
+name: skill-0439
+version: 1.0.0
+display_name: "研究问卷顺序效应检查"
+description: "两种随机问卷模板和回答 → 比较前置问题干扰。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

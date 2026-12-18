@@ -1,0 +1,9 @@
+name: skill-0407
+version: 1.0.0
+display_name: "矩阵乘法维度路条"
+description: "矩阵形状与链 → 标乘法及输出空间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

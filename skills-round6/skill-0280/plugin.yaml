@@ -1,0 +1,9 @@
+name: skill-0280
+version: 1.0.0
+display_name: "比赛看台视野估计"
+description: "公开座位图和立柱位置 → 标视觉受限区，不假定实售。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

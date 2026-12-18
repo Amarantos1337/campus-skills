@@ -1,0 +1,9 @@
+name: skill-0689
+version: 1.0.0
+display_name: "弦乐合奏弓段分配草案"
+description: "授权分谱和长音 → 画弓段预计用完的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0314
+version: 1.0.0
+display_name: "宠物项圈吊牌易读性"
+description: "不同距离和角度的样图 → 筛可用的联系电话排版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

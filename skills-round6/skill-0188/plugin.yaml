@@ -1,0 +1,9 @@
+name: skill-0188
+version: 1.0.0
+display_name: "行李箱贴号便携页"
+description: "自带件数和手提优先级 → 输出不记详细住址的标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

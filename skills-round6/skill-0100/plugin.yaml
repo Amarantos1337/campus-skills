@@ -1,0 +1,9 @@
+name: skill-0100
+version: 1.0.0
+display_name: "冬被装袋充裕度"
+description: "折叠厚度和袋实寸 → 比较平放、侧立两种收纳。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

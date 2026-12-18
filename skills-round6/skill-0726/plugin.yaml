@@ -1,0 +1,9 @@
+name: skill-0726
+version: 1.0.0
+display_name: "外国旧地图异译纠配"
+description: "馆藏名录与图幅 → 保存同名异地和不同译名。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

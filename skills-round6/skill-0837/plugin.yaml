@@ -1,0 +1,9 @@
+name: skill-0837
+version: 1.0.0
+display_name: "一件代收确认备注"
+description: "代收双方已授权说明 → 生成签收时钟与交回状态表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

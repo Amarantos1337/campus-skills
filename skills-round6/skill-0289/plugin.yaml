@@ -1,0 +1,9 @@
+name: skill-0289
+version: 1.0.0
+display_name: "水族箱层间温差"
+description: "同一时点不同深度记录 → 显示分层程度和探头不确定性。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

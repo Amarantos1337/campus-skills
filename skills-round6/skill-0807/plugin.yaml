@@ -1,0 +1,9 @@
+name: skill-0807
+version: 1.0.0
+display_name: "长航线座椅电源差异"
+description: "航司机型布局与公开设备表 → 分部分座位有与全舱有。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0926
+version: 1.0.0
+display_name: "水管自然冷却速率"
+description: "用户自测水温和室温 → 分早点流出的温水与后继水温。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

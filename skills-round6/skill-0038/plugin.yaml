@@ -1,0 +1,9 @@
+name: skill-0038
+version: 1.0.0
+display_name: "广播档案节目名别称并列"
+description: "台刊标题和节目口播 → 保存更名与旧名的时间关系。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

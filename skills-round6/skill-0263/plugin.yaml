@@ -1,0 +1,9 @@
+name: skill-0263
+version: 1.0.0
+display_name: "篮球暂停对齐回放"
+description: "转播时间和技术统计 → 匹配无比赛钟进度的片段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

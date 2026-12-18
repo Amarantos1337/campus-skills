@@ -1,0 +1,9 @@
+name: skill-0111
+version: 1.0.0
+display_name: "冰箱门封纸条松脱图"
+description: "门边多点纸条牵拉观察 → 标疑点供维修检查。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

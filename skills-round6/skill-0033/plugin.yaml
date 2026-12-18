@@ -1,0 +1,9 @@
+name: skill-0033
+version: 1.0.0
+display_name: "频率单位拨盘换算"
+description: "刻度图及千赫、兆赫表 → 制作不会混单位的读数小抄。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

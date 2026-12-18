@@ -1,0 +1,9 @@
+name: skill-0102
+version: 1.0.0
+display_name: "除湿机水箱跨夜容量"
+description: "每小时集水记录和余量 → 推算满箱区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0279
+version: 1.0.0
+display_name: "同选手多季成绩测量可比"
+description: "分段赛制和赛场条件 → 标不能直连的年度数据。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

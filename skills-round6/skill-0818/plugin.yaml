@@ -1,0 +1,9 @@
+name: skill-0818
+version: 1.0.0
+display_name: "飞机餐预订截止的时区"
+description: "航空公司页面与行程 → 以对应当地时间标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

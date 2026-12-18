@@ -1,0 +1,9 @@
+name: skill-0895
+version: 1.0.0
+display_name: "小额结账找零确认语"
+description: "自写场景和币种 → 出对金额而不指责人的问句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

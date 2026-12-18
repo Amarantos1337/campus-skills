@@ -1,0 +1,9 @@
+name: skill-0048
+version: 1.0.0
+display_name: "汽车分段风噪复听"
+description: "同路段车内音频和速度标记 → 给人工复听的稳定风噪片段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

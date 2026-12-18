@@ -1,0 +1,9 @@
+name: skill-0316
+version: 1.0.0
+display_name: "宠物饮水盆补水量估算"
+description: "补水、蒸发基线和洒水记录 → 标不可直接得出饮水量的日子。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

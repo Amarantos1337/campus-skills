@@ -1,0 +1,9 @@
+name: skill-0503
+version: 1.0.0
+display_name: "活动报名手机号最小展示"
+description: "模拟名单与主办分工 → 按岗位生成最小字段视图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

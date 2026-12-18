@@ -1,0 +1,9 @@
+name: skill-0832
+version: 1.0.0
+display_name: "纸箱旧字和新面单冲突"
+description: "打包照片 → 列易被误扫的残留条码。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

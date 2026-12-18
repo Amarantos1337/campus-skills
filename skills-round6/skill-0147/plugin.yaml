@@ -1,0 +1,9 @@
+name: skill-0147
+version: 1.0.0
+display_name: "意式流量启动标记"
+description: "杯秤时间序列和启动点 → 区分预浸与进入杯中的时间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

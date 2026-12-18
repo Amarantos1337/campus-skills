@@ -1,0 +1,9 @@
+name: skill-0901
+version: 1.0.0
+display_name: "同书译本试读对卡"
+description: "各版可引短节及图书元数据 → 列译名与注释差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

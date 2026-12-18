@@ -1,0 +1,9 @@
+name: skill-0614
+version: 1.0.0
+display_name: "透明饮料悬浮留档"
+description: "带刻度图 → 记录颗粒沉降视线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

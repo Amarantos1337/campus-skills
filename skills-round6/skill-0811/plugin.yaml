@@ -1,0 +1,9 @@
+name: skill-0811
+version: 1.0.0
+display_name: "机场送别停留区域"
+description: "到达层、出发层与公共区地图 → 选双方可抵达的会合点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

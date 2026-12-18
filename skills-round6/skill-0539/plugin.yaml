@@ -1,0 +1,9 @@
+name: skill-0539
+version: 1.0.0
+display_name: "智能电视信号分强弱"
+description: "播放日志和不同摆位 → 绘复现条件供自家排查。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

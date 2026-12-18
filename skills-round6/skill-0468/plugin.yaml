@@ -1,0 +1,9 @@
+name: skill-0468
+version: 1.0.0
+display_name: "日志条件覆盖示例"
+description: "本地结构日志和分支描述 → 找长时间无样例的正常分支。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0072
+version: 1.0.0
+display_name: "碟刹片外观留档"
+description: "不同轮位拆下件的照片与尺 → 区分内外片位置并保留基准片。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

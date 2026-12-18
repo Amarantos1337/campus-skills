@@ -1,0 +1,9 @@
+name: skill-0099
+version: 1.0.0
+display_name: "晾衣夹褪色转印样本"
+description: "浅布试夹的照片和夹子编号 → 挑出需停用的夹具。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

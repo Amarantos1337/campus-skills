@@ -1,0 +1,9 @@
+name: skill-0104
+version: 1.0.0
+display_name: "空调遥控提示音辨认"
+description: "机身显示和遥控按键时标 → 区分机器接受与遥控单响。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []
