@@ -1,0 +1,5 @@
+interface:
+  display_name: "低光游线台阶识别"
+  short_description: "本人走线照与照明情况 → 圈照明缺口，不保证通行。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

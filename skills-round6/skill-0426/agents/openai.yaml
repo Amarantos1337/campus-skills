@@ -1,0 +1,5 @@
+interface:
+  display_name: "多中心测量协议不一致"
+  short_description: "各点仪器流程 → 画不可合并字段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "外接盘完整验收"
+  short_description: "出厂容量说明与本机只读测量 → 记录实际识别容量和连接速率。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

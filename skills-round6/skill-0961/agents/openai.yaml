@@ -1,0 +1,5 @@
+interface:
+  display_name: "合约附件优先级画条"
+  short_description: "主文和附件里的约定 → 区分明确优先与尚有冲突。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7E9C"

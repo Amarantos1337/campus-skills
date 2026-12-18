@@ -1,0 +1,5 @@
+interface:
+  display_name: "猫砂清理重量漂移"
+  short_description: "每次补砂和清出量 → 指出新增耗材或纸袋称重误差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

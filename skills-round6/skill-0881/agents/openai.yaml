@@ -1,0 +1,5 @@
+interface:
+  display_name: "英文客服时间承诺尺度"
+  short_description: "原始对话与能兑现的日期 → 区分估计和保证。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#318A6C"

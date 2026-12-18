@@ -1,0 +1,5 @@
+interface:
+  display_name: "果盘切口朝向对比"
+  short_description: "上桌和半时后图 → 标受挤压的露面。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "续集角色变化档"
+  short_description: "前作与续作的既定事件 → 列年龄及称呼的合理改动。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

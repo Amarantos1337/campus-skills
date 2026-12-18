@@ -1,0 +1,5 @@
+interface:
+  display_name: "收藏物件表面彩斑误判"
+  short_description: "不同光源下的样图 → 标反射导致的假线索。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

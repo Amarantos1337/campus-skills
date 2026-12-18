@@ -1,0 +1,5 @@
+interface:
+  display_name: "桌面吸音屏绕边声音"
+  short_description: "三种站位的实测 → 画侧边漏声位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

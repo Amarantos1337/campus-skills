@@ -1,0 +1,5 @@
+interface:
+  display_name: "大型触摸屏误点热区"
+  short_description: "模拟任务点击数据 → 标热门目标间操作冲突。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

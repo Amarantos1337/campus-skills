@@ -1,0 +1,5 @@
+interface:
+  display_name: "航班返航新闻叙事时间"
+  short_description: "官方时间轴及公开报道 → 分现场发生与媒体发布。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7D96A0"

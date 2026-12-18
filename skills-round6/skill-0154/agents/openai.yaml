@@ -1,0 +1,5 @@
+interface:
+  display_name: "玻璃滤壶折射刻度修正"
+  short_description: "秤实测和眼读水位 → 建立视角造成的读数误差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

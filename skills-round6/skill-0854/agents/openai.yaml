@@ -1,0 +1,5 @@
+interface:
+  display_name: "拼图分类容器色标"
+  short_description: "碎片类别和已有收纳盒 → 选不与碎片色混淆的标签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#939086"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "有限图对称性举证"
+  short_description: "状态转移图 → 列保持邻接的重命名方案。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

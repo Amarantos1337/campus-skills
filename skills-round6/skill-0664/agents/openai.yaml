@@ -1,0 +1,5 @@
+interface:
+  display_name: "小说插叙回归点"
+  short_description: "用户原稿及文本时标 → 标读者应何时回到主叙事。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

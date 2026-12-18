@@ -1,0 +1,5 @@
+interface:
+  display_name: "线上账单字号试印"
+  short_description: "用户的脱敏样张 → 从常用坐距比可读字高。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

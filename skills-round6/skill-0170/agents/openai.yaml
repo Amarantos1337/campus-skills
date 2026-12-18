@@ -1,0 +1,5 @@
+interface:
+  display_name: "绳袋循环耐久跟踪"
+  short_description: "每次负荷和缝线观察 → 记录退役点，不作承重认证。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

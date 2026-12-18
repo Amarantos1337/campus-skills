@@ -1,0 +1,5 @@
+interface:
+  display_name: "祖辈笔迹样本分层"
+  short_description: "带确证签名的样张和出处 → 输出可靠样本与存疑样本。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "纪念册关系称呼适配"
+  short_description: "亲属关系及目标读者 → 为同一人物生成不同读者的称呼。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

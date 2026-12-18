@@ -1,0 +1,5 @@
+interface:
+  display_name: "共享活动场雨后开放观察"
+  short_description: "运营公告和自愿足迹 → 划不确定重开时刻。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

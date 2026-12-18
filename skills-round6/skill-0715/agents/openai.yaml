@@ -1,0 +1,5 @@
+interface:
+  display_name: "钢笔斜持断线图"
+  short_description: "试写位置和方向角 → 区分朝上、朝下和转腕。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

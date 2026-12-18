@@ -1,0 +1,5 @@
+interface:
+  display_name: "数码相框连播去骤变"
+  short_description: "候选照片明暗和构图摘要 → 按过渡平滑度排播放顺序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

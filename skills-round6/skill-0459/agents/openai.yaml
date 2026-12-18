@@ -1,0 +1,5 @@
+interface:
+  display_name: "误差条类型标签审查"
+  short_description: "区间与图注 → 区分标准差、标准误和置信区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

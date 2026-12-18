@@ -1,0 +1,5 @@
+interface:
+  display_name: "晾衣夹褪色转印样本"
+  short_description: "浅布试夹的照片和夹子编号 → 挑出需停用的夹具。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

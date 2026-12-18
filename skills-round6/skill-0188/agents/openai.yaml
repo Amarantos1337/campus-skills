@@ -1,0 +1,5 @@
+interface:
+  display_name: "行李箱贴号便携页"
+  short_description: "自带件数和手提优先级 → 输出不记详细住址的标签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

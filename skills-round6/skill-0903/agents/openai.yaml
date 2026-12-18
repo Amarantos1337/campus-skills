@@ -1,0 +1,5 @@
+interface:
+  display_name: "馆际互借时限叠算"
+  short_description: "两馆公开规则补充用户时点 → 算实际到期窗口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#785591"

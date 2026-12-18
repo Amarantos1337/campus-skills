@@ -1,0 +1,5 @@
+interface:
+  display_name: "行山手杖高度速记"
+  short_description: "固定平地与斜坡舒适档记录 → 制个人刻度贴。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

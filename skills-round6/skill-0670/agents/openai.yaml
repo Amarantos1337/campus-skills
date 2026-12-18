@@ -1,0 +1,5 @@
+interface:
+  display_name: "有声书旁白切换提示"
+  short_description: "授权脚本和配音角色号 → 输出不读出角色指令的提示版。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

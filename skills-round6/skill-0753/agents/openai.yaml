@@ -1,0 +1,5 @@
+interface:
+  display_name: "统计仪表数字缩写还原"
+  short_description: "小屏视觉与真实数值 → 标缩写精度会误解的阈值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

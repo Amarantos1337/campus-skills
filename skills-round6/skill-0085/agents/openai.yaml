@@ -1,0 +1,5 @@
+interface:
+  display_name: "毛巾晾干称重曲线"
+  short_description: "不同挂法称重 → 将干燥时间和最终残留分开。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "钢琴联弹手位碰撞"
+  short_description: "四手谱与各手最低最高键 → 绘同小节重叠范围。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

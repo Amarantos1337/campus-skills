@@ -1,0 +1,5 @@
+interface:
+  display_name: "车内物品刹车滑移静态审查"
+  short_description: "座舱照片及储物位置 → 列有盖储位和需收纳件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

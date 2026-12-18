@@ -1,0 +1,5 @@
+interface:
+  display_name: "拍摄位置回忆问卡"
+  short_description: "照片中场所线索和家庭故事 → 生成不带暗示的追问。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

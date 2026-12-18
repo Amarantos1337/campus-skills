@@ -1,0 +1,5 @@
+interface:
+  display_name: "读取链路单点图"
+  short_description: "本人自建工具和储存位置 → 展示解密与读取需要的凭据种类。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

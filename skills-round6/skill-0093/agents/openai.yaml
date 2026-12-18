@@ -1,0 +1,5 @@
+interface:
+  display_name: "收纳袋透气差异记录"
+  short_description: "同批干布存放称重和湿度 → 记录环境影响。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

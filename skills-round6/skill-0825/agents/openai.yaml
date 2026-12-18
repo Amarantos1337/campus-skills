@@ -1,0 +1,5 @@
+interface:
+  display_name: "分期交货不齐记录"
+  short_description: "订单套件与逐件到货 → 恢复应有和已收数量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C6161"

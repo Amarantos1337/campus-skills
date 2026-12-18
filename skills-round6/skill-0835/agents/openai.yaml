@@ -1,0 +1,5 @@
+interface:
+  display_name: "保价金额证据匹配"
+  short_description: "本人申报金额与合法交易凭据 → 列财物和包装费用不同项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C6161"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "机械键轴声音证据页"
+  short_description: "同一测试动作录音与轴样本 → 对比底音、回弹和空格杂音。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

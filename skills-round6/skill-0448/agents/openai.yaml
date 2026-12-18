@@ -1,0 +1,5 @@
+interface:
+  display_name: "跨区色块面积误读"
+  short_description: "区域值和面积 → 给面积无权重的点图替代。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

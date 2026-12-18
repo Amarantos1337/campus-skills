@@ -1,0 +1,5 @@
+interface:
+  display_name: "中国象棋残局将军记录"
+  short_description: "原创残局步序 → 导出江界两侧将军次数。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

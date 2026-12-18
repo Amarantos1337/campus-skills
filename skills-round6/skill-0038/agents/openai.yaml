@@ -1,0 +1,5 @@
+interface:
+  display_name: "广播档案节目名别称并列"
+  short_description: "台刊标题和节目口播 → 保存更名与旧名的时间关系。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

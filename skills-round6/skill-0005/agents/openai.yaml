@@ -1,0 +1,5 @@
+interface:
+  display_name: "胶卷底片条序复位"
+  short_description: "边缘帧号 → 按卷还原顺序并列缺帧。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "车链磨损量尺交叉读"
+  short_description: "同链条多点和不同量尺记录 → 区分量尺偏差与局部差异。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

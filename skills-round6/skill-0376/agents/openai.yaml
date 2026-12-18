@@ -1,0 +1,5 @@
+interface:
+  display_name: "卡套厚度洗牌手感"
+  short_description: "试套牌堆高度与人手反馈 → 比较整副握持体积。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

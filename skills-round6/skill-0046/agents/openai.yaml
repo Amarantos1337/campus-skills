@@ -1,0 +1,5 @@
+interface:
+  display_name: "车窗隔热对照记录"
+  short_description: "同场地空调前后的车厢温度 → 按玻璃朝向整理可比组。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

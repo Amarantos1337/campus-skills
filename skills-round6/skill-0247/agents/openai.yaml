@@ -1,0 +1,5 @@
+interface:
+  display_name: "退款原路多笔勾稽"
+  short_description: "交易号、时间和打回金额 → 识别分笔及尚未配对项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

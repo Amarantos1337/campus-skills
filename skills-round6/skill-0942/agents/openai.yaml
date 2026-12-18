@@ -1,0 +1,5 @@
+interface:
+  display_name: "焊前旧板照片连接编号"
+  short_description: "断电板上插头标记图 → 做不涉及带电的复装清单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8E4F77"

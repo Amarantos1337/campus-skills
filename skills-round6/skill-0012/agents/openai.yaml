@@ -1,0 +1,5 @@
+interface:
+  display_name: "合照队列标注打印"
+  short_description: "手录前后排位置与名字 → 制成可放相册的轮廓编号卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "香草去梗成品率"
+  short_description: "去梗前后质量 → 算净叶比例与批间差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

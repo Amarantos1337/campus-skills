@@ -1,0 +1,5 @@
+interface:
+  display_name: "羽毛球鹰眼复核等待时长"
+  short_description: "公开赛后记载及录像标注 → 分开实际打球与挑战后的等待时段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

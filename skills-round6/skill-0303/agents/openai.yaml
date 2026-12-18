@@ -1,0 +1,5 @@
+interface:
+  display_name: "宠物寄养物品双清单"
+  short_description: "交接照片与物品编号 → 区分托管方可用与退还物。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

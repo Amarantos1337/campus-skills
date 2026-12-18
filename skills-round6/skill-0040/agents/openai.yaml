@@ -1,0 +1,5 @@
+interface:
+  display_name: "广播接收复测日历"
+  short_description: "错峰采样计划和历史成功时段 → 列出最能验证差异的复听窗口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

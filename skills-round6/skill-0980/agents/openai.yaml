@@ -1,0 +1,5 @@
+interface:
+  display_name: "规章里的引用年份错读"
+  short_description: "正式发布页和被引文件 → 列修订、施行与发布日期并排。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7E9C"

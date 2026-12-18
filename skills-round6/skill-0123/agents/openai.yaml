@@ -1,0 +1,5 @@
+interface:
+  display_name: "吐司侧腰回缩观察"
+  short_description: "出炉和冷却照片 → 定位回缩开始时间与侧面幅度。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

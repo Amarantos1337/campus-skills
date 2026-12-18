@@ -1,0 +1,5 @@
+interface:
+  display_name: "轮胎四角磨耗梯度"
+  short_description: "轮位、里中外胎纹深度 → 区分左右及内外磨耗并列复测位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

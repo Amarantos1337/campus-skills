@@ -1,0 +1,5 @@
+interface:
+  display_name: "家庭访客网络时限指标"
+  short_description: "可见租期与手记访客时段 → 区分无线登录时限和地址续租。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

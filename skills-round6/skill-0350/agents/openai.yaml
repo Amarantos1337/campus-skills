@@ -1,0 +1,5 @@
+interface:
+  display_name: "公共洗手位身高覆盖记录"
+  short_description: "场地图与本人观察 → 标水龙头较低的洗手位及无台阶入口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

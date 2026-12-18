@@ -1,0 +1,5 @@
+interface:
+  display_name: "现场评分观察者漂移"
+  short_description: "锚定样本的分时打分 → 显示评分者自身漂移。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

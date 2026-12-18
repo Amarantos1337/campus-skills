@@ -1,0 +1,5 @@
+interface:
+  display_name: "社区慢跑计距地贴巡扫"
+  short_description: "字面标示与实际路线 → 查断掉及复写的号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

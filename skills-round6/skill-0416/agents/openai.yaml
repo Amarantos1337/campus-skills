@@ -1,0 +1,5 @@
+interface:
+  display_name: "根式平方增根追踪"
+  short_description: "原式和变形 → 逐项代回排除无效根。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "冰箱隔板光照盲区"
+  short_description: "开门照明图和存放篮高度 → 画灯易被挡住的区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

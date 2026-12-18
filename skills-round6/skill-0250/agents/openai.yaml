@@ -1,0 +1,5 @@
+interface:
+  display_name: "会员叠加期间不可加总"
+  short_description: "购买与赠送有效期 → 对照是否覆盖同一天。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

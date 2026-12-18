@@ -1,0 +1,5 @@
+interface:
+  display_name: "收音设备夹具摩擦声"
+  short_description: "不同夹位试听 → 标振动力从何处传入外壳。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

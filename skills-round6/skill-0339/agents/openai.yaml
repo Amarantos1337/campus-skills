@@ -1,0 +1,5 @@
+interface:
+  display_name: "同款邮戳早晚场辨读"
+  short_description: "邮戳局部和刻面时段读数 → 把疑似数字分组。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

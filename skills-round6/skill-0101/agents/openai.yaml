@@ -1,0 +1,5 @@
+interface:
+  display_name: "空调摆风覆盖实测"
+  short_description: "轻纸条方向和室内网格 → 画停风位以及强吹位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

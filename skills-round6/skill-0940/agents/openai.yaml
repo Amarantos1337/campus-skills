@@ -1,0 +1,5 @@
+interface:
+  display_name: "外窗进风路径纸条测试"
+  short_description: "安全内侧轻带与风向记录 → 观察漏风疑点供物业复核。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#478452"

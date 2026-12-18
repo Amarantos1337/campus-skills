@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧地字号归属比较"
+  short_description: "报馆广告和商业索引 → 列不同店名是否同址的证据。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "徒步高度累计去抖"
+  short_description: "有噪声的轨迹和基准点 → 并排原累计与平滑估算。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

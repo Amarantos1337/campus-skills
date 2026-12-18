@@ -1,0 +1,5 @@
+interface:
+  display_name: "共用墙临时声源自查"
+  short_description: "自家设备启动时点 → 匹配自家声源，不监视邻居。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "机场送别停留区域"
+  short_description: "到达层、出发层与公共区地图 → 选双方可抵达的会合点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7D96A0"

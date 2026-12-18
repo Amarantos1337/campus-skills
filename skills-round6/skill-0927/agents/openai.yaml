@@ -1,0 +1,5 @@
+interface:
+  display_name: "立管清洁口标牌档"
+  short_description: "楼宇维护方公开照片与编号 → 按层归档不做改造。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#478452"

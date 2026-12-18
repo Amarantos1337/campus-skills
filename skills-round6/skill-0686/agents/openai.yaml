@@ -1,0 +1,5 @@
+interface:
+  display_name: "钢琴踏板半程日志"
+  short_description: "踏板MIDI值和音符 → 标该段过早或晚抬的证据。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

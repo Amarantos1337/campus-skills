@@ -1,0 +1,5 @@
+interface:
+  display_name: "排球替补回场身份卡"
+  short_description: "技术记录和赛制 → 按局标记替补与被替下球员，区分自由人与普通换人。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

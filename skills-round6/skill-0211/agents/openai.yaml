@@ -1,0 +1,5 @@
+interface:
+  display_name: "雨季换乘无遮段"
+  short_description: "站厅与站外连廊图 → 单列必须露天步行的距离。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

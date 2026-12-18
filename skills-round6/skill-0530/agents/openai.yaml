@@ -1,0 +1,5 @@
+interface:
+  display_name: "传输网口协商降速"
+  short_description: "自有链路两端系统读值 → 区分协商速度和应用吞吐。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

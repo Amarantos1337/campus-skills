@@ -1,0 +1,5 @@
+interface:
+  display_name: "水族背景板明暗试摆"
+  short_description: "同缸同曝光对照图 → 列视觉可读性差异。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

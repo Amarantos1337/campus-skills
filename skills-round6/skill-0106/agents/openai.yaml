@@ -1,0 +1,5 @@
+interface:
+  display_name: "空气净化器传感滞后"
+  short_description: "两台设备的读数和放置点 → 区分时滞和位置差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

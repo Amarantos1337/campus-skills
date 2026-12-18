@@ -1,0 +1,5 @@
+interface:
+  display_name: "公共艺术品与参观影线"
+  short_description: "公共版权允许的照片和站位 → 记录影形清楚的时间段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "机械时钟静音针秒走位"
+  short_description: "低速视频与机械时标 → 比较静音时段缓慢偏移。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8E4F77"

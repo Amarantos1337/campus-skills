@@ -1,0 +1,5 @@
+interface:
+  display_name: "手机单手触控边缘区域"
+  short_description: "自己标的够不到的位置 → 生成页面热区覆盖建议。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

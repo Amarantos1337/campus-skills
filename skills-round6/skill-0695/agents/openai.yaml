@@ -1,0 +1,5 @@
+interface:
+  display_name: "童声童谣响度平衡对照"
+  short_description: "授权的短段录音 → 逐句标独唱与齐唱突变。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

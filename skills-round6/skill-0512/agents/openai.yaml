@@ -1,0 +1,5 @@
+interface:
+  display_name: "二级子目录继承分享"
+  short_description: "自有分享设置导出与目录树 → 标继承范围不用改权限。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

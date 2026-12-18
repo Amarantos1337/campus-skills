@@ -1,0 +1,5 @@
+interface:
+  display_name: "公共维修地图地点表述"
+  short_description: "用户定位和行政区边界 → 生成清楚的设施描述，避免错街道。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

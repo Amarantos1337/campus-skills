@@ -1,0 +1,5 @@
+interface:
+  display_name: "钱币封装编号对应"
+  short_description: "包装标识和物件正反图 → 查装错夹的候选。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

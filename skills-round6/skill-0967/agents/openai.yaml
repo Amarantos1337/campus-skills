@@ -1,0 +1,5 @@
+interface:
+  display_name: "商品七天条款前提表"
+  short_description: "商家规则及公开消费者指南 → 列时间、品类和适用例外待核。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7E9C"

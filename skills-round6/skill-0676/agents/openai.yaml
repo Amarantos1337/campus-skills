@@ -1,0 +1,5 @@
+interface:
+  display_name: "虚构方言词典一致性"
+  short_description: "原创词样与人物使用频率 → 做设定内例外卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

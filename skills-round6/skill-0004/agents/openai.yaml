@@ -1,0 +1,5 @@
+interface:
+  display_name: "照片冲印批次还原"
+  short_description: "背印编号和日期章 → 区分拍摄日与冲印批次。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

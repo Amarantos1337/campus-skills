@@ -1,0 +1,5 @@
+interface:
+  display_name: "账单的当月与账期区分"
+  short_description: "银行日期字段和周期规则 → 输出两套不混合的月汇总。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

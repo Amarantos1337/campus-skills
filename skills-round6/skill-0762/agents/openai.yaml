@@ -1,0 +1,5 @@
+interface:
+  display_name: "同香型标签暗示实验"
+  short_description: "自由香样盲评和原品牌 → 对比看标前后的词变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

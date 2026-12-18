@@ -1,0 +1,5 @@
+interface:
+  display_name: "办理回执期限起算点"
+  short_description: "公开办事说明与收件时间 → 区分申请日、补齐日和受理日。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

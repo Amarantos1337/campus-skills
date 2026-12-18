@@ -1,0 +1,5 @@
+interface:
+  display_name: "衣领汗渍位置复拍"
+  short_description: "洗前后同角度图片 → 标同一处复洗前后的变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

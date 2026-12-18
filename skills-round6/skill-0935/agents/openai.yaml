@@ -1,0 +1,5 @@
+interface:
+  display_name: "走廊门同时开启摆角"
+  short_description: "本人画的门扇和常用开度 → 标相互干涉区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#478452"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "民间券藏印刷更名纪要"
+  short_description: "店名与票券原图 → 追踪同店同地址的版面演变。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

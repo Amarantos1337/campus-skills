@@ -1,0 +1,5 @@
+interface:
+  display_name: "方位词参照物测试"
+  short_description: "带视角的示意图和句子 → 给不同观察方位下的解读。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

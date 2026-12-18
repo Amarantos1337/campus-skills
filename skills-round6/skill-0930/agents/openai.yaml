@@ -1,0 +1,5 @@
+interface:
+  display_name: "双层窗结露在哪面"
+  short_description: "许可自家照片与观察记载 → 整理内侧、夹层、外侧状态。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#478452"

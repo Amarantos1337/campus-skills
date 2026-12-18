@@ -1,0 +1,5 @@
+interface:
+  display_name: "自行车座包防水回潮"
+  short_description: "可控喷水后的内衬称重 → 记录进水区和完全干燥所需时段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

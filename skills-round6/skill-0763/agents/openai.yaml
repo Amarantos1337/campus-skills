@@ -1,0 +1,5 @@
+interface:
+  display_name: "餐具唇感评分散布"
+  short_description: "个人盲品反馈与口沿实测 → 画每款得分分布。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

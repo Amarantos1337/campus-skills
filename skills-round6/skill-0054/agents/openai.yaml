@@ -1,0 +1,5 @@
+interface:
+  display_name: "车机触屏告警归档"
+  short_description: "停车状态的故障提示和系统版本 → 产出原文触发条件卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "口述回忆一致假象"
+  short_description: "多人采访时间和来源 → 标是否可能来自同一转述。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

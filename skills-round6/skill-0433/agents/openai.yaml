@@ -1,0 +1,5 @@
+interface:
+  display_name: "方法统计口径断层"
+  short_description: "方法学与结果同行 → 列报告了却未交代算法的数值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

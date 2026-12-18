@@ -1,0 +1,5 @@
+interface:
+  display_name: "拼图缺口颜色邻域"
+  short_description: "授权拼图碎片照片 → 筛可供本人试拼片。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#939086"

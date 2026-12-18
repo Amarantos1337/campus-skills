@@ -1,0 +1,5 @@
+interface:
+  display_name: "浏览器自动填充演示隔离"
+  short_description: "自有资料与演示流程 → 建议用无私密数据的演示配置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

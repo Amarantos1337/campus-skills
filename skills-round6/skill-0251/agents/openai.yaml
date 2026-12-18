@@ -1,0 +1,5 @@
+interface:
+  display_name: "带限制代金券有效价值"
+  short_description: "适用商品、最低额和购物清单 → 按可用环节估实际抵扣。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

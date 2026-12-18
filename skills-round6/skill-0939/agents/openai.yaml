@@ -1,0 +1,5 @@
+interface:
+  display_name: "定期检修提醒的预约依赖"
+  short_description: "楼宇公开通知和本人日历 → 标需在场的时段区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#478452"

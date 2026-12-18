@@ -1,0 +1,5 @@
+interface:
+  display_name: "冷暖两色室内主观温度"
+  short_description: "固定实温和预设灯色 → 只比较主观感受变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

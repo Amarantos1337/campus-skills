@@ -1,0 +1,5 @@
+interface:
+  display_name: "回收点雨天接收准备"
+  short_description: "场站开关和物资包材 → 安排不让来件淋湿的临时存放。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "多语言按钮裁字诊断"
+  short_description: "测试截图和公开字符串 → 列空格、标签高宽与字体问题。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

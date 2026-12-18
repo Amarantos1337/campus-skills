@@ -1,0 +1,5 @@
+interface:
+  display_name: "音箱连接线颜色映射"
+  short_description: "已断电的插线标贴 → 生成不依赖颜色的文字标签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8E4F77"

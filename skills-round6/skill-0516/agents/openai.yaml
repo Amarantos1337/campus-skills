@@ -1,0 +1,5 @@
+interface:
+  display_name: "日历繁忙状态去主题"
+  short_description: "模拟日历和对外可见范围 → 输出只保留忙闲的计划表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "误点通话录音按钮提示"
+  short_description: "官方界面图及受试者笔记 → 加恢复原状的图卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

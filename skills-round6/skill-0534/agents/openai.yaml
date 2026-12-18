@@ -1,0 +1,5 @@
+interface:
+  display_name: "地址段重叠家用读图"
+  short_description: "本人网络地址和掩码 → 发现局域网之间不可区分的地址段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

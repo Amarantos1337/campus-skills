@@ -1,0 +1,5 @@
+interface:
+  display_name: "一日徒步返程时钟"
+  short_description: "自填日落、交通班次和配速 → 画最迟折返触发点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

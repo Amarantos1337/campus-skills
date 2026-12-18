@@ -1,0 +1,5 @@
+interface:
+  display_name: "临水步道共用方向标识"
+  short_description: "双向箭头照片和时间 → 标自行车与步行者易混方向。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

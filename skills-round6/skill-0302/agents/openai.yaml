@@ -1,0 +1,5 @@
+interface:
+  display_name: "走失宠物信息脱敏海报"
+  short_description: "本人确认的识别特征与联系范围 → 出不含住址的张贴稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

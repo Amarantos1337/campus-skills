@@ -1,0 +1,5 @@
+interface:
+  display_name: "静物阴影三点估算"
+  short_description: "拍摄对象及光源移动记录 → 列不会遮挡铭牌的补光位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#625BAB"

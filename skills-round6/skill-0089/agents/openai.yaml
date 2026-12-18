@@ -1,0 +1,5 @@
+interface:
+  display_name: "衬衫反面免烫试穿"
+  short_description: "熨前后试穿图和折痕位置 → 找仍需单独处理部位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

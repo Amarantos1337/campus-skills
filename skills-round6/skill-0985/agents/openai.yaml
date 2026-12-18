@@ -1,0 +1,5 @@
+interface:
+  display_name: "市集摊车轮径外观分型"
+  short_description: "公开示意及非品牌特征 → 登记运输车类型。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧公交站撤牌时间证据"
+  short_description: "通告与不同日期公开截图 → 只得出确定变更区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

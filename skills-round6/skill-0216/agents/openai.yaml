@@ -1,0 +1,5 @@
+interface:
+  display_name: "公交通学乘车令牌分配"
+  short_description: "自填乘次和票卡使用说明 → 算次卡余额按周够不够。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

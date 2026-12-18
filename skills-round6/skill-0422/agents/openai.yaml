@@ -1,0 +1,5 @@
+interface:
+  display_name: "终点定义报告漂移"
+  short_description: "前注册与报告 → 标事后改名或更改阈值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

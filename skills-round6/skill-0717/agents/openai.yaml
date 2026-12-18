@@ -1,0 +1,5 @@
+interface:
+  display_name: "油墨擦拭留墨比例"
+  short_description: "同样擦试后的标记 → 找标记受损区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

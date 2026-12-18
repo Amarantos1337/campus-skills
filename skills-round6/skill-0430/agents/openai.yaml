@@ -1,0 +1,5 @@
+interface:
+  display_name: "实验报告盲态揭晓记录"
+  short_description: "组别密钥开启时点与历史版本 → 保留先于揭晓的分析证据。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

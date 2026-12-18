@@ -1,0 +1,5 @@
+interface:
+  display_name: "跳绳失误与停顿区分"
+  short_description: "逐段录像和比赛定义 → 统计绊绳及主动停顿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "巷名换牌字体对照"
+  short_description: "公开牌示与日期 → 展示识读差异不推测政策原因。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

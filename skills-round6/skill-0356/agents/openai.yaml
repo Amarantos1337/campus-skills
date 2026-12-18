@@ -1,0 +1,5 @@
+interface:
+  display_name: "季节关闭坡道核验单"
+  short_description: "当地公示与人行备用动线 → 记录开放日期来源。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

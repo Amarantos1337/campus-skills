@@ -1,0 +1,5 @@
+interface:
+  display_name: "首日封邮戳时间冲突"
+  short_description: "封面、戳记和馆方目录 → 把实际戳印和发行日分开。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

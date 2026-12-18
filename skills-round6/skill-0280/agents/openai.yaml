@@ -1,0 +1,5 @@
+interface:
+  display_name: "比赛看台视野估计"
+  short_description: "公开座位图和立柱位置 → 标视觉受限区，不假定实售。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

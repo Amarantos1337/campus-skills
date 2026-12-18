@@ -1,0 +1,5 @@
+interface:
+  display_name: "自助机错误回退用语"
+  short_description: "正规界面错误提示 → 用双语解释是重来还是接着填。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#318A6C"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "习惯单位转换向本地人提问"
+  short_description: "长度、重量等真实数据 → 给自然简洁的问法。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#318A6C"

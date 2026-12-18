@@ -1,0 +1,5 @@
+interface:
+  display_name: "饼干冷却脆化复听"
+  short_description: "断裂录音和固定冷却时刻 → 记录第一次达到预设口感的时段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

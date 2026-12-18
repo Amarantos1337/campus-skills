@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸巾盒布偶剧伙伴轮换"
+  short_description: "原创角色和操作者能力 → 排不相邻登场的双角色。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#939086"

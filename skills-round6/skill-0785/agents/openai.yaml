@@ -1,0 +1,5 @@
+interface:
+  display_name: "证书换领到期前窗口"
+  short_description: "证书非秘密字段和公开期限 → 列用户需要查看的日期。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

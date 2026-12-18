@@ -1,0 +1,5 @@
+interface:
+  display_name: "鼠标拖选疲劳用时"
+  short_description: "多种指向设置的自测 → 对比拖选成功率和主观负担。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

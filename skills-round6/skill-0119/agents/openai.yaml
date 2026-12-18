@@ -1,0 +1,5 @@
+interface:
+  display_name: "饮水机按钮误碰观察"
+  short_description: "自家物品摆位和操作记录 → 输出易挤压按键的位置清单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

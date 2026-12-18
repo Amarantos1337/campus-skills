@@ -1,0 +1,5 @@
+interface:
+  display_name: "社区共用钥匙借用历史"
+  short_description: "公共场所签退记录 → 列钥匙件数未对上日期。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

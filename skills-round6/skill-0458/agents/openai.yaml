@@ -1,0 +1,5 @@
+interface:
+  display_name: "环形图不足百分百"
+  short_description: "类别比例与重叠说明 → 提示不能作互斥比例图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

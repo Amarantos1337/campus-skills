@@ -1,0 +1,5 @@
+interface:
+  display_name: "管乐按键组合谱签"
+  short_description: "熟练者提供的指法资料 → 印便于课上翻的标签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

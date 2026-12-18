@@ -1,0 +1,5 @@
+interface:
+  display_name: "家庭录像片头分段"
+  short_description: "手录标题和时间码 → 生成可跳转章节。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "节目片尾归属取证"
+  short_description: "台标音、片尾词与排播 → 按证据强弱排列节目候选。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

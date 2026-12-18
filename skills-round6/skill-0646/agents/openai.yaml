@@ -1,0 +1,5 @@
+interface:
+  display_name: "自家网盘相册分享演练"
+  short_description: "测试相册与授权者清单 → 演示怎样发单张而不是整本。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

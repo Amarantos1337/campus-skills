@@ -1,0 +1,5 @@
+interface:
+  display_name: "语言版本语法迁移反例"
+  short_description: "已有版本语法样例 → 给最小可读替换。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

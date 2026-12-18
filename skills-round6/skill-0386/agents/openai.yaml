@@ -1,0 +1,5 @@
+interface:
+  display_name: "生僻汉字部件拆件路径"
+  short_description: "字形图及规范字典 → 画拆件顺序和辨混笔。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

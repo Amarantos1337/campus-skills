@@ -1,0 +1,5 @@
+interface:
+  display_name: "虚拟机快照依赖去留"
+  short_description: "磁盘和快照的本地元数据 → 标依赖父子关系不自行删。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "会议录像公开留存条款"
+  short_description: "同意文本及目标频道 → 列同意撤回与下载控制选项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

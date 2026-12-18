@@ -1,0 +1,5 @@
+interface:
+  display_name: "联程行李交付机场识读"
+  short_description: "订单文案与客服已确认信息 → 区别托运至哪站与人到哪站。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7D96A0"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "田径手计时末位舍入"
+  short_description: "原始人工记录及赛事规则 → 列上榜成绩和保留原记。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

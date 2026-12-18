@@ -1,0 +1,5 @@
+interface:
+  display_name: "证明开具事由缺栏"
+  short_description: "脱敏原表与申请目标 → 列要写什么但不虚构证明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

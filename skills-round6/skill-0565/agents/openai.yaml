@@ -1,0 +1,5 @@
+interface:
+  display_name: "风险登记回头测"
+  short_description: "自有风险表和处理日志 → 给重新评估日与失效依据。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

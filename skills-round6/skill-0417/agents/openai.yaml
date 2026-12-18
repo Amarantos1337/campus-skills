@@ -1,0 +1,5 @@
+interface:
+  display_name: "概率条件方向例册"
+  short_description: "频数表 → 同时计算两种相反条件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

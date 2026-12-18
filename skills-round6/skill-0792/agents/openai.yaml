@@ -1,0 +1,5 @@
+interface:
+  display_name: "申请受理告知方式切换"
+  short_description: "公开要求和用户偏好 → 明确是电子确认还是需要留电话。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

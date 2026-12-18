@@ -1,0 +1,5 @@
+interface:
+  display_name: "烤箱同层上色差图"
+  short_description: "同批试饼摆放图 → 区分近门和靠后过深的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

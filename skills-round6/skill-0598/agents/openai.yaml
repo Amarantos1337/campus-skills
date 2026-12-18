@@ -1,0 +1,5 @@
+interface:
+  display_name: "非正式互助转介边界"
+  short_description: "志愿岗位说明及来访自述 → 区分能提供的信息与需专业机构。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

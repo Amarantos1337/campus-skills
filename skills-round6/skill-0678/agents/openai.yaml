@@ -1,0 +1,5 @@
+interface:
+  display_name: "小说开篇镜头景别"
+  short_description: "原文段与作者意图 → 将环境、动作和内心入点并列。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

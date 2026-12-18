@@ -1,0 +1,5 @@
+interface:
+  display_name: "公区共享插座电源标志"
+  short_description: "公开用途标识和点位 → 区分面向顾客与仅工作人员。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

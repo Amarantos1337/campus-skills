@@ -1,0 +1,5 @@
+interface:
+  display_name: "狗狗散步路线气温标签"
+  short_description: "出门时段和遮阴量 → 给主人标较凉路线选项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "自定义快捷键跨软件冲突"
+  short_description: "多个自有程序快捷表 → 找在同一前台生效冲突。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "家庭文物开放展览稿"
+  short_description: "授权回忆和可展示范围 → 写不包含隐私字段的说明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

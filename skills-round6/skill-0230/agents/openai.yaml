@@ -1,0 +1,5 @@
+interface:
+  display_name: "户外相机雨罩结露记录"
+  short_description: "不同湿度下镜头罩实测 → 标暂时遮挡而非镜头损伤。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

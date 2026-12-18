@@ -1,0 +1,5 @@
+interface:
+  display_name: "面包切面孔径直方图"
+  short_description: "带标尺的切片图 → 与成品重量并列展示孔洞分布。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

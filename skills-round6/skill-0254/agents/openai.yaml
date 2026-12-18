@@ -1,0 +1,5 @@
+interface:
+  display_name: "代缴项目家庭分账"
+  short_description: "每项缴费覆盖者和分摊比例 → 导出成员核对单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

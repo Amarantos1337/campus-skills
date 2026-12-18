@@ -1,0 +1,5 @@
+interface:
+  display_name: "影像公开摘选最小范围"
+  short_description: "用途和相册勾选框 → 生成最小发布清单及排除理由。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

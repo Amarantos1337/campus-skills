@@ -1,0 +1,5 @@
+interface:
+  display_name: "社区花箱季节更换记"
+  short_description: "公开区域固定角照片 → 排从常绿与季花更迭线索。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "国产桌游组件缺失教学"
+  short_description: "厂方物件总表和现有计数 → 标不影响试玩的替代件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

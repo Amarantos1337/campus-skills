@@ -1,0 +1,5 @@
+interface:
+  display_name: "电纸书阅读笔记对应纸本"
+  short_description: "页面段落和正文首句 → 标不同版页码映射。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

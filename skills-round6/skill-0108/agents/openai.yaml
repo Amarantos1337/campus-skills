@@ -1,0 +1,5 @@
+interface:
+  display_name: "电饭锅保温结束提醒"
+  short_description: "家中实际保温标识和时间 → 生成须核对的手册节点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

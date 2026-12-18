@@ -1,0 +1,5 @@
+interface:
+  display_name: "无障碍出站断链"
+  short_description: "电梯开放公告与跨层路径 → 定位首个无法通行节点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

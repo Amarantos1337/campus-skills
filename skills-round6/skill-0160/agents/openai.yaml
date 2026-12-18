@@ -1,0 +1,5 @@
+interface:
+  display_name: "同豆多机研磨公平样"
+  short_description: "进料量和筛分计量 → 产出按粒度区间归一的对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

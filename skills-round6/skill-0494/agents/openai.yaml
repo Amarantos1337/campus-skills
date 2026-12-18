@@ -1,0 +1,5 @@
+interface:
+  display_name: "眼前备份和长期冷存区分"
+  short_description: "目录更新频次与价值标签 → 划各保留档的归属。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

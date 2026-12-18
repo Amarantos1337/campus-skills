@@ -1,0 +1,5 @@
+interface:
+  display_name: "收藏章面浮雕方向"
+  short_description: "物件正反特征与旋转角 → 记人像对轴方式。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

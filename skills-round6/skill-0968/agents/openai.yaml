@@ -1,0 +1,5 @@
+interface:
+  display_name: "空间租用附件图边界"
+  short_description: "租赁草图和正式文本 → 列没有明确写进主文的区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7E9C"

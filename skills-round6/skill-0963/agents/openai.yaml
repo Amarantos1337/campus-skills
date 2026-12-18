@@ -1,0 +1,5 @@
+interface:
+  display_name: "电子邮件来回承诺引用"
+  short_description: "用户相关邮件摘句 → 输出时间先后和待核原件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7E9C"

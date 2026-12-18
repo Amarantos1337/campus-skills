@@ -1,0 +1,5 @@
+interface:
+  display_name: "座舱路线登机方向"
+  short_description: "公开站桥位置及座位图 → 列需反向入座的通道。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7D96A0"

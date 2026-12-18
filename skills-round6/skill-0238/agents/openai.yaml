@@ -1,0 +1,5 @@
+interface:
+  display_name: "户外头灯色温盲选"
+  short_description: "公开场地低光图与读图正确率 → 比较近读与远辨表现。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

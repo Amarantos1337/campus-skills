@@ -1,0 +1,5 @@
+interface:
+  display_name: "停止采样规则草案"
+  short_description: "计划功效与经费窗口 → 写预先约定的终止点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

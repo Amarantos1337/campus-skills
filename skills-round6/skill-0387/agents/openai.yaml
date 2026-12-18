@@ -1,0 +1,5 @@
+interface:
+  display_name: "外来词初见出处线索"
+  short_description: "可引用的出版扫描 → 将见刊年与实际流行年区分。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

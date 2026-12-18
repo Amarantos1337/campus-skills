@@ -1,0 +1,5 @@
+interface:
+  display_name: "蓝牙单耳字幕延迟记录"
+  short_description: "本机重复对照音视频样片 → 画听到与看见的时间差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

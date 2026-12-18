@@ -1,0 +1,5 @@
+interface:
+  display_name: "咖啡袋阀外观目录"
+  short_description: "样袋图与购入日 → 区分阀结构与包装破损线索。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

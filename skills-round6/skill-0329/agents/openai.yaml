@@ -1,0 +1,5 @@
+interface:
+  display_name: "邮票叠压背印归档"
+  short_description: "按实物微距图片 → 区分面值文字与邮电戳迹。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

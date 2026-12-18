@@ -1,0 +1,5 @@
+interface:
+  display_name: "严格界与最值分流"
+  short_description: "不等式和定义域 → 区分上确界与可取最大值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

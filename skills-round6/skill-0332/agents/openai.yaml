@@ -1,0 +1,5 @@
+interface:
+  display_name: "邮品藏本位置树"
+  short_description: "盒、册、页与插袋号 → 导出两级以上查找索引。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#657AAC"

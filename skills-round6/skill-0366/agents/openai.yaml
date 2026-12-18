@@ -1,0 +1,5 @@
+interface:
+  display_name: "国际象棋触子判例课堂"
+  short_description: "公开规则节录和示意局面 → 整理不同动作的结果，不涉及比赛代打。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

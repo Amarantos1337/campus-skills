@@ -1,0 +1,5 @@
+interface:
+  display_name: "NAS照片删除同步预演"
+  short_description: "自有同步说明和模拟文件 → 标本地删除会传播到哪端。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

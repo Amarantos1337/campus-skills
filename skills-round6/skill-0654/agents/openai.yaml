@@ -1,0 +1,5 @@
+interface:
+  display_name: "急联卡非秘密版"
+  short_description: "家人授权的联系方式和可公开范围 → 生成适合随身携带的精简卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

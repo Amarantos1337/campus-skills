@@ -1,0 +1,5 @@
+interface:
+  display_name: "公开材料匿名性筛查"
+  short_description: "拟共享的合成示例与直接标识字段 → 列须删除的残留标记。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "广场钟点报时同频别认"
+  short_description: "钟面照片与计时 → 核报时慢快的差值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

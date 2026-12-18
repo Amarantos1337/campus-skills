@@ -1,0 +1,5 @@
+interface:
+  display_name: "谱牒阅览仅馆内提示"
+  short_description: "馆规与可预约资源 → 标不可外借与不能复制的区别。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#785591"

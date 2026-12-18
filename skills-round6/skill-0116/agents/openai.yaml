@@ -1,0 +1,5 @@
+interface:
+  display_name: "洗碗机喷臂触碰检查"
+  short_description: "机内摆放测量和手转观察 → 找碰到餐具的方向。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "早餐铺开窗光线变迁"
+  short_description: "获得许可的街景局部 → 记季节里最常见的布置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

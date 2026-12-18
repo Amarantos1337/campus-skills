@@ -1,0 +1,5 @@
+interface:
+  display_name: "包裹重量突然变化查单"
+  short_description: "自有物流节点记录 → 只定位需客服联系的节点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C6161"

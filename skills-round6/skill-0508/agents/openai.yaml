@@ -1,0 +1,5 @@
+interface:
+  display_name: "电子白板导出图层公开边界"
+  short_description: "教案白板副本和层列表 → 发现被遮住但仍随文件导出的层。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

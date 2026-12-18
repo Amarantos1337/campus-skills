@@ -1,0 +1,5 @@
+interface:
+  display_name: "玻璃罩声透过测试"
+  short_description: "同一声源与罩面试样 → 对比罩内外的录音差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "鼠标左右手模式可达性"
+  short_description: "目标位置及切换设置步骤 → 输出一页切换提示。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

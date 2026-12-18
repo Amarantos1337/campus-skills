@@ -1,0 +1,5 @@
+interface:
+  display_name: "键盘两指覆盖区域"
+  short_description: "自愿键位测试及手部偏好 → 给高频键记忆卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

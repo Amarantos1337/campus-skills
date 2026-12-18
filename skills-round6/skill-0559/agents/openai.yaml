@@ -1,0 +1,5 @@
+interface:
+  display_name: "桌面计时器听觉可辨性"
+  short_description: "用户自选音色和室内噪声记录 → 选听得出但不扰人的样本。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

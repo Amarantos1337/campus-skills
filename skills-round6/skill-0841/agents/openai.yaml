@@ -1,0 +1,5 @@
+interface:
+  display_name: "室内积木一层缺块重配"
+  short_description: "结构照片与积木库存 → 列可补齐原外形的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#939086"

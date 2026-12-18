@@ -1,0 +1,5 @@
+interface:
+  display_name: "面团膨大读数校正"
+  short_description: "直壁容器刻度和时间序列 → 把外形变化与实际体积增长分开。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "历史温度表单位译差"
+  short_description: "气象记录与栏头 → 校核不同温标译写。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

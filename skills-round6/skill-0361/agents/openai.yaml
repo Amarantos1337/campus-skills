@@ -1,0 +1,5 @@
+interface:
+  display_name: "双陆棋落点合法性"
+  short_description: "局面与骰点 → 列能走满双骰和至少一骰的动作。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

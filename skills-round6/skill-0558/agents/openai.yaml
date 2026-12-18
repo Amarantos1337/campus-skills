@@ -1,0 +1,5 @@
+interface:
+  display_name: "屏幕镜像文字边缘采样"
+  short_description: "同一界面两路径截屏 → 标出画质差在输出端或采集端。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

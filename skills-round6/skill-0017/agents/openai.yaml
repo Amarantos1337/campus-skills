@@ -1,0 +1,5 @@
+interface:
+  display_name: "老照片页脚异读复核"
+  short_description: "两份独立抄写 → 标出辨认不一致的字位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "本地屏幕缩放窗口最小值"
+  short_description: "应用窗口截图及系统倍率 → 标最低可完整操作缩放。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

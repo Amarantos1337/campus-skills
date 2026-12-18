@@ -1,0 +1,5 @@
+interface:
+  display_name: "更换花洒支架前后高度"
+  short_description: "实测站位和最大行程 → 比较易拿下的调节范围。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#478452"

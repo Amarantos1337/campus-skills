@@ -1,0 +1,5 @@
+interface:
+  display_name: "手机存储清理前分流"
+  short_description: "模拟照片与软件缓存列表 → 画什么可随手清理、什么需先备份。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

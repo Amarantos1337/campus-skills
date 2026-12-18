@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸票掉色保全"
+  short_description: "未完全褪色的个人票与订单 → 输出能看清的原图索引与人工复录。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

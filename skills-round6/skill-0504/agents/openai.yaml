@@ -1,0 +1,5 @@
+interface:
+  display_name: "家庭智能屏语音记录定位"
+  short_description: "设备官方说明与权限截图 → 指向用户可选的自查入口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

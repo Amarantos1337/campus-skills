@@ -1,0 +1,5 @@
+interface:
+  display_name: "文献结论引导词强度"
+  short_description: "摘要和数据支持级别 → 标用因果字眼的关联发现。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

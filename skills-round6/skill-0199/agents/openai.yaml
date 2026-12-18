@@ -1,0 +1,5 @@
+interface:
+  display_name: "关水断电离房快照"
+  short_description: "本人操作记录和设备清单 → 生成交房前复核顺序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

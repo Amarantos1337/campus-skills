@@ -1,0 +1,5 @@
+interface:
+  display_name: "老年宠物家居路径门槛"
+  short_description: "自家平面门槛和宠物活动日志 → 列需主人现场确认的阻碍。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

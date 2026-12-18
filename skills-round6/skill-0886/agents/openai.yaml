@@ -1,0 +1,5 @@
+interface:
+  display_name: "交谈中断句的不客气风险"
+  short_description: "用户拟写对话与关系 → 给不生硬的接话选项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#318A6C"

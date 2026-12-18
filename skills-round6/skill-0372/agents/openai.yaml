@@ -1,0 +1,5 @@
+interface:
+  display_name: "策略桌游回合缩写本"
+  short_description: "规则书和玩家术语 → 做关键阶段一页说明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

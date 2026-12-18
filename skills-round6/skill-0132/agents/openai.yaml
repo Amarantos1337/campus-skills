@@ -1,0 +1,5 @@
+interface:
+  display_name: "面粉袋批次切换试煮"
+  short_description: "批号与同工序成品观察 → 独立标注批次更换而非混样。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

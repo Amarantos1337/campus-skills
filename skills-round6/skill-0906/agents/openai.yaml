@@ -1,0 +1,5 @@
+interface:
+  display_name: "馆藏地图折页插袋顺位"
+  short_description: "实拍及编号 → 给不会看漏附页的查找路径。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#785591"

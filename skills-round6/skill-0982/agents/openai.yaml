@@ -1,0 +1,5 @@
+interface:
+  display_name: "巷口店铺招牌更新节奏"
+  short_description: "不同日期公开街景 → 生成不涉及店主个人的沿革。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

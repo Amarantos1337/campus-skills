@@ -1,0 +1,5 @@
+interface:
+  display_name: "电子鼓边击与鼓心映射"
+  short_description: "合法设备输出的击打数据 → 记各打击区的音色号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

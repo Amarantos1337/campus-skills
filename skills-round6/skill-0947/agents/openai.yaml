@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧耳机腔体左右贴标"
+  short_description: "序列尾号、佩戴方向和颜色 → 做互不遮挡的标贴。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8E4F77"

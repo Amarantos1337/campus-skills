@@ -1,0 +1,5 @@
+interface:
+  display_name: "剧情地图移动耗时"
+  short_description: "自建地图与情节日程 → 标转场时间不足处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

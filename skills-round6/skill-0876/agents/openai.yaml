@@ -1,0 +1,5 @@
+interface:
+  display_name: "背景人脸位置遮盖建议"
+  short_description: "自有图及分享目的 → 列需裁掉的路人区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#625BAB"

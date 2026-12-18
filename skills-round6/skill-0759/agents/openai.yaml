@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧内容折叠发布日期"
+  short_description: "自有资讯原型 → 区分发布时间、更新时间和折叠状态。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

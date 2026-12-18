@@ -1,0 +1,5 @@
+interface:
+  display_name: "弦乐合奏弓段分配草案"
+  short_description: "授权分谱和长音 → 画弓段预计用完的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

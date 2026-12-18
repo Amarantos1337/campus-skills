@@ -1,0 +1,5 @@
+interface:
+  display_name: "小件保护气泡袋统计"
+  short_description: "打包前尺寸和可用袋宽 → 匹配不会压折的候选袋。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C6161"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "果酱抹刀轨迹"
+  short_description: "试抹照片 → 对比厚薄与残留。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

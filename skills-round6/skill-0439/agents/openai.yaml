@@ -1,0 +1,5 @@
+interface:
+  display_name: "研究问卷顺序效应检查"
+  short_description: "两种随机问卷模板和回答 → 比较前置问题干扰。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

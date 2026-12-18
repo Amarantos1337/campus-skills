@@ -1,0 +1,5 @@
+interface:
+  display_name: "公开案例姓名去识别摘要"
+  short_description: "已公开材料与目标课堂 → 保留事实和裁判理由不复述敏感个人项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7E9C"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "异地搬迁短期周转箱"
+  short_description: "新旧钥匙日期和生活物品 → 安排先开箱与可晚取件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "尾款账单编号别名"
+  short_description: "订单号、服务单号和账单文案 → 归并追溯链。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C6161"

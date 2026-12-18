@@ -1,0 +1,5 @@
+interface:
+  display_name: "合租冰箱沟通语气"
+  short_description: "用户写明物架与日期 → 出自然的非指责便签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#318A6C"

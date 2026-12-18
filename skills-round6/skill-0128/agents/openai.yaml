@@ -1,0 +1,5 @@
+interface:
+  display_name: "面团分摊加水校正"
+  short_description: "麸皮含水记录和配方目标 → 给出含水率调账。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

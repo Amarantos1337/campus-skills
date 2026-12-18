@@ -1,0 +1,5 @@
+interface:
+  display_name: "水表末位小盘方向"
+  short_description: "表盘静照和读数手册 → 区分红字小数和黑字整量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#478452"

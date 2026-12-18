@@ -1,0 +1,5 @@
+interface:
+  display_name: "骑行反光条夜间辨识对照"
+  short_description: "同站位照片与照度 → 比较各朝向，不当作合规认证。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

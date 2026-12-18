@@ -1,0 +1,5 @@
+interface:
+  display_name: "自用烘焙过敏配方标记"
+  short_description: "使用者自给的需避免成分与原料原文 → 标明确命中和未知项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

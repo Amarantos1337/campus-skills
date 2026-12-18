@@ -1,0 +1,5 @@
+interface:
+  display_name: "表单「不适用」出口验证"
+  short_description: "自建测试表单和假场景 → 标可和不可退出的必填项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

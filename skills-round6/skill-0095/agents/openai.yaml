@@ -1,0 +1,5 @@
+interface:
+  display_name: "衣柜门开启散气时长"
+  short_description: "闭门和开门的湿度日志 → 对比回到室内湿度所需时间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#599E80"

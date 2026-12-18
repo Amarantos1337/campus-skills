@@ -1,0 +1,5 @@
+interface:
+  display_name: "提示音听觉疲劳对比"
+  short_description: "低强度短试听和自评 → 记录连续重复适宜度。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

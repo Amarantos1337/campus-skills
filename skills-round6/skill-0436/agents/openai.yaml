@@ -1,0 +1,5 @@
+interface:
+  display_name: "审稿回复逐条归属"
+  short_description: "虚构评语和稿件改动 → 生成条目证据矩阵。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

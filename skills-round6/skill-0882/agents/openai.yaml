@@ -1,0 +1,5 @@
+interface:
+  display_name: "旅行菜单素食标签含义"
+  short_description: "餐厅公开菜单和语言 → 找可能含鱼露或高汤的项待询。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#318A6C"

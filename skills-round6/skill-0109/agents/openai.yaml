@@ -1,0 +1,5 @@
+interface:
+  display_name: "桌面风型体感校对"
+  short_description: "风量档位和坐姿反馈 → 推荐可重复的舒适组合。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

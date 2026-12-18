@@ -1,0 +1,5 @@
+interface:
+  display_name: "除湿机水箱跨夜容量"
+  short_description: "每小时集水记录和余量 → 推算满箱区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

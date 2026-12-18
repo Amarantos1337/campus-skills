@@ -1,0 +1,5 @@
+interface:
+  display_name: "电台远距离接收卡"
+  short_description: "频率和信号报告 → 填写收听报告草稿，不自行发送。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

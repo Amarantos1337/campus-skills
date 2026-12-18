@@ -1,0 +1,5 @@
+interface:
+  display_name: "家电耗电待机分解"
+  short_description: "插座功率计记录及使用时段 → 输出待机与使用耗电比例。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

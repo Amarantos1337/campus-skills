@@ -1,0 +1,5 @@
+interface:
+  display_name: "铺面广告遮挡门牌"
+  short_description: "公共街景图 → 列可用的替代地点辨识标记。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

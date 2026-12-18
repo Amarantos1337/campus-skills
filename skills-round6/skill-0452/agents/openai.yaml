@@ -1,0 +1,5 @@
+interface:
+  display_name: "抽样权重图例制"
+  short_description: "人群总体与调查权重 → 标弱代表性类别。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

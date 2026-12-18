@@ -1,0 +1,5 @@
+interface:
+  display_name: "水族软管编号方向牌"
+  short_description: "自有布管草图及进出水标记 → 生成班次可读的流向贴。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

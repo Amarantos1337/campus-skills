@@ -1,0 +1,5 @@
+interface:
+  display_name: "造景留缝清捞可达度"
+  short_description: "实绘水景和维护工具宽度 → 标清洁够不到处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "错误提示把人怪错"
+  short_description: "合法原型中的报错文案 → 改成可据原因直接补救的语言。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

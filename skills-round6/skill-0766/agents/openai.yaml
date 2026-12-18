@@ -1,0 +1,5 @@
+interface:
+  display_name: "袖口触觉偏好卡"
+  short_description: "自穿试衣和部位反馈 → 列避用面料的具体症状描述。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

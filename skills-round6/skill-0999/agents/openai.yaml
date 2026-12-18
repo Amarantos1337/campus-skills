@@ -1,0 +1,5 @@
+interface:
+  display_name: "河边水位刻度背景干扰"
+  short_description: "公示照片与远近机位 → 区分读数模糊和真实涨落。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

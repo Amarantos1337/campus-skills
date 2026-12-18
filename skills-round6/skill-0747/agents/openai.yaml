@@ -1,0 +1,5 @@
+interface:
+  display_name: "模拟文件上传进度退档"
+  short_description: "测试环境事件流 → 记录进度条回落及说明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "双关解读层数"
+  short_description: "原创谜面与答案 → 分别摘 字面义 和言外机制。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

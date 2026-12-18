@@ -1,0 +1,5 @@
+interface:
+  display_name: "后货架包脚跟干涉"
+  short_description: "停车状态的踏板轨迹与包位置 → 画碰脚区和可移动量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

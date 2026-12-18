@@ -1,0 +1,5 @@
+interface:
+  display_name: "可调桌扶腕触压观测"
+  short_description: "坐姿角度和自评疲劳 → 整理可比摆位不作诊断。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

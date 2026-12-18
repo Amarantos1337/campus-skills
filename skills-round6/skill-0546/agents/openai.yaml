@@ -1,0 +1,5 @@
+interface:
+  display_name: "数字笔按压误触"
+  short_description: "便签笔迹及标记 → 区分起笔过轻与触控手势误判。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

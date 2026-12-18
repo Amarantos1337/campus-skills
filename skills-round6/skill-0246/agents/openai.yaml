@@ -1,0 +1,5 @@
+interface:
+  display_name: "电商满减门槛反推"
+  short_description: "商品池和优惠细则 → 列凑单额与真实多花金额。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "上下车门组织观察"
+  short_description: "站点和地面排队标线 → 显示左右开门导致的交叉。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

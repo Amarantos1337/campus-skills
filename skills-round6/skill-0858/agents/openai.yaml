@@ -1,0 +1,5 @@
+interface:
+  display_name: "合照站位视线遮挡"
+  short_description: "家人同意的座高与背景图 → 标半脸遮挡的站位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#939086"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "常旅客里程入账复算"
+  short_description: "自有凭据和公开累积规则 → 标有效航段，不测未来兑换价值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7D96A0"

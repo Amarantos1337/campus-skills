@@ -1,0 +1,5 @@
+interface:
+  display_name: "浮层压盖导航"
+  short_description: "不同视口的浏览器样例 → 圈哪个控件被遮挡而不可达。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

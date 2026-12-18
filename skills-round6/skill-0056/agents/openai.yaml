@@ -1,0 +1,5 @@
+interface:
+  display_name: "原车配件改款适用分界"
+  short_description: "官方件号和出厂月份信息 → 标记不确定的适配过渡期。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

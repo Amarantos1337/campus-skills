@@ -1,0 +1,5 @@
+interface:
+  display_name: "铁路站候车口迁移提示"
+  short_description: "本人订单非敏感字段和官方站图 → 生成检票口变更核对卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

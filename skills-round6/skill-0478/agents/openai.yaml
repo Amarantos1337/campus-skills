@@ -1,0 +1,5 @@
+interface:
+  display_name: "构造器必填字段旁路误用"
+  short_description: "自有类公开方法 → 标应补做的防御校验点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

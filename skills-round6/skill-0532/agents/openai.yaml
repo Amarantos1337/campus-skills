@@ -1,0 +1,5 @@
+interface:
+  display_name: "终端省电断联时段"
+  short_description: "电池状态和网络事件日志 → 定位息屏后断联的周期。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

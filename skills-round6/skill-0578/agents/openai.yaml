@@ -1,0 +1,5 @@
+interface:
+  display_name: "跨年龄讨论语言桥"
+  short_description: "同一提案给不同人群的解释 → 转换例子而不改变承诺。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "租屋原始污点定位"
+  short_description: "带日期原图和墙面编号 → 出只读交接页。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

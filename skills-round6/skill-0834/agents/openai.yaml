@@ -1,0 +1,5 @@
+interface:
+  display_name: "防潮袋封口剩余厚度"
+  short_description: "封口条和试装尺寸 → 设不会被袋内物顶开的留位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C6161"

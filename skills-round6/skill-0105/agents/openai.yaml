@@ -1,0 +1,5 @@
+interface:
+  display_name: "风扇摇头异响节拍"
+  short_description: "手机录音与摇头位置 → 找每轮反复发声的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

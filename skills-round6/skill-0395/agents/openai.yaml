@@ -1,0 +1,5 @@
+interface:
+  display_name: "数词虚指断言识别"
+  short_description: "例文、语体说明 → 标是否可据字面算数量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

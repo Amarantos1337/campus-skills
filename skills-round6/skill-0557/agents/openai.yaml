@@ -1,0 +1,5 @@
+interface:
+  display_name: "云端远程桌面本地字符混入"
+  short_description: "设备键盘布局与测试输入 → 找物理键与输入法不一致。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

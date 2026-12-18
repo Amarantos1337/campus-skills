@@ -1,0 +1,5 @@
+interface:
+  display_name: "地名沿革行政层级"
+  short_description: "公示年代和县市关系 → 制作何时能称作哪个隶属关系的时间图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

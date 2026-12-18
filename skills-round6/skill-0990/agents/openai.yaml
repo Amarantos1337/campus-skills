@@ -1,0 +1,5 @@
+interface:
+  display_name: "社区树荫午休移动路线"
+  short_description: "自采阴影点和步行路线 → 画能在阴影下休息的选择。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

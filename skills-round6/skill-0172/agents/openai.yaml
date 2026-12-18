@@ -1,0 +1,5 @@
+interface:
+  display_name: "重复补装容器补装计价"
+  short_description: "净装量、容器折价和散装价格 → 算分装后每百克成本。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

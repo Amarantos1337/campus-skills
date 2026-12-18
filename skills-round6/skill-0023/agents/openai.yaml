@@ -1,0 +1,5 @@
+interface:
+  display_name: "跨午夜播表本地化"
+  short_description: "UTC播表和时区 → 输出日期不串日的收听计划。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

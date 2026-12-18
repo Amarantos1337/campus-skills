@@ -1,0 +1,5 @@
+interface:
+  display_name: "西洋跳棋多跳终点索引"
+  short_description: "样例格局及规则版本 → 整理必须继续跳的分支。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

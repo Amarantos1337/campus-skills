@@ -1,0 +1,5 @@
+interface:
+  display_name: "文件夹夹脊错拿率"
+  short_description: "读者模拟取件记录 → 找字看得到却仍错拿的原因。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

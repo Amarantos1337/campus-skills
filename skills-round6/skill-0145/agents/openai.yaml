@@ -1,0 +1,5 @@
+interface:
+  display_name: "茶汤冷热词卡"
+  short_description: "同泡不同饮用温度的笔记 → 并排整理香气、涩感和未知。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

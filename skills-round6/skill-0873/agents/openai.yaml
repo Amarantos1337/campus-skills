@@ -1,0 +1,5 @@
+interface:
+  display_name: "高光金属反射条带分离"
+  short_description: "两角度照片 → 标划痕与环境反射难分的段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#625BAB"

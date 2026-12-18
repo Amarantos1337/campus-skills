@@ -1,0 +1,5 @@
+interface:
+  display_name: "楼内电梯蜂鸣听感时段"
+  short_description: "自记日期与环境噪声 → 列能和不能稳定听见的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#567F7F"

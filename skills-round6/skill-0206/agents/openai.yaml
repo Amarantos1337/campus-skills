@@ -1,0 +1,5 @@
+interface:
+  display_name: "轻轨站间折返成本"
+  short_description: "上下行步行及候车时间 → 比较坐过站与步行补救。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

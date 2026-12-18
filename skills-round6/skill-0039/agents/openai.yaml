@@ -1,0 +1,5 @@
+interface:
+  display_name: "节目断续保真提示"
+  short_description: "录波中已标静噪片段 → 生成明确标缺的转录草案。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

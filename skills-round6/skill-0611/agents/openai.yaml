@@ -1,0 +1,5 @@
+interface:
+  display_name: "调味料洒漏口分配"
+  short_description: "相同倾角的实测量 → 选不易误倒的口径。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "抽象类示例绑定"
+  short_description: "定义与空白示例 → 补齐继承最小实现。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "雨后人行道干燥斑"
+  short_description: "相隔时点照片与地表材料 → 呈现先干和久湿的块面。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

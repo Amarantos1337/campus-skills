@@ -1,0 +1,5 @@
+interface:
+  display_name: "网络办公开票双账"
+  short_description: "ISP自家合同和账单 → 拆月租、安装、设备押金。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

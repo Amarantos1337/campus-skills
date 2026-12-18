@@ -1,0 +1,5 @@
+interface:
+  display_name: "遥控器按键缩减卡"
+  short_description: "设备功能与家人最常用操作 → 只画需要的少数键。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

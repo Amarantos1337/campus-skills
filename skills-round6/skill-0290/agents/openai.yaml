@@ -1,0 +1,5 @@
+interface:
+  display_name: "隔离小缸独立用材签"
+  short_description: "器具编号和照看区域 → 输出避免错拿的视觉标。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

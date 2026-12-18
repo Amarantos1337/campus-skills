@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧工程依赖离线备份"
+  short_description: "自有项目与外部依赖清单 → 列无网时还缺哪些组件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

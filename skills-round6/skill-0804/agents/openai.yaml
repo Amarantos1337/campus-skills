@@ -1,0 +1,5 @@
+interface:
+  display_name: "城市双机场同名误选"
+  short_description: "机场码及交通图 → 列去错机场的常见歧义。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7D96A0"

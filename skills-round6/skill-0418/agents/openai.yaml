@@ -1,0 +1,5 @@
+interface:
+  display_name: "同模余数代表选择"
+  short_description: "负数和取模规则 → 显示代表元不同却同余。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

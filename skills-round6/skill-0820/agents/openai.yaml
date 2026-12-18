@@ -1,0 +1,5 @@
+interface:
+  display_name: "儿童同行证件字段提醒"
+  short_description: "公开要求和脱敏核对表 → 列不同航段所需证明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7D96A0"

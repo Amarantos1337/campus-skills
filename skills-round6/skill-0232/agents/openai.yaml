@@ -1,0 +1,5 @@
+interface:
+  display_name: "凉亭占用代理观测"
+  short_description: "分时段空位计数 → 输出样本不足时段与备选点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6A5757"

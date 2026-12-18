@@ -1,0 +1,5 @@
+interface:
+  display_name: "小额结账找零确认语"
+  short_description: "自写场景和币种 → 出对金额而不指责人的问句。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#318A6C"

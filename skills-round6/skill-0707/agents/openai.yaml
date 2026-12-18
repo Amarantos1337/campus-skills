@@ -1,0 +1,5 @@
+interface:
+  display_name: "书皮覆砂反光图"
+  short_description: "同光多角拍摄 → 选择拍样不出强反区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

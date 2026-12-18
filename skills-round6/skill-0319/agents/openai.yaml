@@ -1,0 +1,5 @@
+interface:
+  display_name: "自行洗宠时间估计"
+  short_description: "分段记录与不同干燥方式 → 分出弄湿、清理和晾干用时。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

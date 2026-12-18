@@ -1,0 +1,5 @@
+interface:
+  display_name: "快递再用标签可见审查"
+  short_description: "旧单、地址残留和待贴位置 → 标提醒遮盖的版面。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

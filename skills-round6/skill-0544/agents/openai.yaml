@@ -1,0 +1,5 @@
+interface:
+  display_name: "语音输入停顿误切分"
+  short_description: "自录文本与系统转写 → 标插入标点与语速关系。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

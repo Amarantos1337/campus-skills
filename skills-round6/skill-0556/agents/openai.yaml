@@ -1,0 +1,5 @@
+interface:
+  display_name: "低张力开关键操作时值"
+  short_description: "自测装置触发日志 → 选较不容易连点的反馈时空。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

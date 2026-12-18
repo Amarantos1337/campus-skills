@@ -1,0 +1,5 @@
+interface:
+  display_name: "公共数据再现窗口"
+  short_description: "发布日期和抽取时间 → 记不可用来预测过去的字段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

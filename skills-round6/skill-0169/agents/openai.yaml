@@ -1,0 +1,5 @@
+interface:
+  display_name: "修补成本代替购新"
+  short_description: "自给工时估价与材料预算 → 做可比的非品质损失估算。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "可弃耐用品使用率"
+  short_description: "一年取用记录与闲置理由 → 识别可共享不必再买的类别。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

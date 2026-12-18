@@ -1,0 +1,5 @@
+interface:
+  display_name: "外文译著原版日期收敛"
+  short_description: "书版权页和馆藏证据 → 把当前版原作初版分开。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#785591"

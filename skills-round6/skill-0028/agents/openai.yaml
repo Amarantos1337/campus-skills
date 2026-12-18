@@ -1,0 +1,5 @@
+interface:
+  display_name: "接收噪声家电对照"
+  short_description: "设备开关日志与接收机噪声读数 → 找可重复重合时段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

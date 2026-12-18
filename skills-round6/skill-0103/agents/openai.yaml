@@ -1,0 +1,5 @@
+interface:
+  display_name: "冰箱门开关回温"
+  short_description: "门开时刻和温度记录 → 画开门后恢复时间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "志愿排班远近照顾"
+  short_description: "义工自报可去区域及岗位 → 先配能达到的点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

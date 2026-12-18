@@ -1,0 +1,5 @@
+interface:
+  display_name: "双人同时发言面板顺序"
+  short_description: "格内气泡位置和对白 → 重排读序不改台词。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6C7965"

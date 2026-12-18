@@ -1,0 +1,5 @@
+interface:
+  display_name: "证明取逆方向"
+  short_description: "原命题与等价改写 → 标只有单向成立处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

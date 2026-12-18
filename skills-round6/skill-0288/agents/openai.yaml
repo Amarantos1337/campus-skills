@@ -1,0 +1,5 @@
+interface:
+  display_name: "鱼缸灯定时跨午夜"
+  short_description: "控制器时刻与用户作息 → 图示开灯区间避免串日。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

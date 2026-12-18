@@ -1,0 +1,5 @@
+interface:
+  display_name: "平台单号跨运段改号"
+  short_description: "自有运单号码和追踪摘要 → 归并前后承运的身份链。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C6161"

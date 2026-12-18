@@ -1,0 +1,5 @@
+interface:
+  display_name: "多显示器从休眠后布局"
+  short_description: "前后窗口矩形记录 → 排常被挪走的工作位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "双地址邮件过渡清单"
+  short_description: "自填来信来源及重要性 → 按自己更新和查验分栏。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

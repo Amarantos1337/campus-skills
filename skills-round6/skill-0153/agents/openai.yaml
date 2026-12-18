@@ -1,0 +1,5 @@
+interface:
+  display_name: "冷泡咖啡沉淀避取"
+  short_description: "瓶形尺寸和沉淀高度 → 做最后一杯倒取损耗估计。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "轮椅席等候位置核验"
+  short_description: "运营方车厢标注与用户观察 → 区分安排处与实际到站处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9B8C96"

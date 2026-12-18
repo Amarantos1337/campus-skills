@@ -1,0 +1,5 @@
+interface:
+  display_name: "桥栏图案辨位游戏"
+  short_description: "公共可用纹样与编号地图 → 出安全步行观察卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

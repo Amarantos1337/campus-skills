@@ -1,0 +1,5 @@
+interface:
+  display_name: "摄像头压缩涂抹文字"
+  short_description: "本人同一纸页的原图和视频 → 指出视频中丢失的笔画。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#625BAB"

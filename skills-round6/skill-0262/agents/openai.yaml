@@ -1,0 +1,5 @@
+interface:
+  display_name: "乒乓球局间换边追踪"
+  short_description: "局分与发球位置记录 → 把拍摄侧和选手侧分开。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "加湿器补水余量标贴"
+  short_description: "净箱容量与每档用水测记 → 制作看得懂的剩余时长签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

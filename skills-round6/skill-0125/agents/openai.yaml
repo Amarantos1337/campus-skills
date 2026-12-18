@@ -1,0 +1,5 @@
+interface:
+  display_name: "面皮回弹等待记录"
+  short_description: "擀后不同等待时间的直径 → 建立同批面坯回弹曲线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

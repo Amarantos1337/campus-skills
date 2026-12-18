@@ -1,0 +1,5 @@
+interface:
+  display_name: "电话防诈骗复述练习"
+  short_description: "虚构来电故事 → 出先挂断再核对的判断题。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

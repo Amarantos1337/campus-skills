@@ -1,0 +1,5 @@
+interface:
+  display_name: "可换灯罩脚距判断"
+  short_description: "产品公开结构及外壳实测 → 区分相似外形但不通用零件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8E4F77"

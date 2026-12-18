@@ -1,0 +1,5 @@
+interface:
+  display_name: "邻居无线重合只读观察"
+  short_description: "终端合法Wi-Fi观察日志 → 只呈现频道热度不识别个人。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5B5C8E"

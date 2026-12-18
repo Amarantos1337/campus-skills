@@ -1,0 +1,5 @@
+interface:
+  display_name: "水电阶梯重置月识别"
+  short_description: "公示阶梯周期和账单读数 → 标哪些月份不能沿用累计。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

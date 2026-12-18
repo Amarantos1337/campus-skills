@@ -1,0 +1,5 @@
+interface:
+  display_name: "民乐泛音谱读法卡"
+  short_description: "授权谱例和乐器说明 → 做标识到手法的参考关系。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BA88A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "手机来电三步演练"
+  short_description: "家人同意的界面与任务 → 做接听、挂断和回拨练习卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

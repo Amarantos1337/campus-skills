@@ -1,0 +1,5 @@
+interface:
+  display_name: "多个包裹同收件识别"
+  short_description: "包裹尾号、尺寸和提示时间 → 制取件顺序卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C6161"

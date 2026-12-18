@@ -1,0 +1,5 @@
+interface:
+  display_name: "胶棒有效铺涂面积"
+  short_description: "称重及纸上覆盖格 → 估算同样质量可涂范围。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

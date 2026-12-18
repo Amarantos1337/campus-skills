@@ -1,0 +1,5 @@
+interface:
+  display_name: "地名拼读轻重线索"
+  short_description: "公开语音条目和目标词 → 区分同一个字在此处和常用读音。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

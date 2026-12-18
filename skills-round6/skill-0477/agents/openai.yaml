@@ -1,0 +1,5 @@
+interface:
+  display_name: "数组子区间半开口"
+  short_description: "原始元素和操作日志 → 逐步画末索引排除的区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "清单侧写影响对照"
+  short_description: "模拟资料集和公开信息粒度 → 说明为何时间地点单独安全合并仍敏感。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

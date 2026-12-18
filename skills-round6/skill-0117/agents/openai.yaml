@@ -1,0 +1,5 @@
+interface:
+  display_name: "冰柜装袋取放顺序"
+  short_description: "现存物品包装、到期与可用仓位 → 输出前后取放计划。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

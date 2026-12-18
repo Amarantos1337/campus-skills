@@ -1,0 +1,5 @@
+interface:
+  display_name: "净味材料气味留时"
+  short_description: "相同地点定点笔记 → 标记打开一小时与一天后的差异。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

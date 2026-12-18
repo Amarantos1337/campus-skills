@@ -1,0 +1,5 @@
+interface:
+  display_name: "景区可携带物列表"
+  short_description: "公开规则与用户给出的物品 → 标允许、拒绝和需问明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A96D"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "调幅两侧带课堂图"
+  short_description: "公开广播测试录音的频谱 → 比较上下侧带对称性。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#747575"

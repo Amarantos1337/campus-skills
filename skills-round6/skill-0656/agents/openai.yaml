@@ -1,0 +1,5 @@
+interface:
+  display_name: "中文输入词组候选选错"
+  short_description: "家人自写样句 → 指出如何返回重选。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

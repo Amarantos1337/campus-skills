@@ -1,0 +1,5 @@
+interface:
+  display_name: "空位桌游人数适配"
+  short_description: "候选规则的公开角色数 → 生成可玩的组合与缺位说明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

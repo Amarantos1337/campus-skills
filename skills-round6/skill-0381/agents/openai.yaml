@@ -1,0 +1,5 @@
+interface:
+  display_name: "汉字部首误认纠偏卡"
+  short_description: "易混字和字典查部记录 → 展示可定位而非猜形的路径。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4AA353"

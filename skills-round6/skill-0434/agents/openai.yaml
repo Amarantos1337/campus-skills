@@ -1,0 +1,5 @@
+interface:
+  display_name: "两张图共用样本辨识"
+  short_description: "图注与发放的源表 → 区分重复绘图和独立重复。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#609D9D"

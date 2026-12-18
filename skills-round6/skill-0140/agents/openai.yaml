@@ -1,0 +1,5 @@
+interface:
+  display_name: "冷冻面坯解封批次账"
+  short_description: "制作、分装和取用记录 → 区分尚冻、同日取出、信息不明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

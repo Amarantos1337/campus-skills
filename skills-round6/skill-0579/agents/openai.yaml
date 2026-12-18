@@ -1,0 +1,5 @@
+interface:
+  display_name: "会议说法版本修订表"
+  short_description: "会议纪要与会后纠错 → 仅更新确认改动并保存原说法。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

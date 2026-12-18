@@ -1,0 +1,5 @@
+interface:
+  display_name: "鱼缸气泡附着观察"
+  short_description: "相同光照时点的照片 → 分辨是否固定在叶面。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

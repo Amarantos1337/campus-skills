@@ -1,0 +1,5 @@
+interface:
+  display_name: "便民车代办站走读"
+  short_description: "公开公告和服务地点 → 图库区分正式受理与帮办。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

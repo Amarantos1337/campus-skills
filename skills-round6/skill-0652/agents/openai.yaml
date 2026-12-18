@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧座机与手机转号码"
+  short_description: "本人同意的联系人纸页 → 制作非自动发送的录入校对表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9D4AA4"

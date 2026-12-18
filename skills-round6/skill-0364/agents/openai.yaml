@@ -1,0 +1,5 @@
+interface:
+  display_name: "麻将手牌隐含单张检查"
+  short_description: "本人练习牌谱和牌型目标 → 列单张不能组成哪类面子。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

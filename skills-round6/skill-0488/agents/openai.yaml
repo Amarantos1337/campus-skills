@@ -1,0 +1,5 @@
+interface:
+  display_name: "数据恢复介质辨认"
+  short_description: "自有卷标、文件系统和序列末位 → 避免回写到源盘。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

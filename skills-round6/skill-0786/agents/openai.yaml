@@ -1,0 +1,5 @@
+interface:
+  display_name: "统一窗口转派编号"
+  short_description: "自有纸票和后续短信 → 做同件不同编号家谱。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#36677B"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "二手车原件返还清册"
+  short_description: "交车双方确认的随车物品 → 列每件实交数量与核对签栏。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

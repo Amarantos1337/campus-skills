@@ -1,0 +1,5 @@
+interface:
+  display_name: "发糕内外颜色样页"
+  short_description: "切开前后同色卡图 → 记录着色主要出现在表层还是内部。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F9866"

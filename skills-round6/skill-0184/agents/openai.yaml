@@ -1,0 +1,5 @@
+interface:
+  display_name: "家电移动后复位证据"
+  short_description: "位置、脚垫和拆下小零件图 → 输出回装对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

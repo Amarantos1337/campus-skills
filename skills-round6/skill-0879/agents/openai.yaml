@@ -1,0 +1,5 @@
+interface:
+  display_name: "长视频封面脸部遮眼检测"
+  short_description: "已获授权镜头帧与眼睛标记 → 筛闭眼或被遮挡帧。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#625BAB"

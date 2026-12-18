@@ -1,0 +1,5 @@
+interface:
+  display_name: "定向赛公共打卡顺序"
+  short_description: "后台公开分段记录 → 标快速认错站和已作废成绩。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

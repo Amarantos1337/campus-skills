@@ -1,0 +1,5 @@
+interface:
+  display_name: "回收袋污染判别图"
+  short_description: "本人分类样品和本地投放规则 → 列无法判定材料。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

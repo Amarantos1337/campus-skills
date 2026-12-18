@@ -1,0 +1,5 @@
+interface:
+  display_name: "恢复目标磁盘预估"
+  short_description: "待恢复大小及临时空间 → 列真正需预留的容量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

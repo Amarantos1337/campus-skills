@@ -1,0 +1,5 @@
+interface:
+  display_name: "扑克牌无人计时合作题"
+  short_description: "合成牌型与用时约定 → 练不靠速度的协商。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#939086"

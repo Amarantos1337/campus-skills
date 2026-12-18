@@ -1,0 +1,5 @@
+interface:
+  display_name: "上年基准跳年风险"
+  short_description: "时期不齐的序列 → 提醒不把跨两年增幅当同比。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

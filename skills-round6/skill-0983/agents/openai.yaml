@@ -1,0 +1,5 @@
+interface:
+  display_name: "城市河岸长椅向阳小时段"
+  short_description: "实访与日照方位 → 做座椅日晒粗略时段图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

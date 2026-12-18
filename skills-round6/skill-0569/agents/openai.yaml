@@ -1,0 +1,5 @@
+interface:
+  display_name: "预算请求折返次数"
+  short_description: "请求时间和退回理由 → 区分缺字段与政策交接。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

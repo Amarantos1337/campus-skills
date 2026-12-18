@@ -1,0 +1,5 @@
+interface:
+  display_name: "图书退补逾期日复核"
+  short_description: "本人借阅日期与节假日馆规 → 标是否计闭馆日。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#785591"

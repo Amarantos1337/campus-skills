@@ -1,0 +1,5 @@
+interface:
+  display_name: "皮划艇公开赛弯道耗时账"
+  short_description: "官方分段时间和赛道标记 → 对比弯道与相近长度直道的平均耗时。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

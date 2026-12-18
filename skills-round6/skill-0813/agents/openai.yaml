@@ -1,0 +1,5 @@
+interface:
+  display_name: "机场末班巴士错列核对"
+  short_description: "航班日期和班线公告 → 给当夜可赶上的车。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7D96A0"

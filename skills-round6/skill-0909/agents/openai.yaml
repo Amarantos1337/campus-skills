@@ -1,0 +1,5 @@
+interface:
+  display_name: "少儿图书家长代取流程"
+  short_description: "欲借书单与馆规 → 列持证人与代取件区别。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#785591"

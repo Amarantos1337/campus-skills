@@ -1,0 +1,5 @@
+interface:
+  display_name: "宠物饮水盆补水量估算"
+  short_description: "补水、蒸发基线和洒水记录 → 标不可直接得出饮水量的日子。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "日志条件覆盖示例"
+  short_description: "本地结构日志和分支描述 → 找长时间无样例的正常分支。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#769783"

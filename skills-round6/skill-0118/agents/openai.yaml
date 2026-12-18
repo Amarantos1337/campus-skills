@@ -1,0 +1,5 @@
+interface:
+  display_name: "室内设备同时噪声对照"
+  short_description: "单机和组合录音 → 展示低频叠加与可听差异。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

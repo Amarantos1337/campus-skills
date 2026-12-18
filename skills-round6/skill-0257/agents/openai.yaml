@@ -1,0 +1,5 @@
+interface:
+  display_name: "预算断档通知稿"
+  short_description: "账单客观缺口和预计入账日 → 输出不含账号的内部沟通草稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

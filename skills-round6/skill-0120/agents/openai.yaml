@@ -1,0 +1,5 @@
+interface:
+  display_name: "落地电器插头净空"
+  short_description: "墙面位置和插座图 → 核对贴墙布置能否拔插。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

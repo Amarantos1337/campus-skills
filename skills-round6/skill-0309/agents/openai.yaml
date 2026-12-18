@@ -1,0 +1,5 @@
+interface:
+  display_name: "猫玩具绳磨损退役记"
+  short_description: "同玩具新旧图 → 标散丝或破口的对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#964B87"

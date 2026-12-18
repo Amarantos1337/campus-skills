@@ -1,0 +1,5 @@
+interface:
+  display_name: "冰箱门封纸条松脱图"
+  short_description: "门边多点纸条牵拉观察 → 标疑点供维修检查。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

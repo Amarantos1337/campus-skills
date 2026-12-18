@@ -1,0 +1,5 @@
+interface:
+  display_name: "文字间距读串行"
+  short_description: "自造短段与不同字距 → 记录容易串行的条件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

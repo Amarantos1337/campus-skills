@@ -1,0 +1,5 @@
+interface:
+  display_name: "家庭剧本道具可替换性"
+  short_description: "原创小剧角色与手边物品 → 选可以兼作两角的道具。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#939086"

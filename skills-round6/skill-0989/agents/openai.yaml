@@ -1,0 +1,5 @@
+interface:
+  display_name: "街边报刊亭改用途史"
+  short_description: "公开地图年代与回忆证据 → 区分曾经开业和现时用途。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

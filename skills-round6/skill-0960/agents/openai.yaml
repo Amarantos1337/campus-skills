@@ -1,0 +1,5 @@
+interface:
+  display_name: "电子体温计显示自检"
+  short_description: "厂商手册和开机屏照片 → 指出数字缺段，不解释医学读数。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8E4F77"

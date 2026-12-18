@@ -1,0 +1,5 @@
+interface:
+  display_name: "场地共用例外单"
+  short_description: "双方约定时段和例外 → 分一次性例外和长期冲突。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#715674"

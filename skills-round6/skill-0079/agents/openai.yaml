@@ -1,0 +1,5 @@
+interface:
+  display_name: "车架贴膜撤除记录"
+  short_description: "贴膜使用年限和移除后线索 → 标注留胶位置和补拍点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

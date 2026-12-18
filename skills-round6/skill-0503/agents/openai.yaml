@@ -1,0 +1,5 @@
+interface:
+  display_name: "活动报名手机号最小展示"
+  short_description: "模拟名单与主办分工 → 按岗位生成最小字段视图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

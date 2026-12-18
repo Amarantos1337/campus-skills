@@ -1,0 +1,5 @@
+interface:
+  display_name: "两层筛选条件可见性"
+  short_description: "过滤器和结果总数 → 给隐藏筛选的恢复证据。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

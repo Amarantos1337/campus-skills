@@ -1,0 +1,5 @@
+interface:
+  display_name: "合作桌游可见信息筛选"
+  short_description: "开局规则、玩家手牌公开约定 → 列可言说与不可相互展示内容。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B7492"

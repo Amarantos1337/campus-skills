@@ -1,0 +1,5 @@
+interface:
+  display_name: "车辆长停胎压走向"
+  short_description: "冷态胎压、轮位和环境温度 → 分离季节趋势和单轮异常。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#43A49A"

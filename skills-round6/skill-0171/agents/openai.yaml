@@ -1,0 +1,5 @@
+interface:
+  display_name: "废弃前赠出资格册"
+  short_description: "需让渡物品的功能和破损信息 → 标适合捐赠与应先修。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8592B0"

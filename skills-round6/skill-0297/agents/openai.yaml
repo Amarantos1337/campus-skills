@@ -1,0 +1,5 @@
+interface:
+  display_name: "湿生桌面景观透明窗"
+  short_description: "盖板通风条件与结雾照片 → 找不影响观赏的拍摄时段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

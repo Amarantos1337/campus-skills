@@ -1,0 +1,5 @@
+interface:
+  display_name: "订金发货补差轨迹"
+  short_description: "商家订单里的总额、订金和尾款 → 把实付额变化与订单金额分开。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#39867C"

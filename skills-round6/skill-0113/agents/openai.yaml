@@ -1,0 +1,5 @@
+interface:
+  display_name: "滤网提示提前量估算"
+  short_description: "厂家寿命规则和自有使用时数 → 分开展示建议更换和实际计时。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

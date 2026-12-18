@@ -1,0 +1,5 @@
+interface:
+  display_name: "自提柜开门对象核实"
+  short_description: "自有短信和公开柜号 → 标平台业务名与真实取件点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C6161"

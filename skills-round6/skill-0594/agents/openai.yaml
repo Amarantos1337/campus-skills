@@ -1,0 +1,5 @@
+interface:
+  display_name: "暑期互助签到最小化"
+  short_description: "自填出勤与角色权限 → 按用途留签名或只保次数。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#408599"

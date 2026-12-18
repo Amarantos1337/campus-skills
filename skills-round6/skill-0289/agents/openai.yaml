@@ -1,0 +1,5 @@
+interface:
+  display_name: "水族箱层间温差"
+  short_description: "同一时点不同深度记录 → 显示分层程度和探头不确定性。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4F8062"

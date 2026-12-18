@@ -1,0 +1,5 @@
+interface:
+  display_name: "家具保护膜留临时识别"
+  short_description: "包裹前照片和目的房号 → 输出包裹后仍可辨认的箱签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

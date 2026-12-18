@@ -1,0 +1,5 @@
+interface:
+  display_name: "手势拖拽不可用替代"
+  short_description: "交互稿与核心任务 → 给按钮等价路径清单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#986D95"

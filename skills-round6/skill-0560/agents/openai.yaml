@@ -1,0 +1,5 @@
+interface:
+  display_name: "静音键状态视觉图例"
+  short_description: "桌面应用图标与实际状态 → 分麦克风静音和扬声器静音。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A28BB3"

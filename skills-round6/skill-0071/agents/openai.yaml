@@ -1,0 +1,5 @@
+interface:
+  display_name: "车铃重复声源分辨"
+  short_description: "录音和有人报告方位 → 对比路口的方向辨识。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

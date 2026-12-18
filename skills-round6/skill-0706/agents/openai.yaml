@@ -1,0 +1,5 @@
+interface:
+  display_name: "活页卡角落撕裂路线"
+  short_description: "试样破口图 → 比较打孔变体的可能试验位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8273AF"

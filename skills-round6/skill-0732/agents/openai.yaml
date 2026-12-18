@@ -1,0 +1,5 @@
+interface:
+  display_name: "土地名边界史图"
+  short_description: "公开地图版年和图例 → 标图上实际表示范围，不外推。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A270"

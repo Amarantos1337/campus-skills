@@ -1,0 +1,5 @@
+interface:
+  display_name: "粗盐与细盐匙量对照"
+  short_description: "称重 → 输出同一匙的质量差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87505A"

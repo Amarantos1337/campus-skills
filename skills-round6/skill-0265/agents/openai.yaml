@@ -1,0 +1,5 @@
+interface:
+  display_name: "网球抢七接发核对"
+  short_description: "逐分记载与比赛方规则 → 输出错写的接发顺序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8051A1"

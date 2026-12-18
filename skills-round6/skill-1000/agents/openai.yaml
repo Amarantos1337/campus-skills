@@ -1,0 +1,5 @@
+interface:
+  display_name: "小路清扫后路面材质留档"
+  short_description: "同日不同节点的安全照片 → 分落叶清理和地面翻新变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A4495D"

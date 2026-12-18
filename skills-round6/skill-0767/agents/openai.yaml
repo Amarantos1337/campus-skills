@@ -1,0 +1,5 @@
+interface:
+  display_name: "镜面照度刺眼自评"
+  short_description: "自家摆位与模拟反光 → 标活动时段能换位的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#679C56"

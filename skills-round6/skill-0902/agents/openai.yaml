@@ -1,0 +1,5 @@
+interface:
+  display_name: "期刊合订本缺期说明"
+  short_description: "封面年份和目录 → 标缺期和异常重复。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#785591"

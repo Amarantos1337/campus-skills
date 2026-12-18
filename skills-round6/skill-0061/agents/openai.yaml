@@ -1,0 +1,5 @@
+interface:
+  display_name: "折叠车折后外廓"
+  short_description: "打开及折叠实测 → 核对可进电梯和存放位的方向。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8A6F5B"

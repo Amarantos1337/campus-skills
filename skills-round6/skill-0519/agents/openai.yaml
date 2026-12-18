@@ -1,0 +1,5 @@
+interface:
+  display_name: "转发邮件附件全量提示"
+  short_description: "拟转发副本和附件树 → 列出不在当前正文提及的旧附件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C9169"

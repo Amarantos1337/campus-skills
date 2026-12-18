@@ -1,0 +1,5 @@
+interface:
+  display_name: "商品细纹摩尔纹复拍"
+  short_description: "前后二组试拍 → 归档不同距离的伪纹。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#625BAB"

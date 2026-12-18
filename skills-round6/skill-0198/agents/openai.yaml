@@ -1,0 +1,5 @@
+interface:
+  display_name: "租住押金扣项证据对列"
+  short_description: "对方列项和自存交接件 → 整理分类证据，不作法律结论。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#545D71"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "中位数压扁长尾"
+  short_description: "指标样本 → 出中位数相同但尾部不同的图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2F685E"

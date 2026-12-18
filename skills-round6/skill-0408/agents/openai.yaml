@@ -1,0 +1,5 @@
+interface:
+  display_name: "特征值重复不等同对角化"
+  short_description: "样例矩阵 → 比较几何重数及代数重数。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#916E78"

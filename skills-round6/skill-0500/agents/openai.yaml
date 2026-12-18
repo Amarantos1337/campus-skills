@@ -1,0 +1,5 @@
+interface:
+  display_name: "拼写变体共存副本"
+  short_description: "原件目录与拼写候选 → 展示少字重影的资料对，不自动合并。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4562A8"

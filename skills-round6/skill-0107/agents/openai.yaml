@@ -1,0 +1,5 @@
+interface:
+  display_name: "扫地机器人地毯卷边"
+  short_description: "清扫前后地毯轮廓图 → 标记可重复被卷起的角。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

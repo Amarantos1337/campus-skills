@@ -1,0 +1,5 @@
+interface:
+  display_name: "滤纸折边出水偏移"
+  short_description: "各试冲的水线和中心标记 → 记录是否总向同一侧偏。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3E638B"

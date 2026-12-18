@@ -1,0 +1,5 @@
+interface:
+  display_name: "空气循环扇进出风辨识"
+  short_description: "常温风向测试和家具位置 → 画不误把回流当直吹的平面图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#A069A5"

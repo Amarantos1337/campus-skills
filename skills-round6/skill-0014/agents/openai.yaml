@@ -1,0 +1,5 @@
+interface:
+  display_name: "家庭影像寄存分配"
+  short_description: "相册来源和继承人意愿 → 区分原件保管与复制件领取。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#2D4650"
