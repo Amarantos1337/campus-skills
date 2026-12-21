@@ -1,0 +1,5 @@
+interface:
+  display_name: "提示音与正式对话混淆定增"
+  short_description: "原创离线样题 → 播放前分界提示。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#69598F"

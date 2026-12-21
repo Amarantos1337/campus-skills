@@ -1,0 +1,5 @@
+interface:
+  display_name: "捆束标志扣通用尺寸"
+  short_description: "手工测量与板材零件 → 可共享扣环。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9E7EAC"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "活动清运重量双向记录"
+  short_description: "交付单与定线称重 → 各材料偏差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9E7EAC"

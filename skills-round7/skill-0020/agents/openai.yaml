@@ -1,0 +1,5 @@
+interface:
+  display_name: "字体更新排版回归单"
+  short_description: "新旧字库同段输出 → 新增换行的位置与原因。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#30404E"

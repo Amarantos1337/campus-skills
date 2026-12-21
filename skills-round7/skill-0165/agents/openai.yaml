@@ -1,0 +1,5 @@
+interface:
+  display_name: "家谱誊抄原字定位"
+  short_description: "原页裁图和誊本 → 异字回溯坐标页。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#888856"

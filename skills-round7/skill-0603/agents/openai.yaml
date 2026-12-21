@@ -1,0 +1,5 @@
+interface:
+  display_name: "贴图翻面导致文字反印"
+  short_description: "UV 展图和渲染照 → 反印材料号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#46A6A4"

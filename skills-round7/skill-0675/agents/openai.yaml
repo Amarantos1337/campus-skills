@@ -1,0 +1,5 @@
+interface:
+  display_name: "棱镜色带对齐点位图"
+  short_description: "课堂棱镜投影与参照尺 → 色阶标线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#75A58B"

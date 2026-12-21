@@ -1,0 +1,5 @@
+interface:
+  display_name: "政区撤并后历史数据标签"
+  short_description: "公开年份及地区 → 原范围和新范围双列。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A472"

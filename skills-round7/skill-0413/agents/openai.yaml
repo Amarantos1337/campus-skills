@@ -1,0 +1,5 @@
+interface:
+  display_name: "日历显示用日月序互换"
+  short_description: "样本和预期日期 → 歧义值列表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#648462"

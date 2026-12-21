@@ -1,0 +1,5 @@
+interface:
+  display_name: "批发价阶梯与单价表矛盾"
+  short_description: "阶梯折扣和样单 → 最早显矛盾的数量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3A5AA8"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "虚拟星空字幕有效仰角测试"
+  short_description: "字幕位置与座席仰角 → 需要下移的句段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9A8A88"

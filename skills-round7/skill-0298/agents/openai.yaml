@@ -1,0 +1,5 @@
+interface:
+  display_name: "剧场座席无扩声位置卡"
+  short_description: "听评和距离 → 低可懂度的席区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#768694"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "听证材料修改年份遮蔽核对"
+  short_description: "原公告与更新稿 → 存疑时间字段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9F5FB5"

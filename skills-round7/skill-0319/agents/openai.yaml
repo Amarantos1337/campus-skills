@@ -1,0 +1,5 @@
+interface:
+  display_name: "相框里面演员代照授权索引"
+  short_description: "素材许可及镜头 → 可使用场次。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BABB1"

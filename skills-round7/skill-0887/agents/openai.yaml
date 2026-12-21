@@ -1,0 +1,5 @@
+interface:
+  display_name: "临时借坐休息椅误作队伍隔断"
+  short_description: "实地许可观察与匿名行为 → 建议改摆的角。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C7C7A"

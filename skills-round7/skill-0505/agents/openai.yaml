@@ -1,0 +1,5 @@
+interface:
+  display_name: "灯光下近似服色分组"
+  short_description: "对比样片与演员站位 → 串衣风险格。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8D5D83"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "过期印花是否不能用说明稿"
+  short_description: "官方有效期条款和票样 → 明确来源的引用卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F7F55"

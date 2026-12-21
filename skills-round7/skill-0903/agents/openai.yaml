@@ -1,0 +1,5 @@
+interface:
+  display_name: "双语药箱仅物流标签复核"
+  short_description: "空箱标签和维护分类 → 需问管理员的存放说明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A197"

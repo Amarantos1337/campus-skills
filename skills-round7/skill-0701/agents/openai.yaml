@@ -1,0 +1,5 @@
+interface:
+  display_name: "首日封盖销地区校对"
+  short_description: "公开封照与目录 → 地名不符图录。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F7F55"

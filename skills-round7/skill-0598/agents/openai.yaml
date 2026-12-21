@@ -1,0 +1,5 @@
+interface:
+  display_name: "疏散演练提示词疑似客梯"
+  short_description: "官方演练稿件 → 误以为能坐普通客梯的句。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#818187"

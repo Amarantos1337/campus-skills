@@ -1,0 +1,5 @@
+interface:
+  display_name: "谷物烘焙程度颜色盲判复核"
+  short_description: "图片和实际味感 → 颜色相同风味不同例。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4B7B61"

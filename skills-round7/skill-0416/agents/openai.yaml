@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧行政时区变更说明卡"
+  short_description: "权威历史资料和日期 → 本地解释脚注。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#648462"

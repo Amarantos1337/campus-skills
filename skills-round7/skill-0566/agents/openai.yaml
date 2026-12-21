@@ -1,0 +1,5 @@
+interface:
+  display_name: "笛孔记谱颜色映射"
+  short_description: "已授权谱例和教学图 → 无色读谱版。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C5C6A"

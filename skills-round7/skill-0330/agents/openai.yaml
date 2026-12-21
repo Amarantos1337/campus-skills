@@ -1,0 +1,5 @@
+interface:
+  display_name: "物品外形与颜色词替换"
+  short_description: "许可界面样图和说明 → 非色彩线索版本。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#70605E"

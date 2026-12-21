@@ -1,0 +1,5 @@
+interface:
+  display_name: "征集素材受邀和自投区分"
+  short_description: "公开投递规则和授权条款 → 类别说明稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8656B4"

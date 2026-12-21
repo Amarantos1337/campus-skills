@@ -1,0 +1,5 @@
+interface:
+  display_name: "商号旧址多城同名串访"
+  short_description: "商号目录和地名 → 候选共存表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A472"

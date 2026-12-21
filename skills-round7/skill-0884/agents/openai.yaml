@@ -1,0 +1,5 @@
+interface:
+  display_name: "琴键座椅凸起无名部件"
+  short_description: "部件图及触感位置 → 坐起时碰到的边。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C7C7A"

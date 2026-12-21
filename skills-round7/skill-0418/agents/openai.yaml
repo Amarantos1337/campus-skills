@@ -1,0 +1,5 @@
+interface:
+  display_name: "工时只有起点没有时间制式"
+  short_description: "记录和上下班说明 → 需补充上午下午项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#648462"

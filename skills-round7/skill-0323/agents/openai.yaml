@@ -1,0 +1,5 @@
+interface:
+  display_name: "支线称谓熟悉度连贯"
+  short_description: "关系值及称呼分支 → 过早亲昵称谓位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#70605E"

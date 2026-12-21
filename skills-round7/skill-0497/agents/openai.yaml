@@ -1,0 +1,5 @@
+interface:
+  display_name: "玻璃颜色造崖高低对比"
+  short_description: "干缸背景与实拍线 → 两套视觉稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#58A866"

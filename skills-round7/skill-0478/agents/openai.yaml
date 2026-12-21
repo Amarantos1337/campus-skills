@@ -1,0 +1,5 @@
+interface:
+  display_name: "书店书目不同译本混列"
+  short_description: "ISBN 及说法 → 统一作品与分版著录。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9383B9"

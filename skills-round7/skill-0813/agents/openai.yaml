@@ -1,0 +1,5 @@
+interface:
+  display_name: "机器人讲解停顿识别儿童问句"
+  short_description: "公开研究样例和演示时码 → 提示不误打断的窗口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

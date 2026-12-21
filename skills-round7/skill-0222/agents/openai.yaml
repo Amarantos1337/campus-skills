@@ -1,0 +1,5 @@
+interface:
+  display_name: "鸟蛋模型明暗误看卡"
+  short_description: "复制品与多角度灯样 → 真正色斑位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "爪印示范模型方向谜题"
+  short_description: "足迹拓印与地面朝向 → 分步答案卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

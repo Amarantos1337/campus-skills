@@ -1,0 +1,5 @@
+interface:
+  display_name: "错位滚动字幕回读"
+  short_description: "屏录与稿件 → 被滚出画面前读不完的句段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#59896F"

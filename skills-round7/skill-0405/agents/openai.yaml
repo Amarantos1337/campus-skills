@@ -1,0 +1,5 @@
+interface:
+  display_name: "年末周号旧年归属"
+  short_description: "日期和周定义 → 跨年份刊期表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#648462"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "多邮戳一封时间戳顺序"
+  short_description: "原件戳记与转寄字 → 事件链缺口。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F7F55"

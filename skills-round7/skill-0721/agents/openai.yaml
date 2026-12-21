@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧街坊纸图皱折形变预告"
+  short_description: "图角与参考点 → 不可靠区着色图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A472"

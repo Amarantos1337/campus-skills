@@ -1,0 +1,5 @@
+interface:
+  display_name: "可变字体轴碰撞探针"
+  short_description: "轴取值与样本文本 → 字形挤压位置图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#30404E"

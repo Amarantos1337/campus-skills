@@ -1,0 +1,5 @@
+interface:
+  display_name: "法语引号与原引文边界"
+  short_description: "标牌文字、短授权片段 → 引号闭合位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A197"

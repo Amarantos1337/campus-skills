@@ -1,0 +1,5 @@
+interface:
+  display_name: "处方以外自费服务双收据识读"
+  short_description: "脱敏收据 → 重复计入金额。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#826290"

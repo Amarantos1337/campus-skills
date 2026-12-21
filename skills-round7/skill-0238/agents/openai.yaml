@@ -1,0 +1,5 @@
+interface:
+  display_name: "自然史展签俗名同指"
+  short_description: "多地俗名及馆方学名表 → 互查索引。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "字形轮廓闭合缺口标注"
+  short_description: "轮廓节点 → 未闭合曲线与缺口坐标。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#30404E"

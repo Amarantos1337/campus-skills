@@ -1,0 +1,5 @@
+interface:
+  display_name: "节拍接龙临界等待测量"
+  short_description: "每人入拍时间及节奏 → 首个失稳拍。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6AAA98"

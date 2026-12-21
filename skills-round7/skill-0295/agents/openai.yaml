@@ -1,0 +1,5 @@
+interface:
+  display_name: "表演边台口音遮蔽草图"
+  short_description: "素台录音与装饰构件 → 有无构件的试听对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#768694"

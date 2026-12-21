@@ -1,0 +1,5 @@
+interface:
+  display_name: "交付成片台词淡入起字检查"
+  short_description: "对白干音与导出片 → 淡入使首字消失的时码。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#46A6A4"

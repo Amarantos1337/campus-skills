@@ -1,0 +1,5 @@
+interface:
+  display_name: "折射水杯吸管影位置读图"
+  short_description: "填水刻度和图片 → 判断真假弯折课堂卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#75A58B"

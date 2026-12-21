@@ -1,0 +1,5 @@
+interface:
+  display_name: "国际邮件透明窗口不显城市"
+  short_description: "封面版稿和折线 → 需要上移的地址字段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F7F55"

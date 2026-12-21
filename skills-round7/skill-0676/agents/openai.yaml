@@ -1,0 +1,5 @@
+interface:
+  display_name: "幻灯投影圆斑偏置测点"
+  short_description: "载片居中量与边亮 → 机械装偏疑点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#75A58B"

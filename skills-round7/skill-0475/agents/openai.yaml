@@ -1,0 +1,5 @@
+interface:
+  display_name: "双关译文可保留二义矩阵"
+  short_description: "原句与多个译句 → 意义损失星图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9383B9"

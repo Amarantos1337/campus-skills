@@ -1,0 +1,5 @@
+interface:
+  display_name: "沾亮片衣服混入素衣发现"
+  short_description: "整理前后照片 → 需单独封装的箱组。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8D5D83"

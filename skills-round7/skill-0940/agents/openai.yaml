@@ -1,0 +1,5 @@
+interface:
+  display_name: "选用照片命名带未授权身份"
+  short_description: "脱敏路径样例和导出规则 → 可迁移文件名。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8656B4"

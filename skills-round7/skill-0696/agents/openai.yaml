@@ -1,0 +1,5 @@
+interface:
+  display_name: "货摊交界共用排水口邻位图"
+  short_description: "公开平面和可见设备 → 清扫责任讨论图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3A5AA8"

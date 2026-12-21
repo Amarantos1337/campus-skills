@@ -1,0 +1,5 @@
+interface:
+  display_name: "图形螺旋放大仍对齐不到刻点"
+  short_description: "自制整点图样和缩放中心 → 偏置反例动画序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#80A07E"

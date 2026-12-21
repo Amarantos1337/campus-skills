@@ -1,0 +1,5 @@
+interface:
+  display_name: "手语译员换班无声提示序列"
+  short_description: "节目单和换人信号 → 后台提示页。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#59896F"

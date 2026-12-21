@@ -1,0 +1,5 @@
+interface:
+  display_name: "餐盒密封条放反辅助图"
+  short_description: "密封圈截面及放置顺序 → 反装截面提醒。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7D93"

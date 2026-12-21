@@ -1,0 +1,5 @@
+interface:
+  display_name: "冷藏包装称重减量来源"
+  short_description: "封箱前后总重、空箱与冰袋记录 → 区分漏液、称重差和蒸发的复核表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7D93"

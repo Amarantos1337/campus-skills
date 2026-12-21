@@ -1,0 +1,5 @@
+interface:
+  display_name: "一层贯通门双侧出门分界"
+  short_description: "梯厅图和开门序列 → 通往错误侧的情境。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#818187"

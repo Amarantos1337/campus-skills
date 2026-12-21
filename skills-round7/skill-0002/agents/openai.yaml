@@ -1,0 +1,5 @@
+interface:
+  display_name: "缺字回退视觉断层分析"
+  short_description: "字体链与混排语料 → 基线断层逐字表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#30404E"

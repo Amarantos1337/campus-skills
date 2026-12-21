@@ -1,0 +1,5 @@
+interface:
+  display_name: "分组滚动出发时间参照卡"
+  short_description: "组别与比赛表 → 首尾队伍时差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#92A2B0"

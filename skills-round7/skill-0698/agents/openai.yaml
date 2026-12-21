@@ -1,0 +1,5 @@
+interface:
+  display_name: "临时搬迁标识是否指回老址"
+  short_description: "新旧地图与立牌 → 方向纠偏表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3A5AA8"

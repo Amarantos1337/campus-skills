@@ -1,0 +1,5 @@
+interface:
+  display_name: "钥匙道具锁孔对照"
+  short_description: "道具图和开门动作 → 道具误配镜头。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BABB1"

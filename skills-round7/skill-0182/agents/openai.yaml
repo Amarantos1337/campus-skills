@@ -1,0 +1,5 @@
+interface:
+  display_name: "旋钮挡位逆序读数图"
+  short_description: "分度数据和步进事件 → 反向突跳表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4DAD73"

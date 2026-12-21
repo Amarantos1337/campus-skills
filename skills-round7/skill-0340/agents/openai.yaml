@@ -1,0 +1,5 @@
+interface:
+  display_name: "模拟城市地址译名交叉表"
+  short_description: "行政虚构地名与各译版 → 漏改宣传物。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#70605E"

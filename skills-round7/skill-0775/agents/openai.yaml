@@ -1,0 +1,5 @@
+interface:
+  display_name: "带展墙胶挂物封装限制"
+  short_description: "原厂参数与拆后样照 → 不可直接叠放区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9E7EAC"

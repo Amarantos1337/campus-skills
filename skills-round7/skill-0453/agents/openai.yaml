@@ -1,0 +1,5 @@
+interface:
+  display_name: "搬家互助宣传卡折叠配额"
+  short_description: "可搬纸箱、货梯限制 → 分批搬运说明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5E5E9C"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "便当托盘倾倒汤汁路径"
+  short_description: "空台模拟有色液 → 可能漏到的舱位图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7D93"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "电梯广告黑场率核样"
+  short_description: "样屏录像与时码 → 未播放的素材序号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B5B51"

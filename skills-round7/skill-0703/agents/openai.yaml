@@ -1,0 +1,5 @@
+interface:
+  display_name: "邮票齿距双边测量页"
+  short_description: "授权扫描比例及点位 → 左右齿距列表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F7F55"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "水壶钢印隐藏可回收字段"
+  short_description: "外盒和壶身局部照片 → 采购验收字段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7D93"

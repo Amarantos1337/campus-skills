@@ -1,0 +1,5 @@
+interface:
+  display_name: "多媒体点位音标签同号冲突"
+  short_description: "安装报告和站点表 → 需更新号牌的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

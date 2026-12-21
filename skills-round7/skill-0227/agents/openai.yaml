@@ -1,0 +1,5 @@
+interface:
+  display_name: "翻模纹理阴阳对照板"
+  short_description: "原型与翻模照 → 反转纹理表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

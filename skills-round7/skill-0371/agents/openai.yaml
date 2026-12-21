@@ -1,0 +1,5 @@
+interface:
+  display_name: "桌上课件半边垂幕切字"
+  short_description: "各坐席照片和画面 → 丢掉文字的座位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6AAA98"

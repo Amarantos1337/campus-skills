@@ -1,0 +1,5 @@
+interface:
+  display_name: "多口述学徒传承链"
+  short_description: "授权转录及年代 → 争议边显式标注的关系图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#888856"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "服装假血状态连续照"
+  short_description: "合法道具静帧 → 污迹顺序卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8D5D83"

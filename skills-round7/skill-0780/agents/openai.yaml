@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧横幅改收纳袋袋口图"
+  short_description: "授权材料尺寸及吊点 → 避破孔打版线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9E7EAC"

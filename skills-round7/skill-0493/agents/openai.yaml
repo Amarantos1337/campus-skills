@@ -1,0 +1,5 @@
+interface:
+  display_name: "定制盖板配件共享点"
+  short_description: "排孔图与品牌手册 → 可共件候选。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#58A866"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "扩展汉字豆腐块样本库"
+  short_description: "乱码截图和原始文本 → 最小测试句。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#30404E"

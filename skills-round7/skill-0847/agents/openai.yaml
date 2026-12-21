@@ -1,0 +1,5 @@
+interface:
+  display_name: "赛事路口汇合自愿指引图"
+  short_description: "批准观赛区与开放点 → 不越线会合点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#92A2B0"

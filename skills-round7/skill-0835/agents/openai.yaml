@@ -1,0 +1,5 @@
+interface:
+  display_name: "错拿礼品水杯标记组合"
+  short_description: "同款杯图、颜色及贴号 → 无需姓名可辨组合。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7D93"

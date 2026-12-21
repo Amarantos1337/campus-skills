@@ -1,0 +1,5 @@
+interface:
+  display_name: "积木塔倒塌前后分包"
+  short_description: "静态堆形及实际散落编号 → 恢复顺序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BABB1"

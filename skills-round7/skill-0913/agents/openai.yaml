@@ -1,0 +1,5 @@
+interface:
+  display_name: "英译 service door 被当顾客门"
+  short_description: "服务入口示意与文案 → 明确授权的替代短词。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A197"

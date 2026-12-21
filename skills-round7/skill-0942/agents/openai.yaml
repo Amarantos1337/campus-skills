@@ -1,0 +1,5 @@
+interface:
+  display_name: "瓶装果醋陈列是否暗示功效"
+  short_description: "商品通用标签及拟稿 → 删掉健康暗示版。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4B7B61"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "玻璃踏步通透性认知样图"
+  short_description: "脚印记录和照明 → 边界提示示意。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#768694"

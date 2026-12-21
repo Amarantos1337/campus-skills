@@ -1,0 +1,5 @@
+interface:
+  display_name: "果箱不同开窗形状可见度"
+  short_description: "样箱装填照片 → 看不见破果的角度。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7CAC5A"

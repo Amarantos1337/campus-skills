@@ -1,0 +1,5 @@
+interface:
+  display_name: "山站售票处与检票处拆标"
+  short_description: "公开场地图 → 按动线排序的地标。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#416177"

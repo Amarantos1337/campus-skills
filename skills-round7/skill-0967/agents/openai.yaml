@@ -1,0 +1,5 @@
+interface:
+  display_name: "取中位数和高峰位置不重合"
+  short_description: "自编两组小分布及目标问题 → 中位数相同而峰位不同的科普卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#80A07E"

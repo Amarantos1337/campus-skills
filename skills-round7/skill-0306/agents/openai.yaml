@@ -1,0 +1,5 @@
+interface:
+  display_name: "饰品左右手切换审片"
+  short_description: "道具清单与静帧 → 换手连续性疑点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BABB1"

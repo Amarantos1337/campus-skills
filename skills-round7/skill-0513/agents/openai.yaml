@@ -1,0 +1,5 @@
+interface:
+  display_name: "双人戏服谁先穿顺序"
+  short_description: "更衣窗、人员和穿搭依赖 → 动作排程。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8D5D83"

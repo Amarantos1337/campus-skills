@@ -1,0 +1,5 @@
+interface:
+  display_name: "采访使用化名后的引号识别"
+  short_description: "记者已脱敏授权稿 → 可能误认真实姓名的部位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8656B4"

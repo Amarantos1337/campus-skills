@@ -1,0 +1,5 @@
+interface:
+  display_name: "靠墙设施安静候位动线重叠"
+  short_description: "现场走线和椅宽 → 容易误占出口段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C7C7A"

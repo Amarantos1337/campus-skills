@@ -1,0 +1,5 @@
+interface:
+  display_name: "志愿签到长短班对账"
+  short_description: "非公开签到委托表、岗位间隔 → 漏交接时槽。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#92A2B0"

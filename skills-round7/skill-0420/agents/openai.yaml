@@ -1,0 +1,5 @@
+interface:
+  display_name: "相对日期转载消歧"
+  short_description: "发稿日及“明天”字样 → 绝对日期校稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#648462"

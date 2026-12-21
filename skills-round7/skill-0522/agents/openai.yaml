@@ -1,0 +1,5 @@
+interface:
+  display_name: "场线白灰鞋底拖痕区"
+  short_description: "场地照片及步线 → 边线模糊区面积。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5282A0"

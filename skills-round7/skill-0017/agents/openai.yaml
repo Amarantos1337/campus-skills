@@ -1,0 +1,5 @@
+interface:
+  display_name: "竖排注音列侧核验"
+  short_description: "竖版样页与注音稿 → 左右侧错误位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#30404E"

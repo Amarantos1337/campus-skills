@@ -1,0 +1,5 @@
+interface:
+  display_name: "镜片有机材擦干水痕"
+  short_description: "批准清洁模拟 → 干后不能辨认的印。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#75A58B"

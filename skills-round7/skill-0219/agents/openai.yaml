@@ -1,0 +1,5 @@
+interface:
+  display_name: "借书设备付款码误用声明"
+  short_description: "演示截图和正确入口 → 误认路径卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#826290"

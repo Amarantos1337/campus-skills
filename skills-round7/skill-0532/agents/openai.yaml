@@ -1,0 +1,5 @@
+interface:
+  display_name: "跑跳垫移位参照尺"
+  short_description: "训练前后地面点 → 多移厘米表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5282A0"

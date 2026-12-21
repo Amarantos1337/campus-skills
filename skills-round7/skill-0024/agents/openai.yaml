@@ -1,0 +1,5 @@
+interface:
+  display_name: "触读换乘图断点补缝"
+  short_description: "线路凸点和交汇点 → 误判断开的路径。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#65656B"

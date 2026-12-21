@@ -1,0 +1,5 @@
+interface:
+  display_name: "包装封套内侧纸屑迁移"
+  short_description: "拆箱三时点照片 → 掉屑来源候选。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#57575D"

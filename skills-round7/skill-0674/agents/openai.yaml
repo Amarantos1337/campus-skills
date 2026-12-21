@@ -1,0 +1,5 @@
+interface:
+  display_name: "透明隔离板边缘粘补缺口"
+  short_description: "维修记录和厂家处理级别 → 通过与返送的板号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#75A58B"

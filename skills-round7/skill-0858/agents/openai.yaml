@@ -1,0 +1,5 @@
+interface:
+  display_name: "装备寄存袋绑带与取件次序"
+  short_description: "袋号与候场区 → 低等待取回顺序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#92A2B0"

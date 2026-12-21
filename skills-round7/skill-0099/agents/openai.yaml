@@ -1,0 +1,5 @@
+interface:
+  display_name: "岸线海浪泡沫影像掩膜样表"
+  short_description: "浪花照片和人为框选 → 对比掩膜标注。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#946452"

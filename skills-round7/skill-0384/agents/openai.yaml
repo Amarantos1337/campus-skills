@@ -1,0 +1,5 @@
+interface:
+  display_name: "道路工程占道图左转影响"
+  short_description: "公开导改图和转向关系 → 临时禁行表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9F5FB5"

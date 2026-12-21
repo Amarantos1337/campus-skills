@@ -1,0 +1,5 @@
+interface:
+  display_name: "分屏辩论同时举牌去重"
+  short_description: "录像与队牌序号 → 重复占位帧。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#40806E"

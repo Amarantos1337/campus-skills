@@ -1,0 +1,5 @@
+interface:
+  display_name: "带邮资标签退件处理流"
+  short_description: "授权退件样例及自有记录 → 常见退件节点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F7F55"

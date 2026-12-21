@@ -1,0 +1,5 @@
+interface:
+  display_name: "儿童模式非暴力替换文本"
+  short_description: "年龄模式和词条关联 → 未替换引用表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#70605E"

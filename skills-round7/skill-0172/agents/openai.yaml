@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧照背面阴阳稿对齐"
+  short_description: "正背两张扫描及角点 → 双面联动索引。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#888856"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "手摇音乐盒转速音高关系"
+  short_description: "录音和转速记录 → 慢摇音准变化。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#35857B"

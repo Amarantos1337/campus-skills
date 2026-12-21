@@ -1,0 +1,5 @@
+interface:
+  display_name: "转场颜色管理跨软件对读"
+  short_description: "两端色块取样 → 被改写色值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#46A6A4"

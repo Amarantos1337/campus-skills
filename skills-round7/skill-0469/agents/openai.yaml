@@ -1,0 +1,5 @@
+interface:
+  display_name: "碑刻残片排版不拼断"
+  short_description: "合法照片与编号 → 保留不相连的候选。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9383B9"

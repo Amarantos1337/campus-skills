@@ -1,0 +1,5 @@
+interface:
+  display_name: "转角橱窗双路行人不同故事"
+  short_description: "街角照片与样品位置 → 两侧首焦点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87A7BD"

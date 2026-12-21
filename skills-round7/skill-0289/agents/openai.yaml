@@ -1,0 +1,5 @@
+interface:
+  display_name: "风口帘布烘托摇摆分级"
+  short_description: "位置、图像序列 → 换底边固定点范围。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#768694"

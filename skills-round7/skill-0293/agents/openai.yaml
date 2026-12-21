@@ -1,0 +1,5 @@
+interface:
+  display_name: "展厅引导灯与藏品投影串光"
+  short_description: "灯位、照射区和墙色 → 串光边缘图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#768694"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "排印旧“之”代词语义索引"
+  short_description: "分段短文及注释 → 代称关系表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9383B9"

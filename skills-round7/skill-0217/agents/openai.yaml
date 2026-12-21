@@ -1,0 +1,5 @@
+interface:
+  display_name: "电子回单与平台归属页对标"
+  short_description: "脱敏回单抬头及下载入口截图 → 证据链缺失的回单字段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#826290"

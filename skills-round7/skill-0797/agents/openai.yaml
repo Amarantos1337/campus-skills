@@ -1,0 +1,5 @@
+interface:
+  display_name: "硬壳笔套夹带衣料试样"
+  short_description: "夹力、厚度和照片 → 携带组合说明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#63A359"

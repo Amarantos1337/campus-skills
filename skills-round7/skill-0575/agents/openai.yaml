@@ -1,0 +1,5 @@
+interface:
+  display_name: "双演示动态乐谱手眼验证"
+  short_description: "录音、书页及演奏动作 → 错配小节。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C5C6A"

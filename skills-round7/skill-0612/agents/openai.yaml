@@ -1,0 +1,5 @@
+interface:
+  display_name: "演员实拍和替身影子衔接"
+  short_description: "静止帧和光线箭头 → 影子脱接处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#46A6A4"

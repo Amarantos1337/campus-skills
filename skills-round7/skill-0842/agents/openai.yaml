@@ -1,0 +1,5 @@
+interface:
+  display_name: "挂号码布别针遮住条码"
+  short_description: "样品与安装位 → 可读区域标框。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#92A2B0"

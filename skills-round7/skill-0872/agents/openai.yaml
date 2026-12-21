@@ -1,0 +1,5 @@
+interface:
+  display_name: "跨箱配件多余空段占比"
+  short_description: "成套箱配件与标准装配 → 多余混包件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#57575D"

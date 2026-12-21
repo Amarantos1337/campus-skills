@@ -1,0 +1,5 @@
+interface:
+  display_name: "星座连线文化图层互译"
+  short_description: "两套传统连线和共同星号 → 可切换连接表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9A8A88"

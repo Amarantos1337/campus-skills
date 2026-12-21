@@ -1,0 +1,5 @@
+interface:
+  display_name: "反复默读标点忽略复盘"
+  short_description: "演练录音和纸面断句 → 实际呼吸点对比。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#69598F"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "屏显字体像素跳变采样"
+  short_description: "整数与分数缩放截图 → 笔画跳变尺寸。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#30404E"

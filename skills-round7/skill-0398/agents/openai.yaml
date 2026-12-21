@@ -1,0 +1,5 @@
+interface:
+  display_name: "居委调解案例事实去角色化"
+  short_description: "允许发布的匿名案例 → 不反推个人的摘要。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9F5FB5"

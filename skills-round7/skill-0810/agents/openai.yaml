@@ -1,0 +1,5 @@
+interface:
+  display_name: "录音剧场返场保留声尾"
+  short_description: "结束音乐和致谢间隔 → 剪接不突兀区段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

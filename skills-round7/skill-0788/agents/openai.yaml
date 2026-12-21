@@ -1,0 +1,5 @@
+interface:
+  display_name: "老式打字机字锤受力图"
+  short_description: "馆方资料和非危险演示照片 → 打印相同字的对比。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#63A359"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "断层剖面图单方向位移示意"
+  short_description: "层线图与两盘位置 → 偏移量注释图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5FAFA5"

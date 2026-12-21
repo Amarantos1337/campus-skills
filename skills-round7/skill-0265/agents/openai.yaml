@@ -1,0 +1,5 @@
+interface:
+  display_name: "街市午休空挡路书"
+  short_description: "公开营业时段与步行距离 → 候补停靠点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#416177"

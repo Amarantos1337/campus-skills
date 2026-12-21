@@ -1,0 +1,5 @@
+interface:
+  display_name: "伞面小模型受光镜扣材料"
+  short_description: "低能量教具模型和角度 → 运动前后对照图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#45559B"

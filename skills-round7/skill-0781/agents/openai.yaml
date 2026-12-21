@@ -1,0 +1,5 @@
+interface:
+  display_name: "旧铅字穿杆版字序复原"
+  short_description: "许可影像和已知印面 → 镜向复原草稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#63A359"

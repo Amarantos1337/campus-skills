@@ -1,0 +1,5 @@
+interface:
+  display_name: "借用乐器取件认领板"
+  short_description: "公开器材型号与匿名预约 → 按归还时槽提示。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C5C6A"

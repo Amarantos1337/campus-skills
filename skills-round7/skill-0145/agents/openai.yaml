@@ -1,0 +1,5 @@
+interface:
+  display_name: "托盘余高与多层放置初算"
+  short_description: "已核准承重和箱型尺寸 → 低利用率层。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5363A9"

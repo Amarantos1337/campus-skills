@@ -1,0 +1,5 @@
+interface:
+  display_name: "会议厅签名屏非在门外显示"
+  short_description: "闸点和公开日程 → 隐私提示区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B5B51"

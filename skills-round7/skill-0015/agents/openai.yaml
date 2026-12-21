@@ -1,0 +1,5 @@
+interface:
+  display_name: "组合音标叠置剖面"
+  short_description: "组合字符和出口字体 → 遮挡边框图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#30404E"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸制标本侧视剪影谜底"
+  short_description: "平面图与实物侧片 → 翻折显形稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

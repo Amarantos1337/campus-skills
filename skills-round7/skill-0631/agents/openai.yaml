@@ -1,0 +1,5 @@
+interface:
+  display_name: "列车动态路线屏红点污染对比"
+  short_description: "截图与官方停站图 → 指错下一站的画面。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B5B51"

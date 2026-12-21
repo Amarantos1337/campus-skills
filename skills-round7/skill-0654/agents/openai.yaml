@@ -1,0 +1,5 @@
+interface:
+  display_name: "对页阅读视线跳越失败"
+  short_description: "匿名点位标注和数列 → 优先移动的元素。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#40806E"

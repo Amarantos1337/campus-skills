@@ -1,0 +1,5 @@
+interface:
+  display_name: "室外看板夜间余辉对照"
+  short_description: "关屏后照片和时间 → 前一画面消失时长。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B5B51"

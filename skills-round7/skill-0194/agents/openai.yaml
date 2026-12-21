@@ -1,0 +1,5 @@
+interface:
+  display_name: "单手复合快捷组合复核"
+  short_description: "可达范围与常用命令 → 非重复可达映射。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4DAD73"

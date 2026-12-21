@@ -1,0 +1,5 @@
+interface:
+  display_name: "能吃包装测试描绘边界"
+  short_description: "商家公开说明和实物图 → 是否为可食层区分。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4B7B61"

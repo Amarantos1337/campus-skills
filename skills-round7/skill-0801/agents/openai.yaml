@@ -1,0 +1,5 @@
+interface:
+  display_name: "随展音轨长度与座位转圈比"
+  short_description: "语言轨、步速采样 → 听得完的座圈。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

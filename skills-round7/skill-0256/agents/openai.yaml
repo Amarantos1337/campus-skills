@@ -1,0 +1,5 @@
+interface:
+  display_name: "分类购物筐混货复位卡"
+  short_description: "误放物记录 → 人工快速复位路线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7CAC5A"

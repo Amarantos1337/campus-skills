@@ -1,0 +1,5 @@
+interface:
+  display_name: "滚轮返向脉冲样本对照"
+  short_description: "连续滚动日志和手指方向 → 反跳次数。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4DAD73"

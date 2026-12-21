@@ -1,0 +1,5 @@
+interface:
+  display_name: "替代料拣出待审核隔离表"
+  short_description: "主料与候选料及单据 → 冻结箱号标签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5363A9"

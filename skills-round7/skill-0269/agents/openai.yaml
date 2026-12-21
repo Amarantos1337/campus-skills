@@ -1,0 +1,5 @@
+interface:
+  display_name: "借用城市雨伞归还点配对"
+  short_description: "站点、营业时间和线路 → 归还替补卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#416177"

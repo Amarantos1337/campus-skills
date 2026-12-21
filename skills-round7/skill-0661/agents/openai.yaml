@@ -1,0 +1,5 @@
+interface:
+  display_name: "亚克力光导侧漏照明卡"
+  short_description: "阶梯亮度照片 → 光斑漏出边线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#75A58B"

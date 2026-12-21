@@ -1,0 +1,5 @@
+interface:
+  display_name: "签售作者换笔插空"
+  short_description: "签名速度和见面节点 → 备笔空槽。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#40806E"

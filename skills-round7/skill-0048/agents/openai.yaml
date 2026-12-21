@@ -1,0 +1,5 @@
+interface:
+  display_name: "小天体动图运动方向标注"
+  short_description: "序列帧坐标与时间 → 相对背景的方向图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9A8A88"

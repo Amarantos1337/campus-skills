@@ -1,0 +1,5 @@
+interface:
+  display_name: "透明罐内反射隐藏碎片量"
+  short_description: "授权产品照片和称量 → 照片不宜判断段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4B7B61"

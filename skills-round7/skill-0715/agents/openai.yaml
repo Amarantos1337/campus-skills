@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸质挂号签取件记录去名"
+  short_description: "签名条和规则 → 仅展示时间和地点代码。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F7F55"

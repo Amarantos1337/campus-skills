@@ -1,0 +1,5 @@
+interface:
+  display_name: "顶棚滚球阴影判读"
+  short_description: "白天可公开视频和灯位 → 遮光时段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5282A0"

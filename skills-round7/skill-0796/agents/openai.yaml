@@ -1,0 +1,5 @@
+interface:
+  display_name: "字译缩写倒置猜字小游戏"
+  short_description: "课堂挑选匿名写迹 → 去歧义揭晓卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#63A359"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "同温材料伸缩读数补偿"
+  short_description: "样件、温度和供应商系数 → 校正及不确定值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#99A97F"

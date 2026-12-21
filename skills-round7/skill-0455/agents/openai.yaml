@@ -1,0 +1,5 @@
+interface:
+  display_name: "共享温度计借还清洁记录"
+  short_description: "非医疗器具和消毒完成时点 → 待维护列表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5E5E9C"

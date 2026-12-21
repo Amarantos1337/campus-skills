@@ -1,0 +1,5 @@
+interface:
+  display_name: "海边观景台浪花遮窗频度"
+  short_description: "公开观景窗朝向和授权实拍帧 → 各窗格视野遮挡时长。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#946452"

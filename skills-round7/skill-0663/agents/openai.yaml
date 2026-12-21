@@ -1,0 +1,5 @@
+interface:
+  display_name: "玻璃贴边纤维定向判读"
+  short_description: "清洁后微距与布号 → 易掉屑材料组。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#75A58B"

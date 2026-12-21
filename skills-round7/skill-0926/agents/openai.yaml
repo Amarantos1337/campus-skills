@@ -1,0 +1,5 @@
+interface:
+  display_name: "作者网名公开与本名并排误用"
+  short_description: "署名选择和版样 → 只留授权称呼的标题。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8656B4"

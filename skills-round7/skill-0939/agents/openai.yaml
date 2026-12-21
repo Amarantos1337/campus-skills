@@ -1,0 +1,5 @@
+interface:
+  display_name: "镜框玻璃反射路人遮罩定位"
+  short_description: "获准图片局部 → 不遮主题的匿名区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8656B4"

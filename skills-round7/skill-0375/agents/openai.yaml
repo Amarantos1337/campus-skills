@@ -1,0 +1,5 @@
+interface:
+  display_name: "两组用色词理解差异"
+  short_description: "匿名联想与色卡编号 → 不用抽象颜色词的标签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6AAA98"

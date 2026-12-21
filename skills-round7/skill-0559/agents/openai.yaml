@@ -1,0 +1,5 @@
+interface:
+  display_name: "快闪塔式货架被低货堆挡"
+  short_description: "临时货位及摄像视角 → 关键展件抬升建议。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87A7BD"

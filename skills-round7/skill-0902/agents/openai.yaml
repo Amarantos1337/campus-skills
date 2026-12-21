@@ -1,0 +1,5 @@
+interface:
+  display_name: "博物馆房号介词前后关系"
+  short_description: "官方地图与译文 → “对面/隔壁”误译列表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A197"

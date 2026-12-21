@@ -1,0 +1,5 @@
+interface:
+  display_name: "自助窗口“双层柜”的层歧"
+  short_description: "结构图与提示文 → 从上数或从下数的替代。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A197"

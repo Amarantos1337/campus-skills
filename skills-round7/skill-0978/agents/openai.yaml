@@ -1,0 +1,5 @@
+interface:
+  display_name: "式子乘法项分配漏负号"
+  short_description: "原创小算例和错式 → 一眼能证伪的代入值。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#80A07E"

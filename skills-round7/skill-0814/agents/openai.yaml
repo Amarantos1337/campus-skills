@@ -1,0 +1,5 @@
+interface:
+  display_name: "语音介绍中的“左手边”替代"
+  short_description: "双向参观动线与稿 → 固定物体坐标描述。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

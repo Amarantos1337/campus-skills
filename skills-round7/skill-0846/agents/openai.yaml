@@ -1,0 +1,5 @@
+interface:
+  display_name: "公开积分榜同名不同组"
+  short_description: "赛号及组别 → 同名可分辨的榜。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#92A2B0"

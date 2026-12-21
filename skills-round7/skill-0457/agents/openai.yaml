@@ -1,0 +1,5 @@
+interface:
+  display_name: "无人交换柜格尺寸投递"
+  short_description: "物品尺寸与门净宽 → 可投格字母。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5E5E9C"

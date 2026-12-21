@@ -1,0 +1,5 @@
+interface:
+  display_name: "录音设备照片中的模块命名"
+  short_description: "设备素材表和授权图片 → 插错配件图的条目。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

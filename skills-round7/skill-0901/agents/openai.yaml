@@ -1,0 +1,5 @@
+interface:
+  display_name: "英译动词被误作设施名"
+  short_description: "标牌图和观察结果 → 可能走错的方向词。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A197"

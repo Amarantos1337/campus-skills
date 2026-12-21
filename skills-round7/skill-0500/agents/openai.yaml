@@ -1,0 +1,5 @@
+interface:
+  display_name: "缸外科普标牌防毛玻璃遮挡"
+  short_description: "牌位和贴膜布置 → 应避开磨砂区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#58A866"

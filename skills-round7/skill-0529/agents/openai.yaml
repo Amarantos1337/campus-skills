@@ -1,0 +1,5 @@
+interface:
+  display_name: "训练用标线同色挨线识别"
+  short_description: "多条色线与游戏规则 → 误认片段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5282A0"

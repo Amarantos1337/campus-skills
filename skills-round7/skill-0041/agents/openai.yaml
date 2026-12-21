@@ -1,0 +1,5 @@
+interface:
+  display_name: "星迹缺帧弧长反推"
+  short_description: "连续曝光时间戳及星迹坐标 → 缺帧区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9A8A88"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "屏显故障备用白板等价写法"
+  short_description: "显示规则和可得用品 → 可平替白板布局。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B5B51"

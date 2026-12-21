@@ -1,0 +1,5 @@
+interface:
+  display_name: "无线键盘电量显示滞后记录"
+  short_description: "电量读数与更换电池时间 → 显示稳定所需时长。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4DAD73"

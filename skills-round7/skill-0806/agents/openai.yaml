@@ -1,0 +1,5 @@
+interface:
+  display_name: "无声等候区轻提示级别"
+  short_description: "可许可装置声样、背景声 → 足够听到的设置范围。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

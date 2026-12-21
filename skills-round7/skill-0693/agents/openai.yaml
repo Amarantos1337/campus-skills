@@ -1,0 +1,5 @@
+interface:
+  display_name: "摊车验收轮位分布"
+  short_description: "购物车实体规格和地面 → 偏艰推区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3A5AA8"

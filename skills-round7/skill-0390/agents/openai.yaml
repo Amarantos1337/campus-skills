@@ -1,0 +1,5 @@
+interface:
+  display_name: "无障碍公示投递容错"
+  short_description: "官方开放渠道及文件限制 → 备用合规提交方式。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9F5FB5"

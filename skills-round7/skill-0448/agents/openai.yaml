@@ -1,0 +1,5 @@
+interface:
+  display_name: "二手布料剩米可拼幅"
+  short_description: "现存规格与目标裁片 → 最少拼缝搭配。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5E5E9C"

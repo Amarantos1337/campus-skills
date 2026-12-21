@@ -1,0 +1,5 @@
+interface:
+  display_name: "灯罩纸纹与硬反影协同"
+  short_description: "照片和壁面位置 → 软影对照板。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#75A58B"

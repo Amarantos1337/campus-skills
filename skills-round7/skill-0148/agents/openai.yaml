@@ -1,0 +1,5 @@
+interface:
+  display_name: "质检返工台交接标签防反"
+  short_description: "待处理/已处理样签 → 冲突状态检查项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5363A9"

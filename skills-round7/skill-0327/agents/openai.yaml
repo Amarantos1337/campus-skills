@@ -1,0 +1,5 @@
+interface:
+  display_name: "未探索地名剧透遮名"
+  short_description: "地图状态和文字 → 需伏笔代号的地方。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#70605E"

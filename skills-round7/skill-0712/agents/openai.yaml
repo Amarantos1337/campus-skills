@@ -1,0 +1,5 @@
+interface:
+  display_name: "临时寄存盖章时点相对事件"
+  short_description: "上下文与数据位缺失戳记 → 时间区间。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F7F55"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "直饮盖铰链提前落座抽样"
+  short_description: "关盖阶段录像与力反馈 → 未闭合误感点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7D93"

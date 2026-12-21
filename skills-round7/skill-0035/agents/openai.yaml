@@ -1,0 +1,5 @@
+interface:
+  display_name: "触觉色域非色彩编码"
+  short_description: "族群分类和材料触感 → 非颜色标签对照卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#65656B"

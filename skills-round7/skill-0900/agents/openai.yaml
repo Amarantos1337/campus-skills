@@ -1,0 +1,5 @@
+interface:
+  display_name: "带看图纸可滑动座凳移位日历"
+  short_description: "展商批准的平面图及时刻 → 移动日与复位单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C7C7A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "泡泡物体遮挡追踪预练"
+  short_description: "日常有许可拍摄和轮廓 → 跟踪难帧。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#35857B"

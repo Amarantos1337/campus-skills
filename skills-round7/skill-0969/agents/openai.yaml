@@ -1,0 +1,5 @@
+interface:
+  display_name: "座次两整数与浮点并列"
+  short_description: "二维排序练习 → 丢掉零头时改变名次的例子。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#80A07E"

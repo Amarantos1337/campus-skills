@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸质路书失电恢复提示"
+  short_description: "车站路线和步行路标 → 断网后一页走法。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#416177"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "易碎装饰吊牌字体字号核对"
+  short_description: "灰度首版及厂规 → 不清晰字体组。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#57575D"

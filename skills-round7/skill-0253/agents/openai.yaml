@@ -1,0 +1,5 @@
+interface:
+  display_name: "双颜色标签争议信息表"
+  short_description: "两层标签内容 → 需揭掉的旧字段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7CAC5A"

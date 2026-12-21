@@ -1,0 +1,5 @@
+interface:
+  display_name: "高低图标不能表达负数"
+  short_description: "拟用图例和负值样本 → 最坏所见示例。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#80A07E"

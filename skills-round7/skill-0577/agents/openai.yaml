@@ -1,0 +1,5 @@
+interface:
+  display_name: "琴盒湿度卡阈值可见性"
+  short_description: "原卡及开盒照 → 被说明纸盖住的关键色格。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C5C6A"

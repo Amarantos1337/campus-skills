@@ -1,0 +1,5 @@
+interface:
+  display_name: "自动门双向进流走位图"
+  short_description: "授权演示路径与门宽 → 对向停滞点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#818187"

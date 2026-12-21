@@ -1,0 +1,5 @@
+interface:
+  display_name: "同印泥不同凸图压实度"
+  short_description: "实验印样及手动力标签 → 线段缺印率表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#63A359"

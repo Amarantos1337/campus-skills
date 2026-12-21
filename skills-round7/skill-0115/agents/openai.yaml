@@ -1,0 +1,5 @@
+interface:
+  display_name: "闪烁画面受众提示时间线"
+  short_description: "剪辑表与闪烁片段人工标记 → 片前提示点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#59896F"

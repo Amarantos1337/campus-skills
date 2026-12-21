@@ -1,0 +1,5 @@
+interface:
+  display_name: "特殊规格说明行折成底面"
+  short_description: "大拇指开盒图和尺寸 → 首眼被压在盒底的说明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#57575D"

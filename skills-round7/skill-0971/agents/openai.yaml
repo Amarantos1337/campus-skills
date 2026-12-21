@@ -1,0 +1,5 @@
+interface:
+  display_name: "栅格中心跨界守恒失败"
+  short_description: "玩具栅格和取样规则 → 面积相反的反例。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#80A07E"

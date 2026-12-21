@@ -1,0 +1,5 @@
+interface:
+  display_name: "盲文显示点位误映检查"
+  short_description: "点位串与目标表 → 跳点和漏点列表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#30404E"

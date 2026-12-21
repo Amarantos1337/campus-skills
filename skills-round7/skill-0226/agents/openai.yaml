@@ -1,0 +1,5 @@
+interface:
+  display_name: "鱼鳞年轮读图预练"
+  short_description: "允许使用的照片及标注 → 放大片段卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "简易光污染摄影同底比较"
+  short_description: "曝光参数与原图 → 同曝光背景亮度图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9A8A88"

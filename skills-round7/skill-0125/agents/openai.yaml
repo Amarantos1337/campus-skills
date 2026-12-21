@@ -1,0 +1,5 @@
+interface:
+  display_name: "条码货架扫描测试矩阵"
+  short_description: "多批样张及非敏感测试编号 → 误扫条件表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8EAE8C"

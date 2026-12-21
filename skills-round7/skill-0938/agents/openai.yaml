@@ -1,0 +1,5 @@
+interface:
+  display_name: "历年毕业照拼图一致授权间隙"
+  short_description: "许可清单与拼合图 → 空位保留方案。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8656B4"

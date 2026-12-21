@@ -1,0 +1,5 @@
+interface:
+  display_name: "可触图例冷启动排序"
+  short_description: "触摸路径和答题记录 → 由易到难图例次序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#65656B"

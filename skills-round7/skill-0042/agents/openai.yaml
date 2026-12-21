@@ -1,0 +1,5 @@
+interface:
+  display_name: "天文穹幕地平线配准"
+  short_description: "多台投影校准点 → 接缝偏移图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9A8A88"

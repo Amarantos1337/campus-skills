@@ -1,0 +1,5 @@
+interface:
+  display_name: "街区铺面出入口施工通行"
+  short_description: "施工分期图和公开入口 → 可通时间条。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9F5FB5"

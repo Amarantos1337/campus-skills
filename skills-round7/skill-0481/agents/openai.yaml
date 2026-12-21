@@ -1,0 +1,5 @@
+interface:
+  display_name: "亚克力端面颜色展示卡"
+  short_description: "样板厚度、光源与照片 → 边缘色差。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#58A866"

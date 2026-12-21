@@ -1,0 +1,5 @@
+interface:
+  display_name: "演员自服与馆服入袋对照"
+  short_description: "领取名单和物件自有标 → 归还去向图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8D5D83"

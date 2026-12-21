@@ -1,0 +1,5 @@
+interface:
+  display_name: "槽体非矩形容积校验"
+  short_description: "截面面积和液位 → 查表容积曲线。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#99A97F"

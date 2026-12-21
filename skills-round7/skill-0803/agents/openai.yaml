@@ -1,0 +1,5 @@
+interface:
+  display_name: "切换标准语和方言口播开头"
+  short_description: "译本与音轨索引 → 相同段落对齐表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

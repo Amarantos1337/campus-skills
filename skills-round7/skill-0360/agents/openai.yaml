@@ -1,0 +1,5 @@
+interface:
+  display_name: "成套玩具出厂袋面计数点"
+  short_description: "工位相片和部件图册 → 待重新点数的袋。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#35857B"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "地质锤样袋防串样编号"
+  short_description: "已脱敏样袋与采样点对照 → 重复码和漏项。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5FAFA5"

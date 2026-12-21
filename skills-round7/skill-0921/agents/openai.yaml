@@ -1,0 +1,5 @@
+interface:
+  display_name: "公众活动远景儿童露面评看"
+  short_description: "获准活动原图与公开约束 → 不可用候选区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8656B4"

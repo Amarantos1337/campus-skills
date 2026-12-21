@@ -1,0 +1,5 @@
+interface:
+  display_name: "多系统财年月份编号复核"
+  short_description: "财年起始与表头 → 月份映射。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#648462"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "透明自动门儿童贴高差"
+  short_description: "尺寸和视点 → 低位可辨识贴带。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#818187"

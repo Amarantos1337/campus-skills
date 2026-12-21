@@ -1,0 +1,5 @@
+interface:
+  display_name: "灰粉写字板安全手势示范"
+  short_description: "演示照片及台面覆盖 → 擦净手路短卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#63A359"

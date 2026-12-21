@@ -1,0 +1,5 @@
+interface:
+  display_name: "折射率读数温度修正留痕"
+  short_description: "温度读数和老师公式 → 双列结果。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#99A97F"

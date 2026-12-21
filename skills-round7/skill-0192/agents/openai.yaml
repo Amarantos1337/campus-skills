@@ -1,0 +1,5 @@
+interface:
+  display_name: "输入切层灯色不可区分审读"
+  short_description: "脱敏设置表和灯样 → 色弱辅助灯序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4DAD73"

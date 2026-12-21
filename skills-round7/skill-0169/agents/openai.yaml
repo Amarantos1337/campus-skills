@@ -1,0 +1,5 @@
+interface:
+  display_name: "家族笔迹跨信件对照"
+  short_description: "有许可的笔迹局部 → 相似与反证页。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#888856"

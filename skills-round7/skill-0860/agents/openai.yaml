@@ -1,0 +1,5 @@
+interface:
+  display_name: "实拍画面纵列反射编号"
+  short_description: "获准静帧与赛号 → 被镜面翻转的编号点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#92A2B0"

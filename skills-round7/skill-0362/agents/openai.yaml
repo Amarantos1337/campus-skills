@@ -1,0 +1,5 @@
+interface:
+  display_name: "四人纸面推理发言条"
+  short_description: "匿名互评与发言轮 → 停顿适合复述处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6AAA98"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "强反光显色板多站位评测"
+  short_description: "样图和孩子站位记录 → 眩光观察区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#45559B"

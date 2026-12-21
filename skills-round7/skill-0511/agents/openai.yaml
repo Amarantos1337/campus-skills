@@ -1,0 +1,5 @@
+interface:
+  display_name: "缝线在灯下匹配灰卡"
+  short_description: "色卡、灯谱和候选线 → 可用线编号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8D5D83"

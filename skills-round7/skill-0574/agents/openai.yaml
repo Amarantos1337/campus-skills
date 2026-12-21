@@ -1,0 +1,5 @@
+interface:
+  display_name: "共鸣箱采点防拾到空调"
+  short_description: "多个室内示例及背景 → 可复录采点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C5C6A"

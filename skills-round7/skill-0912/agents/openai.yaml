@@ -1,0 +1,5 @@
+interface:
+  display_name: "入校参访证件陈列限制"
+  short_description: "官方条款与译文 → 意思变化及不需展示的字段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A197"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "游戏教程跳过后的重看入口"
+  short_description: "教程旗标及重玩路径 → 被跳过不可重看的关键信息。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#70605E"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "门帘冷风带可视化"
+  short_description: "点位温度与陈列时间 → 不稳货位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7CAC5A"

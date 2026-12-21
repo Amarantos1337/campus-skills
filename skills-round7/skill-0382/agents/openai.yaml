@@ -1,0 +1,5 @@
+interface:
+  display_name: "规划图纸红线图例异义"
+  short_description: "相邻两个版本图例 → 边线含义对应。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9F5FB5"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "展柜内屏幕循环接缝测帧"
+  short_description: "首尾静帧和声音 → 最明显切点对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#46A6A4"

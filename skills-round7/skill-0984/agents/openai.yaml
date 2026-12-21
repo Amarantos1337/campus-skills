@@ -1,0 +1,5 @@
+interface:
+  display_name: "同格字磁片任意旋向挑战"
+  short_description: "虚拟教具和给定字表 → 不可逆变形理由。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#45559B"

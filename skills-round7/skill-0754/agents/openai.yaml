@@ -1,0 +1,5 @@
+interface:
+  display_name: "自学错词例句主题迁移"
+  short_description: "词条、已学语料 → 换主题的非同义题。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#69598F"

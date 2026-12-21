@@ -1,0 +1,5 @@
+interface:
+  display_name: "两个讲解站近距串声试听"
+  short_description: "合法试听录音和站位 → 应错开的播放时段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

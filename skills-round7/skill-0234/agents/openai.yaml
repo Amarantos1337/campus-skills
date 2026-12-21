@@ -1,0 +1,5 @@
+interface:
+  display_name: "果实开合时序墙图"
+  short_description: "成熟阶段图片 → 缺片节点标签。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

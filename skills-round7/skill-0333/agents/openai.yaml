@@ -1,0 +1,5 @@
+interface:
+  display_name: "工作坊关卡贡献署名溯源"
+  short_description: "编辑记录和许可昵称 → 加载页署名。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#70605E"

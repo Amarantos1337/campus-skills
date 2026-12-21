@@ -1,0 +1,5 @@
+interface:
+  display_name: "拟态科普找不同打版"
+  short_description: "许可图组与异常位置 → 揭晓图层。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

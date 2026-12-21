@@ -1,0 +1,5 @@
+interface:
+  display_name: "齿轮钟演示主件可见孔洞"
+  short_description: "课堂静帧和主件位置 → 同单向位置切片。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#45559B"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "低码率预览字幕像素跳动"
+  short_description: "原片与预览插值 → 不可当成源瑕疵片段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#46A6A4"

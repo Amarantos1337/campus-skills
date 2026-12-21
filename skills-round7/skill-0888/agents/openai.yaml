@@ -1,0 +1,5 @@
+interface:
+  display_name: "扶手粗细与握持姿态描述"
+  short_description: "握持图及直径 → 不同姿势对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C7C7A"

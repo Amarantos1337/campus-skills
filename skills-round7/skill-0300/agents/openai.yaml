@@ -1,0 +1,5 @@
+interface:
+  display_name: "阅读室光岛座位编号"
+  short_description: "照度采点与座位 → 靠暗部的阅读选位卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#768694"

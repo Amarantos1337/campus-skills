@@ -1,0 +1,5 @@
+interface:
+  display_name: "蛇形填物两层相碰图"
+  short_description: "空箱填充模拟 → 无填物相互接触的点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#57575D"

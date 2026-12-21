@@ -1,0 +1,5 @@
+interface:
+  display_name: "露台观潮栏杆图像遮挡图"
+  short_description: "取景位实拍和栏杆轮廓 → 可见范围图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#946452"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "游戏手柄按键空程量化"
+  short_description: "原始轴读数和物理位移 → 开始响应范围。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4DAD73"

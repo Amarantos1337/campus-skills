@@ -1,0 +1,5 @@
+interface:
+  display_name: "笔墨样条洇散横纵比"
+  short_description: "已知比例的墨迹图片 → 洇散方向统计。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#63A359"

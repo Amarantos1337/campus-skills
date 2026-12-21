@@ -1,0 +1,5 @@
+interface:
+  display_name: "柠檬片开口出液阻塞观测"
+  short_description: "低压日常杯测试序列 → 出水受阻条件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5D7D93"

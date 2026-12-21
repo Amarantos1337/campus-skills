@@ -1,0 +1,5 @@
+interface:
+  display_name: "一门多称亲属术语卡"
+  short_description: "称呼及发话者关系 → 称呼方向标注图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#888856"

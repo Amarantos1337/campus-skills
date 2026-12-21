@@ -1,0 +1,5 @@
+interface:
+  display_name: "坐垫冷热触感五级标尺"
+  short_description: "非临床使用感与表面温度 → 体感分级图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C7C7A"

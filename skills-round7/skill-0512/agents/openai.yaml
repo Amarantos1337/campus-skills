@@ -1,0 +1,5 @@
+interface:
+  display_name: "道具靴入盒透气位评看"
+  short_description: "空盒图及收纳朝向 → 避免压折的角点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8D5D83"

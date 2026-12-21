@@ -1,0 +1,5 @@
+interface:
+  display_name: "轮换打击段末尾误接鼓"
+  short_description: "鼓号和演奏交班时刻 → 应转给下一人的节拍。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C5C6A"

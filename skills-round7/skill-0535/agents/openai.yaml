@@ -1,0 +1,5 @@
+interface:
+  display_name: "露天城市场边清洁滴水路径"
+  short_description: "保洁路线与空桶位置 → 易连滴段。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5282A0"

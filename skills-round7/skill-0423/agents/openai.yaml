@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸令重换算断言"
+  short_description: "纸张面数、尺寸和克重 → 整包理论重量。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#99A97F"

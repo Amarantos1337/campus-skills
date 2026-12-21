@@ -1,0 +1,5 @@
+interface:
+  display_name: "年代不明合照年龄组合"
+  short_description: "人物相对年龄、时间范围 → 与题注矛盾的候选。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#888856"

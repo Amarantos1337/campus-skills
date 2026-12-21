@@ -1,0 +1,5 @@
+interface:
+  display_name: "展厅鲸骨比例尺悬挂稿"
+  short_description: "展件长与廊柱尺寸 → 等比标注位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

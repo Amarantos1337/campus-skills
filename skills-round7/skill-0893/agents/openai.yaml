@@ -1,0 +1,5 @@
+interface:
+  display_name: "无靠背与有靠背公共座椅比例"
+  short_description: "现场公开设施计数 → 路段汇总小图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C7C7A"

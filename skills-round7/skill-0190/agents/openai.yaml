@@ -1,0 +1,5 @@
+interface:
+  display_name: "笔设备斜线抖动幅值图"
+  short_description: "数字笔轨迹与已知参考线 → 偏移分布。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4DAD73"

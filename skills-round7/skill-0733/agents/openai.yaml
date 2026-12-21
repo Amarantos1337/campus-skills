@@ -1,0 +1,5 @@
+interface:
+  display_name: "工业遗产有线轨迹拼接"
+  short_description: "授权档案和路线候选 → 沿用、消失、不详三色。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A472"

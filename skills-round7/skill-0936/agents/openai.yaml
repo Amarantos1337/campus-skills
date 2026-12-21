@@ -1,0 +1,5 @@
+interface:
+  display_name: "展位图电子复用长宽比许可证"
+  short_description: "图库授权说明和版式 → 需另问的印刷范围。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8656B4"

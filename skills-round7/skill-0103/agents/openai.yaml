@@ -1,0 +1,5 @@
+interface:
+  display_name: "舞台转场描叙时隙分配"
+  short_description: "对白、音乐与场面变化点 → 可插口述轨。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#59896F"

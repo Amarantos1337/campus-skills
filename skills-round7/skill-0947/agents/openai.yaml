@@ -1,0 +1,5 @@
+interface:
+  display_name: "可可饮品温度调后香气词变化"
+  short_description: "同款两种常温/热饮试评 → 香味用词对比。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4B7B61"

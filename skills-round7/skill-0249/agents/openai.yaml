@@ -1,0 +1,5 @@
+interface:
+  display_name: "散装牌半价和每斤同屏"
+  short_description: "宣传样张 → 单位歧义改版稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7CAC5A"

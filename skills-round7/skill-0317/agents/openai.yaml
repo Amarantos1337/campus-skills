@@ -1,0 +1,5 @@
+interface:
+  display_name: "换鞋脚印道具配对"
+  short_description: "鞋底照片和地面足印 → 纹路不符组。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BABB1"

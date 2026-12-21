@@ -1,0 +1,5 @@
+interface:
+  display_name: "句尾录音切半截辅音检测"
+  short_description: "准末帧及原文 → 待补录音号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#69598F"

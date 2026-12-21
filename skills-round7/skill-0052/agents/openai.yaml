@@ -1,0 +1,5 @@
+interface:
+  display_name: "极区日照极性演示稿"
+  short_description: "纬度与月份 → 白昼变化分镜。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9A8A88"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "列车座位窗框相交预估"
+  short_description: "公开车厢图与座位 → 有遮挡不确定性标注。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#416177"

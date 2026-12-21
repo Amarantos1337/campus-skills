@@ -1,0 +1,5 @@
+interface:
+  display_name: "公益换衣展台不遮裤长标记"
+  short_description: "裤装吊签和折放方法 → 不用展开即可读尺码的摆法。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5E5E9C"

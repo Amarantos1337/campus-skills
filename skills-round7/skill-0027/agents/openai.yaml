@@ -1,0 +1,5 @@
+interface:
+  display_name: "触摸导览覆盖范围裁切"
+  short_description: "平面图与站立伸手实测 → 超出触及范围区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#65656B"

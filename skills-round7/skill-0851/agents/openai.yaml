@@ -1,0 +1,5 @@
+interface:
+  display_name: "赛后证书姓氏顺序对照"
+  short_description: "用户已授权拼写与原证书 → 错序通知草稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#92A2B0"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "共享桌椅脚垫缺失追踪"
+  short_description: "入库拍照和发出数量 → 先换脚垫所在箱。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5E5E9C"

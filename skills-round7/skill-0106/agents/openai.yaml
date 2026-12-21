@@ -1,0 +1,5 @@
+interface:
+  display_name: "直播观众发言匿名转写模板"
+  short_description: "授权文本及替换清单 → 可发布转写稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#59896F"

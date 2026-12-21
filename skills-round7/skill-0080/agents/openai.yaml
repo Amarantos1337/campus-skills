@@ -1,0 +1,5 @@
+interface:
+  display_name: "方解石纹理灯位对比卡"
+  short_description: "同件样品不同照明照片 → 最易辨纹理的角度。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5FAFA5"

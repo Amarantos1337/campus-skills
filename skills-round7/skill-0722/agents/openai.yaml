@@ -1,0 +1,5 @@
+interface:
+  display_name: "碑文行政边界争议集"
+  short_description: "不同来源地图和文字 → 不一致边的注释。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A472"

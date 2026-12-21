@@ -1,0 +1,5 @@
+interface:
+  display_name: "反白细线掉墨复检"
+  short_description: "样张局部和目标线宽 → 首次丢线规格表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8EAE8C"

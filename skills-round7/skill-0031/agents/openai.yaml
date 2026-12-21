@@ -1,0 +1,5 @@
+interface:
+  display_name: "凸点印样磨损差分"
+  short_description: "试摸前后点高记录 → 低于试验门槛的点阵。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#65656B"

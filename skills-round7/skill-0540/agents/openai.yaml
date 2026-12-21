@@ -1,0 +1,5 @@
+interface:
+  display_name: "折叠球门收纳码放辨向"
+  short_description: "生产手册和收纳照 → 叠反的脚架位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5282A0"

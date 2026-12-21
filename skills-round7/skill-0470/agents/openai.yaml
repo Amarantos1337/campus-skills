@@ -1,0 +1,5 @@
+interface:
+  display_name: "引语转述语气失真人工核查"
+  short_description: "原句和复述 → 置信语气变化清单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9383B9"

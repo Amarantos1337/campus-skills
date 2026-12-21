@@ -1,0 +1,5 @@
+interface:
+  display_name: "多机位过线先后帧窗"
+  short_description: "获准视频与统一钟 → 同帧不可区分的组。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#92A2B0"

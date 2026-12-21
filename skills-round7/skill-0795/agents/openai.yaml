@@ -1,0 +1,5 @@
+interface:
+  display_name: "复写板上下一次性错用"
+  short_description: "书写纸和复写膜放法 → 显字失败类型。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#63A359"

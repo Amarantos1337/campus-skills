@@ -1,0 +1,5 @@
+interface:
+  display_name: "港口信号灯色弱辨认讲解"
+  short_description: "公开航标色样和序列 → 图形与节奏替代表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#946452"

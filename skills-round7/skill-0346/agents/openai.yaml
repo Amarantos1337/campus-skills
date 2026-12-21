@@ -1,0 +1,5 @@
+interface:
+  display_name: "拼装手册省略取向补图"
+  short_description: "爆炸图和误装照片 → 可再画的局部图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#35857B"

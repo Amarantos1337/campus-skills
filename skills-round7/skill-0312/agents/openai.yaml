@@ -1,0 +1,5 @@
+interface:
+  display_name: "剧用手机界面时钟回放"
+  short_description: "截帧及故事时间 → 露错时间的位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BABB1"

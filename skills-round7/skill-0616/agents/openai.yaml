@@ -1,0 +1,5 @@
+interface:
+  display_name: "大字特效互相碰撞标盒"
+  short_description: "文字轨迹框和镜头时间 → 碰撞峰值帧。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#46A6A4"

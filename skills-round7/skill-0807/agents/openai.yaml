@@ -1,0 +1,5 @@
+interface:
+  display_name: "数字环境声同时合并竞响"
+  short_description: "步道并发声音及响度峰 → 合并时避遮蔽素材。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

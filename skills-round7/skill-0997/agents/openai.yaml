@@ -1,0 +1,5 @@
+interface:
+  display_name: "小车绳长越过书桌边"
+  short_description: "装置示意与同意的录像 → 防止小车掉落的摆位提醒。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#45559B"

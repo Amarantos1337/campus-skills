@@ -1,0 +1,5 @@
+interface:
+  display_name: "斜视席字幕透视试读"
+  short_description: "座区视角和幕面尺寸 → 可读区域示意。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#59896F"

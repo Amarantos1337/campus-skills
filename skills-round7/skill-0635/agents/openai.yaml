@@ -1,0 +1,5 @@
+interface:
+  display_name: "读卡式排队编号去个人页"
+  short_description: "脱敏测试界面稿 → 应删真实姓名区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B5B51"

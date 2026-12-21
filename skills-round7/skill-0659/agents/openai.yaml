@@ -1,0 +1,5 @@
+interface:
+  display_name: "观展录音编号与动线反排"
+  short_description: "站点顺序和每段秒长 → 返走路线音轨索引。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#40806E"

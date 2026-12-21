@@ -1,0 +1,5 @@
+interface:
+  display_name: "地名同音字货柜方位图"
+  short_description: "两套导览稿与语音 → 易误听触发点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9383B9"

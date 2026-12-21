@@ -1,0 +1,5 @@
+interface:
+  display_name: "桌上演示立牌转向时机"
+  short_description: "双面样图与站点 → 翻牌动作提示。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6AAA98"

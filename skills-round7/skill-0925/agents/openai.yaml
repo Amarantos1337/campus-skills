@@ -1,0 +1,5 @@
+interface:
+  display_name: "自带摄影花絮素材重复镜"
+  short_description: "授权候选片和秒码 → 截取一次的脚本。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8656B4"

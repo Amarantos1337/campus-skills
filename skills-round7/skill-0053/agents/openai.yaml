@@ -1,0 +1,5 @@
+interface:
+  display_name: "赤道仪配重方向动画脚本"
+  short_description: "部件轮廓和方位定义 → 示意帧列表。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9A8A88"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "耗材工位旁补料阈值实验"
+  short_description: "各班用量与补料次数 → 试行水位标尺。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5363A9"

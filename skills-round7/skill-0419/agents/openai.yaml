@@ -1,0 +1,5 @@
+interface:
+  display_name: "倒计时纳入暂停区间"
+  short_description: "开始/恢复日志 → 实际可用秒数。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#648462"

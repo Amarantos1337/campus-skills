@@ -1,0 +1,5 @@
+interface:
+  display_name: "分区广播多语全覆盖测试"
+  short_description: "授权文本和喇叭时标 → 重复、缺播分区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#985876"

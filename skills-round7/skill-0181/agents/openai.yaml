@@ -1,0 +1,5 @@
+interface:
+  display_name: "分体键盘两半迟滞对照"
+  short_description: "双侧按键时间戳 → 单侧滞后图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4DAD73"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "无障碍电梯面板可辨序列"
+  short_description: "面板布局与盲读测试 → 容易漏按的按钮链。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#65656B"

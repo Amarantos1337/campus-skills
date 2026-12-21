@@ -1,0 +1,5 @@
+interface:
+  display_name: "发票名称截断猜疑表"
+  short_description: "原材料名称与导出栏 → 被隐藏后缀。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#826290"

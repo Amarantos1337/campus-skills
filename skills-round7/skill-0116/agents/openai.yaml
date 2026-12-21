@@ -1,0 +1,5 @@
+interface:
+  display_name: "讲者指屏动作文字锚点"
+  short_description: "动作截图与投影片 → 字幕中的指代对象。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#59896F"

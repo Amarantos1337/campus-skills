@@ -1,0 +1,5 @@
+interface:
+  display_name: "博物馆骨骼复原虚实填色"
+  short_description: "展签证据和轮廓 → 推测区斜线稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

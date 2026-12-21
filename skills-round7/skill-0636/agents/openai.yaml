@@ -1,0 +1,5 @@
+interface:
+  display_name: "工位信息屏提醒重复闪"
+  short_description: "事件日志和屏幕录制 → 重复触发秒点。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B5B51"

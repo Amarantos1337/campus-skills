@@ -1,0 +1,5 @@
+interface:
+  display_name: "肖像合影二次发布裁边询问稿"
+  short_description: "已有授权范围与裁剪变化 → 待许可条目。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8656B4"

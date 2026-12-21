@@ -1,0 +1,5 @@
+interface:
+  display_name: "装备词条换行保留数字"
+  short_description: "界面宽度与词条 → 数值单位跨行标记。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#70605E"

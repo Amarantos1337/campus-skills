@@ -1,0 +1,5 @@
+interface:
+  display_name: "太阳系比例步行点位编排"
+  short_description: "可用路线和两套比例 → 距离与直径双标尺卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9A8A88"

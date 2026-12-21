@@ -1,0 +1,5 @@
+interface:
+  display_name: "座椅下部雨后泥水反溅"
+  short_description: "水迹拍照与天气来源 → 有泥位置分区。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8C7C7A"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "黑底阿尔法预乘边检查"
+  short_description: "合成源和透明视频 → 白边帧清单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#46A6A4"

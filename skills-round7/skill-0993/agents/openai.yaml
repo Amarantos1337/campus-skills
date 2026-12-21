@@ -1,0 +1,5 @@
+interface:
+  display_name: "水门机关纸板滑卡卡顿处"
+  short_description: "无动力课堂模型录像 → 需加开口的片。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#45559B"

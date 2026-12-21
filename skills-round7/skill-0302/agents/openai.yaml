@@ -1,0 +1,5 @@
+interface:
+  display_name: "箱扣朝向跨机位验看"
+  short_description: "锁扣静帧 → 左右反转镜号。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BABB1"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "纸飞机低风重复试飞检验"
+  short_description: "样式、连续试飞距离 → 结果区间图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#35857B"

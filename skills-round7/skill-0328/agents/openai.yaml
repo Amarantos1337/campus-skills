@@ -1,0 +1,5 @@
+interface:
+  display_name: "双主角视角称呼一致性"
+  short_description: "对照脚本和玩家视角 → 同对象别名说明。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#70605E"

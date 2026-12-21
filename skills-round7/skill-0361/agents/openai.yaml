@@ -1,0 +1,5 @@
+interface:
+  display_name: "双讲者交叉投影接续"
+  short_description: "页码和口播段 → 你讲完我接词卡。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6AAA98"

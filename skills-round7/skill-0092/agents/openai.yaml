@@ -1,0 +1,5 @@
+interface:
+  display_name: "潮滩观景牌内容与朝向复查"
+  short_description: "开放观景点照片和科普文字 → “前方可见”实际指向身后的告示。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#946452"

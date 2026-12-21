@@ -1,0 +1,5 @@
+interface:
+  display_name: "现场口述音频混音谐听表"
+  short_description: "语音与主混音片段 → 遮蔽程度对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#59896F"

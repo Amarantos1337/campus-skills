@@ -1,0 +1,5 @@
+interface:
+  display_name: "参展合同销毁资料回收"
+  short_description: "文件类型与售后流程 → 责任人核准队列。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#9E7EAC"

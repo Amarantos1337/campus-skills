@@ -1,0 +1,5 @@
+interface:
+  display_name: "铝片琴排音顺序图"
+  short_description: "板号和音阶录样 → 混阶片清单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4C5C6A"

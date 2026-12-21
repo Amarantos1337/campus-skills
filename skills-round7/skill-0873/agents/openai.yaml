@@ -1,0 +1,5 @@
+interface:
+  display_name: "印刷包装裁线挡售后网址"
+  short_description: "厂稿展开和文字框 → 要移动的网址位置。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#57575D"

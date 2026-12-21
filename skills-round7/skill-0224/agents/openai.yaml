@@ -1,0 +1,5 @@
+interface:
+  display_name: "空壳绕轴旋向教具"
+  short_description: "外壳轮廓 → 三视图猜旋向。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#4787AD"

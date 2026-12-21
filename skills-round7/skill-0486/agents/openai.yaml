@@ -1,0 +1,5 @@
+interface:
+  display_name: "观赏区中心只见双层倒影"
+  short_description: "实拍光线及玻璃层 → 可能误数的区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#58A866"

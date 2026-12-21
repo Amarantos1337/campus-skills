@@ -1,0 +1,5 @@
+interface:
+  display_name: "电子纸翻页闪烁间隔测值"
+  short_description: "录影时码和页码 → 不同刷新策略对照。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#7B5B51"

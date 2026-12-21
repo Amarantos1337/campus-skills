@@ -1,0 +1,5 @@
+interface:
+  display_name: "同一实物尺寸口述换算"
+  short_description: "说法和尺测 → 最易误解的单位。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6AAA98"

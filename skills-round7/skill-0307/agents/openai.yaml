@@ -1,0 +1,5 @@
+interface:
+  display_name: "桌餐筷摆镜像对位"
+  short_description: "俯拍和对切画面 → 惊跳物件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3BABB1"

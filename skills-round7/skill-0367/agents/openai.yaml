@@ -1,0 +1,5 @@
+interface:
+  display_name: "录屏字幕遮住手写运算"
+  short_description: "录屏与写板草稿 → 应提前留白高度。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6AAA98"

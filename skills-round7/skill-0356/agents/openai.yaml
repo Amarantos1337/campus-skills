@@ -1,0 +1,5 @@
+interface:
+  display_name: "投影手影多个姿势共用手形"
+  short_description: "标注姿势和静帧 → 共享手型树。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#35857B"

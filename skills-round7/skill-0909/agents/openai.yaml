@@ -1,0 +1,5 @@
+interface:
+  display_name: "电车“站不停”句式反意"
+  short_description: "正式公示及多语版本 → 漏写否定句。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A197"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "算术等比“比上月多”表述"
+  short_description: "自编公告样句 → 百分比或百分点双例。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#80A07E"

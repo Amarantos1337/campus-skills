@@ -1,0 +1,5 @@
+interface:
+  display_name: "电梯重复提示音触发核查"
+  short_description: "公开无障碍提示规则和测试记录 → 重复播放的触发组合。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#818187"

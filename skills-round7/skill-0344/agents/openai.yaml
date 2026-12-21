@@ -1,0 +1,5 @@
+interface:
+  display_name: "布偶可替换穿戴头围图"
+  short_description: "玩偶尺寸和衣件 → 足量开口标。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#35857B"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "攀爬模型卡扣误以为到位"
+  short_description: "工位录像和到位标记 → 误判动作举例。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#35857B"

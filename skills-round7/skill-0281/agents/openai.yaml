@@ -1,0 +1,5 @@
+interface:
+  display_name: "白墙反射漫射替换试读"
+  short_description: "展签光照实拍 → 避高光的摆放角。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#768694"

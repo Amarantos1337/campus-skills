@@ -1,0 +1,5 @@
+interface:
+  display_name: "跨国不同语言邮区输入稿"
+  short_description: "寄件人提供地址原文 → 官方格式逐栏核对。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F7F55"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "纪念邮折轴对称展开"
+  short_description: "素材照和折法 → 不漏背页的分镜页。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#6F7F55"

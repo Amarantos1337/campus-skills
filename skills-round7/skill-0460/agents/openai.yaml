@@ -1,0 +1,5 @@
+interface:
+  display_name: "社区租用展架空箱说明"
+  short_description: "拆卸去向和箱号 → 同组回收图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5E5E9C"

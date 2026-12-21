@@ -1,0 +1,5 @@
+interface:
+  display_name: "光影装置路过触发候时"
+  short_description: "图像时序与通过时间 → 观众错过主画面比例。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#768694"

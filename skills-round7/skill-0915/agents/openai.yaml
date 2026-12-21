@@ -1,0 +1,5 @@
+interface:
+  display_name: "出门再入场票许可限时"
+  short_description: "公开检票条例和各语言 → 共同可执行条件。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#51A197"

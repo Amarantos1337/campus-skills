@@ -1,0 +1,5 @@
+interface:
+  display_name: "志愿活动场地清场反向排"
+  short_description: "清退规则和事项依赖 → 先移哪张桌的图。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#40806E"

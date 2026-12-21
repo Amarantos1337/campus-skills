@@ -1,0 +1,5 @@
+interface:
+  display_name: "合成终稿溢出画面指南"
+  short_description: "平台安全框和特效包围盒 → 具体越界元素。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#46A6A4"

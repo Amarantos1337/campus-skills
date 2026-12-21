@@ -1,0 +1,5 @@
+interface:
+  display_name: "双面戏服人物切换"
+  short_description: "服装设定和翻面照 → 外露配件核验。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8D5D83"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "新版合格印章双句重复"
+  short_description: "店主确认样式和多批票 → 需改文案处。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#3A5AA8"

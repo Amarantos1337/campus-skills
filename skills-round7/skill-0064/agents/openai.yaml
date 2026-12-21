@@ -1,0 +1,5 @@
+interface:
+  display_name: "地貌等高线鞍部指认"
+  short_description: "格网高程与鞍部定义 → 候选鞍点定位稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5FAFA5"

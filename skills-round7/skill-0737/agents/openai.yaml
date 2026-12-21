@@ -1,0 +1,5 @@
+interface:
+  display_name: "楼层平面藏楼梯证据"
+  short_description: "批准图纸与照片 → 不确定楼层记法。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#34A472"

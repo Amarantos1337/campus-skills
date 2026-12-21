@@ -1,0 +1,5 @@
+interface:
+  display_name: "实体门票存根齿位验样"
+  short_description: "齿号和票面 → 疑似错配存根。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#826290"

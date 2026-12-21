@@ -1,0 +1,5 @@
+interface:
+  display_name: "店员小黑板更换字句脚本"
+  short_description: "日客流、书写面积 → 轮换两版。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87A7BD"

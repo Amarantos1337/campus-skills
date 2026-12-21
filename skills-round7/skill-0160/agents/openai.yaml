@@ -1,0 +1,5 @@
+interface:
+  display_name: "拆零小袋埃标签重打工单"
+  short_description: "商品代号和缺失字段 → 不暴露订单的补签单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5363A9"

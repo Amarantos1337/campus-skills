@@ -1,0 +1,5 @@
+interface:
+  display_name: "无障碍入场坡铺反缝"
+  short_description: "晾晒走道图和入口 → 凸边检查单。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#5282A0"

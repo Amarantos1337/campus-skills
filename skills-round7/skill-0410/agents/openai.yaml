@@ -1,0 +1,5 @@
+interface:
+  display_name: "票面日界线跨日说明"
+  short_description: "航程时区与本地日期 → 非多飞一天提示。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#648462"

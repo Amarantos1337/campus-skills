@@ -1,0 +1,5 @@
+interface:
+  display_name: "冗余披风活动半径测点"
+  short_description: "排演视频及参照边 → 人物互碰区域。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#8D5D83"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "家庭旧传票不公开区裁切"
+  short_description: "许可照片和公开范围 → 预览蒙版。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#888856"

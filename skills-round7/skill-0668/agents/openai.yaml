@@ -1,0 +1,5 @@
+interface:
+  display_name: "无尘布酒精残膜比较"
+  short_description: "实拍样板及材料标签 → 保留光泽的擦拭次序。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#75A58B"

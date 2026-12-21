@@ -1,0 +1,5 @@
+interface:
+  display_name: "亲友接站误认站名排解"
+  short_description: "车次、站名及相似站 → 正确站门短消息。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#416177"

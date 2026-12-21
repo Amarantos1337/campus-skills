@@ -1,0 +1,5 @@
+interface:
+  display_name: "周年橱窗三代包装对齐"
+  short_description: "公开授权旧包装、现在货 → 纸版时间列。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#87A7BD"

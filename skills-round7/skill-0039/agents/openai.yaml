@@ -1,0 +1,5 @@
+interface:
+  display_name: "触图与语音提示对位"
+  short_description: "点位标签与录音时间码 → 声音触发稿。"
+  icon_small: "./assets/icon.png"
+  brand_color: "#65656B"
