@@ -1,0 +1,9 @@
+name: skill-0091
+version: 1.0.0
+display_name: "码头连廊防滑贴磨损抽样"
+description: "定点照片和贴条编号 → 优先更换表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

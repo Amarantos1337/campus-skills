@@ -1,0 +1,9 @@
+name: skill-0848
+version: 1.0.0
+display_name: "多日活动车贴颜色交叉核对"
+description: "往日车贴照片与当天规则 → 需摘除的旧贴。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

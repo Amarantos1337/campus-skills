@@ -1,0 +1,9 @@
+name: skill-0960
+version: 1.0.0
+display_name: "旅行零食开封不便找缺口"
+description: "包装试样及开袋动作 → 易定位缺口形状。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

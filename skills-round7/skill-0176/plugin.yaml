@@ -1,0 +1,9 @@
+name: skill-0176
+version: 1.0.0
+display_name: "故事册地域习惯注释页"
+description: "家人访谈和现有脚注 → 可核实的历史注。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

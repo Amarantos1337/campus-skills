@@ -1,0 +1,9 @@
+name: skill-1000
+version: 1.0.0
+display_name: "光影纸尺图案横过刻度误读"
+description: "投影短片和刻度 → 最小换图位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

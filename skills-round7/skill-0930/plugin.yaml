@@ -1,0 +1,9 @@
+name: skill-0930
+version: 1.0.0
+display_name: "征集素材受邀和自投区分"
+description: "公开投递规则和授权条款 → 类别说明稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

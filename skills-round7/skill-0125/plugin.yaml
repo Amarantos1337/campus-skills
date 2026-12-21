@@ -1,0 +1,9 @@
+name: skill-0125
+version: 1.0.0
+display_name: "条码货架扫描测试矩阵"
+description: "多批样张及非敏感测试编号 → 误扫条件表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

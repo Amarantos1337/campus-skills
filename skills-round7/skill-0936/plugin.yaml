@@ -1,0 +1,9 @@
+name: skill-0936
+version: 1.0.0
+display_name: "展位图电子复用长宽比许可证"
+description: "图库授权说明和版式 → 需另问的印刷范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

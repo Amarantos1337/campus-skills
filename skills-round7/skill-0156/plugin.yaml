@@ -1,0 +1,9 @@
+name: skill-0156
+version: 1.0.0
+display_name: "散拣余件返架限时表"
+description: "结束时间、格位及件数 → 优先返架序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

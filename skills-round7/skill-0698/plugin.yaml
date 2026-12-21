@@ -1,0 +1,9 @@
+name: skill-0698
+version: 1.0.0
+display_name: "临时搬迁标识是否指回老址"
+description: "新旧地图与立牌 → 方向纠偏表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

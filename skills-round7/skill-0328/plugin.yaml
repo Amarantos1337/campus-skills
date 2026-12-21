@@ -1,0 +1,9 @@
+name: skill-0328
+version: 1.0.0
+display_name: "双主角视角称呼一致性"
+description: "对照脚本和玩家视角 → 同对象别名说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0884
+version: 1.0.0
+display_name: "琴键座椅凸起无名部件"
+description: "部件图及触感位置 → 坐起时碰到的边。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

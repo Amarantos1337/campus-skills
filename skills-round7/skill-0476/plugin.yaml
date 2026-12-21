@@ -1,0 +1,9 @@
+name: skill-0476
+version: 1.0.0
+display_name: "专题展故事线年代次序"
+description: "展板句与可用史料 → 倒序注记表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0307
+version: 1.0.0
+display_name: "桌餐筷摆镜像对位"
+description: "俯拍和对切画面 → 惊跳物件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

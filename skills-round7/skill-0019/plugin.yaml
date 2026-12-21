@@ -1,0 +1,9 @@
+name: skill-0019
+version: 1.0.0
+display_name: "扩展汉字豆腐块样本库"
+description: "乱码截图和原始文本 → 最小测试句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

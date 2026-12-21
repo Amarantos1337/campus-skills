@@ -1,0 +1,9 @@
+name: skill-0706
+version: 1.0.0
+display_name: "旧邮袋悬挂横梁护纸裁样"
+description: "旧袋状况和展板尺寸 → 非接触支承尺寸。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

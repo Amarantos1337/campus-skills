@@ -1,0 +1,9 @@
+name: skill-0054
+version: 1.0.0
+display_name: "天文台气象观测空窗图"
+description: "云量时间序列及观测场次 → 可排练时槽。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0320
+version: 1.0.0
+display_name: "盒中舞台雪拍摄轮换"
+description: "散布面积与场景顺序 → 批间用量参考。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

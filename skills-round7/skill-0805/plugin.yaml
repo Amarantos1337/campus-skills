@@ -1,0 +1,9 @@
+name: skill-0805
+version: 1.0.0
+display_name: "耳机插头无左右记号验认"
+description: "样耳机及左右测试轨 → 改善标记位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

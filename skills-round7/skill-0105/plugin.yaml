@@ -1,0 +1,9 @@
+name: skill-0105
+version: 1.0.0
+display_name: "错位滚动字幕回读"
+description: "屏录与稿件 → 被滚出画面前读不完的句段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

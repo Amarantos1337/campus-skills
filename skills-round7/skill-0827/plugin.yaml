@@ -1,0 +1,9 @@
+name: skill-0827
+version: 1.0.0
+display_name: "纸杯斜放与湿度折边趋势"
+description: "干湿样杯、载液模拟 → 外观形变图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

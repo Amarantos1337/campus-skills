@@ -1,0 +1,9 @@
+name: skill-0251
+version: 1.0.0
+display_name: "员工补货时顾客通道保留"
+description: "托盘轮廓与通道 → 临时陈列线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

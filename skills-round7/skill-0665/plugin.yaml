@@ -1,0 +1,9 @@
+name: skill-0665
+version: 1.0.0
+display_name: "透明样板铅笔可写性对比"
+description: "笔型和样片轻擦照 → 残痕等级。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

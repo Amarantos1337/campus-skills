@@ -1,0 +1,9 @@
+name: skill-0217
+version: 1.0.0
+display_name: "电子回单与平台归属页对标"
+description: "脱敏回单抬头及下载入口截图 → 证据链缺失的回单字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

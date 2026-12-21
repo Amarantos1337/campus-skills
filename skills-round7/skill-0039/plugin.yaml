@@ -1,0 +1,9 @@
+name: skill-0039
+version: 1.0.0
+display_name: "触图与语音提示对位"
+description: "点位标签与录音时间码 → 声音触发稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

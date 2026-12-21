@@ -1,0 +1,9 @@
+name: skill-0511
+version: 1.0.0
+display_name: "缝线在灯下匹配灰卡"
+description: "色卡、灯谱和候选线 → 可用线编号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

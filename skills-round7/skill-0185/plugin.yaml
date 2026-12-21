@@ -1,0 +1,9 @@
+name: skill-0185
+version: 1.0.0
+display_name: "自定义键帽层序贴纸"
+description: "图例和键位层 → 可套印键帽稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

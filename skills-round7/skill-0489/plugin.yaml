@@ -1,0 +1,9 @@
+name: skill-0489
+version: 1.0.0
+display_name: "空缸运输前支点标带"
+description: "批准包装方案和支撑位置 → 检查标贴。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

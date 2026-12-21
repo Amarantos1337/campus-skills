@@ -1,0 +1,9 @@
+name: skill-0624
+version: 1.0.0
+display_name: "环境温差下字符响应特写"
+description: "获准产品测试和时间戳 → 变慢温段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

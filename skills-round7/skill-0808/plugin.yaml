@@ -1,0 +1,9 @@
+name: skill-0808
+version: 1.0.0
+display_name: "家庭展览耳机高低位差"
+description: "落脚点及耳挂高度 → 低位取放补齐表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

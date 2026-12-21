@@ -1,0 +1,9 @@
+name: skill-0753
+version: 1.0.0
+display_name: "听写里复数和连读歧义"
+description: "原创录音和答案 → 复数后缀片段练耳卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

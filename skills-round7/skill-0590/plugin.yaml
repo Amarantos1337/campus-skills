@@ -1,0 +1,9 @@
+name: skill-0590
+version: 1.0.0
+display_name: "电梯故障屏替代措辞"
+description: "设备故障提示与现场处置页 → 不靠代码也能理解的字幕。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

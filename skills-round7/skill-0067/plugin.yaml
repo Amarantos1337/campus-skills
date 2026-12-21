@@ -1,0 +1,9 @@
+name: skill-0067
+version: 1.0.0
+display_name: "野外岩性速记缩写展开"
+description: "统一缩写表与原始记录 → 展开校对页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

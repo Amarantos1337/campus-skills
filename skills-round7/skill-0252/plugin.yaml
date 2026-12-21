@@ -1,0 +1,9 @@
+name: skill-0252
+version: 1.0.0
+display_name: "易滚物滚落面提取"
+description: "样架倾斜记录与视频 → 落点频数图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

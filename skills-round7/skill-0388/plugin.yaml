@@ -1,0 +1,9 @@
+name: skill-0388
+version: 1.0.0
+display_name: "历史桥名拼音英译通栏"
+description: "官方名录与样牌 → 桥名首字母差异单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

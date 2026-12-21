@@ -1,0 +1,9 @@
+name: skill-0924
+version: 1.0.0
+display_name: "公开市徽嵌在纪念封面位置验证"
+description: "官方图样说明与自有草稿 → 需调整标记框。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

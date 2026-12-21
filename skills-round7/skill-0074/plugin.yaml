@@ -1,0 +1,9 @@
+name: skill-0074
+version: 1.0.0
+display_name: "地层坐标垂直夸张标尺"
+description: "不同横纵比例与剖面 → 不误导的双标尺。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

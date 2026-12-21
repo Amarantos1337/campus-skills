@@ -1,0 +1,9 @@
+name: skill-0084
+version: 1.0.0
+display_name: "码头访客步道钩环标注"
+description: "公开步道图和系缆区边界 → 路径触及区域图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

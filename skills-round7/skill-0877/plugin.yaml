@@ -1,0 +1,9 @@
+name: skill-0877
+version: 1.0.0
+display_name: "透明封签开封皱纹对照"
+description: "开封样和原封样 → 区别不是拆封的皱褶。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

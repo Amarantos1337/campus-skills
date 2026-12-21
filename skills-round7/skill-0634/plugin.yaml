@@ -1,0 +1,9 @@
+name: skill-0634
+version: 1.0.0
+display_name: "博物馆屏显暂停后返首页"
+description: "摸屏演示轨迹及计时 → 回跳丢失的路径。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

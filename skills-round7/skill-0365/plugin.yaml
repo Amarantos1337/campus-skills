@@ -1,0 +1,9 @@
+name: skill-0365
+version: 1.0.0
+display_name: "节拍接龙临界等待测量"
+description: "每人入拍时间及节奏 → 首个失稳拍。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

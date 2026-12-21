@@ -1,0 +1,9 @@
+name: skill-0567
+version: 1.0.0
+display_name: "小锣悬挂绳结位影响"
+description: "试片声音与挂点 → 挂长对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

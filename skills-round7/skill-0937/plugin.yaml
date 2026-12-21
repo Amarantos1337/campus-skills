@@ -1,0 +1,9 @@
+name: skill-0937
+version: 1.0.0
+display_name: "志愿者“同意露脸”只覆盖照片"
+description: "记录许可对象和公开成品 → 需要重新同意的使用方式。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

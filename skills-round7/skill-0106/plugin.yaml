@@ -1,0 +1,9 @@
+name: skill-0106
+version: 1.0.0
+display_name: "直播观众发言匿名转写模板"
+description: "授权文本及替换清单 → 可发布转写稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

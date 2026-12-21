@@ -1,0 +1,9 @@
+name: skill-0374
+version: 1.0.0
+display_name: "工作坊双面胶底纸剥离手势"
+description: "实操录像与纸版图 → 可省步骤。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0346
+version: 1.0.0
+display_name: "拼装手册省略取向补图"
+description: "爆炸图和误装照片 → 可再画的局部图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

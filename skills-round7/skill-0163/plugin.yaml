@@ -1,0 +1,9 @@
+name: skill-0163
+version: 1.0.0
+display_name: "族谱房号分页回跳索引"
+description: "房号目录和页码 → 上下游互见索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

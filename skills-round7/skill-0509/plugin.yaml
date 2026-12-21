@@ -1,0 +1,9 @@
+name: skill-0509
+version: 1.0.0
+display_name: "可拆裙摆仓存卷径卡"
+description: "配件尺寸与材料说明 → 同件收纳带。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0257
+version: 1.0.0
+display_name: "当日称量标签时间回滚"
+description: "日签与换班记录 → 时钟需要复查的秤。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

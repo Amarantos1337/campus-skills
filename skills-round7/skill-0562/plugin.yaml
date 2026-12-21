@@ -1,0 +1,9 @@
+name: skill-0562
+version: 1.0.0
+display_name: "二胡托轴姿势多机位表"
+description: "教学静帧和手指节点 → 容易误懂的持法。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

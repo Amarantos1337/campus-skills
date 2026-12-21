@@ -1,0 +1,9 @@
+name: skill-0771
+version: 1.0.0
+display_name: "场馆免费饮水瓶压缩演示"
+description: "空瓶类型和自愿记录 → 安全非电手工体验卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

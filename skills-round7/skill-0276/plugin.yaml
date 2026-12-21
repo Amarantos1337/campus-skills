@@ -1,0 +1,9 @@
+name: skill-0276
+version: 1.0.0
+display_name: "徒步落脚时间纠偏"
+description: "实测到点及计划点 → 过于乐观的段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

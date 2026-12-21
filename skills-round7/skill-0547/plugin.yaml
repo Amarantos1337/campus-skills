@@ -1,0 +1,9 @@
+name: skill-0547
+version: 1.0.0
+display_name: "穿模特裤脚垂度比对"
+description: "拍摄距离及打样照 → 可看清的裤线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

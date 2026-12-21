@@ -1,0 +1,9 @@
+name: skill-0959
+version: 1.0.0
+display_name: "新旧品牌配方致敏提示转置"
+description: "公开两代标签 → 必复核新增成分。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0325
+version: 1.0.0
+display_name: "装备词条换行保留数字"
+description: "界面宽度与词条 → 数值单位跨行标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

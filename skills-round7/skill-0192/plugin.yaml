@@ -1,0 +1,9 @@
+name: skill-0192
+version: 1.0.0
+display_name: "输入切层灯色不可区分审读"
+description: "脱敏设置表和灯样 → 色弱辅助灯序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

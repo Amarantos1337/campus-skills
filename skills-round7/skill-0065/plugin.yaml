@@ -1,0 +1,9 @@
+name: skill-0065
+version: 1.0.0
+display_name: "洞穴测站闭合差分摊"
+description: "方位距离记录及闭合回路 → 各段修正建议。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

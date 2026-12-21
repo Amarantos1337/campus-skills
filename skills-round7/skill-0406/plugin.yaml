@@ -1,0 +1,9 @@
+name: skill-0406
+version: 1.0.0
+display_name: "船上时区逐日手册"
+description: "船方公示时钟与日期 → 船时日历。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

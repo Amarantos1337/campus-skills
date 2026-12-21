@@ -1,0 +1,9 @@
+name: skill-0786
+version: 1.0.0
+display_name: "规尺角点更换橡皮位置"
+description: "器具图片与更换记录 → 滑移复查表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

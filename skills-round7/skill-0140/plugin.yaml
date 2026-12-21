@@ -1,0 +1,9 @@
+name: skill-0140
+version: 1.0.0
+display_name: "环保油墨标注主张证据表"
+description: "供应商声明与拟用标签 → 未被声明支持的宣传语。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

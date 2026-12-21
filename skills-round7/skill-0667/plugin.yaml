@@ -1,0 +1,9 @@
+name: skill-0667
+version: 1.0.0
+display_name: "曲面道具引光产生假焦点"
+description: "样品和多角度背灯 → 不可当结构凹点的光斑。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

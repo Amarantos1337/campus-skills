@@ -1,0 +1,9 @@
+name: skill-0916
+version: 1.0.0
+display_name: "默认儿童禁入标存在年龄漏译"
+description: "适用条款与招牌 → 年龄/陪同关系缺失对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

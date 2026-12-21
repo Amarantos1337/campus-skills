@@ -1,0 +1,9 @@
+name: skill-0422
+version: 1.0.0
+display_name: "同名加仑三制别换算"
+description: "桶标与来源地 → 单位追问和区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0734
+version: 1.0.0
+display_name: "纸图裁边延伸注记"
+description: "可公开拼图及带号参照 → 坐标不连段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

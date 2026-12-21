@@ -1,0 +1,9 @@
+name: skill-0441
+version: 1.0.0
+display_name: "种子交换品种标签映射"
+description: "供方自填名称与匿名批号 → 不明品种待确认表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

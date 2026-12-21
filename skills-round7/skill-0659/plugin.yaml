@@ -1,0 +1,9 @@
+name: skill-0659
+version: 1.0.0
+display_name: "观展录音编号与动线反排"
+description: "站点顺序和每段秒长 → 返走路线音轨索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

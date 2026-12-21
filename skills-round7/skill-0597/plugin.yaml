@@ -1,0 +1,9 @@
+name: skill-0597
+version: 1.0.0
+display_name: "“开门保持”按钮双形标对读"
+description: "厂商图和样键 → 同功能异图速查。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

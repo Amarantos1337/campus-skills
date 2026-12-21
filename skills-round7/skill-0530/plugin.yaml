@@ -1,0 +1,9 @@
+name: skill-0530
+version: 1.0.0
+display_name: "雨后观众席积水点时序"
+description: "定点点位照片 → 长时间不散区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

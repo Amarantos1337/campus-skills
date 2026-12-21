@@ -1,0 +1,9 @@
+name: skill-0649
+version: 1.0.0
+display_name: "剧本首读道具出现前预警"
+description: "台词时间和工作人员名单 → 前置领取点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

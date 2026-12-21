@@ -1,0 +1,9 @@
+name: skill-0561
+version: 1.0.0
+display_name: "鼓腔原声漏音点定位"
+description: "授权鼓样和环向录音 → 漏声角图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

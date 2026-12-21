@@ -1,0 +1,9 @@
+name: skill-0367
+version: 1.0.0
+display_name: "录屏字幕遮住手写运算"
+description: "录屏与写板草稿 → 应提前留白高度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

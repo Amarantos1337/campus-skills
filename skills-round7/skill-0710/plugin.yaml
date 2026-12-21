@@ -1,0 +1,9 @@
+name: skill-0710
+version: 1.0.0
+display_name: "邮筒投入口短边幅度测试"
+description: "合法空箱模型和卡片 → 卡住的卡片方向。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

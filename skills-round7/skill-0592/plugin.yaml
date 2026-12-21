@@ -1,0 +1,9 @@
+name: skill-0592
+version: 1.0.0
+display_name: "梯内电子屏滚屏视频缩句"
+description: "原稿时长和可见率 → 遮挡处切句方案。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

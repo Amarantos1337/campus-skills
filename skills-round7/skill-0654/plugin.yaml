@@ -1,0 +1,9 @@
+name: skill-0654
+version: 1.0.0
+display_name: "对页阅读视线跳越失败"
+description: "匿名点位标注和数列 → 优先移动的元素。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

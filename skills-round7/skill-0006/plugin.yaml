@@ -1,0 +1,9 @@
+name: skill-0006
+version: 1.0.0
+display_name: "等宽表格列宽漂移定位"
+description: "终端输出和字符宽度表 → 首个错位单元。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

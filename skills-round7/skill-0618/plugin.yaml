@@ -1,0 +1,9 @@
+name: skill-0618
+version: 1.0.0
+display_name: "展柜内屏幕循环接缝测帧"
+description: "首尾静帧和声音 → 最明显切点对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

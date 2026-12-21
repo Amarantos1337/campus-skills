@@ -1,0 +1,9 @@
+name: skill-0572
+version: 1.0.0
+display_name: "扁笛盒防粘配件配平"
+description: "整理记录和管身长度 → 盒内插位草图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

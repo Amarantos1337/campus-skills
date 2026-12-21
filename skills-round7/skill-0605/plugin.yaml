@@ -1,0 +1,9 @@
+name: skill-0605
+version: 1.0.0
+display_name: "演示遮挡跟踪点退出重接"
+description: "手工追踪点与遮挡 → 重接坐标清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

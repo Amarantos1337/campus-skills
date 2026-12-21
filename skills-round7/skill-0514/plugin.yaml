@@ -1,0 +1,9 @@
+name: skill-0514
+version: 1.0.0
+display_name: "沾亮片衣服混入素衣发现"
+description: "整理前后照片 → 需单独封装的箱组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

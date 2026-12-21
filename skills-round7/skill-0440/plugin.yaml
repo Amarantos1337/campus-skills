@@ -1,0 +1,9 @@
+name: skill-0440
+version: 1.0.0
+display_name: "仪器标称精度与分辨率拆码"
+description: "规格原文 → 不应当作误差上限的数值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

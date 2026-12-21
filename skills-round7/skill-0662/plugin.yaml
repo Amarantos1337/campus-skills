@@ -1,0 +1,9 @@
+name: skill-0662
+version: 1.0.0
+display_name: "偏振片可旋向口述演示"
+description: "角度及明暗数据 → 讲解图块。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

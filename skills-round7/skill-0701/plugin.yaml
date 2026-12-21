@@ -1,0 +1,9 @@
+name: skill-0701
+version: 1.0.0
+display_name: "首日封盖销地区校对"
+description: "公开封照与目录 → 地名不符图录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

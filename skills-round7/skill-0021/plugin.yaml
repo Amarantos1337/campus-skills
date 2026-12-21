@@ -1,0 +1,9 @@
+name: skill-0021
+version: 1.0.0
+display_name: "触觉地图纹理混淆矩阵"
+description: "盲读反馈与纹理编号 → 易混组合热图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

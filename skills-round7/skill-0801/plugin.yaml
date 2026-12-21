@@ -1,0 +1,9 @@
+name: skill-0801
+version: 1.0.0
+display_name: "随展音轨长度与座位转圈比"
+description: "语言轨、步速采样 → 听得完的座圈。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0847
+version: 1.0.0
+display_name: "赛事路口汇合自愿指引图"
+description: "批准观赛区与开放点 → 不越线会合点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

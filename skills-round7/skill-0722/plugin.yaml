@@ -1,0 +1,9 @@
+name: skill-0722
+version: 1.0.0
+display_name: "碑文行政边界争议集"
+description: "不同来源地图和文字 → 不一致边的注释。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

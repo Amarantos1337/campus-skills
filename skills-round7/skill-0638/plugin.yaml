@@ -1,0 +1,9 @@
+name: skill-0638
+version: 1.0.0
+display_name: "屏显故障备用白板等价写法"
+description: "显示规则和可得用品 → 可平替白板布局。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

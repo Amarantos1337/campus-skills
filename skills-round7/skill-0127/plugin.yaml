@@ -1,0 +1,9 @@
+name: skill-0127
+version: 1.0.0
+display_name: "杯套曲面手持阅读中心"
+description: "纸样与握持定位点 → 旋转后阅读中心。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

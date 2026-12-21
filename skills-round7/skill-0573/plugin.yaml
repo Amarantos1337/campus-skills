@@ -1,0 +1,9 @@
+name: skill-0573
+version: 1.0.0
+display_name: "铝片琴排音顺序图"
+description: "板号和音阶录样 → 混阶片清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0696
+version: 1.0.0
+display_name: "货摊交界共用排水口邻位图"
+description: "公开平面和可见设备 → 清扫责任讨论图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

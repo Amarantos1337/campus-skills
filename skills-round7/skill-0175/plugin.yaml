@@ -1,0 +1,9 @@
+name: skill-0175
+version: 1.0.0
+display_name: "祖辈物件的曾用功能核对"
+description: "相同器物资料和口述 → 两种用途分列卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

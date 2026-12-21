@@ -1,0 +1,9 @@
+name: skill-0452
+version: 1.0.0
+display_name: "雨棚长期出借防占用冲突"
+description: "匿名领用单与活动日期 → 重复持有提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

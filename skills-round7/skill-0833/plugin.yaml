@@ -1,0 +1,9 @@
+name: skill-0833
+version: 1.0.0
+display_name: "餐盒背面烫印耐洗说明"
+description: "可试洗空盒与保养说明 → 图标发生磨损时间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

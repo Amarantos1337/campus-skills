@@ -1,0 +1,9 @@
+name: skill-0036
+version: 1.0.0
+display_name: "平面触图缩放符号保真"
+description: "两种比例与标注坐标 → 缩小后重叠符号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

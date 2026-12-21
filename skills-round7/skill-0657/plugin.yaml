@@ -1,0 +1,9 @@
+name: skill-0657
+version: 1.0.0
+display_name: "扫码修信息纸版上下不联"
+description: "单页和跳转目标字段 → 需写明不跳读原因。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

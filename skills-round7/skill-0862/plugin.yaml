@@ -1,0 +1,9 @@
+name: skill-0862
+version: 1.0.0
+display_name: "粗硬管套在外箱中的方向箭头"
+description: "产品尺寸与盒内模拟图 → 可放姿态对照卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0013
+version: 1.0.0
+display_name: "盲文显示点位误映检查"
+description: "点位串与目标表 → 跳点和漏点列表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0052
+version: 1.0.0
+display_name: "极区日照极性演示稿"
+description: "纬度与月份 → 白昼变化分镜。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

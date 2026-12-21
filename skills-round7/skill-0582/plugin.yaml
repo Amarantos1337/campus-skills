@@ -1,0 +1,9 @@
+name: skill-0582
+version: 1.0.0
+display_name: "开门等待语音与机械冲突"
+description: "录像及播报时码 → 语音错误窗口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

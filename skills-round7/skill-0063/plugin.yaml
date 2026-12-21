@@ -1,0 +1,9 @@
+name: skill-0063
+version: 1.0.0
+display_name: "山体剪影测线对齐"
+description: "天际线草图与已知峰位 → 简化剖面叠图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

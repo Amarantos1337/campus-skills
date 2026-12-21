@@ -1,0 +1,9 @@
+name: skill-0379
+version: 1.0.0
+display_name: "举牌投票适配矮桌"
+description: "参与者视线和牌长 → 可读点位分布。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

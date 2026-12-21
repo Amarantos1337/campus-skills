@@ -1,0 +1,9 @@
+name: skill-0212
+version: 1.0.0
+display_name: "优惠分项逐件回填"
+description: "账单优惠及商品价 → 带舍入说明的净价。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0151
+version: 1.0.0
+display_name: "标签遮层装箱顺序推演"
+description: "扫码区在各面的包材图 → 需换面朝外件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

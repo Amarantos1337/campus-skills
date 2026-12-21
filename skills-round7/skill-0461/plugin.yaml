@@ -1,0 +1,9 @@
+name: skill-0461
+version: 1.0.0
+display_name: "旧报刊别署交叉证据"
+description: "署名、文末记及目录 → 同人假说标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

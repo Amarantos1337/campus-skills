@@ -1,0 +1,9 @@
+name: skill-0337
+version: 1.0.0
+display_name: "删去结局后章节编号回接"
+description: "目录变动与跳转 → 孤立章节标识。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

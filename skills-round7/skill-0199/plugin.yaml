@@ -1,0 +1,9 @@
+name: skill-0199
+version: 1.0.0
+display_name: "键盘脚垫差高工位检查"
+description: "脚垫高度与桌面平整度 → 摇晃原因对比。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

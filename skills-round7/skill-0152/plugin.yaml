@@ -1,0 +1,9 @@
+name: skill-0152
+version: 1.0.0
+display_name: "物流抽样破损边角分布"
+description: "不含私密地址的验货照片 → 边角撞损频次图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

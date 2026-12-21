@@ -1,0 +1,9 @@
+name: skill-0353
+version: 1.0.0
+display_name: "手偶口角表情帧评分"
+description: "角色照片及盲评标签 → 易读表情。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

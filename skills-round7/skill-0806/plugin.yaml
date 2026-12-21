@@ -1,0 +1,9 @@
+name: skill-0806
+version: 1.0.0
+display_name: "无声等候区轻提示级别"
+description: "可许可装置声样、背景声 → 足够听到的设置范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

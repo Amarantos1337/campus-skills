@@ -1,0 +1,9 @@
+name: skill-0128
+version: 1.0.0
+display_name: "挂旗背读图像镜像识别"
+description: "正反图稿与挂装方式 → 需单独输出背面图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

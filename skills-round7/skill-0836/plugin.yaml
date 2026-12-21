@@ -1,0 +1,9 @@
+name: skill-0836
+version: 1.0.0
+display_name: "冷藏包装称重减量来源"
+description: "封箱前后总重、空箱与冰袋记录 → 区分漏液、称重差和蒸发的复核表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

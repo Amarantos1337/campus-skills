@@ -1,0 +1,9 @@
+name: skill-0727
+version: 1.0.0
+display_name: "商号旧址多城同名串访"
+description: "商号目录和地名 → 候选共存表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

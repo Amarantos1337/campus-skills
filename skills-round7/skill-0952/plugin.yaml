@@ -1,0 +1,9 @@
+name: skill-0952
+version: 1.0.0
+display_name: "口味描述显著性不等于偏好"
+description: "香气选择和喜欢投票 → 两种榜并列。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

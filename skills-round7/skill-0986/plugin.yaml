@@ -1,0 +1,9 @@
+name: skill-0986
+version: 1.0.0
+display_name: "平衡板小雨点滴落声试验"
+description: "科学节许可记录 → 回响时段核对表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

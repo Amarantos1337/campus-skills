@@ -1,0 +1,9 @@
+name: skill-0758
+version: 1.0.0
+display_name: "跨语种问路模拟复述"
+description: "用户编写不同口音短句 → 抓地标不抓逐字的评估表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

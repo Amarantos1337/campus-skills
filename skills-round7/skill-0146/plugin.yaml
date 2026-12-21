@@ -1,0 +1,9 @@
+name: skill-0146
+version: 1.0.0
+display_name: "货架理货照与盘点顺序配对"
+description: "货位编号和盘点照片 → 照片缺失段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

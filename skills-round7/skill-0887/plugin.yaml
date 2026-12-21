@@ -1,0 +1,9 @@
+name: skill-0887
+version: 1.0.0
+display_name: "临时借坐休息椅误作队伍隔断"
+description: "实地许可观察与匿名行为 → 建议改摆的角。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

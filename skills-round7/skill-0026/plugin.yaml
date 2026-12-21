@@ -1,0 +1,9 @@
+name: skill-0026
+version: 1.0.0
+display_name: "盲文标牌双向安装校对"
+description: "门向和标牌打样 → 倒装与反装图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

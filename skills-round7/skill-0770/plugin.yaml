@@ -1,0 +1,9 @@
+name: skill-0770
+version: 1.0.0
+display_name: "换展价签覆膜去分类"
+description: "耗材类别与当地官方规则 → 可送收集流。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0016
+version: 1.0.0
+display_name: "字体子集遗漏归因"
+description: "原字库与子集字库及目标文本 → 缺失链报告。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

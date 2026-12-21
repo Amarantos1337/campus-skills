@@ -1,0 +1,9 @@
+name: skill-0132
+version: 1.0.0
+display_name: "防尘封套号码窗遮挡"
+description: "入套实测和号码位置 → 可见宽度标注。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

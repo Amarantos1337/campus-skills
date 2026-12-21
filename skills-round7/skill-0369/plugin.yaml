@@ -1,0 +1,9 @@
+name: skill-0369
+version: 1.0.0
+display_name: "同一实物尺寸口述换算"
+description: "说法和尺测 → 最易误解的单位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

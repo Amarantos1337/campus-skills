@@ -1,0 +1,9 @@
+name: skill-0843
+version: 1.0.0
+display_name: "分组滚动出发时间参照卡"
+description: "组别与比赛表 → 首尾队伍时差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

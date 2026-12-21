@@ -1,0 +1,9 @@
+name: skill-0596
+version: 1.0.0
+display_name: "厅外候梯镜面干扰排队"
+description: "镜位和匿名排队图 → 假入口指示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0874
+version: 1.0.0
+display_name: "特殊规格说明行折成底面"
+description: "大拇指开盒图和尺寸 → 首眼被压在盒底的说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

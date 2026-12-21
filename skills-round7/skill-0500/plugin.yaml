@@ -1,0 +1,9 @@
+name: skill-0500
+version: 1.0.0
+display_name: "缸外科普标牌防毛玻璃遮挡"
+description: "牌位和贴膜布置 → 应避开磨砂区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0923
+version: 1.0.0
+display_name: "肖像合影二次发布裁边询问稿"
+description: "已有授权范围与裁剪变化 → 待许可条目。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

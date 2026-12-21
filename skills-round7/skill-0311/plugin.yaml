@@ -1,0 +1,9 @@
+name: skill-0311
+version: 1.0.0
+display_name: "眼镜起雾阶段分层"
+description: "角色动作、温差戏设 → 雾量连续值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

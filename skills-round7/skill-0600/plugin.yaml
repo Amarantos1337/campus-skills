@@ -1,0 +1,9 @@
+name: skill-0600
+version: 1.0.0
+display_name: "一层贯通门双侧出门分界"
+description: "梯厅图和开门序列 → 通往错误侧的情境。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

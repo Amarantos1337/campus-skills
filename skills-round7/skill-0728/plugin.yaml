@@ -1,0 +1,9 @@
+name: skill-0728
+version: 1.0.0
+display_name: "沿街招牌读序夹层"
+description: "历史图片与页码题注 → 多层标注图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

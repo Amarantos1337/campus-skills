@@ -1,0 +1,9 @@
+name: skill-0976
+version: 1.0.0
+display_name: "教学关系图：加边不一定还原计数"
+description: "无真实账号的教学图 → 边删除逆操作的例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0622
+version: 1.0.0
+display_name: "电子价签死字回收表"
+description: "脱敏资产编号和样片 → 需更换的屏段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

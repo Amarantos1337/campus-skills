@@ -1,0 +1,9 @@
+name: skill-0222
+version: 1.0.0
+display_name: "鸟蛋模型明暗误看卡"
+description: "复制品与多角度灯样 → 真正色斑位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

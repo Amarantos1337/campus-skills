@@ -1,0 +1,9 @@
+name: skill-0433
+version: 1.0.0
+display_name: "测角读数零轴反设"
+description: "角度和参考方向 → 错过 180° 的样点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

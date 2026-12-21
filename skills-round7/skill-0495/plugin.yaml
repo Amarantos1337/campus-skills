@@ -1,0 +1,9 @@
+name: skill-0495
+version: 1.0.0
+display_name: "缸内地标相邻编号重复"
+description: "展层图和文字标签 → 编号错位图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

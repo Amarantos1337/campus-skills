@@ -1,0 +1,9 @@
+name: skill-0139
+version: 1.0.0
+display_name: "旧报纸翻版纸纹方向说明"
+description: "历史样本与打样方向 → 两者触感差异注。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

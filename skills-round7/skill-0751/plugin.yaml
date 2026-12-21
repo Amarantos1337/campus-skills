@@ -1,0 +1,9 @@
+name: skill-0751
+version: 1.0.0
+display_name: "单词拼写草稿一致性比读"
+description: "本人练习稿双份 → 清楚正确的字母与改写。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

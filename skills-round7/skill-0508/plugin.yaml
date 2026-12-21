@@ -1,0 +1,9 @@
+name: skill-0508
+version: 1.0.0
+display_name: "远景人物队列领标图"
+description: "服设及排演位置 → 识别标记排布。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

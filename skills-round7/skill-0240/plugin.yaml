@@ -1,0 +1,9 @@
+name: skill-0240
+version: 1.0.0
+display_name: "絮状种荚空壳写真顺序"
+description: "公开照片与说明 → 同一物候的排序卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0647
+version: 1.0.0
+display_name: "大屏叙事“上图下段”回指"
+description: "展图顺序和解说 → 回看次数对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

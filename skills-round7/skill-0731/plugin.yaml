@@ -1,0 +1,9 @@
+name: skill-0731
+version: 1.0.0
+display_name: "政区撤并后历史数据标签"
+description: "公开年份及地区 → 原范围和新范围双列。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

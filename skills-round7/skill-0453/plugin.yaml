@@ -1,0 +1,9 @@
+name: skill-0453
+version: 1.0.0
+display_name: "搬家互助宣传卡折叠配额"
+description: "可搬纸箱、货梯限制 → 分批搬运说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

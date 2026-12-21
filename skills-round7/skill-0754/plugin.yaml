@@ -1,0 +1,9 @@
+name: skill-0754
+version: 1.0.0
+display_name: "自学错词例句主题迁移"
+description: "词条、已学语料 → 换主题的非同义题。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

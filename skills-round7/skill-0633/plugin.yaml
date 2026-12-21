@@ -1,0 +1,9 @@
+name: skill-0633
+version: 1.0.0
+display_name: "低视力样屏全大写压力"
+description: "标准句与两种字体变体 → 识别错误字群。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

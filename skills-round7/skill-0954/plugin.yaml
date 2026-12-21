@@ -1,0 +1,9 @@
+name: skill-0954
+version: 1.0.0
+display_name: "果冻点心杯重量净含假定"
+description: "样杯及标注皮重 → 净重估计和误差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

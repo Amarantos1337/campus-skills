@@ -1,0 +1,9 @@
+name: skill-0896
+version: 1.0.0
+display_name: "儿童广播音在椅背反射"
+description: "授权录音和椅背照片 → 只靠墙处可听度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

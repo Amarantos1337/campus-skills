@@ -1,0 +1,9 @@
+name: skill-0617
+version: 1.0.0
+display_name: "合成终稿溢出画面指南"
+description: "平台安全框和特效包围盒 → 具体越界元素。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

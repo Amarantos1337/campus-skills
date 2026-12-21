@@ -1,0 +1,9 @@
+name: skill-0723
+version: 1.0.0
+display_name: "老街高窗减少对巷宽的暗示"
+description: "旧图和现状可公开街相 → 区分巷宽变化与立面改动的对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

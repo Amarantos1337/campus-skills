@@ -1,0 +1,9 @@
+name: skill-0928
+version: 1.0.0
+display_name: "家属纪念影像结尾署名层"
+description: "授权名单与出镜索引 → 正片与内部版分列。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

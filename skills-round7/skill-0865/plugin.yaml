@@ -1,0 +1,9 @@
+name: skill-0865
+version: 1.0.0
+display_name: "外箱运输方向与内图反"
+description: "外箱箭头、内配图 → 反朝方向的错误示例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

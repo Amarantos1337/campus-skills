@@ -1,0 +1,9 @@
+name: skill-0607
+version: 1.0.0
+display_name: "包边图假黑矩形剩余"
+description: "透明导出和黑白样图 → 多余边块。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

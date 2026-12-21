@@ -1,0 +1,9 @@
+name: skill-0250
+version: 1.0.0
+display_name: "促销后恢复基准标签"
+description: "当前价、常规价 → 优先撤牌表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

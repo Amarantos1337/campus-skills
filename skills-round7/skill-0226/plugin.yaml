@@ -1,0 +1,9 @@
+name: skill-0226
+version: 1.0.0
+display_name: "鱼鳞年轮读图预练"
+description: "允许使用的照片及标注 → 放大片段卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

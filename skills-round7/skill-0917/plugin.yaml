@@ -1,0 +1,9 @@
+name: skill-0917
+version: 1.0.0
+display_name: "自助窗口“双层柜”的层歧"
+description: "结构图与提示文 → 从上数或从下数的替代。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

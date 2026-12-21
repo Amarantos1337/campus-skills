@@ -1,0 +1,9 @@
+name: skill-0389
+version: 1.0.0
+display_name: "边坡绿化公示遮视线策略卡"
+description: "现状照片与概念图 → 观察点对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

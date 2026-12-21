@@ -1,0 +1,9 @@
+name: skill-0356
+version: 1.0.0
+display_name: "投影手影多个姿势共用手形"
+description: "标注姿势和静帧 → 共享手型树。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

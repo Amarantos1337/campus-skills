@@ -1,0 +1,9 @@
+name: skill-0591
+version: 1.0.0
+display_name: "雨伞探测演示留档"
+description: "授权设备测试记录 → 因伞头未触发的试次。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

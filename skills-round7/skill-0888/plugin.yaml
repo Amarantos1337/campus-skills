@@ -1,0 +1,9 @@
+name: skill-0888
+version: 1.0.0
+display_name: "扶手粗细与握持姿态描述"
+description: "握持图及直径 → 不同姿势对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

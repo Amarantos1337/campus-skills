@@ -1,0 +1,9 @@
+name: skill-0955
+version: 1.0.0
+display_name: "谷物烘焙程度颜色盲判复核"
+description: "图片和实际味感 → 颜色相同风味不同例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0764
+version: 1.0.0
+display_name: "横梁临时装饰残胶定位"
+description: "展前和拆场照 → 重点擦除点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

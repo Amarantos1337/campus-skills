@@ -1,0 +1,9 @@
+name: skill-0525
+version: 1.0.0
+display_name: "标杆竖直读尺影子"
+description: "标杆照片与角度 → 纠姿对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

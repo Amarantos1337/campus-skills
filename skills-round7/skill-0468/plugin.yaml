@@ -1,0 +1,9 @@
+name: skill-0468
+version: 1.0.0
+display_name: "小字夹注引文段复位"
+description: "扫描各栏和阅读序 → 去掉重复行的注框。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

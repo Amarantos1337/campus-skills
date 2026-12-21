@@ -1,0 +1,9 @@
+name: skill-0123
+version: 1.0.0
+display_name: "折页里外页编号推演"
+description: "折法动作和每面编号 → 展开贴版顺序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

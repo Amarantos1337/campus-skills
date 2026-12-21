@@ -1,0 +1,9 @@
+name: skill-0282
+version: 1.0.0
+display_name: "楼梯踢面反差采样"
+description: "不同光线的样张 → 易漏见的阶数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

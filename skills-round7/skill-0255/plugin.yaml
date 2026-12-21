@@ -1,0 +1,9 @@
+name: skill-0255
+version: 1.0.0
+display_name: "果箱不同开窗形状可见度"
+description: "样箱装填照片 → 看不见破果的角度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

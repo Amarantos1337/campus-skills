@@ -1,0 +1,9 @@
+name: skill-0358
+version: 1.0.0
+display_name: "玩具拆装无需工具标记"
+description: "零件卡扣与实操记录 → 手动可解与不可。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

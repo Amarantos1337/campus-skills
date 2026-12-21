@@ -1,0 +1,9 @@
+name: skill-0531
+version: 1.0.0
+display_name: "裁判台单面计时屏串联检验"
+description: "两屏照片与同一时间 → 不同步段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

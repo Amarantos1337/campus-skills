@@ -1,0 +1,9 @@
+name: skill-0546
+version: 1.0.0
+display_name: "橱窗小商品被物业线遮住"
+description: "门贴实测和陈列图 → 要抬高的货位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

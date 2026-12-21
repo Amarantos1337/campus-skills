@@ -1,0 +1,9 @@
+name: skill-0111
+version: 1.0.0
+display_name: "现场口述音频混音谐听表"
+description: "语音与主混音片段 → 遮蔽程度对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0202
+version: 1.0.0
+display_name: "付款小票终端号分面"
+description: "脱敏流水 → 同卡机混打标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

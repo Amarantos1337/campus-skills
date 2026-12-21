@@ -1,0 +1,9 @@
+name: skill-0373
+version: 1.0.0
+display_name: "无线翻页器串台复验"
+description: "房间时刻和遥控信号日志摘要 → 冲突场次。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

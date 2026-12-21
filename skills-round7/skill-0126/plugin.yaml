@@ -1,0 +1,9 @@
+name: skill-0126
+version: 1.0.0
+display_name: "广告密集说明折角覆盖"
+description: "最终版的折角轮廓与说明区 → 盖住的句子。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

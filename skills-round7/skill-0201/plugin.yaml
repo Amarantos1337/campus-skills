@@ -1,0 +1,9 @@
+name: skill-0201
+version: 1.0.0
+display_name: "语音报销票据分组"
+description: "转写明细 → 同趟行程归组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

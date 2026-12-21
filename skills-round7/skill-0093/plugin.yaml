@@ -1,0 +1,9 @@
+name: skill-0093
+version: 1.0.0
+display_name: "海滨面板盐雾前后可读性"
+description: "试样照片与读字结果 → 优先替换版式。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

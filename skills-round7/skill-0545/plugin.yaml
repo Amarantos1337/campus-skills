@@ -1,0 +1,9 @@
+name: skill-0545
+version: 1.0.0
+display_name: "关灯后节能展签可读测试"
+description: "低亮照和字块 → 仍须照明的文本区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

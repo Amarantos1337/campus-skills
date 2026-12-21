@@ -1,0 +1,9 @@
+name: skill-0474
+version: 1.0.0
+display_name: "授权作文转录错别字策略"
+description: "原件与目标用法 → 原样、订正双版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

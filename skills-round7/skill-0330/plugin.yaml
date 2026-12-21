@@ -1,0 +1,9 @@
+name: skill-0330
+version: 1.0.0
+display_name: "物品外形与颜色词替换"
+description: "许可界面样图和说明 → 非色彩线索版本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

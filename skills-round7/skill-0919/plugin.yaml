@@ -1,0 +1,9 @@
+name: skill-0919
+version: 1.0.0
+display_name: "酒精免带提示公共展览表达"
+description: "获准安全信息和多语言字稿 → 不含购物引导的展板。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

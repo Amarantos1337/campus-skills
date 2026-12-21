@@ -1,0 +1,9 @@
+name: skill-0588
+version: 1.0.0
+display_name: "透明自动门儿童贴高差"
+description: "尺寸和视点 → 低位可辨识贴带。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

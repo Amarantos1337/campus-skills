@@ -1,0 +1,9 @@
+name: skill-0086
+version: 1.0.0
+display_name: "渡船登船阶梯高差复核"
+description: "海况时段与工作人员测量 → 阶梯差异记录页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

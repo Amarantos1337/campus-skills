@@ -1,0 +1,9 @@
+name: skill-0204
+version: 1.0.0
+display_name: "发票名称截断猜疑表"
+description: "原材料名称与导出栏 → 被隐藏后缀。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

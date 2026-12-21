@@ -1,0 +1,9 @@
+name: skill-0366
+version: 1.0.0
+display_name: "演示卡倒置模式测试"
+description: "打印小卡和观者方向 → 需重排标题。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

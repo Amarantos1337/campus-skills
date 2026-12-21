@@ -1,0 +1,9 @@
+name: skill-0989
+version: 1.0.0
+display_name: "拼图教材同话两次摆放"
+description: "原创题面和两种解法 → 容易卡死的步号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

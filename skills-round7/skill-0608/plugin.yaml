@@ -1,0 +1,9 @@
+name: skill-0608
+version: 1.0.0
+display_name: "渲染时间采样稀疏拟合"
+description: "帧复杂度和耗时 → 队列峰值估计。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

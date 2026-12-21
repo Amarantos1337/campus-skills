@@ -1,0 +1,9 @@
+name: skill-0096
+version: 1.0.0
+display_name: "气象停航公告版本对照"
+description: "两次官方通告与路线 → 已变班次摘要。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0338
+version: 1.0.0
+display_name: "重生点说明动态方向词"
+description: "出生面向与指路话术 → 左右错误句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

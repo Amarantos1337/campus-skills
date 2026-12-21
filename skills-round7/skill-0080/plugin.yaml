@@ -1,0 +1,9 @@
+name: skill-0080
+version: 1.0.0
+display_name: "方解石纹理灯位对比卡"
+description: "同件样品不同照明照片 → 最易辨纹理的角度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

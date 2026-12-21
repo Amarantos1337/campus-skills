@@ -1,0 +1,9 @@
+name: skill-0417
+version: 1.0.0
+display_name: "混合时间精度可排序性"
+description: "秒级与日级事件 → 可确定先后集合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

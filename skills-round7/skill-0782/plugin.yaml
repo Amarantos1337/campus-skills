@@ -1,0 +1,9 @@
+name: skill-0782
+version: 1.0.0
+display_name: "笔墨样条洇散横纵比"
+description: "已知比例的墨迹图片 → 洇散方向统计。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

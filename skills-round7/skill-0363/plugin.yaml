@@ -1,0 +1,9 @@
+name: skill-0363
+version: 1.0.0
+display_name: "桌上演示立牌转向时机"
+description: "双面样图与站点 → 翻牌动作提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

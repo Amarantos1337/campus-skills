@@ -1,0 +1,9 @@
+name: skill-0087
+version: 1.0.0
+display_name: "露台观潮栏杆图像遮挡图"
+description: "取景位实拍和栏杆轮廓 → 可见范围图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

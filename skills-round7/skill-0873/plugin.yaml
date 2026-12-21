@@ -1,0 +1,9 @@
+name: skill-0873
+version: 1.0.0
+display_name: "印刷包装裁线挡售后网址"
+description: "厂稿展开和文字框 → 要移动的网址位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

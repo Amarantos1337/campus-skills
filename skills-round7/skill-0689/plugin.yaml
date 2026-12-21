@@ -1,0 +1,9 @@
+name: skill-0689
+version: 1.0.0
+display_name: "立价牌三卖家 “起” 字遮挡"
+description: "价牌和柜位照 → 可能误认最高价的牌。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0869
+version: 1.0.0
+display_name: "蛇形填物两层相碰图"
+description: "空箱填充模拟 → 无填物相互接触的点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

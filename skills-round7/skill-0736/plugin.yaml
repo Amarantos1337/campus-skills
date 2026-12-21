@@ -1,0 +1,9 @@
+name: skill-0736
+version: 1.0.0
+display_name: "未拆房屋同角点年份"
+description: "视觉点组与公开建成记 → 末次可见区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

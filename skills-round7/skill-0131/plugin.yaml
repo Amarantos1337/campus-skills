@@ -1,0 +1,9 @@
+name: skill-0131
+version: 1.0.0
+display_name: "书脊序号错书架抽样"
+description: "生产批序与书架样本 → 混入版本的页批次。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

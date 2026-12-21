@@ -1,0 +1,9 @@
+name: skill-0193
+version: 1.0.0
+display_name: "无线键盘电量显示滞后记录"
+description: "电量读数与更换电池时间 → 显示稳定所需时长。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

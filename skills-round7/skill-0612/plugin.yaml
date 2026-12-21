@@ -1,0 +1,9 @@
+name: skill-0612
+version: 1.0.0
+display_name: "演员实拍和替身影子衔接"
+description: "静止帧和光线箭头 → 影子脱接处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

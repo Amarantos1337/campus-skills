@@ -1,0 +1,9 @@
+name: skill-0059
+version: 1.0.0
+display_name: "拍摄目标过中天构图转置"
+description: "预计相机翻转与目标方位 → 两张构图对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

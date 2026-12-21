@@ -1,0 +1,9 @@
+name: skill-0621
+version: 1.0.0
+display_name: "电子纸翻页闪烁间隔测值"
+description: "录影时码和页码 → 不同刷新策略对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

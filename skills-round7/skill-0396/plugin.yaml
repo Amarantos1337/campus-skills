@@ -1,0 +1,9 @@
+name: skill-0396
+version: 1.0.0
+display_name: "社区垃圾桶改位前后步距"
+description: "旧图新图和匿名抽样起点 → 增减距离图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

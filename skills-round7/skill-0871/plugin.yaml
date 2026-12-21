@@ -1,0 +1,9 @@
+name: skill-0871
+version: 1.0.0
+display_name: "说明书束带位置退位"
+description: "零件堆放与可翻页空间 → 遮挡目录的绑带线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

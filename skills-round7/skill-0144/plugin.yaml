@@ -1,0 +1,9 @@
+name: skill-0144
+version: 1.0.0
+display_name: "可叠箱顶部禁压标图"
+description: "箱型与声明承重区域 → 箱面搬运提示卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

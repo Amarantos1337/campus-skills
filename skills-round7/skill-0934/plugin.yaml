@@ -1,0 +1,9 @@
+name: skill-0934
+version: 1.0.0
+display_name: "公开观众评论摘抄匿名回查"
+description: "获准评论及现行署名范围 → 可发布样句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

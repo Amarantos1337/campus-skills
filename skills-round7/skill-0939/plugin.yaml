@@ -1,0 +1,9 @@
+name: skill-0939
+version: 1.0.0
+display_name: "镜框玻璃反射路人遮罩定位"
+description: "获准图片局部 → 不遮主题的匿名区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

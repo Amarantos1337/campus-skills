@@ -1,0 +1,9 @@
+name: skill-0949
+version: 1.0.0
+display_name: "酱料咸感样词等级模板"
+description: "尝评词及品类 → 淡、中、偏咸词卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

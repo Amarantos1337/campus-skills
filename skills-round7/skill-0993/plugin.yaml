@@ -1,0 +1,9 @@
+name: skill-0993
+version: 1.0.0
+display_name: "水门机关纸板滑卡卡顿处"
+description: "无动力课堂模型录像 → 需加开口的片。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

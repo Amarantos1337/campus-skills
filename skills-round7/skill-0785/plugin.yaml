@@ -1,0 +1,9 @@
+name: skill-0785
+version: 1.0.0
+display_name: "蘸水笔卡墨观察点"
+description: "笔尖近照与墨线缺段 → 发生段编号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

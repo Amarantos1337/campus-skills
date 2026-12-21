@@ -1,0 +1,9 @@
+name: skill-0893
+version: 1.0.0
+display_name: "无靠背与有靠背公共座椅比例"
+description: "现场公开设施计数 → 路段汇总小图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

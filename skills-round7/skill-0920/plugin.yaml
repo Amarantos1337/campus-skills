@@ -1,0 +1,9 @@
+name: skill-0920
+version: 1.0.0
+display_name: "展出原件而非复制件译语辨析"
+description: "馆方实物清册与译文 → 防误标 Replica 的校稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

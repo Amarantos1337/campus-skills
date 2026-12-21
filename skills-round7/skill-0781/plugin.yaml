@@ -1,0 +1,9 @@
+name: skill-0781
+version: 1.0.0
+display_name: "旧铅字穿杆版字序复原"
+description: "许可影像和已知印面 → 镜向复原草稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

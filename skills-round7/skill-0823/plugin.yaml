@@ -1,0 +1,9 @@
+name: skill-0823
+version: 1.0.0
+display_name: "冰杯冷凝水逃逸日内图"
+description: "室温、湿度和垫纸光斑 → 桌面湿区曲线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

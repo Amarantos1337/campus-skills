@@ -1,0 +1,9 @@
+name: skill-0846
+version: 1.0.0
+display_name: "公开积分榜同名不同组"
+description: "赛号及组别 → 同名可分辨的榜。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

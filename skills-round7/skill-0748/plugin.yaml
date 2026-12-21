@@ -1,0 +1,9 @@
+name: skill-0748
+version: 1.0.0
+display_name: "考卷打印排序对照页册"
+description: "自制卷目录及扫描页 → 错页顺序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

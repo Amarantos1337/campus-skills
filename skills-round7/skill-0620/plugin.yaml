@@ -1,0 +1,9 @@
+name: skill-0620
+version: 1.0.0
+display_name: "绿幕地面延伸影纹单"
+description: "视频片段和灯架示意 → 虚地面应加的阴影。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

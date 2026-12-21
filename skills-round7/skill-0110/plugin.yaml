@@ -1,0 +1,9 @@
+name: skill-0110
+version: 1.0.0
+display_name: "活动同传掉线备用页切换"
+description: "主持稿与备用页编号 → 一句切换提示单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

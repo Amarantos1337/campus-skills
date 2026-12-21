@@ -1,0 +1,9 @@
+name: skill-0045
+version: 1.0.0
+display_name: "科普星图纪元混用校验"
+description: "星表纪元和投影图例 → 不一致图层标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

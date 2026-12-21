@@ -1,0 +1,9 @@
+name: skill-0097
+version: 1.0.0
+display_name: "夜间港区公共路灯暗点复测"
+description: "合法步行路径及照度读数 → 点位复验表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

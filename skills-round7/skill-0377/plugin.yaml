@@ -1,0 +1,9 @@
+name: skill-0377
+version: 1.0.0
+display_name: "分享会照片盲选板面"
+description: "已许可的图和座位 → 夹角视图挑选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

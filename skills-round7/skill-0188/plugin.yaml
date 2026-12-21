@@ -1,0 +1,9 @@
+name: skill-0188
+version: 1.0.0
+display_name: "足踏输入视线转移评测"
+description: "任务录像及触发顺序 → 需要低头的步骤。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

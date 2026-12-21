@@ -1,0 +1,9 @@
+name: skill-0626
+version: 1.0.0
+display_name: "室外看板夜间余辉对照"
+description: "关屏后照片和时间 → 前一画面消失时长。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0178
+version: 1.0.0
+display_name: "谱册辈分字错位复核"
+description: "辈分表和匿名条目 → 可能错挂的分枝。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

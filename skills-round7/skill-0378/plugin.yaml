@@ -1,0 +1,9 @@
+name: skill-0378
+version: 1.0.0
+display_name: "意外机位切换后发言回认"
+description: "多机位时间和发言转写 → 误署名时间段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0372
+version: 1.0.0
+display_name: "观众接力提问尾句衔接"
+description: "提问转写及下位主题 → 自然接句节点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

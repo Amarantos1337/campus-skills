@@ -1,0 +1,9 @@
+name: skill-0581
+version: 1.0.0
+display_name: "服务电梯独立楼层别名索引"
+description: "导览官图与电梯公共服务列表 → 同名服务区对外可达楼层表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

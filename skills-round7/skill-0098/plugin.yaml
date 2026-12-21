@@ -1,0 +1,9 @@
+name: skill-0098
+version: 1.0.0
+display_name: "潮滩科普标本非采集标签"
+description: "现场照片和拍摄方位 → 仅观察展签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

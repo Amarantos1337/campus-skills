@@ -1,0 +1,9 @@
+name: skill-0162
+version: 1.0.0
+display_name: "支系迁居节点时间轴"
+description: "用户给出的地名和年代 → 带不确定范围的迁居图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

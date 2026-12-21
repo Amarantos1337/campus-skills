@@ -1,0 +1,9 @@
+name: skill-0327
+version: 1.0.0
+display_name: "未探索地名剧透遮名"
+description: "地图状态和文字 → 需伏笔代号的地方。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

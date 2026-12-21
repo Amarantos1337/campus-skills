@@ -1,0 +1,9 @@
+name: skill-0213
+version: 1.0.0
+display_name: "处方以外自费服务双收据识读"
+description: "脱敏收据 → 重复计入金额。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

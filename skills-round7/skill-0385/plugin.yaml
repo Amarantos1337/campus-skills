@@ -1,0 +1,9 @@
+name: skill-0385
+version: 1.0.0
+display_name: "街道公示利益主体分栏"
+description: "公告和匿名意见 → 归类和未回应议题。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0472
+version: 1.0.0
+display_name: "常用名字音节分隔案"
+description: "本人确认发音和多版字幕 → 唯一正名稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

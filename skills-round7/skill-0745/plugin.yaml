@@ -1,0 +1,9 @@
+name: skill-0745
+version: 1.0.0
+display_name: "口语发音波形非成绩提示"
+description: "授权录音、参考句和时间 → 可回听的节奏点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

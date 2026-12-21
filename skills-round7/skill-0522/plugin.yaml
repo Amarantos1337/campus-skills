@@ -1,0 +1,9 @@
+name: skill-0522
+version: 1.0.0
+display_name: "场线白灰鞋底拖痕区"
+description: "场地照片及步线 → 边线模糊区面积。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

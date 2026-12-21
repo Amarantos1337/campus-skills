@@ -1,0 +1,9 @@
+name: skill-0297
+version: 1.0.0
+display_name: "门厅遮阳帘半开误读"
+description: "场次与文字照片 → 需更换字重的时间带。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

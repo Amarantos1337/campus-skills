@@ -1,0 +1,9 @@
+name: skill-0160
+version: 1.0.0
+display_name: "拆零小袋埃标签重打工单"
+description: "商品代号和缺失字段 → 不暴露订单的补签单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

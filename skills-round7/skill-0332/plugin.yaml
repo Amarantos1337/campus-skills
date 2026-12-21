@@ -1,0 +1,9 @@
+name: skill-0332
+version: 1.0.0
+display_name: "对话选项语气与结果配对"
+description: "对话树和人员评估 → 不预期选项卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

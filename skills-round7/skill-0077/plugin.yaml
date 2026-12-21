@@ -1,0 +1,9 @@
+name: skill-0077
+version: 1.0.0
+display_name: "河阶阶面连续性连点"
+description: "分散高程及范围多边形 → 阶面桥接候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

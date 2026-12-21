@@ -1,0 +1,9 @@
+name: skill-0289
+version: 1.0.0
+display_name: "风口帘布烘托摇摆分级"
+description: "位置、图像序列 → 换底边固定点范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

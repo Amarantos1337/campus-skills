@@ -1,0 +1,9 @@
+name: skill-0889
+version: 1.0.0
+display_name: "坐垫冷热触感五级标尺"
+description: "非临床使用感与表面温度 → 体感分级图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0521
+version: 1.0.0
+display_name: "草皮边缘视觉拼接差"
+description: "样片和铺向 → 错纹拼片。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

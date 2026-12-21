@@ -1,0 +1,9 @@
+name: skill-0571
+version: 1.0.0
+display_name: "转调不移指法版面"
+description: "演示指图与谱 → 沿用形位的新音名。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

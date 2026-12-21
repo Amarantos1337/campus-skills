@@ -1,0 +1,9 @@
+name: skill-0095
+version: 1.0.0
+display_name: "岸电指示牌图例对照稿"
+description: "接口铭牌及公开规范原文 → 符号注释版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

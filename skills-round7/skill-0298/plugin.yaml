@@ -1,0 +1,9 @@
+name: skill-0298
+version: 1.0.0
+display_name: "剧场座席无扩声位置卡"
+description: "听评和距离 → 低可懂度的席区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

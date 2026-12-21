@@ -1,0 +1,9 @@
+name: skill-0938
+version: 1.0.0
+display_name: "历年毕业照拼图一致授权间隙"
+description: "许可清单与拼合图 → 空位保留方案。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

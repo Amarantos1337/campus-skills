@@ -1,0 +1,9 @@
+name: skill-0072
+version: 1.0.0
+display_name: "断层剖面图单方向位移示意"
+description: "层线图与两盘位置 → 偏移量注释图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

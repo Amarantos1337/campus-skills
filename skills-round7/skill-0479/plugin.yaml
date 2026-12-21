@@ -1,0 +1,9 @@
+name: skill-0479
+version: 1.0.0
+display_name: "手语词汇地区执行版本"
+description: "官方视频索引与地区 → 异式注明卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

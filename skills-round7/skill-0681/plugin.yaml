@@ -1,0 +1,9 @@
+name: skill-0681
+version: 1.0.0
+display_name: "进货托盘皮重漂移核算"
+description: "空托盘和历史记录 → 偏差超自定线的托盘。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

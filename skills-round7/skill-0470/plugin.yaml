@@ -1,0 +1,9 @@
+name: skill-0470
+version: 1.0.0
+display_name: "引语转述语气失真人工核查"
+description: "原句和复述 → 置信语气变化清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

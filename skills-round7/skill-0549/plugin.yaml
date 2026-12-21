@@ -1,0 +1,9 @@
+name: skill-0549
+version: 1.0.0
+display_name: "玻璃贴正外内读文字"
+description: "贴膜样片和安装侧 → 单面字顺复核。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

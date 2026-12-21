@@ -1,0 +1,9 @@
+name: skill-0947
+version: 1.0.0
+display_name: "可可饮品温度调后香气词变化"
+description: "同款两种常温/热饮试评 → 香味用词对比。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

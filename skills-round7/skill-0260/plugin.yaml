@@ -1,0 +1,9 @@
+name: skill-0260
+version: 1.0.0
+display_name: "样品卡与条码商品联系审核"
+description: "货签和包装标识 → 挂错卡单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

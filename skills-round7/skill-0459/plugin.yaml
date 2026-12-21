@@ -1,0 +1,9 @@
+name: skill-0459
+version: 1.0.0
+display_name: "公益刮画套装缺耗材补位"
+description: "成套清点和捐者标注 → 补配方案。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

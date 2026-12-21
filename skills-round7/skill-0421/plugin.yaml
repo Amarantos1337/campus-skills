@@ -1,0 +1,9 @@
+name: skill-0421
+version: 1.0.0
+display_name: "二进制容量和十进制单位并标"
+description: "标称与实测字节 → GiB/GB 双栏。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

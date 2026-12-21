@@ -1,0 +1,9 @@
+name: skill-0765
+version: 1.0.0
+display_name: "箱包填纸撕裂二次用判断"
+description: "退回照片与测量 → 完整可夹填纸尺寸。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0118
+version: 1.0.0
+display_name: "技术重播字幕空号校对"
+description: "故障前后时间线及字幕号 → 待回填字幕。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

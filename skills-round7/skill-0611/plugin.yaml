@@ -1,0 +1,9 @@
+name: skill-0611
+version: 1.0.0
+display_name: "LUT切换后阴影通道截断"
+description: "试条及两版画面 → 被压平灰阶段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0821
+version: 1.0.0
+display_name: "饮料瓶保温套插深比较"
+description: "杯径和实际插入深度 → 晃动分档。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

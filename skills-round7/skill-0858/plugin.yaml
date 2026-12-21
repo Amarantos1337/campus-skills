@@ -1,0 +1,9 @@
+name: skill-0858
+version: 1.0.0
+display_name: "装备寄存袋绑带与取件次序"
+description: "袋号与候场区 → 低等待取回顺序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

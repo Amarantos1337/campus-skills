@@ -1,0 +1,9 @@
+name: skill-0796
+version: 1.0.0
+display_name: "字译缩写倒置猜字小游戏"
+description: "课堂挑选匿名写迹 → 去歧义揭晓卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0807
+version: 1.0.0
+display_name: "数字环境声同时合并竞响"
+description: "步道并发声音及响度峰 → 合并时避遮蔽素材。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

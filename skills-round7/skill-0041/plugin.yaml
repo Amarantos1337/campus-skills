@@ -1,0 +1,9 @@
+name: skill-0041
+version: 1.0.0
+display_name: "星迹缺帧弧长反推"
+description: "连续曝光时间戳及星迹坐标 → 缺帧区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

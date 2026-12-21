@@ -1,0 +1,9 @@
+name: skill-0200
+version: 1.0.0
+display_name: "硬件层与应用层键位对照"
+description: "固件映射和应用内编辑键表 → 撞键提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

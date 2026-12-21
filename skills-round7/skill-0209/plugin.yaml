@@ -1,0 +1,9 @@
+name: skill-0209
+version: 1.0.0
+display_name: "票据抬头常用误填集"
+description: "匿名驳回理由 → 三类高频错误。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

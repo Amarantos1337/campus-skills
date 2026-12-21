@@ -1,0 +1,9 @@
+name: skill-0912
+version: 1.0.0
+display_name: "入校参访证件陈列限制"
+description: "官方条款与译文 → 意思变化及不需展示的字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

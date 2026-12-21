@@ -1,0 +1,9 @@
+name: skill-0457
+version: 1.0.0
+display_name: "无人交换柜格尺寸投递"
+description: "物品尺寸与门净宽 → 可投格字母。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

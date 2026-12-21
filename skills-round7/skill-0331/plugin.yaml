@@ -1,0 +1,9 @@
+name: skill-0331
+version: 1.0.0
+display_name: "虚拟商店库存话术逻辑"
+description: "库存状态、按钮禁用原因 → 矛盾提示组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

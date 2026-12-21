@@ -1,0 +1,9 @@
+name: skill-0996
+version: 1.0.0
+display_name: "拖拽算式教具连线错到答案"
+description: "离线界面稿和原创题 → 禁止连接位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

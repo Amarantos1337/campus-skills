@@ -1,0 +1,9 @@
+name: skill-0108
+version: 1.0.0
+display_name: "转播画面口型和解说冲突"
+description: "解说稿与镜头索引 → 需提示非同期的片段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

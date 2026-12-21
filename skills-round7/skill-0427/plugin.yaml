@@ -1,0 +1,9 @@
+name: skill-0427
+version: 1.0.0
+display_name: "校准标签“失效日”填反"
+description: "校准证书和标签 → 同一仪器时间冲突。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0368
+version: 1.0.0
+display_name: "争议桌签匿名投票复算"
+description: "散票和规则 → 可复核尾数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0637
+version: 1.0.0
+display_name: "装饰屏分屏拼错素材源"
+description: "拼屏表和各区画面 → 调错源的格子。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

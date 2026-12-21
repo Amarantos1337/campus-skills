@@ -1,0 +1,9 @@
+name: skill-0064
+version: 1.0.0
+display_name: "地貌等高线鞍部指认"
+description: "格网高程与鞍部定义 → 候选鞍点定位稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0480
+version: 1.0.0
+display_name: "地名同音字货柜方位图"
+description: "两套导览稿与语音 → 易误听触发点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

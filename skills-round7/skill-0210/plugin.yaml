@@ -1,0 +1,9 @@
+name: skill-0210
+version: 1.0.0
+display_name: "热敏收据褪色补拍次序"
+description: "可见性样张 → 需优先存档的票。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

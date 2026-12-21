@@ -1,0 +1,9 @@
+name: skill-0380
+version: 1.0.0
+display_name: "列队学习卡错顺序恢复"
+description: "卡面编号与规则 → 缺失卡号重建表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

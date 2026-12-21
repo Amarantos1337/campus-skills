@@ -1,0 +1,9 @@
+name: skill-0291
+version: 1.0.0
+display_name: "布料曲面灯带纹路差异"
+description: "样布与多配置照片 → 折痕更显的角度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

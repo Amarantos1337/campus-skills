@@ -1,0 +1,9 @@
+name: skill-0933
+version: 1.0.0
+display_name: "采访使用化名后的引号识别"
+description: "记者已脱敏授权稿 → 可能误认真实姓名的部位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

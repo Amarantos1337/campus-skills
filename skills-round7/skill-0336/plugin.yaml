@@ -1,0 +1,9 @@
+name: skill-0336
+version: 1.0.0
+display_name: "儿童模式非暴力替换文本"
+description: "年龄模式和词条关联 → 未替换引用表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

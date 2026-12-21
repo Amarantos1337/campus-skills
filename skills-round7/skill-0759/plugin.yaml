@@ -1,0 +1,9 @@
+name: skill-0759
+version: 1.0.0
+display_name: "封闭练习答题纸空格对齐"
+description: "自制纸版和样笔宽度 → 较窄答案格列表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

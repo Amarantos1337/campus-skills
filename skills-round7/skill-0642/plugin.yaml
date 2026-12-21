@@ -1,0 +1,9 @@
+name: skill-0642
+version: 1.0.0
+display_name: "剧本桌读前静场留时"
+description: "段长与参与者口语速度 → 需要补前空拍段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

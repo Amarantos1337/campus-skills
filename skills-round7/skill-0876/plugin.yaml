@@ -1,0 +1,9 @@
+name: skill-0876
+version: 1.0.0
+display_name: "信封胶撕角记号复用性"
+description: "下发试样与返件照片 → 仍可封口的样张。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

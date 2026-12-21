@@ -1,0 +1,9 @@
+name: skill-0744
+version: 1.0.0
+display_name: "录音单双声道考题听感冲突"
+description: "试听轨与声道输出 → 只播左耳则丢词题号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

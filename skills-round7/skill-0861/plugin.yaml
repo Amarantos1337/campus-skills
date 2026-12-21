@@ -1,0 +1,9 @@
+name: skill-0861
+version: 1.0.0
+display_name: "缓冲隔舱线条被盖住"
+description: "盖上前后照片和版面 → 仍看得见的分隔提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

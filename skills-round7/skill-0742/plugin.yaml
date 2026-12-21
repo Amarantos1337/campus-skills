@@ -1,0 +1,9 @@
+name: skill-0742
+version: 1.0.0
+display_name: "时间宽限机构缩写说明卡"
+description: "用户输入公开规则 → “含不含准备”分段条。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

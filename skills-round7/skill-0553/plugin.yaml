@@ -1,0 +1,9 @@
+name: skill-0553
+version: 1.0.0
+display_name: "橱窗夏冬自然光曝光预算"
+description: "两季采光与屏光 → 可预约拍照时窗。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

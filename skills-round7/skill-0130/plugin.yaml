@@ -1,0 +1,9 @@
+name: skill-0130
+version: 1.0.0
+display_name: "反白细线掉墨复检"
+description: "样张局部和目标线宽 → 首次丢线规格表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0557
+version: 1.0.0
+display_name: "提示牌“样品”位置见错"
+description: "日常动线和角度照 → 需补标的面。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

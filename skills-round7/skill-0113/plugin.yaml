@@ -1,0 +1,9 @@
+name: skill-0113
+version: 1.0.0
+display_name: "斜视席字幕透视试读"
+description: "座区视角和幕面尺寸 → 可读区域示意。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

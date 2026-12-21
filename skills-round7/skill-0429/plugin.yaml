@@ -1,0 +1,9 @@
+name: skill-0429
+version: 1.0.0
+display_name: "手摇计数器误松回零"
+description: "观测录像和计数起终点 → 归零误认片段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

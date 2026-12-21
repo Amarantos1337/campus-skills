@@ -1,0 +1,9 @@
+name: skill-0680
+version: 1.0.0
+display_name: "车窗偏光眼镜干扰高亮演示"
+description: "静态样片与镜片角 → 彩斑颜色对照卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

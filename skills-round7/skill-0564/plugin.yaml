@@ -1,0 +1,9 @@
+name: skill-0564
+version: 1.0.0
+display_name: "鼓槌多高度落音样本"
+description: "距离和响度 → 低力度可辨区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

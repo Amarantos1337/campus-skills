@@ -1,0 +1,9 @@
+name: skill-0975
+version: 1.0.0
+display_name: "成对试验次序影响实验解释"
+description: "模拟数据和两种呈现 → 顺序相反结论例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

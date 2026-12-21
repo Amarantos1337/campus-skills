@@ -1,0 +1,9 @@
+name: skill-0254
+version: 1.0.0
+display_name: "冷柜玻璃测温点反光剔除"
+description: "带点照片与读数 → 不可用点清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

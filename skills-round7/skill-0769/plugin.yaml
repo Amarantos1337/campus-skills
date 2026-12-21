@@ -1,0 +1,9 @@
+name: skill-0769
+version: 1.0.0
+display_name: "会展布景边料按多边形拼版"
+description: "边角尺寸与目标轮廓 → 可用裁片摆位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

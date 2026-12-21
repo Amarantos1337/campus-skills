@@ -1,0 +1,9 @@
+name: skill-0645
+version: 1.0.0
+display_name: "图书亲子共读左右页交换"
+description: "男女朗读稿及分页 → 换位时的对话提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

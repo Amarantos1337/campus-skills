@@ -1,0 +1,9 @@
+name: skill-0794
+version: 1.0.0
+display_name: "灰粉写字板安全手势示范"
+description: "演示照片及台面覆盖 → 擦净手路短卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

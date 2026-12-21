@@ -1,0 +1,9 @@
+name: skill-0648
+version: 1.0.0
+display_name: "跨戏幕作者备注保存编号"
+description: "排练批注与剧情阶段 → 去掉复制重复的备忘。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

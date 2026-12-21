@@ -1,0 +1,9 @@
+name: skill-0004
+version: 1.0.0
+display_name: "标点悬挂边缘评测"
+description: "段落框与标点位置 → 版心越界清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

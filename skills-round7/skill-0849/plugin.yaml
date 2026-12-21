@@ -1,0 +1,9 @@
+name: skill-0849
+version: 1.0.0
+display_name: "纪念品自取尺寸选择板"
+description: "衣码和匿名领取表 → 缺码数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

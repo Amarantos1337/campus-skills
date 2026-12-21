@@ -1,0 +1,9 @@
+name: skill-0094
+version: 1.0.0
+display_name: "透水栈道排水堵点采样"
+description: "物业巡查点和残水面积 → 复检坐标单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

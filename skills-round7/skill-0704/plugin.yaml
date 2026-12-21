@@ -1,0 +1,9 @@
+name: skill-0704
+version: 1.0.0
+display_name: "国际邮件透明窗口不显城市"
+description: "封面版稿和折线 → 需要上移的地址字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

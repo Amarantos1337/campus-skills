@@ -1,0 +1,9 @@
+name: skill-0482
+version: 1.0.0
+display_name: "箱壁水斑消隐对照"
+description: "样板前后擦拭照 → 不能用照片区分的层。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

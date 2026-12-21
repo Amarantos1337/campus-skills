@@ -1,0 +1,9 @@
+name: skill-0142
+version: 1.0.0
+display_name: "称重台漏称次序还原"
+description: "任务时序及称重记录 → 多件共秤疑点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

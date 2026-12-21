@@ -1,0 +1,9 @@
+name: skill-0464
+version: 1.0.0
+display_name: "藏书钤印盖住刊行字"
+description: "图像和馆藏目录 → 可核缺字候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

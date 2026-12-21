@@ -1,0 +1,9 @@
+name: skill-0471
+version: 1.0.0
+display_name: "押韵歌曲异音同步卡"
+description: "歌词与发音标注 → 可选唱读组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

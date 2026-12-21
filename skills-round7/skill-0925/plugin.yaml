@@ -1,0 +1,9 @@
+name: skill-0925
+version: 1.0.0
+display_name: "自带摄影花絮素材重复镜"
+description: "授权候选片和秒码 → 截取一次的脚本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

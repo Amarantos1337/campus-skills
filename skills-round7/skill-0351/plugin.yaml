@@ -1,0 +1,9 @@
+name: skill-0351
+version: 1.0.0
+display_name: "可卷铁轨变形回直测试"
+description: "卷收次数和轨道曲率 → 较难铺直的段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

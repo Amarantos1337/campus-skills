@@ -1,0 +1,9 @@
+name: skill-0025
+version: 1.0.0
+display_name: "浮雕等高线密度裁减"
+description: "地形曲线和最小触距 → 可触读级数版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

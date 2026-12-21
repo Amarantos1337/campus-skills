@@ -1,0 +1,9 @@
+name: skill-0982
+version: 1.0.0
+display_name: "教具卡套拢边影响洗牌"
+description: "同意演示照片及磨损 → 易辨别的破损卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

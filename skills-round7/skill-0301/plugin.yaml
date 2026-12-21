@@ -1,0 +1,9 @@
+name: skill-0301
+version: 1.0.0
+display_name: "空杯入画液面连贯"
+description: "场记和静帧 → 跳水位镜号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

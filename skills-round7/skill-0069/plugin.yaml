@@ -1,0 +1,9 @@
+name: skill-0069
+version: 1.0.0
+display_name: "地震科普走时图读数尺"
+description: "模拟到时表和波型标签 → 双尺教学图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

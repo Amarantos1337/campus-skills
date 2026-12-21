@@ -1,0 +1,9 @@
+name: skill-0737
+version: 1.0.0
+display_name: "楼层平面藏楼梯证据"
+description: "批准图纸与照片 → 不确定楼层记法。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

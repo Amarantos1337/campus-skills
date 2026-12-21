@@ -1,0 +1,9 @@
+name: skill-0359
+version: 1.0.0
+display_name: "会响积木的音阶相邻比较"
+description: "录音与标称音名 → 易混音块。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

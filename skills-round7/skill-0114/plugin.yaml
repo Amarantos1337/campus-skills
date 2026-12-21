@@ -1,0 +1,9 @@
+name: skill-0114
+version: 1.0.0
+display_name: "双语字幕长度取舍标记"
+description: "译稿和术语保留等级 → 可删词组与理由。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

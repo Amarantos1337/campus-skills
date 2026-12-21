@@ -1,0 +1,9 @@
+name: skill-0565
+version: 1.0.0
+display_name: "口琴同孔吸吹标签"
+description: "录音和孔位编号 → 进出气对照卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

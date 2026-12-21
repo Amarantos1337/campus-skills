@@ -1,0 +1,9 @@
+name: skill-0253
+version: 1.0.0
+display_name: "双颜色标签争议信息表"
+description: "两层标签内容 → 需揭掉的旧字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

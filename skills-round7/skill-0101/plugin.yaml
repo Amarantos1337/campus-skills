@@ -1,0 +1,9 @@
+name: skill-0101
+version: 1.0.0
+display_name: "字幕断句人名粘连诊断"
+description: "逐字时间码与人名词表 → 误拆字幕标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

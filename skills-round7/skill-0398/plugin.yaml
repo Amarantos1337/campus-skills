@@ -1,0 +1,9 @@
+name: skill-0398
+version: 1.0.0
+display_name: "居委调解案例事实去角色化"
+description: "允许发布的匿名案例 → 不反推个人的摘要。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

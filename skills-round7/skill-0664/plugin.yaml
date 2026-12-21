@@ -1,0 +1,9 @@
+name: skill-0664
+version: 1.0.0
+display_name: "光学道具平面镜四反角"
+description: "批准低亮演示图 → 将反光送进无观众区的示意。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

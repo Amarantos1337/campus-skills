@@ -1,0 +1,9 @@
+name: skill-0911
+version: 1.0.0
+display_name: "区分水可饮和供清洁的牌"
+description: "官方服务范围和多语告示 → 修订稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

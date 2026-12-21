@@ -1,0 +1,9 @@
+name: skill-0594
+version: 1.0.0
+display_name: "扶梯休息段标记识别"
+description: "场地图与方向标 → 同一层换侧误认卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

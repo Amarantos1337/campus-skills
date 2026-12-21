@@ -1,0 +1,9 @@
+name: skill-0399
+version: 1.0.0
+display_name: "河道禁钓牌编号缺失"
+description: "公示示意和岸段编号 → 位置核对索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0233
+version: 1.0.0
+display_name: "拟态科普找不同打版"
+description: "许可图组与异常位置 → 揭晓图层。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

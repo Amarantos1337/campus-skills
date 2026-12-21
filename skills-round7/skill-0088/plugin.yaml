@@ -1,0 +1,9 @@
+name: skill-0088
+version: 1.0.0
+display_name: "公共海滩潮线口述地图"
+description: "岸段编号与用户口述 → 定点注释稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

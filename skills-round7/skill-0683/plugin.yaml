@@ -1,0 +1,9 @@
+name: skill-0683
+version: 1.0.0
+display_name: "柜台换零现金封袋尾差"
+description: "匿名金额与找零日志 → 人工点差位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

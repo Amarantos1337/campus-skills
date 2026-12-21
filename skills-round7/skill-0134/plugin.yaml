@@ -1,0 +1,9 @@
+name: skill-0134
+version: 1.0.0
+display_name: "信封窗邮编定位检具"
+description: "投放位置和透明窗实测 → 可变容差模板。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0520
+version: 1.0.0
+display_name: "演员自服与馆服入袋对照"
+description: "领取名单和物件自有标 → 归还去向图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

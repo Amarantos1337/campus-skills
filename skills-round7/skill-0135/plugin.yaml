@@ -1,0 +1,9 @@
+name: skill-0135
+version: 1.0.0
+display_name: "回收标记叠印遮挡筛查"
+description: "单色版与叠印预览 → 容易看成其他标志的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

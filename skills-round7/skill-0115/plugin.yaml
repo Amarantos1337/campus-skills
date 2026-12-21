@@ -1,0 +1,9 @@
+name: skill-0115
+version: 1.0.0
+display_name: "闪烁画面受众提示时间线"
+description: "剪辑表与闪烁片段人工标记 → 片前提示点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

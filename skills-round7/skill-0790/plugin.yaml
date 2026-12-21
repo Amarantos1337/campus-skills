@@ -1,0 +1,9 @@
+name: skill-0790
+version: 1.0.0
+display_name: "邮局油戳垫印痕过浅表"
+description: "复制展品标号和打样墨迹 → 适合演示的印位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

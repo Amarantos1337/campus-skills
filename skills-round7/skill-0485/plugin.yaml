@@ -1,0 +1,9 @@
+name: skill-0485
+version: 1.0.0
+display_name: "水族箱景深标尺照片偏移"
+description: "尺板和拍摄站位 → 水中外观比例纠偏示图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

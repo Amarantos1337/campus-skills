@@ -1,0 +1,9 @@
+name: skill-0943
+version: 1.0.0
+display_name: "糖果地方名识别卡"
+description: "本地词条和授权包装 → 不等同的叫法。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

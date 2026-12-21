@@ -1,0 +1,9 @@
+name: skill-0057
+version: 1.0.0
+display_name: "星座连线文化图层互译"
+description: "两套传统连线和共同星号 → 可切换连接表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

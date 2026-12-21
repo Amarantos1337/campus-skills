@@ -1,0 +1,9 @@
+name: skill-0141
+version: 1.0.0
+display_name: "储位朝向错读模拟"
+description: "货架格、视线方向和标签 → 反向读号码案例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0112
+version: 1.0.0
+display_name: "仅短信观众同步剧情梗概"
+description: "事件时间和对白梗概 → 低带宽播报稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

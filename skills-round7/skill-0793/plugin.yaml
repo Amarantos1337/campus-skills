@@ -1,0 +1,9 @@
+name: skill-0793
+version: 1.0.0
+display_name: "错格字帖跨页定位"
+description: "册页图及教学目标 → 需重印页码。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0902
+version: 1.0.0
+display_name: "博物馆房号介词前后关系"
+description: "官方地图与译文 → “对面/隔壁”误译列表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

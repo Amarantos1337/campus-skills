@@ -1,0 +1,9 @@
+name: skill-0987
+version: 1.0.0
+display_name: "迷你电钟无动力替换手拨版"
+description: "教具外观和学习目标 → 纸质指针可动草图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

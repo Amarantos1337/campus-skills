@@ -1,0 +1,9 @@
+name: skill-0599
+version: 1.0.0
+display_name: "机房门物业标牌编号对应"
+description: "只用获准资产清单 → 明确管理归属的牌号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

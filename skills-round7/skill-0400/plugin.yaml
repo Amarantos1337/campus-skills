@@ -1,0 +1,9 @@
+name: skill-0400
+version: 1.0.0
+display_name: "可公开灯杆识别码清点"
+description: "公共巡查照片与杆码 → 需补齐牌列。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

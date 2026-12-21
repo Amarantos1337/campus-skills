@@ -1,0 +1,9 @@
+name: skill-0022
+version: 1.0.0
+display_name: "可触图例冷启动排序"
+description: "触摸路径和答题记录 → 由易到难图例次序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

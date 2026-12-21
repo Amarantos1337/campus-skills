@@ -1,0 +1,9 @@
+name: skill-0228
+version: 1.0.0
+display_name: "昆虫关节展示位序"
+description: "合法标本授权照片 → 从可见到隐藏编号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

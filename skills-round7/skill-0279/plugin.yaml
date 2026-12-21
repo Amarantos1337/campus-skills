@@ -1,0 +1,9 @@
+name: skill-0279
+version: 1.0.0
+display_name: "山站售票处与检票处拆标"
+description: "公开场地图 → 按动线排序的地标。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

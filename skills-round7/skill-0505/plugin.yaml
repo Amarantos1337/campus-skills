@@ -1,0 +1,9 @@
+name: skill-0505
+version: 1.0.0
+display_name: "灯光下近似服色分组"
+description: "对比样片与演员站位 → 串衣风险格。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

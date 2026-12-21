@@ -1,0 +1,9 @@
+name: skill-0195
+version: 1.0.0
+display_name: "按钮接力桌面演练"
+description: "多输入设备动作和目标响应 → 操作延误点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

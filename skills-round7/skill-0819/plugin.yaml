@@ -1,0 +1,9 @@
+name: skill-0819
+version: 1.0.0
+display_name: "场馆口音称名尊重核对"
+description: "授权人名发音与多语结尾 → 保留原读名的母带标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

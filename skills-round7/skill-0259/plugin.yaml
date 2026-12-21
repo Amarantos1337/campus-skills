@@ -1,0 +1,9 @@
+name: skill-0259
+version: 1.0.0
+display_name: "无品牌显眼标签功能区"
+description: "货签图和剩余面积 → 主信息下移位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

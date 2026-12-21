@@ -1,0 +1,9 @@
+name: skill-0443
+version: 1.0.0
+display_name: "二手绘本配件找零卡"
+description: "书号及清点答案 → 缺拼件提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0864
+version: 1.0.0
+display_name: "易碎装饰吊牌字体字号核对"
+description: "灰度首版及厂规 → 不清晰字体组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

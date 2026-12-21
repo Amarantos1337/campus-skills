@@ -1,0 +1,9 @@
+name: skill-0248
+version: 1.0.0
+display_name: "包装气泡视检分区"
+description: "透明盒试样 → 易误认为破袋的结构。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

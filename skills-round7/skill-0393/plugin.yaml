@@ -1,0 +1,9 @@
+name: skill-0393
+version: 1.0.0
+display_name: "停车收费示意车位号断带"
+description: "公开车位图和编号规则 → 可能漏号区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0344
+version: 1.0.0
+display_name: "布偶可替换穿戴头围图"
+description: "玩偶尺寸和衣件 → 足量开口标。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

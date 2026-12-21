@@ -1,0 +1,9 @@
+name: skill-0909
+version: 1.0.0
+display_name: "电车“站不停”句式反意"
+description: "正式公示及多语版本 → 漏写否定句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

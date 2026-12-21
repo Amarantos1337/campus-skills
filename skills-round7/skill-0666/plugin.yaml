@@ -1,0 +1,9 @@
+name: skill-0666
+version: 1.0.0
+display_name: "灯罩纸纹与硬反影协同"
+description: "照片和壁面位置 → 软影对照板。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

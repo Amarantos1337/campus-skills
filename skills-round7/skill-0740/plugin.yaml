@@ -1,0 +1,9 @@
+name: skill-0740
+version: 1.0.0
+display_name: "多次测绘共有参照点评价"
+description: "不同年份地图角点 → 低漂移候选点库。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

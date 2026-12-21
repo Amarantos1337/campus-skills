@@ -1,0 +1,9 @@
+name: skill-0107
+version: 1.0.0
+display_name: "字幕高亮词延迟分布"
+description: "歌词字码及音频踩点 → 偏移直方图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

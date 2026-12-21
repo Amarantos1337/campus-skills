@@ -1,0 +1,9 @@
+name: skill-0536
+version: 1.0.0
+display_name: "看台区座号行起终边"
+description: "座牌与走道 → 编号反向提醒。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

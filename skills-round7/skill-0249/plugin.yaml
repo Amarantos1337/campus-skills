@@ -1,0 +1,9 @@
+name: skill-0249
+version: 1.0.0
+display_name: "散装牌半价和每斤同屏"
+description: "宣传样张 → 单位歧义改版稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

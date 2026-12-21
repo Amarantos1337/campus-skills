@@ -1,0 +1,9 @@
+name: skill-0741
+version: 1.0.0
+display_name: "录音代词与题干指代不合"
+description: "原创练习脚本和题干 → 换指代的句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

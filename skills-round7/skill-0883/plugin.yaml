@@ -1,0 +1,9 @@
+name: skill-0883
+version: 1.0.0
+display_name: "座椅下部雨后泥水反溅"
+description: "水迹拍照与天气来源 → 有泥位置分区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

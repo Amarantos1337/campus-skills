@@ -1,0 +1,9 @@
+name: skill-0412
+version: 1.0.0
+display_name: "门店午夜券有效首尾刻"
+description: "明示条款和测试时间 → 接受矩阵。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0001
+version: 1.0.0
+display_name: "可变字体轴碰撞探针"
+description: "轴取值与样本文本 → 字形挤压位置图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

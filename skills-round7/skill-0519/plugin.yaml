@@ -1,0 +1,9 @@
+name: skill-0519
+version: 1.0.0
+display_name: "宽袖挡手势连点图"
+description: "可授权录像及指令 → 需重复演示的动作。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

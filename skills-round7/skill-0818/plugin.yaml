@@ -1,0 +1,9 @@
+name: skill-0818
+version: 1.0.0
+display_name: "音响响度指示灯映展柜"
+description: "亮度计样值和展柜照 → 需遮挡的反射色点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

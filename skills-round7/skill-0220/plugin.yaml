@@ -1,0 +1,9 @@
+name: skill-0220
+version: 1.0.0
+display_name: "电子发票备注阶梯优惠核实"
+description: "电子票备注和订单折扣规则 → 未解释优惠金额的票号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0136
+version: 1.0.0
+display_name: "烫印牛皮纸分批粘附评分"
+description: "烫后样片及附着评分 → 纸批对照卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

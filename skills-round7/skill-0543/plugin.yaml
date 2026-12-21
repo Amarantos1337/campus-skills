@@ -1,0 +1,9 @@
+name: skill-0543
+version: 1.0.0
+display_name: "价格不包含套装图误读"
+description: "实拍、价格卡和成套清单 → 须补“不含”字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

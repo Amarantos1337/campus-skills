@@ -1,0 +1,9 @@
+name: skill-0283
+version: 1.0.0
+display_name: "楼板脚步声时间频谱"
+description: "已许可声样和路径 → 重声落点时间条。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

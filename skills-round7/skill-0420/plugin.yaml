@@ -1,0 +1,9 @@
+name: skill-0420
+version: 1.0.0
+display_name: "相对日期转载消歧"
+description: "发稿日及“明天”字样 → 绝对日期校稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

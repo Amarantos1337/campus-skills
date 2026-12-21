@@ -1,0 +1,9 @@
+name: skill-0762
+version: 1.0.0
+display_name: "租借地毯可回收带宽"
+description: "来源标签与磨损边线 → 保留能重用部分图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

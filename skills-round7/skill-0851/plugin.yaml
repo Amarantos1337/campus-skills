@@ -1,0 +1,9 @@
+name: skill-0851
+version: 1.0.0
+display_name: "赛后证书姓氏顺序对照"
+description: "用户已授权拼写与原证书 → 错序通知草稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

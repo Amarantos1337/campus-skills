@@ -1,0 +1,9 @@
+name: skill-0941
+version: 1.0.0
+display_name: "海苔口感干湿表述对齐"
+description: "常温样品和盲评 → 脆、韧词示例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

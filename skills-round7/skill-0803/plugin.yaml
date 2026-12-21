@@ -1,0 +1,9 @@
+name: skill-0803
+version: 1.0.0
+display_name: "切换标准语和方言口播开头"
+description: "译本与音轨索引 → 相同段落对齐表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

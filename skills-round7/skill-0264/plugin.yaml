@@ -1,0 +1,9 @@
+name: skill-0264
+version: 1.0.0
+display_name: "桥头绿径坡线分辨"
+description: "桥、人行坡道位置 → 可停留观景段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

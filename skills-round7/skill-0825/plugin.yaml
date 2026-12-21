@@ -1,0 +1,9 @@
+name: skill-0825
+version: 1.0.0
+display_name: "儿童杯符号拆洗回装"
+description: "说明图与零件方向照片 → 新手易倒装位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

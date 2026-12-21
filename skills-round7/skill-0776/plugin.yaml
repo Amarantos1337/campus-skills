@@ -1,0 +1,9 @@
+name: skill-0776
+version: 1.0.0
+display_name: "搬运模板板叠放层标条"
+description: "厚度、拆分组和位示照片 → 层级重贴草案。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0650
+version: 1.0.0
+display_name: "分段演示硬切与软切标签"
+description: "过渡音和台词 → 切换样例册。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

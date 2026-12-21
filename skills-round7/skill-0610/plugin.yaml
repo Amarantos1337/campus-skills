@@ -1,0 +1,9 @@
+name: skill-0610
+version: 1.0.0
+display_name: "交付成片台词淡入起字检查"
+description: "对白干音与导出片 → 淡入使首字消失的时码。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

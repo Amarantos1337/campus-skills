@@ -1,0 +1,9 @@
+name: skill-0397
+version: 1.0.0
+display_name: "街区铺面出入口施工通行"
+description: "施工分期图和公开入口 → 可通时间条。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

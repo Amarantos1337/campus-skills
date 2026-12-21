@@ -1,0 +1,9 @@
+name: skill-0496
+version: 1.0.0
+display_name: "移动缸进门净空算图"
+description: "实外框和门宽 → 几何通过性卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

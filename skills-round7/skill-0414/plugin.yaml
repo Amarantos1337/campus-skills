@@ -1,0 +1,9 @@
+name: skill-0414
+version: 1.0.0
+display_name: "日期只有年处理时间轴"
+description: "文献日期粒度 → 模糊边界图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

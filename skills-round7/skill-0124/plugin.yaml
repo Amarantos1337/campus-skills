@@ -1,0 +1,9 @@
+name: skill-0124
+version: 1.0.0
+display_name: "局部光油套准落点"
+description: "光油分版和设计边线 → 溢出区域圈注。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

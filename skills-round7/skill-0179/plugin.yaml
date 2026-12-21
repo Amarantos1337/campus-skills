@@ -1,0 +1,9 @@
+name: skill-0179
+version: 1.0.0
+display_name: "纪念物出借前后外观对照"
+description: "成对照片和统一角度 → 返还状态表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

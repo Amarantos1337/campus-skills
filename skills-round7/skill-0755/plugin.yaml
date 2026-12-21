@@ -1,0 +1,9 @@
+name: skill-0755
+version: 1.0.0
+display_name: "读准人名却拼不同找因"
+description: "已确认发音和个人写法 → 音节同听异写训练。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

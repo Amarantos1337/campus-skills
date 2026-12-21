@@ -1,0 +1,9 @@
+name: skill-0725
+version: 1.0.0
+display_name: "门牌跳号沿线照片拼接"
+description: "授权影像及人工定位 → 缺可见门牌清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0956
+version: 1.0.0
+display_name: "炒芝麻包装充氮外观口感误会"
+description: "公开包装工艺与样照 → 克制的解释卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

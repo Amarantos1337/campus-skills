@@ -1,0 +1,9 @@
+name: skill-0973
+version: 1.0.0
+display_name: "两个坐标系轴同名反义题"
+description: "手绘坐标和题干 → 翻转映射说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

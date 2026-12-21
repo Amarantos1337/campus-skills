@@ -1,0 +1,9 @@
+name: skill-0963
+version: 1.0.0
+display_name: "只挑首字母分组选出同头"
+description: "原创数据和规则 → 同字母两类的冲突。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

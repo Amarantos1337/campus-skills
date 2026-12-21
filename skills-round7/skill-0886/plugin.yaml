@@ -1,0 +1,9 @@
+name: skill-0886
+version: 1.0.0
+display_name: "公园排座署名牌随光变反字"
+description: "镜面金属照片 → 反射造成倒读的时窗。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

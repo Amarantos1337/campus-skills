@@ -1,0 +1,9 @@
+name: skill-0816
+version: 1.0.0
+display_name: "听力辅助专场入场线"
+description: "已公告的设备范围与场地 → 到可听座位的路线卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

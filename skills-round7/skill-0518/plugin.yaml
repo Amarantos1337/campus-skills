@@ -1,0 +1,9 @@
+name: skill-0518
+version: 1.0.0
+display_name: "借用头饰押号贴撕除位置"
+description: "许可照片及标贴规则 → 不贴饰面的标签点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

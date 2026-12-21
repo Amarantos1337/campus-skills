@@ -1,0 +1,9 @@
+name: skill-0676
+version: 1.0.0
+display_name: "幻灯投影圆斑偏置测点"
+description: "载片居中量与边亮 → 机械装偏疑点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

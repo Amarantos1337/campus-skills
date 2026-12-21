@@ -1,0 +1,9 @@
+name: skill-0308
+version: 1.0.0
+display_name: "橱柜开门角度标点"
+description: "静帧与伸手动作 → 应保持的开幅。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0092
+version: 1.0.0
+display_name: "潮滩观景牌内容与朝向复查"
+description: "开放观景点照片和科普文字 → “前方可见”实际指向身后的告示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

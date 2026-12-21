@@ -1,0 +1,9 @@
+name: skill-0033
+version: 1.0.0
+display_name: "无障碍电梯面板可辨序列"
+description: "面板布局与盲读测试 → 容易漏按的按钮链。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

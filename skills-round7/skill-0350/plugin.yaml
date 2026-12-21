@@ -1,0 +1,9 @@
+name: skill-0350
+version: 1.0.0
+display_name: "磁吸拼件边位拒合演示"
+description: "标记好的边与互吸实验 → 连接类型小图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0023
+version: 1.0.0
+display_name: "台阶点阵和坡道选符"
+description: "设施节点与符号候选 → 符号优先级图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

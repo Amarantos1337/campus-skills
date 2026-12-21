@@ -1,0 +1,9 @@
+name: skill-0661
+version: 1.0.0
+display_name: "亚克力光导侧漏照明卡"
+description: "阶梯亮度照片 → 光斑漏出边线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

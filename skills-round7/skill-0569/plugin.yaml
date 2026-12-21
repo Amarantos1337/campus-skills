@@ -1,0 +1,9 @@
+name: skill-0569
+version: 1.0.0
+display_name: "古琴桌面触碰共振录样"
+description: "桌材和无损录音 → 共振比较页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

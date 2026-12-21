@@ -1,0 +1,9 @@
+name: skill-0687
+version: 1.0.0
+display_name: "箱号漏前导零业主索引"
+description: "纸单及导出条目 → 复原的公开编号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

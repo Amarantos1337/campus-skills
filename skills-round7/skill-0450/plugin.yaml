@@ -1,0 +1,9 @@
+name: skill-0450
+version: 1.0.0
+display_name: "共享桌椅脚垫缺失追踪"
+description: "入库拍照和发出数量 → 先换脚垫所在箱。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0232
+version: 1.0.0
+display_name: "薄脆展件载板投影遮挡"
+description: "展架模型和灯位 → 应减小的载板影。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

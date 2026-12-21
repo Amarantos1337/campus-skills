@@ -1,0 +1,9 @@
+name: skill-0355
+version: 1.0.0
+display_name: "泡棉拼件文字错镜像"
+description: "正反照片与目标读序 → 镜向错片。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

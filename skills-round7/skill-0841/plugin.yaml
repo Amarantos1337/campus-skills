@@ -1,0 +1,9 @@
+name: skill-0841
+version: 1.0.0
+display_name: "赛段综合路线报名字段查验"
+description: "已公布规则和匿名测试报名 → 缺失自选级别字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

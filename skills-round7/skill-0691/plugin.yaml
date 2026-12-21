@@ -1,0 +1,9 @@
+name: skill-0691
+version: 1.0.0
+display_name: "层叠货盆不在同一水平"
+description: "侧面照与容积 → 装量比较基准卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

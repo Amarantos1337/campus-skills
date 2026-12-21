@@ -1,0 +1,9 @@
+name: skill-0998
+version: 1.0.0
+display_name: "强反光显色板多站位评测"
+description: "样图和孩子站位记录 → 眩光观察区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

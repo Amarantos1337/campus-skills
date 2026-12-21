@@ -1,0 +1,9 @@
+name: skill-0552
+version: 1.0.0
+display_name: "网红门店短视频封面地点辨认"
+description: "已授权封面和店招 → 不暴露路人版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

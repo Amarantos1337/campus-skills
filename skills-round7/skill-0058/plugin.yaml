@@ -1,0 +1,9 @@
+name: skill-0058
+version: 1.0.0
+display_name: "望远镜目镜视场拼接覆盖率"
+description: "相邻取景中心与实测视径 → 漏拍扇区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

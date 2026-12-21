@@ -1,0 +1,9 @@
+name: skill-0145
+version: 1.0.0
+display_name: "托盘余高与多层放置初算"
+description: "已核准承重和箱型尺寸 → 低利用率层。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

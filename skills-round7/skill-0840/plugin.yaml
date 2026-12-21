@@ -1,0 +1,9 @@
+name: skill-0840
+version: 1.0.0
+display_name: "快餐吸管卡弯角的咬口试用卡"
+description: "试用者匿名照片和杯盖孔 → 最少扭曲组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

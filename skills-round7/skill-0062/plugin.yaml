@@ -1,0 +1,9 @@
+name: skill-0062
+version: 1.0.0
+display_name: "岩样劈理走向辅助描线"
+description: "照片标尺及方位箭头 → 多条平行线候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

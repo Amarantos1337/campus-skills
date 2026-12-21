@@ -1,0 +1,9 @@
+name: skill-0948
+version: 1.0.0
+display_name: "共享零食配料不能只看正面"
+description: "公开包装正背照 → 必须翻面读的内容。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

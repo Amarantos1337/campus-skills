@@ -1,0 +1,9 @@
+name: skill-0357
+version: 1.0.0
+display_name: "泡泡物体遮挡追踪预练"
+description: "日常有许可拍摄和轮廓 → 跟踪难帧。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

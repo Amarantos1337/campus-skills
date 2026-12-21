@@ -1,0 +1,9 @@
+name: skill-0651
+version: 1.0.0
+display_name: "公平叫号漏掉睡着候客"
+description: "已脱敏队列与回叫规则 → 模拟重新叫号样例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

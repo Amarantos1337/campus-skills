@@ -1,0 +1,9 @@
+name: skill-0137
+version: 1.0.0
+display_name: "可撕优惠券存根连号验收"
+description: "样卷编号和断页码 → 缺号起止段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0284
+version: 1.0.0
+display_name: "走廊句尾回响对照"
+description: "标准读句录音 → 辅音可听度页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

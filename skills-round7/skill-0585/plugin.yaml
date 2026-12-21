@@ -1,0 +1,9 @@
+name: skill-0585
+version: 1.0.0
+display_name: "电梯里外楼层显示延迟"
+description: "两侧同步片段 → 显示转换间隔表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

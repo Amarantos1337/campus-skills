@@ -1,0 +1,9 @@
+name: skill-0318
+version: 1.0.0
+display_name: "便签撕去后的残胶追踪"
+description: "场记照和分镜 → 应留痕的镜头。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

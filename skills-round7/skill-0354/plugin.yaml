@@ -1,0 +1,9 @@
+name: skill-0354
+version: 1.0.0
+display_name: "发条玩具平台越界标尺"
+description: "不同台面上的路径 → 偏离边轨范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

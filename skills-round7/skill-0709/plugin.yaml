@@ -1,0 +1,9 @@
+name: skill-0709
+version: 1.0.0
+display_name: "多邮戳一封时间戳顺序"
+description: "原件戳记与转寄字 → 事件链缺口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0800
+version: 1.0.0
+display_name: "中文字笔形版图起峰叠色"
+description: "许可教材图和分笔顺序 → 逐笔显隐剪辑纸稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

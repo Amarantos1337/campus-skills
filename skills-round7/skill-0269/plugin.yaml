@@ -1,0 +1,9 @@
+name: skill-0269
+version: 1.0.0
+display_name: "借用城市雨伞归还点配对"
+description: "站点、营业时间和线路 → 归还替补卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

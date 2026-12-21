@@ -1,0 +1,9 @@
+name: skill-0653
+version: 1.0.0
+display_name: "志愿者报谢读名单分组"
+description: "可公开署名与读名音节 → 适合换组的停顿标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

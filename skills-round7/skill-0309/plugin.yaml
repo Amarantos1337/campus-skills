@@ -1,0 +1,9 @@
+name: skill-0309
+version: 1.0.0
+display_name: "钥匙道具锁孔对照"
+description: "道具图和开门动作 → 道具误配镜头。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

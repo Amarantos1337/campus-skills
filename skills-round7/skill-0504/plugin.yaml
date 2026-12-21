@@ -1,0 +1,9 @@
+name: skill-0504
+version: 1.0.0
+display_name: "服装假血状态连续照"
+description: "合法道具静帧 → 污迹顺序卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

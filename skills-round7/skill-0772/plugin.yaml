@@ -1,0 +1,9 @@
+name: skill-0772
+version: 1.0.0
+display_name: "展后无主配重使用归属表"
+description: "可公开品类和合规处置时限 → 失物编号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0424
+version: 1.0.0
+display_name: "折射率读数温度修正留痕"
+description: "温度读数和老师公式 → 双列结果。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0371
+version: 1.0.0
+display_name: "桌上课件半边垂幕切字"
+description: "各坐席照片和画面 → 丢掉文字的座位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

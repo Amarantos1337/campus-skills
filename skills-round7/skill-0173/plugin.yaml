@@ -1,0 +1,9 @@
+name: skill-0173
+version: 1.0.0
+display_name: "多口述学徒传承链"
+description: "授权转录及年代 → 争议边显式标注的关系图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

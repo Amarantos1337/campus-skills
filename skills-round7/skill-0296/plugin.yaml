@@ -1,0 +1,9 @@
+name: skill-0296
+version: 1.0.0
+display_name: "百叶间隙条影解码"
+description: "时间序列照片及百叶间距 → 条影动态变化小图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

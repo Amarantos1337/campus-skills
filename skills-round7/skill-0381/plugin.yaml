@@ -1,0 +1,9 @@
+name: skill-0381
+version: 1.0.0
+display_name: "听证材料修改年份遮蔽核对"
+description: "原公告与更新稿 → 存疑时间字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

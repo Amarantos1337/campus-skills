@@ -1,0 +1,9 @@
+name: skill-0894
+version: 1.0.0
+display_name: "水域观景台长椅溅浪前沿"
+description: "获准观景点涌浪照片 → 有溅湿机会的席位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

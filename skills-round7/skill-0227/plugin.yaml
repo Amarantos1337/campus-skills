@@ -1,0 +1,9 @@
+name: skill-0227
+version: 1.0.0
+display_name: "翻模纹理阴阳对照板"
+description: "原型与翻模照 → 反转纹理表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

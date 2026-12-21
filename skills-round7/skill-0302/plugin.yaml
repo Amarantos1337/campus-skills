@@ -1,0 +1,9 @@
+name: skill-0302
+version: 1.0.0
+display_name: "箱扣朝向跨机位验看"
+description: "锁扣静帧 → 左右反转镜号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

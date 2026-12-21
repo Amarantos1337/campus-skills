@@ -1,0 +1,9 @@
+name: skill-0383
+version: 1.0.0
+display_name: "公示地址搜索文字歧义"
+description: "公开地址及地标 → 新旧写法提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0206
+version: 1.0.0
+display_name: "加油票升数舍入验算"
+description: "升数单价合计 → 舍入残差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

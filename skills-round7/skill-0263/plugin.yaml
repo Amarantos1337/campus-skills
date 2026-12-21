@@ -1,0 +1,9 @@
+name: skill-0263
+version: 1.0.0
+display_name: "青旅铺位楼层选房卡"
+description: "公开楼层图和需求 → 无电梯对照单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

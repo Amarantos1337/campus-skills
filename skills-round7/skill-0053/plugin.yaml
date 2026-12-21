@@ -1,0 +1,9 @@
+name: skill-0053
+version: 1.0.0
+display_name: "赤道仪配重方向动画脚本"
+description: "部件轮廓和方位定义 → 示意帧列表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

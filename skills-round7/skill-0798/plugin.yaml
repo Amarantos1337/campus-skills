@@ -1,0 +1,9 @@
+name: skill-0798
+version: 1.0.0
+display_name: "笔尺多用途注释位组合"
+description: "批准使用说明与刻度 → 比划不挡数字的短图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

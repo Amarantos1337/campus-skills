@@ -1,0 +1,9 @@
+name: skill-0750
+version: 1.0.0
+display_name: "提示音与正式对话混淆定增"
+description: "原创离线样题 → 播放前分界提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

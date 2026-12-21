@@ -1,0 +1,9 @@
+name: skill-0403
+version: 1.0.0
+display_name: "无法表示的本地时间样本"
+description: "日历打点与时区 → 被跳过的档。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

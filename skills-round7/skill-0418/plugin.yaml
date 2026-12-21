@@ -1,0 +1,9 @@
+name: skill-0418
+version: 1.0.0
+display_name: "工时只有起点没有时间制式"
+description: "记录和上下班说明 → 需补充上午下午项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

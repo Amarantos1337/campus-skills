@@ -1,0 +1,9 @@
+name: skill-0791
+version: 1.0.0
+display_name: "旧键帽磨字恢复标签"
+description: "许可键盘照片与键序 → 不破坏原件的可移标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

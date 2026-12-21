@@ -1,0 +1,9 @@
+name: skill-0560
+version: 1.0.0
+display_name: "橱窗支架挂错层位清点"
+description: "支架号、层板槽位 → 应更换的挂杆表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

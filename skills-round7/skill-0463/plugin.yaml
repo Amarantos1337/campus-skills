@@ -1,0 +1,9 @@
+name: skill-0463
+version: 1.0.0
+display_name: "口述断句地区差异"
+description: "两种断句与说话人确认 → 对照字幕稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

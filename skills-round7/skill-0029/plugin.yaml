@@ -1,0 +1,9 @@
+name: skill-0029
+version: 1.0.0
+display_name: "触觉图层可叠放基准点"
+description: "多张透明凸图 → 共同对齐点布置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

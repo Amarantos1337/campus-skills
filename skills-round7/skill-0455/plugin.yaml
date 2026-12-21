@@ -1,0 +1,9 @@
+name: skill-0455
+version: 1.0.0
+display_name: "共享温度计借还清洁记录"
+description: "非医疗器具和消毒完成时点 → 待维护列表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

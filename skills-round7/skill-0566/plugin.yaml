@@ -1,0 +1,9 @@
+name: skill-0566
+version: 1.0.0
+display_name: "笛孔记谱颜色映射"
+description: "已授权谱例和教学图 → 无色读谱版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

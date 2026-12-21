@@ -1,0 +1,9 @@
+name: skill-0070
+version: 1.0.0
+display_name: "土柱颗粒色带长度校准"
+description: "带尺照片和颜色边界 → 修正后色带深度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

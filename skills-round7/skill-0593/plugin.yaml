@@ -1,0 +1,9 @@
+name: skill-0593
+version: 1.0.0
+display_name: "推车边和门轨实际噪点"
+description: "通行录像与声峰 → 来源候选点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

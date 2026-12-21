@@ -1,0 +1,9 @@
+name: skill-0778
+version: 1.0.0
+display_name: "活动清运重量双向记录"
+description: "交付单与定线称重 → 各材料偏差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

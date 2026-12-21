@@ -1,0 +1,9 @@
+name: skill-0224
+version: 1.0.0
+display_name: "空壳绕轴旋向教具"
+description: "外壳轮廓 → 三视图猜旋向。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

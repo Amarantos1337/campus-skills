@@ -1,0 +1,9 @@
+name: skill-0766
+version: 1.0.0
+display_name: "道具纸垫展后潮渍分层"
+description: "干燥样照及库位 → 需待干个数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

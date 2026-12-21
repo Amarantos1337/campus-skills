@@ -1,0 +1,9 @@
+name: skill-0225
+version: 1.0.0
+display_name: "蝴蝶展翅复制件间距标注"
+description: "对称轴与模型照片 → 安装点稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

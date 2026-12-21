@@ -1,0 +1,9 @@
+name: skill-0749
+version: 1.0.0
+display_name: "多套卷答题位置拼版"
+description: "自制样卷与模板 → 题号断行和移列风险。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

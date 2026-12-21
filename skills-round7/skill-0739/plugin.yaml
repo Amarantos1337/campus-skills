@@ -1,0 +1,9 @@
+name: skill-0739
+version: 1.0.0
+display_name: "旧路线地图无比例局部卡"
+description: "实地坐标和纸图点 → 不适合按图量距段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

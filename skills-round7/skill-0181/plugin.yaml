@@ -1,0 +1,9 @@
+name: skill-0181
+version: 1.0.0
+display_name: "分体键盘两半迟滞对照"
+description: "双侧按键时间戳 → 单侧滞后图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

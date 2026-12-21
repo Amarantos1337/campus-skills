@@ -1,0 +1,9 @@
+name: skill-0815
+version: 1.0.0
+display_name: "景点外场解说风麦噪段"
+description: "公开授权的试听与风时标 → 重录优先片段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

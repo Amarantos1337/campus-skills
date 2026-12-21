@@ -1,0 +1,9 @@
+name: skill-0321
+version: 1.0.0
+display_name: "对话复用人称型错改"
+description: "节点文本与代词条件 → 主客颠倒句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

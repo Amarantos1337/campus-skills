@@ -1,0 +1,9 @@
+name: skill-0614
+version: 1.0.0
+display_name: "时间线静帧洞点回填记录"
+description: "导出帧号及缺失标记 → 待补帧表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

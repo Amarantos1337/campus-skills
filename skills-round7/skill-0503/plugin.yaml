@@ -1,0 +1,9 @@
+name: skill-0503
+version: 1.0.0
+display_name: "暗台衣架触感标记"
+description: "衣架与触感贴 → 摸到尺码的索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

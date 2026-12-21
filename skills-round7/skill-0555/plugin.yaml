@@ -1,0 +1,9 @@
+name: skill-0555
+version: 1.0.0
+display_name: "一张明信片窗口挂高设计"
+description: "门窗高度与客流路径 → 低儿童视点稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0238
+version: 1.0.0
+display_name: "自然史展签俗名同指"
+description: "多地俗名及馆方学名表 → 互查索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

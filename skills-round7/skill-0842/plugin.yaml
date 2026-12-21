@@ -1,0 +1,9 @@
+name: skill-0842
+version: 1.0.0
+display_name: "挂号码布别针遮住条码"
+description: "样品与安装位 → 可读区域标框。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

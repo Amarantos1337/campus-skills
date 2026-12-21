@@ -1,0 +1,9 @@
+name: skill-0918
+version: 1.0.0
+display_name: "自行锁柜结束预约提示顺序"
+description: "官方流程和短标识 → 提前勿关/事后取卡短对话。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

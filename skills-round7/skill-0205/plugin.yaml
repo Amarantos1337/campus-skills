@@ -1,0 +1,9 @@
+name: skill-0205
+version: 1.0.0
+display_name: "跨日支付时间漂移"
+description: "收据和支付时间 → 跨日原因标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

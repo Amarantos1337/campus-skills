@@ -1,0 +1,9 @@
+name: skill-0835
+version: 1.0.0
+display_name: "错拿礼品水杯标记组合"
+description: "同款杯图、颜色及贴号 → 无需姓名可辨组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

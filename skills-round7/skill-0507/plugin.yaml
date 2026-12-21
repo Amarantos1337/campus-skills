@@ -1,0 +1,9 @@
+name: skill-0507
+version: 1.0.0
+display_name: "零道具胸针位置档案"
+description: "剧情站位和衣服正面照 → 挂错侧检查。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0493
+version: 1.0.0
+display_name: "定制盖板配件共享点"
+description: "排孔图与品牌手册 → 可共件候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

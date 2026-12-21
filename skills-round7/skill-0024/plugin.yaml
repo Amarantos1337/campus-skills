@@ -1,0 +1,9 @@
+name: skill-0024
+version: 1.0.0
+display_name: "触读换乘图断点补缝"
+description: "线路凸点和交汇点 → 误判断开的路径。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

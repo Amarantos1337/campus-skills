@@ -1,0 +1,9 @@
+name: skill-0271
+version: 1.0.0
+display_name: "轮渡对折纸质时刻表"
+description: "官方班次和方向 → 两面时刻卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

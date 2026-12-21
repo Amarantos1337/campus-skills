@@ -1,0 +1,9 @@
+name: skill-0668
+version: 1.0.0
+display_name: "无尘布酒精残膜比较"
+description: "实拍样板及材料标签 → 保留光泽的擦拭次序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

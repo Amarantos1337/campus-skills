@@ -1,0 +1,9 @@
+name: skill-0602
+version: 1.0.0
+display_name: "粒子层被遮挡物穿越标记"
+description: "掩膜与时间段 → 穿帮帧定位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

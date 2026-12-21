@@ -1,0 +1,9 @@
+name: skill-0174
+version: 1.0.0
+display_name: "家庭旧传票不公开区裁切"
+description: "许可照片和公开范围 → 预览蒙版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

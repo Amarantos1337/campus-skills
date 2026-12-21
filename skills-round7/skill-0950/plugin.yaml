@@ -1,0 +1,9 @@
+name: skill-0950
+version: 1.0.0
+display_name: "肉桂气味同义组聚类"
+description: "匿名描述和样本号 → 常见误并的记忆词。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

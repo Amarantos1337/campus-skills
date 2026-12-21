@@ -1,0 +1,9 @@
+name: skill-0446
+version: 1.0.0
+display_name: "闲置交换匿名联络中继稿"
+description: "交换编号和有效窗口 → 不公开号码通知草稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

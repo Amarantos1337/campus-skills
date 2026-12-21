@@ -1,0 +1,9 @@
+name: skill-0319
+version: 1.0.0
+display_name: "相框里面演员代照授权索引"
+description: "素材许可及镜头 → 可使用场次。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

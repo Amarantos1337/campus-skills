@@ -1,0 +1,9 @@
+name: skill-0103
+version: 1.0.0
+display_name: "舞台转场描叙时隙分配"
+description: "对白、音乐与场面变化点 → 可插口述轨。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

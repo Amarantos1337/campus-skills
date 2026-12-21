@@ -1,0 +1,9 @@
+name: skill-0899
+version: 1.0.0
+display_name: "电影院散场活动座椅复位点"
+description: "既有场地图与运营方说明 → 椅车归位提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

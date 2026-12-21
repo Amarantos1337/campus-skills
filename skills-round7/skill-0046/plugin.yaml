@@ -1,0 +1,9 @@
+name: skill-0046
+version: 1.0.0
+display_name: "太阳系比例步行点位编排"
+description: "可用路线和两套比例 → 距离与直径双标尺卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

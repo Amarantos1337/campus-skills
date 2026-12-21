@@ -1,0 +1,9 @@
+name: skill-0845
+version: 1.0.0
+display_name: "多圈赛道规则读秒转写"
+description: "规则原文与记录卡 → 加圈含义图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

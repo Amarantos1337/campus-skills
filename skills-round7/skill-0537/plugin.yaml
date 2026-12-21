@@ -1,0 +1,9 @@
+name: skill-0537
+version: 1.0.0
+display_name: "体育场摄影许可区边界叠图"
+description: "公开许可范围和席位 → 合法机位候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

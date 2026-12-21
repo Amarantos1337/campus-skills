@@ -1,0 +1,9 @@
+name: skill-0416
+version: 1.0.0
+display_name: "旧行政时区变更说明卡"
+description: "权威历史资料和日期 → 本地解释脚注。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

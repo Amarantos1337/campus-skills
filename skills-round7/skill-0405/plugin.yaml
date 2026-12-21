@@ -1,0 +1,9 @@
+name: skill-0405
+version: 1.0.0
+display_name: "年末周号旧年归属"
+description: "日期和周定义 → 跨年份刊期表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0881
+version: 1.0.0
+display_name: "同排公共座椅中置扶手空距图"
+description: "公开街具实测 → 挨坐受限区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

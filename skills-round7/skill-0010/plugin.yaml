@@ -1,0 +1,9 @@
+name: skill-0010
+version: 1.0.0
+display_name: "汉字异体选择符保全测试"
+description: "异体样本及两次导出 → 被吞掉的选择符。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

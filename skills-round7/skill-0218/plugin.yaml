@@ -1,0 +1,9 @@
+name: skill-0218
+version: 1.0.0
+display_name: "公共服务补缴跨期归属"
+description: "费用期和到账期 → 两个口径总额。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

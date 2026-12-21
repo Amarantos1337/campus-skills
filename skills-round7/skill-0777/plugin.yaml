@@ -1,0 +1,9 @@
+name: skill-0777
+version: 1.0.0
+display_name: "织带软护角油污返洗"
+description: "标签材料和目视级别 → 返洗路线单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

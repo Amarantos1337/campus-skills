@@ -1,0 +1,9 @@
+name: skill-0658
+version: 1.0.0
+display_name: "字幕环绕阅读左下盲区"
+description: "弹幕可见区与字速 → 专场适用画面范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

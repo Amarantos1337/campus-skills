@@ -1,0 +1,9 @@
+name: skill-0214
+version: 1.0.0
+display_name: "房租代扣与收讫错配"
+description: "期段与确认号 → 差一个月的记录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

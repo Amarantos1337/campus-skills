@@ -1,0 +1,9 @@
+name: skill-0885
+version: 1.0.0
+display_name: "桥面长椅前视镜站距"
+description: "授权实测图和观景线 → 需避占位的视觉通道。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

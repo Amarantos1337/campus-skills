@@ -1,0 +1,9 @@
+name: skill-0138
+version: 1.0.0
+display_name: "相册内页胶片翻揭气泡记录"
+description: "翻揭样片与工位编号 → 易鼓包边带图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

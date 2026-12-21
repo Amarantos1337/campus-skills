@@ -1,0 +1,9 @@
+name: skill-0991
+version: 1.0.0
+display_name: "低年级透明投影上的分针重合"
+description: "两版时钟手稿 → 标有重合分钟的图卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

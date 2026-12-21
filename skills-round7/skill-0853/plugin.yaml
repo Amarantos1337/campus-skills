@@ -1,0 +1,9 @@
+name: skill-0853
+version: 1.0.0
+display_name: "展示成绩队伍总时与芯片时"
+description: "官方样榜与定义 → 差值解释页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

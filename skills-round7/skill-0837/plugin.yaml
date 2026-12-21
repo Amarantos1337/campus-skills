@@ -1,0 +1,9 @@
+name: skill-0837
+version: 1.0.0
+display_name: "便当托盘倾倒汤汁路径"
+description: "空台模拟有色液 → 可能漏到的舱位图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

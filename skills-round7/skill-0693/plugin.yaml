@@ -1,0 +1,9 @@
+name: skill-0693
+version: 1.0.0
+display_name: "摊车验收轮位分布"
+description: "购物车实体规格和地面 → 偏艰推区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

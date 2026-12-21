@@ -1,0 +1,9 @@
+name: skill-0484
+version: 1.0.0
+display_name: "厚玻璃对角边倒影"
+description: "同一标号站位照片 → 假双影边位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

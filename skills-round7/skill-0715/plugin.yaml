@@ -1,0 +1,9 @@
+name: skill-0715
+version: 1.0.0
+display_name: "纸质挂号签取件记录去名"
+description: "签名条和规则 → 仅展示时间和地点代码。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

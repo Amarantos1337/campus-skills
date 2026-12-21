@@ -1,0 +1,9 @@
+name: skill-0822
+version: 1.0.0
+display_name: "瓶嘴瓶盖接触纹理对照"
+description: "磨损照片和出厂件 → 通用盖待验证名单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0632
+version: 1.0.0
+display_name: "电子钟跳秒时目测误读"
+description: "显示帧与参考钟 → 需放慢的演示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

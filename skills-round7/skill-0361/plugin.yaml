@@ -1,0 +1,9 @@
+name: skill-0361
+version: 1.0.0
+display_name: "双讲者交叉投影接续"
+description: "页码和口播段 → 你讲完我接词卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

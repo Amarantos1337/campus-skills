@@ -1,0 +1,9 @@
+name: skill-0619
+version: 1.0.0
+display_name: "色彩参考截图白点偏差复算"
+description: "几台屏的参考色样 → 配色复拍项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0726
+version: 1.0.0
+display_name: "地籍未更新新楼轮廓注"
+description: "公开地图和建成时间 → 背景需用更新图的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

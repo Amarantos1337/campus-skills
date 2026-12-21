@@ -1,0 +1,9 @@
+name: skill-0157
+version: 1.0.0
+display_name: "耗材工位旁补料阈值实验"
+description: "各班用量与补料次数 → 试行水位标尺。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

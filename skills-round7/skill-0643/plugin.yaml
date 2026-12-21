@@ -1,0 +1,9 @@
+name: skill-0643
+version: 1.0.0
+display_name: "志愿活动场地清场反向排"
+description: "清退规则和事项依赖 → 先移哪张桌的图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0971
+version: 1.0.0
+display_name: "栅格中心跨界守恒失败"
+description: "玩具栅格和取样规则 → 面积相反的反例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

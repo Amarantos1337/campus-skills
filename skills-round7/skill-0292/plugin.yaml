@@ -1,0 +1,9 @@
+name: skill-0292
+version: 1.0.0
+display_name: "光影装置路过触发候时"
+description: "图像时序与通过时间 → 观众错过主画面比例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

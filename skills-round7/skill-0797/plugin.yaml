@@ -1,0 +1,9 @@
+name: skill-0797
+version: 1.0.0
+display_name: "硬壳笔套夹带衣料试样"
+description: "夹力、厚度和照片 → 携带组合说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

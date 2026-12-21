@@ -1,0 +1,9 @@
+name: skill-0066
+version: 1.0.0
+display_name: "地质素描中可见面与推断面分栏"
+description: "许可剖面素描和照片 → 缺少现场可见证据的线段图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

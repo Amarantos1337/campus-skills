@@ -1,0 +1,9 @@
+name: skill-0326
+version: 1.0.0
+display_name: "剧情广播降噪后文字缺段"
+description: "录音标记和录入稿 → 未呈现广播句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

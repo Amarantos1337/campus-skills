@@ -1,0 +1,9 @@
+name: skill-0409
+version: 1.0.0
+display_name: "营业过夜跨日期归档"
+description: "时段和业务规定 → 闭店后记录所属日。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

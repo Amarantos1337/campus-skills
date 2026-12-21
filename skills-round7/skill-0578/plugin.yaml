@@ -1,0 +1,9 @@
+name: skill-0578
+version: 1.0.0
+display_name: "演示吹奏字幕音符非同名"
+description: "演出介绍文、移调表 → 口播与谱面校稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

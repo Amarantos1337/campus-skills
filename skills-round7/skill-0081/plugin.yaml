@@ -1,0 +1,9 @@
+name: skill-0081
+version: 1.0.0
+display_name: "海边观景台浪花遮窗频度"
+description: "公开观景窗朝向和授权实拍帧 → 各窗格视野遮挡时长。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

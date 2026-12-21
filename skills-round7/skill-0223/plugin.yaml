@@ -1,0 +1,9 @@
+name: skill-0223
+version: 1.0.0
+display_name: "爪印示范模型方向谜题"
+description: "足迹拓印与地面朝向 → 分步答案卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0784
+version: 1.0.0
+display_name: "复写纸前背反印检样"
+description: "人工样张与笔向 → 反印文本辨识卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

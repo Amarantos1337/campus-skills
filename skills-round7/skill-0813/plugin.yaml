@@ -1,0 +1,9 @@
+name: skill-0813
+version: 1.0.0
+display_name: "机器人讲解停顿识别儿童问句"
+description: "公开研究样例和演示时码 → 提示不误打断的窗口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

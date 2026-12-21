@@ -1,0 +1,9 @@
+name: skill-0587
+version: 1.0.0
+display_name: "错过楼层返回最短步行"
+description: "公开楼层换乘图 → 可逆回程图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

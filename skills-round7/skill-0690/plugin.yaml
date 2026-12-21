@@ -1,0 +1,9 @@
+name: skill-0690
+version: 1.0.0
+display_name: "蔬菜柜手脚找零顺序"
+description: "匿名交互记录 → 共享钱夹方位图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

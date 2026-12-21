@@ -1,0 +1,9 @@
+name: skill-0431
+version: 1.0.0
+display_name: "标注压强绝对表压拆分"
+description: "试验报告原值和参考压 → 换算列。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

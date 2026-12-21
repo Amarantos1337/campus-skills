@@ -1,0 +1,9 @@
+name: skill-0922
+version: 1.0.0
+display_name: "徽标透明度露底黑字对照"
+description: "许可品牌稿、底图 → 最可读白底版本。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

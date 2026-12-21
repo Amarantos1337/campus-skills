@@ -1,0 +1,9 @@
+name: skill-0570
+version: 1.0.0
+display_name: "鼓面角向积灰保护图"
+description: "空运前照片、保护布覆盖 → 露面提醒。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

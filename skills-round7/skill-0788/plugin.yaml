@@ -1,0 +1,9 @@
+name: skill-0788
+version: 1.0.0
+display_name: "老式打字机字锤受力图"
+description: "馆方资料和非危险演示照片 → 打印相同字的对比。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

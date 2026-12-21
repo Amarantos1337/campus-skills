@@ -1,0 +1,9 @@
+name: skill-0892
+version: 1.0.0
+display_name: "彩线道路座椅坐面材质对比"
+description: "全年样照和维护记录 → 有争议的材质判断。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

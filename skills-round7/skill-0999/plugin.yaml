@@ -1,0 +1,9 @@
+name: skill-0999
+version: 1.0.0
+display_name: "非接触磁铁纸夹方向寻"
+description: "教具操作图和位置采样 → 作用方向可见示图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

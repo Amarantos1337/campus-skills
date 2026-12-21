@@ -1,0 +1,9 @@
+name: skill-0682
+version: 1.0.0
+display_name: "大纸卷存根称台偏心"
+description: "平移测值和重量标称 → 偏心差分图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

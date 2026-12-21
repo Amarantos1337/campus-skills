@@ -1,0 +1,9 @@
+name: skill-0604
+version: 1.0.0
+display_name: "转场颜色管理跨软件对读"
+description: "两端色块取样 → 被改写色值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0844
+version: 1.0.0
+display_name: "完赛板自拍序号颜色识别"
+description: "官方奖牌图和队列 → 扫尾时间索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

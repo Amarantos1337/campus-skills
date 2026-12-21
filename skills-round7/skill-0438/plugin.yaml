@@ -1,0 +1,9 @@
+name: skill-0438
+version: 1.0.0
+display_name: "槽体非矩形容积校验"
+description: "截面面积和液位 → 查表容积曲线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

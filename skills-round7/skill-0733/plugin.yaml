@@ -1,0 +1,9 @@
+name: skill-0733
+version: 1.0.0
+display_name: "工业遗产有线轨迹拼接"
+description: "授权档案和路线候选 → 沿用、消失、不详三色。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0900
+version: 1.0.0
+display_name: "带看图纸可滑动座凳移位日历"
+description: "展商批准的平面图及时刻 → 移动日与复位单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0635
+version: 1.0.0
+display_name: "读卡式排队编号去个人页"
+description: "脱敏测试界面稿 → 应删真实姓名区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

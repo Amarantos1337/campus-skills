@@ -1,0 +1,9 @@
+name: skill-0646
+version: 1.0.0
+display_name: "只听音频童话分章定位"
+description: "引导词、音频切点 → 四字章节码。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

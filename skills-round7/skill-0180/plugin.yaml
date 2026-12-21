@@ -1,0 +1,9 @@
+name: skill-0180
+version: 1.0.0
+display_name: "门牌地名走字历程"
+description: "旧地址与新地名证据 → 地址变更简图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

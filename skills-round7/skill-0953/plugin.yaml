@@ -1,0 +1,9 @@
+name: skill-0953
+version: 1.0.0
+display_name: "透明罐内反射隐藏碎片量"
+description: "授权产品照片和称量 → 照片不宜判断段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

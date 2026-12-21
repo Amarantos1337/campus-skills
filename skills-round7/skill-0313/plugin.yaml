@@ -1,0 +1,9 @@
+name: skill-0313
+version: 1.0.0
+display_name: "同场遥控道具按钮方向"
+description: "操作握姿、遥控稿 → 演示反位帧。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

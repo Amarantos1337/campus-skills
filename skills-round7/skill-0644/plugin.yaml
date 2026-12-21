@@ -1,0 +1,9 @@
+name: skill-0644
+version: 1.0.0
+display_name: "多人展摊共用物品禁并"
+description: "时间表和物资数 → 共享物品布点需协调时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

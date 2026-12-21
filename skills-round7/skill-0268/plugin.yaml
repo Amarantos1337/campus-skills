@@ -1,0 +1,9 @@
+name: skill-0268
+version: 1.0.0
+display_name: "地铁相邻出口地面迂回"
+description: "过街设施和出口位置 → 增加的步行距离对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

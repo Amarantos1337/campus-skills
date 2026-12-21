@@ -1,0 +1,9 @@
+name: skill-0436
+version: 1.0.0
+display_name: "同温材料伸缩读数补偿"
+description: "样件、温度和供应商系数 → 校正及不确定值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

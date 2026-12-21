@@ -1,0 +1,9 @@
+name: skill-0663
+version: 1.0.0
+display_name: "玻璃贴边纤维定向判读"
+description: "清洁后微距与布号 → 易掉屑材料组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

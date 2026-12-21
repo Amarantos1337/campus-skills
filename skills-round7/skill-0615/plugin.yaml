@@ -1,0 +1,9 @@
+name: skill-0615
+version: 1.0.0
+display_name: "动态模糊过长遮道具标识"
+description: "帧截图和关键字 → 标识看不清片段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

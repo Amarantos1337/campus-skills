@@ -1,0 +1,9 @@
+name: skill-0196
+version: 1.0.0
+display_name: "迷你键盘矮轴回弹手感词汇卡"
+description: "匿名试听触感及样号 → 手感描述锚点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

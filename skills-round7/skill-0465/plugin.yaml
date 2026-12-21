@@ -1,0 +1,9 @@
+name: skill-0465
+version: 1.0.0
+display_name: "词条例引新闻来源复核"
+description: "例句及日期或标题 → 不可验证引句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0462
+version: 1.0.0
+display_name: "访谈口误正文与注脚分层"
+description: "授权转录与纠正批注 → 保留口误的庶稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

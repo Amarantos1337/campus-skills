@@ -1,0 +1,9 @@
+name: skill-0197
+version: 1.0.0
+display_name: "截图快捷键语境失效表"
+description: "应用类别和播放状态 → 阻止截屏的情境说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

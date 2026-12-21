@@ -1,0 +1,9 @@
+name: skill-0613
+version: 1.0.0
+display_name: "AI之外的手工遮罩层级清单"
+description: "手绘素材和通道用途 → 叠放先后表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

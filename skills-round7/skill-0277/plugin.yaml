@@ -1,0 +1,9 @@
+name: skill-0277
+version: 1.0.0
+display_name: "同名景点入口分支编号"
+description: "入口页和可见路标 → 四图配对卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

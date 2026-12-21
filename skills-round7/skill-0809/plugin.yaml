@@ -1,0 +1,9 @@
+name: skill-0809
+version: 1.0.0
+display_name: "多媒体点位音标签同号冲突"
+description: "安装报告和站点表 → 需更新号牌的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

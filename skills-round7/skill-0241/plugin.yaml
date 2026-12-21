@@ -1,0 +1,9 @@
+name: skill-0241
+version: 1.0.0
+display_name: "称重鱼冰盘融水格网"
+description: "照片和排水点 → 高积水格。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

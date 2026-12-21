@@ -1,0 +1,9 @@
+name: skill-0316
+version: 1.0.0
+display_name: "曲面反光露出剧组筛帧"
+description: "授权剧照 → 反射可能需遮罩区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

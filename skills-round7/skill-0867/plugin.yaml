@@ -1,0 +1,9 @@
+name: skill-0867
+version: 1.0.0
+display_name: "抽取式包装手指余边"
+description: "拉手形状和实验录像 → 易滑脱槽位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

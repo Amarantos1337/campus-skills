@@ -1,0 +1,9 @@
+name: skill-0985
+version: 1.0.0
+display_name: "伞面小模型受光镜扣材料"
+description: "低能量教具模型和角度 → 运动前后对照图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

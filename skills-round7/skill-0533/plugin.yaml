@@ -1,0 +1,9 @@
+name: skill-0533
+version: 1.0.0
+display_name: "球网远端吊钩朝向确认"
+description: "验收照片和厂商图 → 工具提醒角。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

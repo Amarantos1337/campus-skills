@@ -1,0 +1,9 @@
+name: skill-0927
+version: 1.0.0
+display_name: "公开竞赛获奖照片重剪非主题"
+description: "公布规则和授权原片 → 未允许再编辑区段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

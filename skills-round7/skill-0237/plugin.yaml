@@ -1,0 +1,9 @@
+name: skill-0237
+version: 1.0.0
+display_name: "展厅鲸骨比例尺悬挂稿"
+description: "展件长与廊柱尺寸 → 等比标注位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

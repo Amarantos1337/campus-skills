@@ -1,0 +1,9 @@
+name: skill-0787
+version: 1.0.0
+display_name: "字帖纸多层透光对照"
+description: "纸张样张及透光比例 → 描图可辨性排序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

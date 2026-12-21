@@ -1,0 +1,9 @@
+name: skill-0979
+version: 1.0.0
+display_name: "连续和离散“走遍全部点”"
+description: "短数学题及边例 → 不可用同一枚举器的卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

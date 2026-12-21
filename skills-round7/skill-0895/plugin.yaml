@@ -1,0 +1,9 @@
+name: skill-0895
+version: 1.0.0
+display_name: "靠墙设施安静候位动线重叠"
+description: "现场走线和椅宽 → 容易误占出口段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0491
+version: 1.0.0
+display_name: "观赏缸透壁摄影遮相机反光"
+description: "可许可拍摄样片 → 构图遮边提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

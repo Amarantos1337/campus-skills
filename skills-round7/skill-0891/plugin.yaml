@@ -1,0 +1,9 @@
+name: skill-0891
+version: 1.0.0
+display_name: "长桌休闲区椅脚防卡位距"
+description: "合法实测孔边及椅脚 → 不匹配清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

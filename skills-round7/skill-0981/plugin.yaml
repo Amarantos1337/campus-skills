@@ -1,0 +1,9 @@
+name: skill-0981
+version: 1.0.0
+display_name: "透明尺纸模型对齐桌角视差"
+description: "教学照片和标尺 → 读数不同视角双图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

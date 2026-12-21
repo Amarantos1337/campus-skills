@@ -1,0 +1,9 @@
+name: skill-0242
+version: 1.0.0
+display_name: "门帘冷风带可视化"
+description: "点位温度与陈列时间 → 不稳货位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

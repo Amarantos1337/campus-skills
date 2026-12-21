@@ -1,0 +1,9 @@
+name: skill-0150
+version: 1.0.0
+display_name: "合箱前末件漏装回放"
+description: "装箱动作和单据件号 → 最后漏确认物品。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

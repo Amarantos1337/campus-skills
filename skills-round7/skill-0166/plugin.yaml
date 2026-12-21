@@ -1,0 +1,9 @@
+name: skill-0166
+version: 1.0.0
+display_name: "旧墓园纪念碑可公开字段过滤"
+description: "授权照片与隐去规则 → 仅可发布字段表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

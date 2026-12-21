@@ -1,0 +1,9 @@
+name: skill-0692
+version: 1.0.0
+display_name: "外国币兑换收据币种并栏"
+description: "自己提供的收据及币种 → 本币和实付区别。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

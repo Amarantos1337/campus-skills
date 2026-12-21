@@ -1,0 +1,9 @@
+name: skill-0043
+version: 1.0.0
+display_name: "月面照片翻转辨识"
+description: "已知月面标记与照片 → 旋向与镜像标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

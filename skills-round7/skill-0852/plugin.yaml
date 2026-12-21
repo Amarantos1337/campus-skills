@@ -1,0 +1,9 @@
+name: skill-0852
+version: 1.0.0
+display_name: "志愿签到长短班对账"
+description: "非公开签到委托表、岗位间隔 → 漏交接时槽。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

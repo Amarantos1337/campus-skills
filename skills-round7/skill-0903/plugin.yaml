@@ -1,0 +1,9 @@
+name: skill-0903
+version: 1.0.0
+display_name: "双语药箱仅物流标签复核"
+description: "空箱标签和维护分类 → 需问管理员的存放说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

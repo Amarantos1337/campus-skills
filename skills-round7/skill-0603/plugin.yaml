@@ -1,0 +1,9 @@
+name: skill-0603
+version: 1.0.0
+display_name: "贴图翻面导致文字反印"
+description: "UV 展图和渲染照 → 反印材料号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0686
+version: 1.0.0
+display_name: "脆件警示面被地架埋"
+description: "包装照片与摆向 → 遮挡提醒贴面。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

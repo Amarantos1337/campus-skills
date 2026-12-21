@@ -1,0 +1,9 @@
+name: skill-0997
+version: 1.0.0
+display_name: "小车绳长越过书桌边"
+description: "装置示意与同意的录像 → 防止小车掉落的摆位提醒。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

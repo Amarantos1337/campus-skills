@@ -1,0 +1,9 @@
+name: skill-0104
+version: 1.0.0
+display_name: "手语译员换班无声提示序列"
+description: "节目单和换人信号 → 后台提示页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

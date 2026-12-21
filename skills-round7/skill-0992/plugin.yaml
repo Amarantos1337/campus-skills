@@ -1,0 +1,9 @@
+name: skill-0992
+version: 1.0.0
+display_name: "弹簧长度与标签零点移位"
+description: "教具安全样本读数和标尺 → 不用初始尺位误算图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0640
+version: 1.0.0
+display_name: "校园时钟多走廊校工比对"
+description: "合法时钟照片及时间 → 走快走慢标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

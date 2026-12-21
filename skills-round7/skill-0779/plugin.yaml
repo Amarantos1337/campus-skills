@@ -1,0 +1,9 @@
+name: skill-0779
+version: 1.0.0
+display_name: "隔断回收布料换面利用率"
+description: "磨耗边与明显污点 → 可反面区片。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

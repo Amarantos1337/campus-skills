@@ -1,0 +1,9 @@
+name: skill-0945
+version: 1.0.0
+display_name: "礼盒说明卡油脂和过敏原字段保留"
+description: "公开成分表与排版稿 → 优先保留字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

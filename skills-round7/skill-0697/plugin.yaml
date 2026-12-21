@@ -1,0 +1,9 @@
+name: skill-0697
+version: 1.0.0
+display_name: "带称台品牌序列贴开箱位置"
+description: "设备复箱及验货页 → 易误揭签贴。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

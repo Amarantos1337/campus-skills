@@ -1,0 +1,9 @@
+name: skill-0286
+version: 1.0.0
+display_name: "窗框折线眩光展位测试"
+description: "固定机位样片与位置 → 不利时段表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0274
+version: 1.0.0
+display_name: "亲友接站误认站名排解"
+description: "车次、站名及相似站 → 正确站门短消息。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

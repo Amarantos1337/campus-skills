@@ -1,0 +1,9 @@
+name: skill-0236
+version: 1.0.0
+display_name: "毛发截面形态索引"
+description: "公开光学图 → 按形态浏览的示意册。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

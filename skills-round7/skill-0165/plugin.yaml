@@ -1,0 +1,9 @@
+name: skill-0165
+version: 1.0.0
+display_name: "家谱誊抄原字定位"
+description: "原页裁图和誊本 → 异字回溯坐标页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

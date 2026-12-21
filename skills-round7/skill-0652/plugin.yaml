@@ -1,0 +1,9 @@
+name: skill-0652
+version: 1.0.0
+display_name: "签售作者换笔插空"
+description: "签名速度和见面节点 → 备笔空槽。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

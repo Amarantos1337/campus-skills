@@ -1,0 +1,9 @@
+name: skill-0317
+version: 1.0.0
+display_name: "换鞋脚印道具配对"
+description: "鞋底照片和地面足印 → 纹路不符组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

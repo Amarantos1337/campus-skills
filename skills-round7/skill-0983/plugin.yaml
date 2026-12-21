@@ -1,0 +1,9 @@
+name: skill-0983
+version: 1.0.0
+display_name: "搭梁纸板小样变形辨形"
+description: "课堂小重物与样条初始形 → 挠曲形线标注。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

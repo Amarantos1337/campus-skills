@@ -1,0 +1,9 @@
+name: skill-0364
+version: 1.0.0
+display_name: "跨桌传件无名接收顺序"
+description: "物品号和座序 → 防多传、漏传传递表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

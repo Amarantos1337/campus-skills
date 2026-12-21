@@ -1,0 +1,9 @@
+name: skill-0483
+version: 1.0.0
+display_name: "缸盖观景开孔潜在挡视线"
+description: "干缸样件与眼点 → 失去可见的区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0117
+version: 1.0.0
+display_name: "台词音色多说话人复核"
+description: "字幕稿与发言人表 → 角色署名疑点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

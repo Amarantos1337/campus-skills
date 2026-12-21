@@ -1,0 +1,9 @@
+name: skill-0049
+version: 1.0.0
+display_name: "观星红光照明串光地图"
+description: "灯位和暗适应测试 → 直射视线热区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

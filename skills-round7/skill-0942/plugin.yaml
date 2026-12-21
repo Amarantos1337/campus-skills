@@ -1,0 +1,9 @@
+name: skill-0942
+version: 1.0.0
+display_name: "瓶装果醋陈列是否暗示功效"
+description: "商品通用标签及拟稿 → 删掉健康暗示版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

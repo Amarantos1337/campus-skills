@@ -1,0 +1,9 @@
+name: skill-0872
+version: 1.0.0
+display_name: "跨箱配件多余空段占比"
+description: "成套箱配件与标准装配 → 多余混包件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0890
+version: 1.0.0
+display_name: "远程报修照片无定位"
+description: "市政公开号牌及座椅照片 → 需要补拍的识别标。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

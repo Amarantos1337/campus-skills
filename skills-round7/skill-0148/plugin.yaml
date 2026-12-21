@@ -1,0 +1,9 @@
+name: skill-0148
+version: 1.0.0
+display_name: "质检返工台交接标签防反"
+description: "待处理/已处理样签 → 冲突状态检查项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

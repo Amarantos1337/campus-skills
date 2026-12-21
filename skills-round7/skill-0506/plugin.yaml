@@ -1,0 +1,9 @@
+name: skill-0506
+version: 1.0.0
+display_name: "内衬外露边框追踪"
+description: "舞蹈静帧与缝线图 → 外露动作点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

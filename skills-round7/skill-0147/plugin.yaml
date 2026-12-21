@@ -1,0 +1,9 @@
+name: skill-0147
+version: 1.0.0
+display_name: "拣货眼动返回路径归类"
+description: "匿名观察和储位布局 → 易往返货位列表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0497
+version: 1.0.0
+display_name: "玻璃颜色造崖高低对比"
+description: "干缸背景与实拍线 → 两套视觉稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0304
+version: 1.0.0
+display_name: "日历道具日期剧情回算"
+description: "台词和故事日 → 应翻页的镜头。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

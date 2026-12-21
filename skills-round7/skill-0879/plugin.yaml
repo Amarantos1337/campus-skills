@@ -1,0 +1,9 @@
+name: skill-0879
+version: 1.0.0
+display_name: "效率试验先摊开说明书与先装"
+description: "新手选项和实验耗时 → 两种顺序比较排行。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

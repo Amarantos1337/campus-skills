@@ -1,0 +1,9 @@
+name: skill-0040
+version: 1.0.0
+display_name: "演练版触觉疏散图楼层连读"
+description: "楼层切片及楼梯编号 → 转层校对版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

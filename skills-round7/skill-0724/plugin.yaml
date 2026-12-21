@@ -1,0 +1,9 @@
+name: skill-0724
+version: 1.0.0
+display_name: "旧桥引航地图走向注释"
+description: "公开地方志和旧航线草图 → 标出可能航向并附出处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

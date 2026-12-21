@@ -1,0 +1,9 @@
+name: skill-0967
+version: 1.0.0
+display_name: "取中位数和高峰位置不重合"
+description: "自编两组小分布及目标问题 → 中位数相同而峰位不同的科普卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

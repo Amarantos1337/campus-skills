@@ -1,0 +1,9 @@
+name: skill-0009
+version: 1.0.0
+display_name: "彩色字体回退层核对"
+description: "多层图形和单色预览 → 丢失语义标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

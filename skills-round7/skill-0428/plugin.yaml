@@ -1,0 +1,9 @@
+name: skill-0428
+version: 1.0.0
+display_name: "仪器读数抄写科学计数"
+description: "原截图和人工转录 → 指数错误行。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0757
+version: 1.0.0
+display_name: "开源朗读音频引用版"
+description: "明确允许改编的语料 → 时间码与授权页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

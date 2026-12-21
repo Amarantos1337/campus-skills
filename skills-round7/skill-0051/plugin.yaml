@@ -1,0 +1,9 @@
+name: skill-0051
+version: 1.0.0
+display_name: "虚拟星空字幕有效仰角测试"
+description: "字幕位置与座席仰角 → 需要下移的句段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

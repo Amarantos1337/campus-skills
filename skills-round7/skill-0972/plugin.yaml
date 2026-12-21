@@ -1,0 +1,9 @@
+name: skill-0972
+version: 1.0.0
+display_name: "剪纸两片同周长非同面积"
+description: "自制轮廓坐标 → 面积不同的示范对。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

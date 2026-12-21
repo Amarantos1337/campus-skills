@@ -1,0 +1,9 @@
+name: skill-0694
+version: 1.0.0
+display_name: "新版合格印章双句重复"
+description: "店主确认样式和多批票 → 需改文案处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

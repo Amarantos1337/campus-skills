@@ -1,0 +1,9 @@
+name: skill-0502
+version: 1.0.0
+display_name: "双面戏服人物切换"
+description: "服装设定和翻面照 → 外露配件核验。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

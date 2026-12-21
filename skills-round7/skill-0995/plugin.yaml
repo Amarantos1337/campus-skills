@@ -1,0 +1,9 @@
+name: skill-0995
+version: 1.0.0
+display_name: "木板形状叶脉纸模亲手对标"
+description: "合法图片和手工切片 → 树枝/叶脉非同结构说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

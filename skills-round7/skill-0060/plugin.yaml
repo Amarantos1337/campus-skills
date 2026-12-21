@@ -1,0 +1,9 @@
+name: skill-0060
+version: 1.0.0
+display_name: "球幕立体字重影阅读测试"
+description: "左右眼样张和视差 → 建议浮深区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

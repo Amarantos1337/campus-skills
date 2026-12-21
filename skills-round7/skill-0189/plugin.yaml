@@ -1,0 +1,9 @@
+name: skill-0189
+version: 1.0.0
+display_name: "鼠标双键同时触发冲突"
+description: "功能绑定与实测事件流 → 异常组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

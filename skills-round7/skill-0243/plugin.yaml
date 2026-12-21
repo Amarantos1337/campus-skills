@@ -1,0 +1,9 @@
+name: skill-0243
+version: 1.0.0
+display_name: "切面颜色观察灯对照"
+description: "样品照片及参考白卡 → 灯光偏色卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

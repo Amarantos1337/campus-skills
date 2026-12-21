@@ -1,0 +1,9 @@
+name: skill-0031
+version: 1.0.0
+display_name: "凸点印样磨损差分"
+description: "试摸前后点高记录 → 低于试验门槛的点阵。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

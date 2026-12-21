@@ -1,0 +1,9 @@
+name: skill-0299
+version: 1.0.0
+display_name: "移动展架最小日晒间隔"
+description: "采光记录与展架位置 → 可移动到的短日晒区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

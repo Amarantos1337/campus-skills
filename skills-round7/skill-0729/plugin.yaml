@@ -1,0 +1,9 @@
+name: skill-0729
+version: 1.0.0
+display_name: "占地与建筑面积混叫查错"
+description: "统计公告初稿与定义 → 改单位说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

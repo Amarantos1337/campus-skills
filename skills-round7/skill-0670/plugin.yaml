@@ -1,0 +1,9 @@
+name: skill-0670
+version: 1.0.0
+display_name: "触控屏指印密度抽样"
+description: "许可设备样张和使用时段 → 清洁优先角。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

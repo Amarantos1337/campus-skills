@@ -1,0 +1,9 @@
+name: skill-0149
+version: 1.0.0
+display_name: "替代料拣出待审核隔离表"
+description: "主料与候选料及单据 → 冻结箱号标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

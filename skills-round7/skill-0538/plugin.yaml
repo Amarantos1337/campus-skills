@@ -1,0 +1,9 @@
+name: skill-0538
+version: 1.0.0
+display_name: "训练场柱段墙垫包覆图"
+description: "柱形实测和安装记录 → 未覆边角清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

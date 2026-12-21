@@ -1,0 +1,9 @@
+name: skill-0002
+version: 1.0.0
+display_name: "缺字回退视觉断层分析"
+description: "字体链与混排语料 → 基线断层逐字表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

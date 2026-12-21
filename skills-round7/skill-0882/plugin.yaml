@@ -1,0 +1,9 @@
+name: skill-0882
+version: 1.0.0
+display_name: "短凳只有一侧日照时数"
+description: "时段照片 → 两种朝向对比。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

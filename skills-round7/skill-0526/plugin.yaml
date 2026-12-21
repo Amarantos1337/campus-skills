@@ -1,0 +1,9 @@
+name: skill-0526
+version: 1.0.0
+display_name: "高温场地座垫曝晒检验"
+description: "空垫测温和时刻 → 遮阳安排表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

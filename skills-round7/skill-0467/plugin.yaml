@@ -1,0 +1,9 @@
+name: skill-0467
+version: 1.0.0
+display_name: "方言字幕同音异字对读"
+description: "人工选字与话音索引 → 意义差异页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

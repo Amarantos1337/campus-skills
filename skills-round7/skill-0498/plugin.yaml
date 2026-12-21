@@ -1,0 +1,9 @@
+name: skill-0498
+version: 1.0.0
+display_name: "分层沙砾展陈纹理采样"
+description: "不放生物的教学缸照片 → 样本边界。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

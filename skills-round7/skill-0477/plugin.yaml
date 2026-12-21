@@ -1,0 +1,9 @@
+name: skill-0477
+version: 1.0.0
+display_name: "地域描摹敏感用词替换样本"
+description: "出版稿和作者约定 → 不改观点的候选词。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

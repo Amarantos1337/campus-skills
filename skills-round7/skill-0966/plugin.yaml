@@ -1,0 +1,9 @@
+name: skill-0966
+version: 1.0.0
+display_name: "比例不同但数量相同悖论卡"
+description: "两个小班数据 → 怎样失误地比较的题。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

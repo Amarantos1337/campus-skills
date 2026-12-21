@@ -1,0 +1,9 @@
+name: skill-0910
+version: 1.0.0
+display_name: "同音电车站播报消歧"
+description: "官方录音及适用路线 → 补主路名或区名的提示稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

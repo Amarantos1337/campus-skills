@@ -1,0 +1,9 @@
+name: skill-0391
+version: 1.0.0
+display_name: "公交改线前后步行差值"
+description: "官方站点坐标和起点 → 两版增加的步行距离。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

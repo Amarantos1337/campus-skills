@@ -1,0 +1,9 @@
+name: skill-0312
+version: 1.0.0
+display_name: "剧用手机界面时钟回放"
+description: "截帧及故事时间 → 露错时间的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

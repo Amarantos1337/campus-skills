@@ -1,0 +1,9 @@
+name: skill-0789
+version: 1.0.0
+display_name: "钢笔初写出墨间隔"
+description: "空闲时间、纸面样线 → 首字缺墨预测图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

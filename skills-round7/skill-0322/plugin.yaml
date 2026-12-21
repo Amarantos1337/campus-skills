@@ -1,0 +1,9 @@
+name: skill-0322
+version: 1.0.0
+display_name: "游戏教程跳过后的重看入口"
+description: "教程旗标及重玩路径 → 被跳过不可重看的关键信息。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0831
+version: 1.0.0
+display_name: "柠檬片开口出液阻塞观测"
+description: "低压日常杯测试序列 → 出水受阻条件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

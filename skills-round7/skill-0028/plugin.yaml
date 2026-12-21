@@ -1,0 +1,9 @@
+name: skill-0028
+version: 1.0.0
+display_name: "可触拼图边缘方向编码"
+description: "形块轮廓和装配目标 → 方向提示纹理稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0306
+version: 1.0.0
+display_name: "饰品左右手切换审片"
+description: "道具清单与静帧 → 换手连续性疑点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

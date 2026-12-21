@@ -1,0 +1,9 @@
+name: skill-0684
+version: 1.0.0
+display_name: "扫描枪工作距离台边图"
+description: "测试标签及距离频数 → 较稳扫码带。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

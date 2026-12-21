@@ -1,0 +1,9 @@
+name: skill-0445
+version: 1.0.0
+display_name: "工坊短借工具折损前后图"
+description: "借出照、收回照 → 不归责的差异记录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

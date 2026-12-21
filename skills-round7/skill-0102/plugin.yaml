@@ -1,0 +1,9 @@
+name: skill-0102
+version: 1.0.0
+display_name: "双机位手语画中画盲区图"
+description: "机位样张及动作区框 → 遮手镜头一览。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

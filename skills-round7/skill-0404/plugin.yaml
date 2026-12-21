@@ -1,0 +1,9 @@
+name: skill-0404
+version: 1.0.0
+display_name: "双机录音起始静音边界"
+description: "一场获准录制的两条音轨与拍前鸣示 → 不应误当断音的静音时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

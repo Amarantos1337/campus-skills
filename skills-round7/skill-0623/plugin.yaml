@@ -1,0 +1,9 @@
+name: skill-0623
+version: 1.0.0
+display_name: "永久展示提示过期自检"
+description: "显示内容及有效期 → 应隐藏旧公告的设备。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

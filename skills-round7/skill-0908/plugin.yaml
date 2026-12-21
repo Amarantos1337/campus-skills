@@ -1,0 +1,9 @@
+name: skill-0908
+version: 1.0.0
+display_name: "收银提示区数字打印方向"
+description: "样张和顾客视角 → 反印与倒置分区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

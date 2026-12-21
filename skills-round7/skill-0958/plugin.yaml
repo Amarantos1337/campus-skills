@@ -1,0 +1,9 @@
+name: skill-0958
+version: 1.0.0
+display_name: "零售袋装 “无香料”翻译同义界"
+description: "公开成分声明与拟写版 → 不扩大原主张文案。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

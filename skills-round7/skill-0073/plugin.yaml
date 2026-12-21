@@ -1,0 +1,9 @@
+name: skill-0073
+version: 1.0.0
+display_name: "软体沉积印痕候选筛选"
+description: "纹理照片与尺寸 → 可复核形态特征表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

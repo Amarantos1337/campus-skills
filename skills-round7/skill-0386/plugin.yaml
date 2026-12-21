@@ -1,0 +1,9 @@
+name: skill-0386
+version: 1.0.0
+display_name: "方案效果图视角标注"
+description: "公示照片和总平图 → 视点位置页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

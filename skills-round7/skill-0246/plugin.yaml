@@ -1,0 +1,9 @@
+name: skill-0246
+version: 1.0.0
+display_name: "果篮上层与底层损伤比"
+description: "随机抽查记录 → 翻检优先级。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

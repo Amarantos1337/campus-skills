@@ -1,0 +1,9 @@
+name: skill-0718
+version: 1.0.0
+display_name: "纪念邮折轴对称展开"
+description: "素材照和折法 → 不漏背页的分镜页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

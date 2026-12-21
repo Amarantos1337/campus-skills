@@ -1,0 +1,9 @@
+name: skill-0857
+version: 1.0.0
+display_name: "全程与体验程车贴遗落提醒"
+description: "赛号和线路对照 → 漏标段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

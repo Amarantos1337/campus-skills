@@ -1,0 +1,9 @@
+name: skill-0473
+version: 1.0.0
+display_name: "课程四键助记缩写撞码"
+description: "术语和助记码 → 一对多提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

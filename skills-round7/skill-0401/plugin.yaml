@@ -1,0 +1,9 @@
+name: skill-0401
+version: 1.0.0
+display_name: "半小时时区出席排简"
+description: "城市和会议窗 → 每城半小时刻度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

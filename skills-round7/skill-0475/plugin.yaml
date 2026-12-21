@@ -1,0 +1,9 @@
+name: skill-0475
+version: 1.0.0
+display_name: "双关译文可保留二义矩阵"
+description: "原句与多个译句 → 意义损失星图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

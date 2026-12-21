@@ -1,0 +1,9 @@
+name: skill-0056
+version: 1.0.0
+display_name: "食相科普图本地时差验算"
+description: "事件 UTC 与地名时区 → 本地标注复核清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

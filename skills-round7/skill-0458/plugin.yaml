@@ -1,0 +1,9 @@
+name: skill-0458
+version: 1.0.0
+display_name: "家庭旧碎布修补色差筛选"
+description: "色纸和衣服参考 → 远近距离对比片。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

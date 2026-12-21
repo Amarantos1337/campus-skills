@@ -1,0 +1,9 @@
+name: skill-0563
+version: 1.0.0
+display_name: "风铃音片碰撞次序"
+description: "慢拍及音轨峰值 → 碰片时刻。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

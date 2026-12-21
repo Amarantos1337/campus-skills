@@ -1,0 +1,9 @@
+name: skill-0921
+version: 1.0.0
+display_name: "公众活动远景儿童露面评看"
+description: "获准活动原图与公开约束 → 不可用候选区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

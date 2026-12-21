@@ -1,0 +1,9 @@
+name: skill-0481
+version: 1.0.0
+display_name: "亚克力端面颜色展示卡"
+description: "样板厚度、光源与照片 → 边缘色差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

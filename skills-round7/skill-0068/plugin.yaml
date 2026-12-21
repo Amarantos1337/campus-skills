@@ -1,0 +1,9 @@
+name: skill-0068
+version: 1.0.0
+display_name: "出露面地层缺席标注"
+description: "剖面层位和可见窗口 → 被遮蔽而非不存在的层。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

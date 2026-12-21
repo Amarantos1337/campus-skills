@@ -1,0 +1,9 @@
+name: skill-0234
+version: 1.0.0
+display_name: "果实开合时序墙图"
+description: "成熟阶段图片 → 缺片节点标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

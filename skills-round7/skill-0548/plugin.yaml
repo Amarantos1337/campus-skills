@@ -1,0 +1,9 @@
+name: skill-0548
+version: 1.0.0
+display_name: "橱窗板材临时不平拍查"
+description: "店员走位照片 → 阴影异常局部。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

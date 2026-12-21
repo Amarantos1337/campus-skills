@@ -1,0 +1,9 @@
+name: skill-0005
+version: 1.0.0
+display_name: "字号变化下笔画粗细反常点"
+description: "同一字体的多字号预览及位图 → 字越大笔画却越细的字号段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0442
+version: 1.0.0
+display_name: "衣物免费交换镜前试穿等待"
+description: "来访时序和帘间数 → 拥堵窗口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

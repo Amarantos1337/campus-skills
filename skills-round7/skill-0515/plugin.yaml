@@ -1,0 +1,9 @@
+name: skill-0515
+version: 1.0.0
+display_name: "冗余披风活动半径测点"
+description: "排演视频及参照边 → 人物互碰区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

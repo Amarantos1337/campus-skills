@@ -1,0 +1,9 @@
+name: skill-0870
+version: 1.0.0
+display_name: "拖拉窗口防割纸边盲检"
+description: "同意的样品体验 → 易刮手的样号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

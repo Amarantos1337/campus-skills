@@ -1,0 +1,9 @@
+name: skill-0011
+version: 1.0.0
+display_name: "屏显字体像素跳变采样"
+description: "整数与分数缩放截图 → 笔画跳变尺寸。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

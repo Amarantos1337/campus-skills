@@ -1,0 +1,9 @@
+name: skill-0300
+version: 1.0.0
+display_name: "阅读室光岛座位编号"
+description: "照度采点与座位 → 靠暗部的阅读选位卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

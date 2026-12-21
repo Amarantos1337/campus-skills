@@ -1,0 +1,9 @@
+name: skill-0575
+version: 1.0.0
+display_name: "双演示动态乐谱手眼验证"
+description: "录音、书页及演奏动作 → 错配小节。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

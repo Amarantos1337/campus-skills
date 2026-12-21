@@ -1,0 +1,9 @@
+name: skill-0186
+version: 1.0.0
+display_name: "滚轮返向脉冲样本对照"
+description: "连续滚动日志和手指方向 → 反跳次数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0280
+version: 1.0.0
+display_name: "多人游线会合候时估量"
+description: "匿名到达点和时间 → 最少空等的会合时槽。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

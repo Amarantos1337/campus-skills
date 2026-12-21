@@ -1,0 +1,9 @@
+name: skill-0437
+version: 1.0.0
+display_name: "敞口量杯余液弯月面演示"
+description: "同杯不同视角 → 标对齐的读数示意。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0951
+version: 1.0.0
+display_name: "能吃包装测试描绘边界"
+description: "商家公开说明和实物图 → 是否为可食层区分。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

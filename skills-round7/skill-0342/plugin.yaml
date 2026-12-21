@@ -1,0 +1,9 @@
+name: skill-0342
+version: 1.0.0
+display_name: "三龄段操作力对比分布"
+description: "观察记录及试玩年龄段 → 需减力交互。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0460
+version: 1.0.0
+display_name: "社区租用展架空箱说明"
+description: "拆卸去向和箱号 → 同组回收图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

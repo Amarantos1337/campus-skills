@@ -1,0 +1,9 @@
+name: skill-0270
+version: 1.0.0
+display_name: "骑行等客点阴阳面"
+description: "用户指定线路、日照草图 → 候车休息地点对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

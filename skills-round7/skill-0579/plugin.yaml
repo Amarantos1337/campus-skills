@@ -1,0 +1,9 @@
+name: skill-0579
+version: 1.0.0
+display_name: "轮换打击段末尾误接鼓"
+description: "鼓号和演奏交班时刻 → 应转给下一人的节拍。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

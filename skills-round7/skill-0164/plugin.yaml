@@ -1,0 +1,9 @@
+name: skill-0164
+version: 1.0.0
+display_name: "一门多称亲属术语卡"
+description: "称呼及发话者关系 → 称呼方向标注图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0542
+version: 1.0.0
+display_name: "玻璃橱窗路树倒影重合图"
+description: "三时段照片 → 最易挡商品的枝影。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

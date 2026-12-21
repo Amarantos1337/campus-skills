@@ -1,0 +1,9 @@
+name: skill-0702
+version: 1.0.0
+display_name: "明信片旅行轨迹过站戳迹"
+description: "许可戳记照片和日期 → 可确认与推测两栏。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

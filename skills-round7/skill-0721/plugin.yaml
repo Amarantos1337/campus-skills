@@ -1,0 +1,9 @@
+name: skill-0721
+version: 1.0.0
+display_name: "旧街坊纸图皱折形变预告"
+description: "图角与参考点 → 不可靠区着色图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

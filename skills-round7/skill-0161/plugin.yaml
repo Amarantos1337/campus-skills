@@ -1,0 +1,9 @@
+name: skill-0161
+version: 1.0.0
+display_name: "同名祖辈照片最小区分卡"
+description: "经许可的影像与相对年代 → 可核实区别表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

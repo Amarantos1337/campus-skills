@@ -1,0 +1,9 @@
+name: skill-0170
+version: 1.0.0
+display_name: "同村异名村志证据夹"
+description: "村志摘录及用户假设 → 别名支持链。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

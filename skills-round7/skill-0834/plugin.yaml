@@ -1,0 +1,9 @@
+name: skill-0834
+version: 1.0.0
+display_name: "卡扣饭盒无法叠扣定位"
+description: "盒型、盖型及堆叠照 → 需分开收的型组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

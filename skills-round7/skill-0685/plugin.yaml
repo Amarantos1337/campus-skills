@@ -1,0 +1,9 @@
+name: skill-0685
+version: 1.0.0
+display_name: "批发价阶梯与单价表矛盾"
+description: "阶梯折扣和样单 → 最早显矛盾的数量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

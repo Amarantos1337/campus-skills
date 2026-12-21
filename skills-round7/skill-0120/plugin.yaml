@@ -1,0 +1,9 @@
+name: skill-0120
+version: 1.0.0
+display_name: "多语言闭幕联系方式排期"
+description: "闭幕页组及不同地区联络项 → 各版切屏序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

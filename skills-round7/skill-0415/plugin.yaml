@@ -1,0 +1,9 @@
+name: skill-0415
+version: 1.0.0
+display_name: "活动邀请链接按本地时间显错"
+description: "各地显示和原始事件 → 偏移检查。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

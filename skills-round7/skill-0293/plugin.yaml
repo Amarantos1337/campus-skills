@@ -1,0 +1,9 @@
+name: skill-0293
+version: 1.0.0
+display_name: "展厅引导灯与藏品投影串光"
+description: "灯位、照射区和墙色 → 串光边缘图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

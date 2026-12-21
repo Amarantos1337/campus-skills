@@ -1,0 +1,9 @@
+name: skill-0855
+version: 1.0.0
+display_name: "骑行巡游签退卡发错方向"
+description: "关闭点和热敏小票截图 → 候补签退点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

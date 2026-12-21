@@ -1,0 +1,9 @@
+name: skill-0172
+version: 1.0.0
+display_name: "旧照背面阴阳稿对齐"
+description: "正背两张扫描及角点 → 双面联动索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

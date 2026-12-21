@@ -1,0 +1,9 @@
+name: skill-0341
+version: 1.0.0
+display_name: "盒内零件比例拼图验收"
+description: "零件底图与尺标 → 印刷大小错误。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

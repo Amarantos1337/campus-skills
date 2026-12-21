@@ -1,0 +1,9 @@
+name: skill-0977
+version: 1.0.0
+display_name: "只有红绿标记的轮廓线失败"
+description: "自制色卡及灰度转换 → 灰图反例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

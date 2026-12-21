@@ -1,0 +1,9 @@
+name: skill-0616
+version: 1.0.0
+display_name: "大字特效互相碰撞标盒"
+description: "文字轨迹框和镜头时间 → 碰撞峰值帧。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

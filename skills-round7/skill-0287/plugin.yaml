@@ -1,0 +1,9 @@
+name: skill-0287
+version: 1.0.0
+display_name: "夹角亭台双向说话试听"
+description: "定点语料及拾音 → 声音难辨的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

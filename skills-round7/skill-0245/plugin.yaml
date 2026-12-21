@@ -1,0 +1,9 @@
+name: skill-0245
+version: 1.0.0
+display_name: "称号货签横排错列"
+description: "价签和托盘编号 → 错绑 SKU 单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0700
+version: 1.0.0
+display_name: "涨价前下单与取货时间条"
+description: "公开价目和约定时间 → 哪笔需复核执行价。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0707
+version: 1.0.0
+display_name: "跨国明信片手写邮资错栏"
+description: "票面压印与手写单位 → 待核邮资来源。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

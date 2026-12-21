@@ -1,0 +1,9 @@
+name: skill-0940
+version: 1.0.0
+display_name: "选用照片命名带未授权身份"
+description: "脱敏路径样例和导出规则 → 可迁移文件名。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0829
+version: 1.0.0
+display_name: "保温瓶跨盖更换螺纹兼容"
+description: "厂商型号和图样 → 不可混用的配对。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

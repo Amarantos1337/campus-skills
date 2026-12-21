@@ -1,0 +1,9 @@
+name: skill-0159
+version: 1.0.0
+display_name: "多仓共享容器争用预测"
+description: "各仓预约时段和持有数 → 缺箱日期表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

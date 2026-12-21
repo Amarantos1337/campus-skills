@@ -1,0 +1,9 @@
+name: skill-0432
+version: 1.0.0
+display_name: "样品前后称量去皮记录"
+description: "瓶重和样重 → 超过容许变动的空瓶。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

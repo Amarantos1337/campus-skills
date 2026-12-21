@@ -1,0 +1,9 @@
+name: skill-0323
+version: 1.0.0
+display_name: "支线称谓熟悉度连贯"
+description: "关系值及称呼分支 → 过早亲昵称谓位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

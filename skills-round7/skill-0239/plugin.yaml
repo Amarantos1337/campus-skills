@@ -1,0 +1,9 @@
+name: skill-0239
+version: 1.0.0
+display_name: "纸制标本侧视剪影谜底"
+description: "平面图与实物侧片 → 翻折显形稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

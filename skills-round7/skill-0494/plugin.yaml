@@ -1,0 +1,9 @@
+name: skill-0494
+version: 1.0.0
+display_name: "演示玻璃划痕不同光位显隐"
+description: "近照及灯位 → 必检角度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

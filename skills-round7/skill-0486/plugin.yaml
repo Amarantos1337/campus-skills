@@ -1,0 +1,9 @@
+name: skill-0486
+version: 1.0.0
+display_name: "观赏区中心只见双层倒影"
+description: "实拍光线及玻璃层 → 可能误数的区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

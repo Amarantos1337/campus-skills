@@ -1,0 +1,9 @@
+name: skill-0712
+version: 1.0.0
+display_name: "临时寄存盖章时点相对事件"
+description: "上下文与数据位缺失戳记 → 时间区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

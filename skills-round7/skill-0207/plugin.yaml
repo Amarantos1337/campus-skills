@@ -1,0 +1,9 @@
+name: skill-0207
+version: 1.0.0
+display_name: "停车券抵时边界"
+description: "进出时刻与券规则 → 计费示例表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

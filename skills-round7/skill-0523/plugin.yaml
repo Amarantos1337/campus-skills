@@ -1,0 +1,9 @@
+name: skill-0523
+version: 1.0.0
+display_name: "无障碍入场坡铺反缝"
+description: "晾晒走道图和入口 → 凸边检查单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

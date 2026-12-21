@@ -1,0 +1,9 @@
+name: skill-0288
+version: 1.0.0
+display_name: "展品背光剪影误判图"
+description: "图例与实拍 → 被看成别的轮廓。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0256
+version: 1.0.0
+display_name: "分类购物筐混货复位卡"
+description: "误放物记录 → 人工快速复位路线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

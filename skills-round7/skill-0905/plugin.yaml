@@ -1,0 +1,9 @@
+name: skill-0905
+version: 1.0.0
+display_name: "法语引号与原引文边界"
+description: "标牌文字、短授权片段 → 引号闭合位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

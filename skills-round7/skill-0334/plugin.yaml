@@ -1,0 +1,9 @@
+name: skill-0334
+version: 1.0.0
+display_name: "成就播报时间踩剧情停顿"
+description: "关键对白与弹窗时间 → 需延发成就。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

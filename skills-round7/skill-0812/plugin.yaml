@@ -1,0 +1,9 @@
+name: skill-0812
+version: 1.0.0
+display_name: "参观者自己选语按钮排版"
+description: "设备按键图与当地语言名单 → 优先可辨词。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

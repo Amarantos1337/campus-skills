@@ -1,0 +1,9 @@
+name: skill-0574
+version: 1.0.0
+display_name: "共鸣箱采点防拾到空调"
+description: "多个室内示例及背景 → 可复录采点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

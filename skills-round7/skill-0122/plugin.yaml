@@ -1,0 +1,9 @@
+name: skill-0122
+version: 1.0.0
+display_name: "印刷可变日期版本隔离"
+description: "各班次日期样张与同版图稿 → 混入旧日期的箱批号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

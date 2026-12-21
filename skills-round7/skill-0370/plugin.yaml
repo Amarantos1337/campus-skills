@@ -1,0 +1,9 @@
+name: skill-0370
+version: 1.0.0
+display_name: "示范员背对投影转身提醒"
+description: "位置与投影内容 → 台前短提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

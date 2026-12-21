@@ -1,0 +1,9 @@
+name: skill-0556
+version: 1.0.0
+display_name: "空白小卡信息加减测试"
+description: "两版卡片和盲测试读 → 保留必要字。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

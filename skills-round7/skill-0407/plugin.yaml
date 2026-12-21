@@ -1,0 +1,9 @@
+name: skill-0407
+version: 1.0.0
+display_name: "闰秒例外记录注记"
+description: "样例时间和来源 → 保留原值的导入表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

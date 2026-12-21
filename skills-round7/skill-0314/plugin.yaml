@@ -1,0 +1,9 @@
+name: skill-0314
+version: 1.0.0
+display_name: "皮箱标签跨城市时序"
+description: "剧情行程与过镜标签 → 贴标拍摄单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0042
+version: 1.0.0
+display_name: "天文穹幕地平线配准"
+description: "多台投影校准点 → 接缝偏移图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

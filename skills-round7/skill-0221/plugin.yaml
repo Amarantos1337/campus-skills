@@ -1,0 +1,9 @@
+name: skill-0221
+version: 1.0.0
+display_name: "羽毛观察标尺双面版"
+description: "授权正背照片 → 轴对齐展版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

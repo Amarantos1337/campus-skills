@@ -1,0 +1,9 @@
+name: skill-0824
+version: 1.0.0
+display_name: "直饮盖铰链提前落座抽样"
+description: "关盖阶段录像与力反馈 → 未闭合误感点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0038
+version: 1.0.0
+display_name: "跨页触觉路线续接校验"
+description: "分页拼图及路段编号 → 断接清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

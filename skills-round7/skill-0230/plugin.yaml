@@ -1,0 +1,9 @@
+name: skill-0230
+version: 1.0.0
+display_name: "博物馆骨骼复原虚实填色"
+description: "展签证据和轮廓 → 推测区斜线稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

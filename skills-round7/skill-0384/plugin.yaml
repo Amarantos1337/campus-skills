@@ -1,0 +1,9 @@
+name: skill-0384
+version: 1.0.0
+display_name: "道路工程占道图左转影响"
+description: "公开导改图和转向关系 → 临时禁行表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

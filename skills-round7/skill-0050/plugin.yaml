@@ -1,0 +1,9 @@
+name: skill-0050
+version: 1.0.0
+display_name: "桌面星盘纬度刻度误差查验"
+description: "纸盘刻度和角度读数 → 误差表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

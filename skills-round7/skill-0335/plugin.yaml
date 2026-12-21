@@ -1,0 +1,9 @@
+name: skill-0335
+version: 1.0.0
+display_name: "音游二次节拍字幕阴影"
+description: "字幕图层及节拍词 → 重影读字情况。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

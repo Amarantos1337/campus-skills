@@ -1,0 +1,9 @@
+name: skill-0182
+version: 1.0.0
+display_name: "旋钮挡位逆序读数图"
+description: "分度数据和步进事件 → 反向突跳表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0906
+version: 1.0.0
+display_name: "罗马数字厕所标识误作大小"
+description: "试读记录及入口字样 → 图标胜过数字的样式。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

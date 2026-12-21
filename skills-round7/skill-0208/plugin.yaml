@@ -1,0 +1,9 @@
+name: skill-0208
+version: 1.0.0
+display_name: "团体门票总票与小票配平"
+description: "各张座位单 → 互斥票号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

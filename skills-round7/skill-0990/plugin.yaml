@@ -1,0 +1,9 @@
+name: skill-0990
+version: 1.0.0
+display_name: "教室分组虚拟试样颜色独立"
+description: "显示色和组标签 → 灰度仍可识别版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

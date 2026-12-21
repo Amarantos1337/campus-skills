@@ -1,0 +1,9 @@
+name: skill-0875
+version: 1.0.0
+display_name: "可撕拉条破断复测"
+description: "第一次和第二次开启照 → 没到设计撕裂线的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0216
+version: 1.0.0
+display_name: "租场押金分批退还"
+description: "押金编号及退还凭证 → 尾款余量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

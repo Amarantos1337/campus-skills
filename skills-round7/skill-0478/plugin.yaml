@@ -1,0 +1,9 @@
+name: skill-0478
+version: 1.0.0
+display_name: "书店书目不同译本混列"
+description: "ISBN 及说法 → 统一作品与分版著录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

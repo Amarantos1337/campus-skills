@@ -1,0 +1,9 @@
+name: skill-0198
+version: 1.0.0
+display_name: "触控板边缘手掌过滤误判"
+description: "屏幕事件与姿势标签 → 漏判热区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

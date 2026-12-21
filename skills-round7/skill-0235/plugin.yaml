@@ -1,0 +1,9 @@
+name: skill-0235
+version: 1.0.0
+display_name: "卵石纹理非同物匹配"
+description: "各面照片及编号 → 跨面混淆题。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

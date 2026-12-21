@@ -1,0 +1,9 @@
+name: skill-0423
+version: 1.0.0
+display_name: "纸令重换算断言"
+description: "纸张面数、尺寸和克重 → 整包理论重量。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

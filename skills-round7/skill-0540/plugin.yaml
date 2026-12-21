@@ -1,0 +1,9 @@
+name: skill-0540
+version: 1.0.0
+display_name: "折叠球门收纳码放辨向"
+description: "生产手册和收纳照 → 叠反的脚架位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

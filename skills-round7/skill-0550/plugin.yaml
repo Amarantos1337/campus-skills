@@ -1,0 +1,9 @@
+name: skill-0550
+version: 1.0.0
+display_name: "门上营业牌翻面视差"
+description: "开闭牌样照与室外位置 → 误认为营业点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0609
+version: 1.0.0
+display_name: "屏幕替换摩尔纹条件比较"
+description: "拍摄试样及屏幕刷新条件 → 最少纹路组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

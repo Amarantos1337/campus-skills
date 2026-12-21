@@ -1,0 +1,9 @@
+name: skill-0512
+version: 1.0.0
+display_name: "道具靴入盒透气位评看"
+description: "空盒图及收纳朝向 → 避免压折的角点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0714
+version: 1.0.0
+display_name: "邮戳墨晕影响判读显示"
+description: "拍照和人工候选字符 → 可用证据放大图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

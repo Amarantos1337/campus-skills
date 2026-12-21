@@ -1,0 +1,9 @@
+name: skill-0811
+version: 1.0.0
+display_name: "分区广播多语全覆盖测试"
+description: "授权文本和喇叭时标 → 重复、缺播分区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0395
+version: 1.0.0
+display_name: "市容临时布点开放冲突"
+description: "合法申请时段和公开活动表 → 冲突提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

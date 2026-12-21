@@ -1,0 +1,9 @@
+name: skill-0488
+version: 1.0.0
+display_name: "缸侧安全告示儿童视域"
+description: "模拟身高、牌位 → 需要降高的告示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0558
+version: 1.0.0
+display_name: "周年橱窗三代包装对齐"
+description: "公开授权旧包装、现在货 → 纸版时间列。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

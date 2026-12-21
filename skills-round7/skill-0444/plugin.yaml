@@ -1,0 +1,9 @@
+name: skill-0444
+version: 1.0.0
+display_name: "公益借伞陆续归还中转点"
+description: "计划和实际归还站 → 归位优先顺序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

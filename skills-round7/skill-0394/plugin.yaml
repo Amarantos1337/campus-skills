@@ -1,0 +1,9 @@
+name: skill-0394
+version: 1.0.0
+display_name: "供水停检受影响楼号表"
+description: "官方停水通知和楼组编号 → 包含与排除清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

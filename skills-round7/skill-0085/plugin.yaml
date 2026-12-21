@@ -1,0 +1,9 @@
+name: skill-0085
+version: 1.0.0
+display_name: "涨落潮步道可用窗口"
+description: "公开封闭公告和有效期 → 开放时间表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

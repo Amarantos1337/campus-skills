@@ -1,0 +1,9 @@
+name: skill-0780
+version: 1.0.0
+display_name: "旧横幅改收纳袋袋口图"
+description: "授权材料尺寸及吊点 → 避破孔打版线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

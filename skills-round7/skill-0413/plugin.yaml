@@ -1,0 +1,9 @@
+name: skill-0413
+version: 1.0.0
+display_name: "日历显示用日月序互换"
+description: "样本和预期日期 → 歧义值列表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

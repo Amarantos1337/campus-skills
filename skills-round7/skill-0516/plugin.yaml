@@ -1,0 +1,9 @@
+name: skill-0516
+version: 1.0.0
+display_name: "服装目录跨季别名对账"
+description: "库号和剧本词 → 待补别名的衣件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

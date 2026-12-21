@@ -1,0 +1,9 @@
+name: skill-0487
+version: 1.0.0
+display_name: "鱼缸灯色引起背景偏差"
+description: "同件装饰多色实拍 → 色对照和布光说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

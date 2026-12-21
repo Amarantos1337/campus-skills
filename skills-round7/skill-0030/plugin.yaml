@@ -1,0 +1,9 @@
+name: skill-0030
+version: 1.0.0
+display_name: "盲读街区名称替代索引"
+description: "地名长度和地图可用面积 → 编号对照页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

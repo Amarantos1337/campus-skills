@@ -1,0 +1,9 @@
+name: skill-0720
+version: 1.0.0
+display_name: "电子时效和纸封实到对照"
+description: "下单承诺、实际记录 → 不能直接比较的口径。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

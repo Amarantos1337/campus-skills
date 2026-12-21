@@ -1,0 +1,9 @@
+name: skill-0962
+version: 1.0.0
+display_name: "二选一漏平局的评分器"
+description: "给定规则和数据 → 最小平局例表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

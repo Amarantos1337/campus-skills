@@ -1,0 +1,9 @@
+name: skill-0775
+version: 1.0.0
+display_name: "带展墙胶挂物封装限制"
+description: "原厂参数与拆后样照 → 不可直接叠放区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

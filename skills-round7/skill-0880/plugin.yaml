@@ -1,0 +1,9 @@
+name: skill-0880
+version: 1.0.0
+display_name: "包装封套内侧纸屑迁移"
+description: "拆箱三时点照片 → 掉屑来源候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

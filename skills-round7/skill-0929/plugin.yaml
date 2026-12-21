@@ -1,0 +1,9 @@
+name: skill-0929
+version: 1.0.0
+display_name: "访客不出镜区域拍摄构图卡"
+description: "主办方规则与机位样片 → 既能记录道具又不拍人站位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

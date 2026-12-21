@@ -1,0 +1,9 @@
+name: skill-0601
+version: 1.0.0
+display_name: "黑底阿尔法预乘边检查"
+description: "合成源和透明视频 → 白边帧清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

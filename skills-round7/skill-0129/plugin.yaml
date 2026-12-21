@@ -1,0 +1,9 @@
+name: skill-0129
+version: 1.0.0
+display_name: "印样深浅边页对照"
+description: "荧光灯实拍和固定曝光照片 → 深浅边抽样记录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

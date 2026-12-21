@@ -1,0 +1,9 @@
+name: skill-0761
+version: 1.0.0
+display_name: "展柱拆落螺丝计数照片"
+description: "人工点数和资产表 → 缺失件号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

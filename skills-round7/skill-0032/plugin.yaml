@@ -1,0 +1,9 @@
+name: skill-0032
+version: 1.0.0
+display_name: "触摸展品箭头误读筛查"
+description: "箭头样片与自由描述 → 易被反向理解的样式。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

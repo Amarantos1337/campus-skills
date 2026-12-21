@@ -1,0 +1,9 @@
+name: skill-0656
+version: 1.0.0
+display_name: "共享教程动作暂停标点"
+description: "文字与录像 → 手把住材料才能暂停的阶段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

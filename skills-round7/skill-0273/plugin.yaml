@@ -1,0 +1,9 @@
+name: skill-0273
+version: 1.0.0
+display_name: "纸质路书失电恢复提示"
+description: "车站路线和步行路标 → 断网后一页走法。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

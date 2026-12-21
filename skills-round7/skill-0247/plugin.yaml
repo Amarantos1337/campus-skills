@@ -1,0 +1,9 @@
+name: skill-0247
+version: 1.0.0
+display_name: "熟食挡板雾化可见范围"
+description: "挡板两侧照片 → 看不清的价签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

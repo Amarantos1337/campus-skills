@@ -1,0 +1,9 @@
+name: skill-0061
+version: 1.0.0
+display_name: "岩芯盒槽位断段接续"
+description: "槽位照片与深度牌 → 跨盒连续层段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

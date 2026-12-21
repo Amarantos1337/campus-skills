@@ -1,0 +1,9 @@
+name: skill-0598
+version: 1.0.0
+display_name: "疏散演练提示词疑似客梯"
+description: "官方演练稿件 → 误以为能坐普通客梯的句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

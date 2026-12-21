@@ -1,0 +1,9 @@
+name: skill-0830
+version: 1.0.0
+display_name: "水壶钢印隐藏可回收字段"
+description: "外盒和壶身局部照片 → 采购验收字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

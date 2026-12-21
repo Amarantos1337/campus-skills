@@ -1,0 +1,9 @@
+name: skill-0672
+version: 1.0.0
+display_name: "光学镜塑盒方向区分"
+description: "镜片轮廓及盒口 → 保护面朝上排列。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

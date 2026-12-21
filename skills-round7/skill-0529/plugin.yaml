@@ -1,0 +1,9 @@
+name: skill-0529
+version: 1.0.0
+display_name: "训练用标线同色挨线识别"
+description: "多条色线与游戏规则 → 误认片段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

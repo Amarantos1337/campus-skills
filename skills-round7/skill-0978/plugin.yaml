@@ -1,0 +1,9 @@
+name: skill-0978
+version: 1.0.0
+display_name: "式子乘法项分配漏负号"
+description: "原创小算例和错式 → 一眼能证伪的代入值。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

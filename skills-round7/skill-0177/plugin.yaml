@@ -1,0 +1,9 @@
+name: skill-0177
+version: 1.0.0
+display_name: "纪念日读名短音节节奏卡"
+description: "授权读名列表与时长 → 口播断点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

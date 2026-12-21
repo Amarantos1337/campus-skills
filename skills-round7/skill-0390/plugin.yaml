@@ -1,0 +1,9 @@
+name: skill-0390
+version: 1.0.0
+display_name: "无障碍公示投递容错"
+description: "官方开放渠道及文件限制 → 备用合规提交方式。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

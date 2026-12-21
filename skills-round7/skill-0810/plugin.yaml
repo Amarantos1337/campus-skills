@@ -1,0 +1,9 @@
+name: skill-0810
+version: 1.0.0
+display_name: "录音剧场返场保留声尾"
+description: "结束音乐和致谢间隔 → 剪接不突兀区段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

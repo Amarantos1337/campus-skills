@@ -1,0 +1,9 @@
+name: skill-0190
+version: 1.0.0
+display_name: "笔设备斜线抖动幅值图"
+description: "数字笔轨迹与已知参考线 → 偏移分布。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0854
+version: 1.0.0
+display_name: "多机位过线先后帧窗"
+description: "获准视频与统一钟 → 同帧不可区分的组。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

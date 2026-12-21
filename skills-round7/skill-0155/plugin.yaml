@@ -1,0 +1,9 @@
+name: skill-0155
+version: 1.0.0
+display_name: "货笼车轮挂签归程卡"
+description: "挂签颜色、起终点和时间 → 错送暂存点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

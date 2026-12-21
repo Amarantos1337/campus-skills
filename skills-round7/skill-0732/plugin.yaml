@@ -1,0 +1,9 @@
+name: skill-0732
+version: 1.0.0
+display_name: "民国公园入口转向标注"
+description: "地图、游记及照片 → 方向变化的时间图层。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

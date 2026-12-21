@@ -1,0 +1,9 @@
+name: skill-0716
+version: 1.0.0
+display_name: "历史战前邮路比例示意"
+description: "公开历史链接和中转地 → 非精确线路插图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

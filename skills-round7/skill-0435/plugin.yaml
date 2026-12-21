@@ -1,0 +1,9 @@
+name: skill-0435
+version: 1.0.0
+display_name: "频率周期同时记录不相符"
+description: "秒表周期与计数 → 互倒差异表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0492
+version: 1.0.0
+display_name: "缸内假岩摆位与展签指代"
+description: "布景编号和字牌 → 指错物标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

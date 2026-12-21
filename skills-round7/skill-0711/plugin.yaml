@@ -1,0 +1,9 @@
+name: skill-0711
+version: 1.0.0
+display_name: "过期印花是否不能用说明稿"
+description: "官方有效期条款和票样 → 明确来源的引用卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0426
+version: 1.0.0
+display_name: "烘炉示值偏差只记设定值"
+description: "样本温度曲线 → 实际到温时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

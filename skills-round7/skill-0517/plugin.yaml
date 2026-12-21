@@ -1,0 +1,9 @@
+name: skill-0517
+version: 1.0.0
+display_name: "节目首尾造型分栏图"
+description: "节目时间点和服装照 → 首尾造型双行表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

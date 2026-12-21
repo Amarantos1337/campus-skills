@@ -1,0 +1,9 @@
+name: skill-0490
+version: 1.0.0
+display_name: "模型缸陈列气泡干扰"
+description: "模拟气泡图和文本 → 发白的文字段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

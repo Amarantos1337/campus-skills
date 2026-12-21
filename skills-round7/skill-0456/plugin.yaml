@@ -1,0 +1,9 @@
+name: skill-0456
+version: 1.0.0
+display_name: "户外石雕工具来源回存"
+description: "许可器材图及领取点 → 送还前配对卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

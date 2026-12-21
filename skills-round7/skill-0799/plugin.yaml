@@ -1,0 +1,9 @@
+name: skill-0799
+version: 1.0.0
+display_name: "同印泥不同凸图压实度"
+description: "实验印样及手动力标签 → 线段缺印率表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

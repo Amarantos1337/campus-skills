@@ -1,0 +1,9 @@
+name: skill-0375
+version: 1.0.0
+display_name: "两组用色词理解差异"
+description: "匿名联想与色卡编号 → 不用抽象颜色词的标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

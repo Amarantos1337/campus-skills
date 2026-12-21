@@ -1,0 +1,9 @@
+name: skill-0014
+version: 1.0.0
+display_name: "字距对重复定义裁决"
+description: "字距组及覆盖次序 → 实际生效值表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

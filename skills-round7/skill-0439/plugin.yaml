@@ -1,0 +1,9 @@
+name: skill-0439
+version: 1.0.0
+display_name: "带分数英寸手工工具比照"
+description: "说明书分段单位 → 统一毫米选型页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

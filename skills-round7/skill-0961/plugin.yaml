@@ -1,0 +1,9 @@
+name: skill-0961
+version: 1.0.0
+display_name: "只比速度不比单位图例"
+description: "自编比较题与单位 → 让结论翻转的数字例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

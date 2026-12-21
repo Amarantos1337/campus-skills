@@ -1,0 +1,9 @@
+name: skill-0231
+version: 1.0.0
+display_name: "触角节数教学裁片"
+description: "图像和预标锚点 → 带复数例外的计数题。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

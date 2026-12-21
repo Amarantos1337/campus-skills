@@ -1,0 +1,9 @@
+name: skill-0586
+version: 1.0.0
+display_name: "方向贴箭头指天还是往前"
+description: "样张与参照相片 → 易误解箭头布置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

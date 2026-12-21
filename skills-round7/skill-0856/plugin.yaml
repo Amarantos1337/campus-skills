@@ -1,0 +1,9 @@
+name: skill-0856
+version: 1.0.0
+display_name: "比赛中性维修区地图去误解"
+description: "官方公开图和FAQ → 观众不要进入的入口。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

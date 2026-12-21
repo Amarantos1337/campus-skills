@@ -1,0 +1,9 @@
+name: skill-0674
+version: 1.0.0
+display_name: "透明隔离板边缘粘补缺口"
+description: "维修记录和厂家处理级别 → 通过与返送的板号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

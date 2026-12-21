@@ -1,0 +1,9 @@
+name: skill-0075
+version: 1.0.0
+display_name: "模型砂箱顶视和侧视同步"
+description: "时间码与两机位序列 → 统一帧索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

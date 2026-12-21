@@ -1,0 +1,9 @@
+name: skill-0535
+version: 1.0.0
+display_name: "露天城市场边清洁滴水路径"
+description: "保洁路线与空桶位置 → 易连滴段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

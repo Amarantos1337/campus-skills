@@ -1,0 +1,9 @@
+name: skill-0589
+version: 1.0.0
+display_name: "电梯重复提示音触发核查"
+description: "公开无障碍提示规则和测试记录 → 重复播放的触发组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

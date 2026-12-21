@@ -1,0 +1,9 @@
+name: skill-0382
+version: 1.0.0
+display_name: "规划图纸红线图例异义"
+description: "相邻两个版本图例 → 边线含义对应。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

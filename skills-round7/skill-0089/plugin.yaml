@@ -1,0 +1,9 @@
+name: skill-0089
+version: 1.0.0
+display_name: "离岸潮滩尺度误判讲义"
+description: "岸线照片和标尺 → 二维视差示意。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

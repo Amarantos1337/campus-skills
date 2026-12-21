@@ -1,0 +1,9 @@
+name: skill-0746
+version: 1.0.0
+display_name: "填词题大写现例相矛盾"
+description: "原创练习标签与评分表 → 是否兼容大小写校稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

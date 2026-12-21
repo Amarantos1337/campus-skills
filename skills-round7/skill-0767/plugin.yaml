@@ -1,0 +1,9 @@
+name: skill-0767
+version: 1.0.0
+display_name: "参展合同销毁资料回收"
+description: "文件类型与售后流程 → 责任人核准队列。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

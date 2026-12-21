@@ -1,0 +1,9 @@
+name: skill-0559
+version: 1.0.0
+display_name: "快闪塔式货架被低货堆挡"
+description: "临时货位及摄像视角 → 关键展件抬升建议。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

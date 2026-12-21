@@ -1,0 +1,9 @@
+name: skill-0266
+version: 1.0.0
+display_name: "雨雪步道遮棚断面"
+description: "路线与遮挡范围 → 无棚距离分段条。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

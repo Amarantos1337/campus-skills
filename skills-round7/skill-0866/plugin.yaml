@@ -1,0 +1,9 @@
+name: skill-0866
+version: 1.0.0
+display_name: "卷材主纸筒塞芯缺口角"
+description: "试样的塞芯深度与直径 → 易滑移角度。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

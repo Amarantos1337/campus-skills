@@ -1,0 +1,9 @@
+name: skill-0153
+version: 1.0.0
+display_name: "母箱子盒重量残差"
+description: "标准箱重和实测整箱重 → 可能缺一件的箱清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

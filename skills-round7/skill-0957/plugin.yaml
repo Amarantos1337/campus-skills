@@ -1,0 +1,9 @@
+name: skill-0957
+version: 1.0.0
+display_name: "槐花蜜瓶真假颜色不能断言"
+description: "同批合法有据色样 → 色深只描述不鉴定说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

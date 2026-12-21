@@ -1,0 +1,9 @@
+name: skill-0554
+version: 1.0.0
+display_name: "同色货品搭边界辅助框"
+description: "飘带位置与货架照片 → 颜色修正稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

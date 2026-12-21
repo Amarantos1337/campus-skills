@@ -1,0 +1,9 @@
+name: skill-0717
+version: 1.0.0
+display_name: "带邮资标签退件处理流"
+description: "授权退件样例及自有记录 → 常见退件节点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

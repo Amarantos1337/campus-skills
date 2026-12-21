@@ -1,0 +1,9 @@
+name: skill-0679
+version: 1.0.0
+display_name: "磨砂反射示意卡缺少标牌"
+description: "两种影子图与教学目标 → 待补图注。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

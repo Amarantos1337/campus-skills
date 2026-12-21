@@ -1,0 +1,9 @@
+name: skill-0343
+version: 1.0.0
+display_name: "陀螺落点地垫回放"
+description: "录像和盘面坐标 → 出垫方向。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

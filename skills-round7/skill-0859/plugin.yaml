@@ -1,0 +1,9 @@
+name: skill-0859
+version: 1.0.0
+display_name: "补给预告折页距离纵标"
+description: "路线与路标数据 → 不拆分同一处提示的折页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

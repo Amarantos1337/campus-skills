@@ -1,0 +1,9 @@
+name: skill-0671
+version: 1.0.0
+display_name: "定焦管筒余光内腔排查"
+description: "低功率教具与照片 → 反光斑空间分布。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

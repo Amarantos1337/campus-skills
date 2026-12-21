@@ -1,0 +1,9 @@
+name: skill-0946
+version: 1.0.0
+display_name: "酸味零食酸甜双轴投票"
+description: "匿名盲评打分 → 甜味与酸感错位点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

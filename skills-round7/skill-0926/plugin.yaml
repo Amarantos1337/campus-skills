@@ -1,0 +1,9 @@
+name: skill-0926
+version: 1.0.0
+display_name: "作者网名公开与本名并排误用"
+description: "署名选择和版样 → 只留授权称呼的标题。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

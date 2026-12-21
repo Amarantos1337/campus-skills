@@ -1,0 +1,9 @@
+name: skill-0008
+version: 1.0.0
+display_name: "字形轮廓闭合缺口标注"
+description: "轮廓节点 → 未闭合曲线与缺口坐标。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

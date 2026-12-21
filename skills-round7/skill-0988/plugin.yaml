@@ -1,0 +1,9 @@
+name: skill-0988
+version: 1.0.0
+display_name: "提线纸人身体比例移动"
+description: "简化节点及动作顺序 → 手稿帧序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

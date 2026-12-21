@@ -1,0 +1,9 @@
+name: skill-0410
+version: 1.0.0
+display_name: "票面日界线跨日说明"
+description: "航程时区与本地日期 → 非多飞一天提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

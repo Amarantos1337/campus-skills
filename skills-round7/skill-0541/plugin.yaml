@@ -1,0 +1,9 @@
+name: skill-0541
+version: 1.0.0
+display_name: "转角橱窗双路行人不同故事"
+description: "街角照片与样品位置 → 两侧首焦点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

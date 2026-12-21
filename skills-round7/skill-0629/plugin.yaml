@@ -1,0 +1,9 @@
+name: skill-0629
+version: 1.0.0
+display_name: "会议厅签名屏非在门外显示"
+description: "闸点和公开日程 → 隐私提示区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

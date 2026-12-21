@@ -1,0 +1,9 @@
+name: skill-0544
+version: 1.0.0
+display_name: "店员小黑板更换字句脚本"
+description: "日客流、书写面积 → 轮换两版。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

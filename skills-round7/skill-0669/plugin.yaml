@@ -1,0 +1,9 @@
+name: skill-0669
+version: 1.0.0
+display_name: "雨滴涂层演示延时照"
+description: "时间、底板和室内样滴 → 脱水曲线教学页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

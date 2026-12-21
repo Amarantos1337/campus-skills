@@ -1,0 +1,9 @@
+name: skill-0580
+version: 1.0.0
+display_name: "借用乐器取件认领板"
+description: "公开器材型号与匿名预约 → 按归还时槽提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

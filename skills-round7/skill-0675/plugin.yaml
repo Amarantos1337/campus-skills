@@ -1,0 +1,9 @@
+name: skill-0675
+version: 1.0.0
+display_name: "棱镜色带对齐点位图"
+description: "课堂棱镜投影与参照尺 → 色阶标线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

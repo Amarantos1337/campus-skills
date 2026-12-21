@@ -1,0 +1,9 @@
+name: skill-0303
+version: 1.0.0
+display_name: "伞面雨珠复位顺序"
+description: "状态照与拍摄逆序 → 喷水场记提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

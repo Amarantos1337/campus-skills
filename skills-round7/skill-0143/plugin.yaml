@@ -1,0 +1,9 @@
+name: skill-0143
+version: 1.0.0
+display_name: "空箱循环天数分段"
+description: "出入库标签与返还地点 → 单站滞留图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

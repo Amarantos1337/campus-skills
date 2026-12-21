@@ -1,0 +1,9 @@
+name: skill-0012
+version: 1.0.0
+display_name: "同码位地区字形索引"
+description: "地区字形样张和文本 → 逐码位对比页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

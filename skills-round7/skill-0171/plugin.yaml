@@ -1,0 +1,9 @@
+name: skill-0171
+version: 1.0.0
+display_name: "年代不明合照年龄组合"
+description: "人物相对年龄、时间范围 → 与题注矛盾的候选。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

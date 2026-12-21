@@ -1,0 +1,9 @@
+name: skill-0168
+version: 1.0.0
+display_name: "祭念物所属人推测分层"
+description: "照片和家属陈述 → 事实与推断分栏的小卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

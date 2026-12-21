@@ -1,0 +1,9 @@
+name: skill-0631
+version: 1.0.0
+display_name: "列车动态路线屏红点污染对比"
+description: "截图与官方停站图 → 指错下一站的画面。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

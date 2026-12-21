@@ -1,0 +1,9 @@
+name: skill-0719
+version: 1.0.0
+display_name: "跨国不同语言邮区输入稿"
+description: "寄件人提供地址原文 → 官方格式逐栏核对。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

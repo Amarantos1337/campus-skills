@@ -1,0 +1,9 @@
+name: skill-0826
+version: 1.0.0
+display_name: "吸管口端标记寿命测试"
+description: "标准水洗次数和清晰度 → 首次看不出区间。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0752
+version: 1.0.0
+display_name: "仿真作答倒计时零点契约"
+description: "自练规则与计时器 → 暂停、清零、续做样例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

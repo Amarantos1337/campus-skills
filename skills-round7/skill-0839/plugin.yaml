@@ -1,0 +1,9 @@
+name: skill-0839
+version: 1.0.0
+display_name: "加高饭筷缝净空校验"
+description: "筷和盒腔的实际尺寸 → 能完整入盒的方向。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

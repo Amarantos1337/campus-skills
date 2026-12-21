@@ -1,0 +1,9 @@
+name: skill-0402
+version: 1.0.0
+display_name: "夏令时重复小时日志拆段"
+description: "双区日志和时间偏移 → 两次同名小时。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

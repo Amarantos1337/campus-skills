@@ -1,0 +1,9 @@
+name: skill-0187
+version: 1.0.0
+display_name: "游戏手柄按键空程量化"
+description: "原始轴读数和物理位移 → 开始响应范围。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0183
+version: 1.0.0
+display_name: "按键不同力度误触计数"
+description: "普通打字样本及可调阈值 → 误触曲线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

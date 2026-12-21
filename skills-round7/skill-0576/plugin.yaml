@@ -1,0 +1,9 @@
+name: skill-0576
+version: 1.0.0
+display_name: "乐器博物展可触摸复制件筛选"
+description: "复制品耐用性和许可 → 可试玩级别。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

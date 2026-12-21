@@ -1,0 +1,9 @@
+name: skill-0090
+version: 1.0.0
+display_name: "游客渡口反向靠岸编号"
+description: "班次端点与岸边站牌 → 易认错方向的组合。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

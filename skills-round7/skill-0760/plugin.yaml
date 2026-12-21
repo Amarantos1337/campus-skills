@@ -1,0 +1,9 @@
+name: skill-0760
+version: 1.0.0
+display_name: "反复默读标点忽略复盘"
+description: "演练录音和纸面断句 → 实际呼吸点对比。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

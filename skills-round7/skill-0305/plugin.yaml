@@ -1,0 +1,9 @@
+name: skill-0305
+version: 1.0.0
+display_name: "手写信摊开笔迹顺序"
+description: "正文道具和撕痕 → 断页位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

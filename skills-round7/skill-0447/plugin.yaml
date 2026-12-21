@@ -1,0 +1,9 @@
+name: skill-0447
+version: 1.0.0
+display_name: "社区物品换购指数并列"
+description: "已完成交换的品类 → 不按价格评分的榜。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

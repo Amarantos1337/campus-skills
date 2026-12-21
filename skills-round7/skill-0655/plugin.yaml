@@ -1,0 +1,9 @@
+name: skill-0655
+version: 1.0.0
+display_name: "分屏辩论同时举牌去重"
+description: "录像与队牌序号 → 重复占位帧。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

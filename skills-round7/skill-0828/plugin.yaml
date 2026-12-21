@@ -1,0 +1,9 @@
+name: skill-0828
+version: 1.0.0
+display_name: "玻璃杯重心握持演示图"
+description: "空杯和装水面半径 → 角度提示（仅教学）。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0229
+version: 1.0.0
+display_name: "植物标本展窗叶脉对照"
+description: "可公开叶片与标签 → 字图一一对应。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

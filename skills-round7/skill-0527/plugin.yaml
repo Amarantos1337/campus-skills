@@ -1,0 +1,9 @@
+name: skill-0527
+version: 1.0.0
+display_name: "草地替修材料绿度板"
+description: "替补草片照片与色卡 → 已铺差异排序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

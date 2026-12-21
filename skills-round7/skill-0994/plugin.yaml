@@ -1,0 +1,9 @@
+name: skill-0994
+version: 1.0.0
+display_name: "齿轮钟演示主件可见孔洞"
+description: "课堂静帧和主件位置 → 同单向位置切片。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

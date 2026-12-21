@@ -1,0 +1,9 @@
+name: skill-0408
+version: 1.0.0
+display_name: "农事传统时辰显示倾向"
+description: "书摘和换算假设 → 宽区间标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0795
+version: 1.0.0
+display_name: "复写板上下一次性错用"
+description: "书写纸和复写膜放法 → 显字失败类型。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

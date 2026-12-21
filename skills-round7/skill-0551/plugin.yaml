@@ -1,0 +1,9 @@
+name: skill-0551
+version: 1.0.0
+display_name: "降价标签冠词含义抽检"
+description: "标签新旧价及配套语 → 促销误导风险句。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0047
+version: 1.0.0
+display_name: "候选星团取景框适配"
+description: "星群角大小与相机视场 → 机位角度卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

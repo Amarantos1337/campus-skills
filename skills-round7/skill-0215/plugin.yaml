@@ -1,0 +1,9 @@
+name: skill-0215
+version: 1.0.0
+display_name: "终端找零票根异常"
+description: "应付实付与找零 → 待人工确认单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

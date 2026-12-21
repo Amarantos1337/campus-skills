@@ -1,0 +1,9 @@
+name: skill-0678
+version: 1.0.0
+display_name: "幻灯框嵌片横竖场景编号"
+description: "扫描帧及装框方向 → 横竖错框场次。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

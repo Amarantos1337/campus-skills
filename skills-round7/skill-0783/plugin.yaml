@@ -1,0 +1,9 @@
+name: skill-0783
+version: 1.0.0
+display_name: "毛笔练习收锋含义比图"
+description: "学生同意使用的三次笔迹 → 收笔差异图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

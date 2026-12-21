@@ -1,0 +1,9 @@
+name: skill-0595
+version: 1.0.0
+display_name: "梯外靠墙口盲角人流画"
+description: "合法观察路线及挡墙 → 靠近才可见区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

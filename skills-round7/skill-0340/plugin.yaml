@@ -1,0 +1,9 @@
+name: skill-0340
+version: 1.0.0
+display_name: "模拟城市地址译名交叉表"
+description: "行政虚构地名与各译版 → 漏改宣传物。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

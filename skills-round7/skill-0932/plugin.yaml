@@ -1,0 +1,9 @@
+name: skill-0932
+version: 1.0.0
+display_name: "老相片来源水印留白边"
+description: "博物馆授权页与版心 → 不压素材文字的位置。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

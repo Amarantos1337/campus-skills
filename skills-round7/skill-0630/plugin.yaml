@@ -1,0 +1,9 @@
+name: skill-0630
+version: 1.0.0
+display_name: "电梯广告黑场率核样"
+description: "样屏录像与时码 → 未播放的素材序号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

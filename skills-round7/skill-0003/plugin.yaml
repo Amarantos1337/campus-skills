@@ -1,0 +1,9 @@
+name: skill-0003
+version: 1.0.0
+display_name: "OpenType连字选择证据卡"
+description: "特性开关与词例 → 字形替换链。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

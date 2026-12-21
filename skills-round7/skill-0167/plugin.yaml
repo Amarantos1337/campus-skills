@@ -1,0 +1,9 @@
+name: skill-0167
+version: 1.0.0
+display_name: "纪念日农历公历双栏验照"
+description: "原签记及年份 → 转换依据及待核日期。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

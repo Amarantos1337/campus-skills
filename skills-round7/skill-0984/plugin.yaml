@@ -1,0 +1,9 @@
+name: skill-0984
+version: 1.0.0
+display_name: "同格字磁片任意旋向挑战"
+description: "虚拟教具和给定字表 → 不可逆变形理由。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0324
+version: 1.0.0
+display_name: "游戏商城虚拟币双单位核对"
+description: "数值表和字符串 → 单位不一致项。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

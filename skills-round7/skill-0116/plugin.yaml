@@ -1,0 +1,9 @@
+name: skill-0116
+version: 1.0.0
+display_name: "讲者指屏动作文字锚点"
+description: "动作截图与投影片 → 字幕中的指代对象。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

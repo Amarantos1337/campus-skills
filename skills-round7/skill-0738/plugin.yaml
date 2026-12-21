@@ -1,0 +1,9 @@
+name: skill-0738
+version: 1.0.0
+display_name: "瓷牌地名新旧字体并排列"
+description: "两版样牌和年代范围 → 变形字稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

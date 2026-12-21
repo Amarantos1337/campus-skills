@@ -1,0 +1,9 @@
+name: skill-0349
+version: 1.0.0
+display_name: "儿童演示积件掉地找回指数"
+description: "铺地配色及积件尺寸 → 高对比替代色。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

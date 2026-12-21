@@ -1,0 +1,9 @@
+name: skill-0419
+version: 1.0.0
+display_name: "倒计时纳入暂停区间"
+description: "开始/恢复日志 → 实际可用秒数。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

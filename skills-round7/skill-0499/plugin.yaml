@@ -1,0 +1,9 @@
+name: skill-0499
+version: 1.0.0
+display_name: "非活体水族教具指套替换"
+description: "示范环和参与者握持 → 脱落条件。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

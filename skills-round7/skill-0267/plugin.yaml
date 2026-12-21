@@ -1,0 +1,9 @@
+name: skill-0267
+version: 1.0.0
+display_name: "周游票断程可出站览"
+description: "公开票规与候选线路 → 允许出站节点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

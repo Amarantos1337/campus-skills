@@ -1,0 +1,9 @@
+name: skill-0037
+version: 1.0.0
+display_name: "凸印单元压合漏格筛查"
+description: "格点测量和设计网格 → 待重压的单元号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

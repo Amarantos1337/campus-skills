@@ -1,0 +1,9 @@
+name: skill-0773
+version: 1.0.0
+display_name: "展具当年轮换数字标识"
+description: "编号、交付年和上次利用率 → 优先周转架。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

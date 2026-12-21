@@ -1,0 +1,9 @@
+name: skill-0261
+version: 1.0.0
+display_name: "圆形广场径向路标方位补图"
+description: "游客视角和公开地面地图 → 环行时该看哪面路牌的定位卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

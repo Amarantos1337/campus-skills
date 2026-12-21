@@ -1,0 +1,9 @@
+name: skill-0735
+version: 1.0.0
+display_name: "文化旧址同照片多文图"
+description: "公开素材链接和题注 → 互相冲突的说法。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

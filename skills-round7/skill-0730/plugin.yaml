@@ -1,0 +1,9 @@
+name: skill-0730
+version: 1.0.0
+display_name: "小区总图楼号拆分子区"
+description: "公开总图和各子图 → 跨页楼号查找索引。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

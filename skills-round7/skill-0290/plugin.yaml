@@ -1,0 +1,9 @@
+name: skill-0290
+version: 1.0.0
+display_name: "厂房原址新陈列残影图"
+description: "许可历史图和现图 → 重合墙柱编号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

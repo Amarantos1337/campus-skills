@@ -1,0 +1,9 @@
+name: skill-0387
+version: 1.0.0
+display_name: "会同审查意见编号缺口"
+description: "审核材料目录与意见号 → 空号及附件缺位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

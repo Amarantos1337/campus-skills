@@ -1,0 +1,9 @@
+name: skill-0868
+version: 1.0.0
+display_name: "双面粘胶贴备料分切条表"
+description: "有效包材和边长需求 → 最少浪费裁条。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

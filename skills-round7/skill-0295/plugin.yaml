@@ -1,0 +1,9 @@
+name: skill-0295
+version: 1.0.0
+display_name: "表演边台口音遮蔽草图"
+description: "素台录音与装饰构件 → 有无构件的试听对照。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

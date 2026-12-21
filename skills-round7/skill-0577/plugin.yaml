@@ -1,0 +1,9 @@
+name: skill-0577
+version: 1.0.0
+display_name: "琴盒湿度卡阈值可见性"
+description: "原卡及开盒照 → 被说明纸盖住的关键色格。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

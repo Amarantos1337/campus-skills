@@ -1,0 +1,9 @@
+name: skill-0568
+version: 1.0.0
+display_name: "民乐排练领奏眼神跟点"
+description: "录像及节奏段 → 错过抬手的拍。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

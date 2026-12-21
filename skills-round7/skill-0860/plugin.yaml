@@ -1,0 +1,9 @@
+name: skill-0860
+version: 1.0.0
+display_name: "实拍画面纵列反射编号"
+description: "获准静帧与赛号 → 被镜面翻转的编号点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

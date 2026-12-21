@@ -1,0 +1,9 @@
+name: skill-0348
+version: 1.0.0
+display_name: "纸飞机低风重复试飞检验"
+description: "样式、连续试飞距离 → 结果区间图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

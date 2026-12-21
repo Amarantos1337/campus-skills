@@ -1,0 +1,9 @@
+name: skill-0083
+version: 1.0.0
+display_name: "浮标图例昼夜速读卡"
+description: "公开浮标日形和夜灯节律 → 并排识别卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0802
+version: 1.0.0
+display_name: "两个讲解站近距串声试听"
+description: "合法试听录音和站位 → 应错开的播放时段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

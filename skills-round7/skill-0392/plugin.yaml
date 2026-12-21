@@ -1,0 +1,9 @@
+name: skill-0392
+version: 1.0.0
+display_name: "一次公示延期不改落款"
+description: "新旧公告日期 → 仍沿用失效时段的段落。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

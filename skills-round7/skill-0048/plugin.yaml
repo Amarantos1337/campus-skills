@@ -1,0 +1,9 @@
+name: skill-0048
+version: 1.0.0
+display_name: "小天体动图运动方向标注"
+description: "序列帧坐标与时间 → 相对背景的方向图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

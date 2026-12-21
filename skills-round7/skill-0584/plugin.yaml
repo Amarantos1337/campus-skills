@@ -1,0 +1,9 @@
+name: skill-0584
+version: 1.0.0
+display_name: "扶梯上下指示灯替换期复验"
+description: "设施告示和录影 → 箭头方向差异。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

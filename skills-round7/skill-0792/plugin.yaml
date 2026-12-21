@@ -1,0 +1,9 @@
+name: skill-0792
+version: 1.0.0
+display_name: "刻章课堂代理纹样辨别"
+description: "设计版与教学试印 → 正反字识读题。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0448
+version: 1.0.0
+display_name: "二手布料剩米可拼幅"
+description: "现存规格与目标裁片 → 最少拼缝搭配。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

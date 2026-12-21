@@ -1,0 +1,9 @@
+name: skill-0184
+version: 1.0.0
+display_name: "外置数字盘小数符号错码"
+description: "地区设置与键盘输出 → 需要换设定的格子。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

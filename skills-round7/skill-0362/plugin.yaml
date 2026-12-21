@@ -1,0 +1,9 @@
+name: skill-0362
+version: 1.0.0
+display_name: "四人纸面推理发言条"
+description: "匿名互评与发言轮 → 停顿适合复述处。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

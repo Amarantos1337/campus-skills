@@ -1,0 +1,9 @@
+name: skill-0158
+version: 1.0.0
+display_name: "低温箱开合时长留档"
+description: "固定传感器时间戳和箱码 → 超出仓内SOP的开盖段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0451
+version: 1.0.0
+display_name: "小区换书架高处书可达性"
+description: "架层和常用题材 → 调低书目。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

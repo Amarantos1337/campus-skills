@@ -1,0 +1,9 @@
+name: skill-0914
+version: 1.0.0
+display_name: "试衣标语“物品”是否含衣架"
+description: "当地商家规则及译字 → 写清携入数量含义。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

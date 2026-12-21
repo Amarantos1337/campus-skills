@@ -1,0 +1,9 @@
+name: skill-0625
+version: 1.0.0
+display_name: "电子纸反照偏光方向"
+description: "测试相机角度与样面 → 弱对比朝向。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

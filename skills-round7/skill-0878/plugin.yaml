@@ -1,0 +1,9 @@
+name: skill-0878
+version: 1.0.0
+display_name: "配重包与附件袋同色混拿"
+description: "出厂照和袋面颜色 → 需要双编码的袋面。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

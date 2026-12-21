@@ -1,0 +1,9 @@
+name: skill-0768
+version: 1.0.0
+display_name: "捆束标志扣通用尺寸"
+description: "手工测量与板材零件 → 可共享扣环。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0466
+version: 1.0.0
+display_name: "排印旧“之”代词语义索引"
+description: "分段短文及注释 → 代称关系表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

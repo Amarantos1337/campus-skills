@@ -1,0 +1,9 @@
+name: skill-0347
+version: 1.0.0
+display_name: "攀爬模型卡扣误以为到位"
+description: "工位录像和到位标记 → 误判动作举例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

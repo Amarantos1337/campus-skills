@@ -1,0 +1,9 @@
+name: skill-0974
+version: 1.0.0
+display_name: "相同编号可属于多台设备"
+description: "合成资产样例 → 要加厂别才能去重的小表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

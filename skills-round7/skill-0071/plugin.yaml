@@ -1,0 +1,9 @@
+name: skill-0071
+version: 1.0.0
+display_name: "矿物观察台角度提示"
+description: "晶体照片及关键信息 → 改变视角的观察顺序。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0501
+version: 1.0.0
+display_name: "舞台快换扣位多视图"
+description: "候场录像与衣件 → 最容易摸错的扣。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

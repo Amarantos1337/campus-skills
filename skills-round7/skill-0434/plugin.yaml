@@ -1,0 +1,9 @@
+name: skill-0434
+version: 1.0.0
+display_name: "刻度线半分格误读"
+description: "仪器照片及读数 → 半格估读参考卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

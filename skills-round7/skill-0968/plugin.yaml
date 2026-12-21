@@ -1,0 +1,9 @@
+name: skill-0968
+version: 1.0.0
+display_name: "只看趋势累计掩盖周下降"
+description: "给定时间序列 → 累积上升本周下降连图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0513
+version: 1.0.0
+display_name: "双人戏服谁先穿顺序"
+description: "更衣窗、人员和穿搭依赖 → 动作排程。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

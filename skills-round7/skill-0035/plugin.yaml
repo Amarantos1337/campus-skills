@@ -1,0 +1,9 @@
+name: skill-0035
+version: 1.0.0
+display_name: "触觉色域非色彩编码"
+description: "族群分类和材料触感 → 非颜色标签对照卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

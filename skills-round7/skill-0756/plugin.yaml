@@ -1,0 +1,9 @@
+name: skill-0756
+version: 1.0.0
+display_name: "口语测验不同题面先缓存"
+description: "自练题面与录制日志 → 提示过早泄露答案标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

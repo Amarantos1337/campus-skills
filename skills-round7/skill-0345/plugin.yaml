@@ -1,0 +1,9 @@
+name: skill-0345
+version: 1.0.0
+display_name: "手摇音乐盒转速音高关系"
+description: "录音和转速记录 → 慢摇音准变化。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

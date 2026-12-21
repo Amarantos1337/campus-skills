@@ -1,0 +1,9 @@
+name: skill-0034
+version: 1.0.0
+display_name: "盲文材料接缝避点规划"
+description: "纸幅尺寸与点位位置 → 无断点分片图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0099
+version: 1.0.0
+display_name: "岸线海浪泡沫影像掩膜样表"
+description: "浪花照片和人为框选 → 对比掩膜标注。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

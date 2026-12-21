@@ -1,0 +1,9 @@
+name: skill-0708
+version: 1.0.0
+display_name: "展柜邮册散贴来源追图"
+description: "个人藏册页码和高清图 → 孤立藏件号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

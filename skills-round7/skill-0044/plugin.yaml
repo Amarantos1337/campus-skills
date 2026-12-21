@@ -1,0 +1,9 @@
+name: skill-0044
+version: 1.0.0
+display_name: "三脚架转场同框引导"
+description: "上次构图点和新预览 → 待对位箭头。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

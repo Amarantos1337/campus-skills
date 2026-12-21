@@ -1,0 +1,9 @@
+name: skill-0639
+version: 1.0.0
+display_name: "带框显示设备风景横竖边裁"
+description: "投放图稿和框净宽 → 被框遮的字。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0339
+version: 1.0.0
+display_name: "虚拟居民重复问候频度"
+description: "匿名行为采样和句库 → 高频腻词列表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

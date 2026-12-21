@@ -1,0 +1,9 @@
+name: skill-0699
+version: 1.0.0
+display_name: "吊价签上缘照明不均"
+description: "不同亮度实拍与牌面 → 更换颜色位。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

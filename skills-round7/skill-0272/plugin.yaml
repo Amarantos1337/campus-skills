@@ -1,0 +1,9 @@
+name: skill-0272
+version: 1.0.0
+display_name: "长途候车厅插座自然抽样"
+description: "可用插座与座位 → 不保障供电的地图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

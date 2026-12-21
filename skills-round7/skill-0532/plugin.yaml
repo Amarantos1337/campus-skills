@@ -1,0 +1,9 @@
+name: skill-0532
+version: 1.0.0
+display_name: "跑跳垫移位参照尺"
+description: "训练前后地面点 → 多移厘米表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0449
+version: 1.0.0
+display_name: "邻里共用烤盘预留回冷时槽"
+description: "预约和可移交温度实测 → 可用排期。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

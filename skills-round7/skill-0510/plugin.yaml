@@ -1,0 +1,9 @@
+name: skill-0510
+version: 1.0.0
+display_name: "高温衣熨标识障碍表"
+description: "原厂洗标和标签位置 → 不遮标签的工位稿。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

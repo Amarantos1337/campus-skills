@@ -1,0 +1,9 @@
+name: skill-0931
+version: 1.0.0
+display_name: "参赛徽章不能拿来做头像标注"
+description: "许可条款和用户样稿 → 超范围用图位置说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

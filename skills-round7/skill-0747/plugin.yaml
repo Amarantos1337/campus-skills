@@ -1,0 +1,9 @@
+name: skill-0747
+version: 1.0.0
+display_name: "句尾录音切半截辅音检测"
+description: "准末帧及原文 → 待补录音号。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

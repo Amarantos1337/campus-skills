@@ -1,0 +1,9 @@
+name: skill-0838
+version: 1.0.0
+display_name: "夹层餐袋异味透过冷测试"
+description: "无害嗅感样卡和封层顺序 → 观察记录表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

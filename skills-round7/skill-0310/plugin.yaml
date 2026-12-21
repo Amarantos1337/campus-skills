@@ -1,0 +1,9 @@
+name: skill-0310
+version: 1.0.0
+display_name: "假报纸剪报栏追踪"
+description: "版面编号及时间 → 报道不应出现的段。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

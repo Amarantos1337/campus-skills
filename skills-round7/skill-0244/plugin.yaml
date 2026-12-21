@@ -1,0 +1,9 @@
+name: skill-0244
+version: 1.0.0
+display_name: "重包装重量扣皮估差"
+description: "空盒和成盒实称 → 净含量复核队列。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

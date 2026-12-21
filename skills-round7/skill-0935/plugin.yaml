@@ -1,0 +1,9 @@
+name: skill-0935
+version: 1.0.0
+display_name: "生成示意图避免像同事"
+description: "通用模板和本人允许的真实素材 → 明显区分插图的构图说明。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

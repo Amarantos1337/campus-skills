@@ -1,0 +1,9 @@
+name: skill-0333
+version: 1.0.0
+display_name: "工作坊关卡贡献署名溯源"
+description: "编辑记录和许可昵称 → 加载页署名。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

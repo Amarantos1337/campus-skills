@@ -1,0 +1,9 @@
+name: skill-0027
+version: 1.0.0
+display_name: "触摸导览覆盖范围裁切"
+description: "平面图与站立伸手实测 → 超出触及范围区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

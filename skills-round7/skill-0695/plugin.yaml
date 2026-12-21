@@ -1,0 +1,9 @@
+name: skill-0695
+version: 1.0.0
+display_name: "市场失物柜领取保密回单"
+description: "物品类别和领取规则 → 低曝光认领纸。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

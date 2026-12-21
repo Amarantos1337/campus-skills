@@ -1,0 +1,9 @@
+name: skill-0281
+version: 1.0.0
+display_name: "白墙反射漫射替换试读"
+description: "展签光照实拍 → 避高光的摆放角。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0169
+version: 1.0.0
+display_name: "家族笔迹跨信件对照"
+description: "有许可的笔迹局部 → 相似与反证页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

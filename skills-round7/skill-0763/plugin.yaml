@@ -1,0 +1,9 @@
+name: skill-0763
+version: 1.0.0
+display_name: "可复用展墙换层插口"
+description: "旧部件号及新位图 → 可互换壁挂清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

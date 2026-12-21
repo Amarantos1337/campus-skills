@@ -1,0 +1,9 @@
+name: skill-0329
+version: 1.0.0
+display_name: "游戏内假日期跨区域映射"
+description: "虚构历法及语言包 → 错误月份格式。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0627
+version: 1.0.0
+display_name: "弹出联络页二维码生效范围"
+description: "合法短链和部署窗口 → 过期用码条目。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

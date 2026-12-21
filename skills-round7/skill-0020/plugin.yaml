@@ -1,0 +1,9 @@
+name: skill-0020
+version: 1.0.0
+display_name: "字体更新排版回归单"
+description: "新旧字库同段输出 → 新增换行的位置与原因。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

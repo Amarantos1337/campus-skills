@@ -1,0 +1,9 @@
+name: skill-0294
+version: 1.0.0
+display_name: "玻璃踏步通透性认知样图"
+description: "脚印记录和照明 → 边界提示示意。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

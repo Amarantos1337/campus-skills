@@ -1,0 +1,9 @@
+name: skill-0965
+version: 1.0.0
+display_name: "图面平均线隐藏双峰"
+description: "教学数据与读图问题 → 同均值异分布配对。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

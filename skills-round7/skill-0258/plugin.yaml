@@ -1,0 +1,9 @@
+name: skill-0258
+version: 1.0.0
+display_name: "临时售罄牌复位遗漏"
+description: "库存回升时间和撤牌时间 → 滞留展示表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0262
+version: 1.0.0
+display_name: "高架上下重线转层"
+description: "公用地图层与步行节点 → 分层剖面。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

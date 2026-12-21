@@ -1,0 +1,9 @@
+name: skill-0863
+version: 1.0.0
+display_name: "折角纸棱承载接触区"
+description: "空盒褶线变化样照 → 可能过强挤压点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

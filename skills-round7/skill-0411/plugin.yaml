@@ -1,0 +1,9 @@
+name: skill-0411
+version: 1.0.0
+display_name: "多系统财年月份编号复核"
+description: "财年起始与表头 → 月份映射。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

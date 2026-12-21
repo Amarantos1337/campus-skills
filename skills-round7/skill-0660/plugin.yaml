@@ -1,0 +1,9 @@
+name: skill-0660
+version: 1.0.0
+display_name: "直播备用板文字露半句"
+description: "主持稿及热切画面 → 最短可独立提示。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

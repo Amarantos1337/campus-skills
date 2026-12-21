@@ -1,0 +1,9 @@
+name: skill-0076
+version: 1.0.0
+display_name: "山坡崩落岩屑位置复测"
+description: "不同时次格网照片 → 新增表面变化标记。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

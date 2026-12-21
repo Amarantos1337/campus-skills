@@ -1,0 +1,9 @@
+name: skill-0425
+version: 1.0.0
+display_name: "面粉筛孔目数来源分歧"
+description: "厂家孔径与目数 → 按孔径可替换表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

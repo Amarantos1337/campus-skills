@@ -1,0 +1,9 @@
+name: skill-0534
+version: 1.0.0
+display_name: "器材软袋反光带比例"
+description: "夜拍和袋图 → 远距不显区域。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0969
+version: 1.0.0
+display_name: "座次两整数与浮点并列"
+description: "二维排序练习 → 丢掉零头时改变名次的例子。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

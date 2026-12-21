@@ -1,0 +1,9 @@
+name: skill-0944
+version: 1.0.0
+display_name: "干果去壳后拍摄尺度标签"
+description: "同套照片和尺贴 → 有壳无壳对照页。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

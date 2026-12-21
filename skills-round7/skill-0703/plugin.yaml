@@ -1,0 +1,9 @@
+name: skill-0703
+version: 1.0.0
+display_name: "邮票齿距双边测量页"
+description: "授权扫描比例及点位 → 左右齿距列表。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

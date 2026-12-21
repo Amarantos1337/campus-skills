@@ -1,0 +1,9 @@
+name: skill-0360
+version: 1.0.0
+display_name: "成套玩具出厂袋面计数点"
+description: "工位相片和部件图册 → 待重新点数的袋。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

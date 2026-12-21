@@ -1,0 +1,9 @@
+name: skill-0430
+version: 1.0.0
+display_name: "量程切换跨档重叠带"
+description: "同一信号双档读数 → 两档平均差。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

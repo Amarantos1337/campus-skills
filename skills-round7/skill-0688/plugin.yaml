@@ -1,0 +1,9 @@
+name: skill-0688
+version: 1.0.0
+display_name: "集货点交叉口无标签停放"
+description: "内部同意示意和场地 → 等候车临时标线。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

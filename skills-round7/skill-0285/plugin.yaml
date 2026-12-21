@@ -1,0 +1,9 @@
+name: skill-0285
+version: 1.0.0
+display_name: "博物馆外墙影长定位"
+description: "拍照时刻与建筑图 → 阴影移动轨迹。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

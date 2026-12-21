@@ -1,0 +1,9 @@
+name: skill-0970
+version: 1.0.0
+display_name: "算术等比“比上月多”表述"
+description: "自编公告样句 → 百分比或百分点双例。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

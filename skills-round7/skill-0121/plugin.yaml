@@ -1,0 +1,9 @@
+name: skill-0121
+version: 1.0.0
+display_name: "骑马钉跨页图对缝样"
+description: "版心尺寸和装订偏移 → 跨页补偿标注。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

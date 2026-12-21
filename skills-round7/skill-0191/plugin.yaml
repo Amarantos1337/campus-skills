@@ -1,0 +1,9 @@
+name: skill-0191
+version: 1.0.0
+display_name: "轨迹球停后回弹提取"
+description: "移动轨迹和释放时间 → 回弹矢量列。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

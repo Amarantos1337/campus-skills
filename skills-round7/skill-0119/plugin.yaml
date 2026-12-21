@@ -1,0 +1,9 @@
+name: skill-0119
+version: 1.0.0
+display_name: "主持人语速台阶监测"
+description: "分分钟字数与口播题材 → 忽快忽慢过渡清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

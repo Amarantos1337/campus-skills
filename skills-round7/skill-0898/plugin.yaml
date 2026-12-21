@@ -1,0 +1,9 @@
+name: skill-0898
+version: 1.0.0
+display_name: "穿过小店户外私有坐具的合法线"
+description: "公布产权区及人行道 → 可坐与需询问区。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

@@ -1,0 +1,9 @@
+name: skill-0673
+version: 1.0.0
+display_name: "折射水杯吸管影位置读图"
+description: "填水刻度和图片 → 判断真假弯折课堂卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

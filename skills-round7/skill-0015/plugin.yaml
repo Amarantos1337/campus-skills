@@ -1,0 +1,9 @@
+name: skill-0015
+version: 1.0.0
+display_name: "组合音标叠置剖面"
+description: "组合字符和出口字体 → 遮挡边框图。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

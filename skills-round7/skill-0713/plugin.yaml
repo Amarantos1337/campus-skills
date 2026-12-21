@@ -1,0 +1,9 @@
+name: skill-0713
+version: 1.0.0
+display_name: "展览邮史正反面阅读翻页"
+description: "编号、方向及展示许可 → 双面电子目录。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

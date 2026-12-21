@@ -1,0 +1,9 @@
+name: skill-0352
+version: 1.0.0
+display_name: "积木新增面兼容报价估算"
+description: "接口尺寸及部件数量 → 优先采样清单。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

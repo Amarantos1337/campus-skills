@@ -1,0 +1,9 @@
+name: skill-0904
+version: 1.0.0
+display_name: "楼层 G 与 1 对照"
+description: "建筑官方楼层表和双语标牌 → 起算层标签。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

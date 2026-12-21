@@ -1,0 +1,9 @@
+name: skill-0219
+version: 1.0.0
+display_name: "借书设备付款码误用声明"
+description: "演示截图和正确入口 → 误认路径卡。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []

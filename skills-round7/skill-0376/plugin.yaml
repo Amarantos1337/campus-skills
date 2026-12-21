@@ -1,0 +1,9 @@
+name: skill-0376
+version: 1.0.0
+display_name: "无字幕示范快速材料预备"
+description: "镜头序列与可辨物 → 该补标题的秒点。"
+runtime:
+  type: skill
+metadata:
+  author: Amarantos1337
+  tags: []
